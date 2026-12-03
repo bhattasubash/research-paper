@@ -1,5 +1,6 @@
 # goree2021 — Investigating the Homogenization of Web Design: A Mixed-Methods Approach
 
+- **Verified**: abstract only
 - **Source Status**: SEARCH_WEB + LOCAL CITATION ONLY (ACM CHI 2021 PDF UNFETCHED)
 - **PDF / Reference URL**: UNVERIFIED (ACM DL CHI 2021; check author page)
 - **Title**: Investigating the Homogenization of Web Design: A Mixed-Methods Approach
@@ -16,7 +17,7 @@
 - **Stated Limitations**: Pre-LLM empirical scope (exact CHI limitations UNVERIFIED).
 
 ## Relevance to Hypotheses
-- **H1 (ban shifts to another default without raising diversity)**: **SUPPORTS** — Cited in 2607.22928 §2.1 (historical precedent for web layout convergence around framework defaults)
+- **H1 (ban shifts to another default without raising diversity)**: **context** — Cited in 2607.22928 §2.1 (historical pre-LLM precedent for web layout convergence around framework defaults)
 - **H2 (sampled configuration beats ban/general skill at similar quality)**: **NEUTRAL** — UNVERIFIED
 - **H3 (skill gain vs equal-length irrelevant control < gain vs no skill)**: **NEUTRAL** — UNVERIFIED
 

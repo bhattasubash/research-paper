@@ -9,6 +9,7 @@ OUTPUTS_DIR.mkdir(parents=True, exist_ok=True)
 PAPERS = [
     {
         "id": "2602.12670",
+        "verified": "full text",
         "source_status": "LOCAL FULL TEXT (SkillsBench Benchmarking How Well A.txt)",
         "pdf_url": "https://arxiv.org/pdf/2602.12670",
         "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
@@ -25,12 +26,13 @@ PAPERS = [
         "h1_loc": "§4.1.4, p. 6; §5.1, p. 7 (notes conflicting guidance hurts 16/84 tasks; no visual default or ban tests)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "§3.3, p. 5; §5.1, p. 7 (tests curated vs self-generated procedural skills, not sampled visual configurations)",
-        "h3_rel": "SUPPORTS",
+        "h3_rel": "motivates",
         "h3_loc": "§5.1, p. 7 (explicitly flags context-length confounding and calls for length-matched irrelevant text controls)",
         "quote": '"future work requires stronger length-matched baselines (e.g., random/irrelevant text and retrieval-only documentation controls)." (§5.1, p. 7)',
     },
     {
         "id": "2603.13036",
+        "verified": "full text",
         "source_status": "LOCAL FULL TEXT (Interrogating Design Homogenization.txt)",
         "pdf_url": "https://arxiv.org/pdf/2603.13036",
         "title": "Interrogating Design Homogenization in Web Vibe Coding",
@@ -43,9 +45,9 @@ PAPERS = [
         "metrics": "Supporting source counts (N) per lifecycle stage; 7-category harm taxonomy distilled from 26 seed harm categories",
         "key_results": "Identifies initial intent prompting (Stage 1, N=15) and iterative feedback (Stage 4, N=15) as homogenization hotspots (§3.2); maps 7 harm categories including Western-default homogenization, design fixation, cognitive overload, and brand erosion (§4.2, §5.4); argues frictionless generation triggers a 'good enough' trap (§5.3.1); proposes 'productive friction' via reflective negotiation, contextual anchoring, and style subfloors (§5.2-5.5).",
         "stated_limitations": "Academic and grey-literature corpus may not capture nuanced lived experiences of real-world vibe coders; lacks empirical evaluation (§7).",
-        "h1_rel": "SUPPORTS",
-        "h1_loc": "§5.3.1, §5.4.1 (describes model fallback to statistical web/Tailwind/Bootstrap defaults, motivating empirical tests of default displacement)",
-        "h2_rel": "SUPPORTS",
+        "h1_rel": "motivates",
+        "h1_loc": "§5.3.1, §5.4.1 (conceptualizes model fallback to statistical web/Tailwind/Bootstrap defaults, motivating empirical tests of default displacement)",
+        "h2_rel": "motivates",
         "h2_loc": "§5.5.2 (proposes upfront style-subfloor selection as an input constraint to restore diversity, though without testing sampled attribute skills)",
         "h3_rel": "NEUTRAL",
         "h3_loc": "§3-§7 (no skill files, no length-matched controls, and no quantitative experiments)",
@@ -53,6 +55,7 @@ PAPERS = [
     },
     {
         "id": "2605.23657",
+        "verified": "full text",
         "source_status": "LOCAL FULL TEXT (OpenSkillEval Automatically Auditin.txt)",
         "pdf_url": "https://arxiv.org/pdf/2605.23657",
         "title": "OpenSkillEval: Automatically Auditing the Open Skill Ecosystem for LLM Agents",
@@ -65,8 +68,8 @@ PAPERS = [
         "metrics": "1-5 VLM/Agent-as-judge quality rubrics (Web: Visual Design, Responsive, Navigation/Interaction/Data Display pass rates); SKILL.md read rate and Follow/Skip/Contra rates; total tokens; within-group Vendi Score over CSD-ViT-L style embeddings",
         "key_results": "Default SKILL.md read rate averages ~48% (~20% for Claude Opus 4.6), rising to 94% when force-using (§3.1, p. 6); skills use 3-5x more tokens (up to ~10x output tokens; pp. 9, 12); Web Design diversity delta is <0.02 (-0.01 to +0.02 in Table 2, p. 11; -0.12 to +0.09 per model-skill cell in Fig. 11, p. 25), and top skill ui-ux-pro-max (44 MUST + 10 NEVER) scores 4.67 overall vs 4.65 no-skills (Table 2, p. 11); PPT/Poster constraint strength reduces diversity (ppt-master -0.46, frontend-slides -1.65, visualize -2.75, paper-poster -3.07; Table 2, p. 11).",
         "stated_limitations": "Limited skill coverage due to cost; automation abstracts away human-agent interaction; skills are not evaluated in isolation from model/harness (§6, p. 13). No length-matched irrelevant skill control.",
-        "h1_rel": "SUPPORTS",
-        "h1_loc": "§3.3, Table 2, pp. 10-11; Fig. 11, p. 25 (web skills with MUST/NEVER rules move Vendi diversity <0.02, while stronger constraints narrow PPT/Poster diversity)",
+        "h1_rel": "direct evidence",
+        "h1_loc": "§3.3, Table 2, pp. 10-11; Fig. 11, p. 25 (web skills with MUST/NEVER rules move Vendi diversity <0.02, while stronger constraints narrow PPT/Poster diversity; default displacement itself unmeasured)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "§3.3, pp. 10-11 (evaluates template/rule skills rather than sampled configuration skills)",
         "h3_rel": "NEUTRAL",
@@ -75,6 +78,7 @@ PAPERS = [
     },
     {
         "id": "2607.22928",
+        "verified": "full text",
         "source_status": "LOCAL FULL TEXT (Title Design Theater Evaluating the.txt)",
         "pdf_url": "https://arxiv.org/pdf/2607.22928",
         "title": "Design Theater: Evaluating the Gap Between User-Facing Design Reasoning and Implementation in Generative UI Tools",
@@ -87,7 +91,7 @@ PAPERS = [
         "metrics": "Thinking Fidelity Score (TFS, weighted kappa=0.70); Principle Adherence Score (PAS, kappa=0.90); Design Homogeneity Index (DHI-Visual via UIClip, DHI-Color via CIELCh EMD, DHI-Layout via OmniParser v2.0 tree edit distance)",
         "key_results": "Mean TFS = 0.75 (~25% stated rationales unimplemented; 0.66 on Tier 3 functional vs 0.79 structural and 0.81 styling); mean PAS = 0.54 (0.29 Firebase to 0.73 ChatGPT; 4/5 tools <=0.06 on Tier 3 functional principles); DHI shows tight convergence on visual appearance (0.119-0.151) and layout (0.181-0.211) with wider color distance (20.6-39.7; Table 3 / §Results).",
         "stated_limitations": "Artifact-centered without human trust/review study; 1 sample per tool/prompt; HTML/CSS/JS-only rule excludes component libraries; metrics measure Design Theater rather than overall quality; DHI lacks a human reference baseline (§Discussion - Limitations and Future Work).",
-        "h1_rel": "SUPPORTS",
+        "h1_rel": "motivates",
         "h1_loc": "§Results (Metric 3, Table 3) (documents cross-tool visual and layout default convergence and supplies DHI sub-metrics + 24 public prompts)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "§Methodology, §Results (compares tools at defaults without skill or sampling interventions)",
@@ -97,6 +101,7 @@ PAPERS = [
     },
     {
         "id": "2608.23067",
+        "verified": "full text",
         "source_status": "LOCAL FULL TEXT (Signal or Noise A Benchmark Study o.txt)",
         "pdf_url": "https://arxiv.org/pdf/2608.23067",
         "title": "Signal or Noise? A Benchmark Study of Agent Skills in Web Development",
@@ -113,12 +118,13 @@ PAPERS = [
         "h1_loc": "§4.2, §4.5 (shows retry lock-in on functional DOM choices and anti-pattern cost-effectiveness, but never measures visual default displacement)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "§3 (tests public WebDev skills and slice ablations, not sampled design configurations)",
-        "h3_rel": "SUPPORTS",
-        "h3_loc": "§4.3, Table 3 (introduces the C2 equal-length irrelevant control and shows length distraction accounts for most loss in Sonnet 4 and Qwen)",
+        "h3_rel": "direct evidence",
+        "h3_loc": "§4.3, Table 3 (introduces the C2 equal-length irrelevant control and proves length distraction drives most loss in Sonnet 4 and Qwen on functional tasks; visual design remains untested)",
         "quote": '"Web-Bench measures functional correctness via Playwright rather than visual fidelity or interactive UX" (§Limitations)',
     },
     {
         "id": "2610.21185",
+        "verified": "full text",
         "source_status": "LOCAL FULL TEXT (Preprint.txt)",
         "pdf_url": "https://arxiv.org/pdf/2610.21185",
         "title": "Mine, Sample, Render: Test-Time Diversity Alignment of Generative Models",
@@ -131,16 +137,17 @@ PAPERS = [
         "metrics": "Webpage task: Structural Vendi Score (text-embedding-3-large on copy-stripped DOM/CSS), Visual Vendi Score (DINOv2-G over 3 viewport screenshots), VLM blinded odd-one-out % removed & mean removal rank (GPT-5-mini judge)",
         "key_results": "GPT-5.5 text/image Vendi rises from 2.158/2.446 (prompt-only) to 3.956/4.116 (MSR WebSight, 95.075% removed, rank 6.20 vs 19.30) and 3.273/3.457 (MSR Design2Code, 97.650% removed, rank 5.77 vs 19.73); Kimi K2.6 rises from 2.426/3.150 to 3.842/4.077 (WebSight, 75.575% removed) and 3.267/3.235 (Design2Code, 80.675% removed) (Table 2, p. 6). Kimi K2.6 repeatedly ignored no-JS constraints until emphasized (§3.3, p. 7). On 3D chairs, MSR improves diversity (17.100 vs 48.800 rank) at equal/slightly higher quality (83.55 vs 82.35; Table 4, p. 8).",
         "stated_limitations": "No dedicated limitations section; webpage checks establish basic renderability rather than content fidelity, usability, or design quality (Appendix B.4.5, p. 25; B.4.6, p. 25); Kimi K2.6 instruction-following errors (§3.3, p. 7); offline corpus-mining pipeline rather than an IDE agent skill.",
-        "h1_rel": "SUPPORTS",
-        "h1_loc": "§1, p. 1; §3.3, pp. 6-7 (documents prompt-only webpage collapse and Kimi ignoring no-JS negative constraint, though does not test banning a visual default)",
-        "h2_rel": "SUPPORTS",
-        "h2_loc": "§3.3, Table 2, p. 6 (proves attribute-configuration sampling strongly increases webpage visual/structural Vendi diversity; leaves webpage quality unmeasured and omits skill/ban comparisons)",
+        "h1_rel": "motivates",
+        "h1_loc": "§1, p. 1; §3.3, pp. 6-7 (documents prompt-only webpage collapse and Kimi ignoring negative no-JS instruction, though does not test banning a visual default)",
+        "h2_rel": "direct evidence",
+        "h2_loc": "§3.3, Table 2, p. 6; Appendix A, p. 16 (proves attribute-configuration sampling strongly increases webpage visual/structural Vendi diversity; webpage quality unmeasured and omits skill/ban comparisons)",
         "h3_rel": "NEUTRAL",
         "h3_loc": "§3.3, Appendix B.4, pp. 23-25 (no length-matched irrelevant control)",
         "quote": '"These checks establish basic renderability, not content fidelity or usability." (Appendix B.4.5, p. 25)',
     },
     {
         "id": "2610.11539",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2610.11539",
         "title": "Design Creativity Bench: Measuring creativity in LLM-Generated UI",
@@ -153,8 +160,8 @@ PAPERS = [
         "metrics": "Originality (same-prompt cross-model distinctiveness), Creative Range (cross-domain shift for same UI goal), Appropriateness (% brief acceptance criteria met)",
         "key_results": "Originality averages 0.592 (model-model) vs 0.764 (human-model); Creative Range averages 0.581 (models) vs 0.902 (humans); Appropriateness exceeds 90% for all models and reaches 99.2% vs 98.0% human.",
         "stated_limitations": "Automated visual/structural distance metrics approximate subjective UI creativity (exact stated limitations section UNVERIFIED).",
-        "h1_rel": "SUPPORTS",
-        "h1_loc": "UNVERIFIED (PDF unfetched; documents strong baseline template/layout repetition across LLMs and domains)",
+        "h1_rel": "motivates",
+        "h1_loc": "UNVERIFIED (PDF unfetched; documents baseline template/layout repetition across LLMs and domains)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "UNVERIFIED (PDF unfetched; baseline benchmark without sampling/skill interventions)",
         "h3_rel": "NEUTRAL",
@@ -163,6 +170,7 @@ PAPERS = [
     },
     {
         "id": "2609.15078",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2609.15078",
         "title": "Enabling Creative Exploration for Vibe Design Agents",
@@ -177,14 +185,15 @@ PAPERS = [
         "stated_limitations": "Exploration-steering trade-off (broader options increase back-and-forth user corrections); statistical uncertainty on hard code-export conversion rates (exact section/page UNVERIFIED).",
         "h1_rel": "NEUTRAL",
         "h1_loc": "UNVERIFIED (PDF unfetched; documents typicality mode collapse at baseline, does not test banning defaults or default displacement)",
-        "h2_rel": "SUPPORTS",
-        "h2_loc": "UNVERIFIED (PDF unfetched; closest related work to H2—shows structured design-spec sampling boosts UI visual diversity without breaking code, though via a multi-call Verbalized Sampling architecture rather than an IDE SKILL.md rule or comparison against bans)",
+        "h2_rel": "direct evidence",
+        "h2_loc": "UNVERIFIED (PDF unfetched; closest evidence to H2—structured design-spec sampling raises UI diversity without breaking code, via multi-call architecture rather than IDE SKILL.md or ban-rule comparison)",
         "h3_rel": "NEUTRAL",
         "h3_loc": "UNVERIFIED (PDF unfetched; no length-matched irrelevant control)",
         "quote": "NONE (PDF unfetched)",
     },
     {
         "id": "2510.01171",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2510.01171",
         "title": "Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity",
@@ -199,14 +208,15 @@ PAPERS = [
         "stated_limitations": "Inference token/latency overhead; capability dependence; prompt-format sensitivity (exact stated limitations UNVERIFIED).",
         "h1_rel": "NEUTRAL",
         "h1_loc": "UNVERIFIED (PDF unfetched)",
-        "h2_rel": "SUPPORTS",
-        "h2_loc": "UNVERIFIED (PDF unfetched; underlying prompting technique used by 2609.15078 to avoid mode collapse)",
+        "h2_rel": "context",
+        "h2_loc": "UNVERIFIED (PDF unfetched; underlying prompting technique used by 2609.15078 to mitigate mode collapse in text)",
         "h3_rel": "NEUTRAL",
         "h3_loc": "UNVERIFIED (PDF unfetched)",
         "quote": "NONE (PDF unfetched)",
     },
     {
         "id": "2510.22954",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2510.22954",
         "title": "Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)",
@@ -219,8 +229,8 @@ PAPERS = [
         "metrics": "Intra-model repetition, inter-model similarity, human rating/preference calibration",
         "key_results": "Demonstrates severe intra-model repetition and cross-model homogeneity ('Artificial Hivemind') and miscalibration of reward models/judges to pluralistic human preferences.",
         "stated_limitations": "UNVERIFIED (PDF unfetched)",
-        "h1_rel": "SUPPORTS",
-        "h1_loc": "UNVERIFIED (PDF unfetched; documents shared default collapse across distinct LLMs)",
+        "h1_rel": "context",
+        "h1_loc": "UNVERIFIED (PDF unfetched; documents shared default collapse across distinct LLMs in open-ended text)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "UNVERIFIED (PDF unfetched)",
         "h3_rel": "NEUTRAL",
@@ -229,6 +239,7 @@ PAPERS = [
     },
     {
         "id": "2604.01504",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2604.01504",
         "title": "Magic, Madness, Heaven, Sin: LLM Output Diversity is Everything, Everywhere, All at Once",
@@ -251,6 +262,7 @@ PAPERS = [
     },
     {
         "id": "2509.21267",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2509.21267",
         "title": "LLM Output Homogenization is Task Dependent",
@@ -265,14 +277,15 @@ PAPERS = [
         "stated_limitations": "UNVERIFIED (PDF unfetched)",
         "h1_rel": "NEUTRAL",
         "h1_loc": "UNVERIFIED (PDF unfetched)",
-        "h2_rel": "SUPPORTS",
-        "h2_loc": "UNVERIFIED (PDF unfetched; motivates task-selective diversity sampling without hurting task correctness)",
+        "h2_rel": "context",
+        "h2_loc": "UNVERIFIED (PDF unfetched; contextualizes task-selective diversity sampling without hurting correctness)",
         "h3_rel": "NEUTRAL",
         "h3_loc": "UNVERIFIED (PDF unfetched)",
         "quote": "NONE (PDF unfetched)",
     },
     {
         "id": "2504.12522",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2504.12522",
         "title": "Evaluating the Diversity and Quality of LLM Generated Content",
@@ -287,14 +300,15 @@ PAPERS = [
         "stated_limitations": "UNVERIFIED (PDF unfetched)",
         "h1_rel": "NEUTRAL",
         "h1_loc": "UNVERIFIED (PDF unfetched)",
-        "h2_rel": "SUPPORTS",
-        "h2_loc": "UNVERIFIED (PDF unfetched; methodological precedent for evaluating diversity only alongside quality validity)",
+        "h2_rel": "motivates",
+        "h2_loc": "UNVERIFIED (PDF unfetched; methodologically motivates measuring diversity alongside quality thresholds)",
         "h3_rel": "NEUTRAL",
         "h3_loc": "UNVERIFIED (PDF unfetched)",
         "quote": "NONE (PDF unfetched)",
     },
     {
         "id": "2210.02410",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2210.02410",
         "title": "The Vendi Score: A Diversity Evaluation Metric for Machine Learning",
@@ -317,6 +331,7 @@ PAPERS = [
     },
     {
         "id": "2511.20251",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2511.20251",
         "title": "PromptMoG: Diversifying Long Prompt Image Generation through Structured Prompt Embedding Space Sampling",
@@ -329,16 +344,17 @@ PAPERS = [
         "metrics": "Generative Diversity, Semantic Fidelity, Aesthetic Score (AS) (exact numbers UNVERIFIED)",
         "key_results": "Shows longer prompts/accumulated constraints shrink diversity and proposes embedding-space sampling to recover variety.",
         "stated_limitations": "UNVERIFIED (PDF unfetched)",
-        "h1_rel": "SUPPORTS",
-        "h1_loc": "UNVERIFIED (PDF unfetched; accumulating prompt constraints reduce diversity)",
-        "h2_rel": "SUPPORTS",
-        "h2_loc": "UNVERIFIED (PDF unfetched; structured sampling restores diversity)",
-        "h3_rel": "SUPPORTS",
+        "h1_rel": "context",
+        "h1_loc": "UNVERIFIED (PDF unfetched; accumulating prompt constraints reduce diversity in T2I)",
+        "h2_rel": "context",
+        "h2_loc": "UNVERIFIED (PDF unfetched; structured embedding sampling restores T2I diversity)",
+        "h3_rel": "context",
         "h3_loc": "UNVERIFIED (PDF unfetched; prompt-length increase independently reduces output entropy)",
         "quote": "NONE (PDF unfetched)",
     },
     {
         "id": "2602.20408",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2602.20408",
         "title": "A Cognitive Framework for Idea Diversity in Large Language Models",
@@ -351,7 +367,7 @@ PAPERS = [
         "metrics": "Semantic space distribution, idea novelty, categorization diversity, fixation metrics (exact values UNVERIFIED)",
         "key_results": "Identifies individual-level fixation and collective knowledge aggregation as mechanisms limiting LLM diversity.",
         "stated_limitations": "UNVERIFIED (PDF unfetched)",
-        "h1_rel": "SUPPORTS",
+        "h1_rel": "context",
         "h1_loc": "UNVERIFIED (PDF unfetched; links cognitive fixation to repetitive output clusters)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "UNVERIFIED (PDF unfetched)",
@@ -361,6 +377,7 @@ PAPERS = [
     },
     {
         "id": "2603.04601",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2603.04601",
         "title": "Vibe Code Bench: Evaluating AI Models on End-to-End Web Application Development",
@@ -383,6 +400,7 @@ PAPERS = [
     },
     {
         "id": "2608.16302",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2608.16302",
         "title": "Comparing the Quality of Code Generated by Vibe Coding Tools",
@@ -405,6 +423,7 @@ PAPERS = [
     },
     {
         "id": "2509.16779",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2509.16779",
         "title": "Improving User Interface Generation Models from Designer Feedback",
@@ -427,6 +446,7 @@ PAPERS = [
     },
     {
         "id": "2411.03477",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2411.03477",
         "title": "CrowdGenUI: Aligning LLM-Based UI Generation with Crowdsourced User Preferences",
@@ -449,6 +469,7 @@ PAPERS = [
     },
     {
         "id": "goree2021",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB + LOCAL CITATION ONLY (ACM CHI 2021 PDF UNFETCHED)",
         "pdf_url": "UNVERIFIED (ACM DL CHI 2021; check author page)",
         "title": "Investigating the Homogenization of Web Design: A Mixed-Methods Approach",
@@ -461,8 +482,8 @@ PAPERS = [
         "metrics": "Computer-vision layout and visual distance (cited in 2607.22928 §2.1 as >30% layout distance drop)",
         "key_results": "Establishes pre-LLM web design convergence post-2007 (>30% layout distance drop cited in 2607.22928) driven by mobile shift and Bootstrap.",
         "stated_limitations": "Pre-LLM empirical scope (exact CHI limitations UNVERIFIED).",
-        "h1_rel": "SUPPORTS",
-        "h1_loc": "Cited in 2607.22928 §2.1 (historical precedent for web layout convergence around framework defaults)",
+        "h1_rel": "context",
+        "h1_loc": "Cited in 2607.22928 §2.1 (historical pre-LLM precedent for web layout convergence around framework defaults)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "UNVERIFIED",
         "h3_rel": "NEUTRAL",
@@ -471,6 +492,7 @@ PAPERS = [
     },
     {
         "id": "2603.15401",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2603.15401",
         "title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
@@ -483,7 +505,7 @@ PAPERS = [
         "metrics": "Execution test pass ratio, token overhead",
         "key_results": "Overall pass ratio shifts negligibly (76.6% -> 76.9%); 92/98 skills (39/49 in v1) have no statistically significant effect; best skill +17.7 pp, worst -17.0 pp via rigid template anchoring.",
         "stated_limitations": "Functional SE correctness only; no length-matched control (exact section/page UNVERIFIED).",
-        "h1_rel": "SUPPORTS",
+        "h1_rel": "context",
         "h1_loc": "UNVERIFIED (PDF unfetched; shows rigid skill templates anchor agent behavior and override explicit prompt rules)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "UNVERIFIED (PDF unfetched)",
@@ -493,6 +515,7 @@ PAPERS = [
     },
     {
         "id": "2608.20614",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2608.20614",
         "title": "Evaluating Skills, Not Just Agents: Agentic Continuous Evaluation of Skills (ACES)",
@@ -515,6 +538,7 @@ PAPERS = [
     },
     {
         "id": "2607.01456",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2607.01456",
         "title": "From Anatomy to Smells: An Empirical Study of SKILL.md in Agent Skills",
@@ -537,6 +561,7 @@ PAPERS = [
     },
     {
         "id": "2608.06891",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2608.06891",
         "title": "SkillEval: Decomposing Agent Skill Quality into Interpretable Signals",
@@ -559,6 +584,7 @@ PAPERS = [
     },
     {
         "id": "2604.24026",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2604.24026",
         "title": "From Skill Text to Skill Structure: The Scheduling-Structural-Logical Representation for Agent Skills",
@@ -581,6 +607,7 @@ PAPERS = [
     },
     {
         "id": "2606.15828",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2606.15828",
         "title": "Configuration Smells in AGENTS.md Files: Common Mistakes in Configuring Coding Agents",
@@ -597,12 +624,13 @@ PAPERS = [
         "h1_loc": "UNVERIFIED (PDF unfetched)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "UNVERIFIED (PDF unfetched)",
-        "h3_rel": "SUPPORTS",
+        "h3_rel": "context",
         "h3_loc": "UNVERIFIED (PDF unfetched; documents rampant Context Bloat and Skill Leakage in persistent agent instructions)",
         "quote": "NONE (PDF unfetched)",
     },
     {
         "id": "2605.24117",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2605.24117",
         "title": "SkillEvolBench (exact full subtitle UNVERIFIED)",
@@ -625,6 +653,7 @@ PAPERS = [
     },
     {
         "id": "2606.11435",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2606.11435",
         "title": "Agent Skill Evaluation and Evolution: Frameworks and Benchmarks",
@@ -647,6 +676,7 @@ PAPERS = [
     },
     {
         "id": "2603.16417",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2603.16417",
         "title": "Via Negativa for AI Alignment: Why Negative Constraints Are Structurally Superior to Positive Preferences",
@@ -669,6 +699,7 @@ PAPERS = [
     },
     {
         "id": "2505.14810",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2505.14810",
         "title": "Scaling Reasoning, Losing Control: Evaluating Instruction Following in Large Reasoning Models",
@@ -681,16 +712,17 @@ PAPERS = [
         "metrics": "Math accuracy vs constraint adherence rate (exact scores UNVERIFIED)",
         "key_results": "Demonstrates an intelligence-obedience trade-off where longer CoT/RL reasoning drops strict compliance with user constraints.",
         "stated_limitations": "UNVERIFIED (PDF unfetched)",
-        "h1_rel": "SUPPORTS",
+        "h1_rel": "context",
         "h1_loc": "UNVERIFIED (PDF unfetched; shows constraint-compliance fragility under reasoning/context load)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "UNVERIFIED (PDF unfetched)",
-        "h3_rel": "SUPPORTS",
+        "h3_rel": "context",
         "h3_loc": "UNVERIFIED (PDF unfetched; longer generation/context chains dilute attention to constraints)",
         "quote": "NONE (PDF unfetched)",
     },
     {
         "id": "2505.11423",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2505.11423",
         "title": "When Thinking Fails: The Pitfalls of Reasoning for Instruction-Following in LLMs",
@@ -703,16 +735,17 @@ PAPERS = [
         "metrics": "Instruction-level loose accuracy, constraint attention tracking (exact numbers UNVERIFIED)",
         "key_results": "Shows explicit CoT reasoning flattens transformer attention to constraints during output generation, hurting strict constraint compliance.",
         "stated_limitations": "UNVERIFIED (PDF unfetched)",
-        "h1_rel": "SUPPORTS",
+        "h1_rel": "context",
         "h1_loc": "UNVERIFIED (PDF unfetched; mechanistic attention flattening away from negative/format constraints)",
         "h2_rel": "NEUTRAL",
         "h2_loc": "UNVERIFIED (PDF unfetched)",
-        "h3_rel": "SUPPORTS",
+        "h3_rel": "context",
         "h3_loc": "UNVERIFIED (PDF unfetched; additional intermediate tokens reduce attention weight on prompt constraints)",
         "quote": "NONE (PDF unfetched)",
     },
     {
         "id": "2611.17713",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2611.17713",
         "title": "DesignSpecs: A DESIGN.md Dataset of Visual Design Specifications for AI Agents",
@@ -727,14 +760,15 @@ PAPERS = [
         "stated_limitations": "Dataset paper without empirical UI generation experiments (exact stated limitations UNVERIFIED).",
         "h1_rel": "NEUTRAL",
         "h1_loc": "UNVERIFIED (PDF unfetched; dataset of design-system specs, does not test default banning or displacement)",
-        "h2_rel": "SUPPORTS",
-        "h2_loc": "UNVERIFIED (PDF unfetched; supplies 17,240 real-world DESIGN.md design-system schemas that could feed configuration sampling, without running generation tests)",
+        "h2_rel": "context",
+        "h2_loc": "UNVERIFIED (PDF unfetched; supplies 17,240 real-world DESIGN.md schemas without generative diversity tests)",
         "h3_rel": "NEUTRAL",
         "h3_loc": "UNVERIFIED (PDF unfetched)",
         "quote": "NONE (PDF unfetched)",
     },
     {
         "id": "2504.14367",
+        "verified": "abstract only",
         "source_status": "SEARCH_WEB ONLY (PDF UNFETCHED - TLS BLOCK)",
         "pdf_url": "https://arxiv.org/pdf/2504.14367",
         "title": "Diverse Prompts: Illuminating the Prompt Space of Large Language Models with MAP-Elites",
@@ -749,8 +783,8 @@ PAPERS = [
         "stated_limitations": "UNVERIFIED (PDF unfetched)",
         "h1_rel": "NEUTRAL",
         "h1_loc": "UNVERIFIED (PDF unfetched)",
-        "h2_rel": "SUPPORTS",
-        "h2_loc": "UNVERIFIED (PDF unfetched; related structured grammar/QD search over prompts rather than visual UI agent skills)",
+        "h2_rel": "context",
+        "h2_loc": "UNVERIFIED (PDF unfetched; structured grammar/QD search over prompts rather than visual UI agent skills)",
         "h3_rel": "NEUTRAL",
         "h3_loc": "UNVERIFIED (PDF unfetched)",
         "quote": "NONE (PDF unfetched)",
@@ -759,7 +793,13 @@ PAPERS = [
 
 assert len(PAPERS) == 34, f"Expected 34 papers, got {len(PAPERS)}"
 
+allowed_rel = {"direct evidence", "motivates", "context", "CONTRADICTS", "NEUTRAL"}
+allowed_ver = {"full text", "abstract only"}
+
 for p in PAPERS:
+    assert p["verified"] in allowed_ver, p["id"]
+    for k in ("h1_rel", "h2_rel", "h3_rel"):
+        assert p[k] in allowed_rel, (p["id"], k, p[k])
     q = p["quote"]
     if not q.startswith("NONE"):
         q_text = q.split('"')[1]
@@ -768,6 +808,7 @@ for p in PAPERS:
 
     md = f"""# {p['id']} — {p['title']}
 
+- **Verified**: {p['verified']}
 - **Source Status**: {p['source_status']}
 - **PDF / Reference URL**: {p['pdf_url']}
 - **Title**: {p['title']}
@@ -795,6 +836,7 @@ for p in PAPERS:
 
 csv_cols = [
     "id",
+    "verified",
     "source_status",
     "pdf_url",
     "title",
@@ -822,6 +864,7 @@ with (OUTPUTS_DIR / "comparison.csv").open("w", newline="", encoding="utf-8") as
     for p in PAPERS:
         w.writerow({
             "id": p["id"],
+            "verified": p["verified"],
             "source_status": p["source_status"],
             "pdf_url": p["pdf_url"],
             "title": p["title"],
