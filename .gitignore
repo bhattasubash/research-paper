@@ -1,0 +1,8 @@
+research/papers/*.pdf
+research/papers/*.txt
+research/raw/design-theater/
+research/runs/**/node_modules/
+.devkit/
+__pycache__/
+*.pyc
+.venv/
