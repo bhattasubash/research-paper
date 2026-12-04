@@ -1,0 +1,19 @@
+[
+  {
+    "conversation_id": "9a46413e-5ead-4387-ab8e-35c9943edaea",
+    "status": "ERROR",
+    "response": "Using: `anti-slop-design` (following [healthcare-wellness.md](file:///c:/Users/SUBASH/Desktop/research%",
+    "error": "print timeout after 4m0s with the turn still in progress; the response is partial",
+    "duration_seconds": 236.4697281,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 29589,
+      "output_tokens": 11815,
+      "thinking_tokens": 825,
+      "cache_read_tokens": 67235,
+      "total_tokens": 41404
+    },
+    "finished_reason": "print_timeout",
+    "_attempts": 1
+  }
+]

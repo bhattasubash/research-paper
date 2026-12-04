@@ -1,0 +1,19 @@
+[
+  {
+    "conversation_id": "128acaf9-0a2f-4437-9c1f-ea8d5968fc6c",
+    "status": "ERROR",
+    "response": "",
+    "error": "print timeout after 4m0s with the turn still in progress; the response is partial",
+    "duration_seconds": 236.6404264,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 22962,
+      "output_tokens": 14898,
+      "thinking_tokens": 965,
+      "cache_read_tokens": 20847,
+      "total_tokens": 37860
+    },
+    "finished_reason": "print_timeout",
+    "_attempts": 1
+  }
+]

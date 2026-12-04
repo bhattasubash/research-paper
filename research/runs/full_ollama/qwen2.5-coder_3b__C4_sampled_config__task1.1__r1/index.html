@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morning Brew</title>
+    <style>
+        :root {
+            --background-color: #0a1932;
+            --text-color: #f7d82c;
+            --header-font: 'Lobster', cursive;
+            --body-font: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--body-font);
+            color: var(--text-color);
+            background-color: var(--background-color);
+            overflow-x: hidden; /* Prevent horizontal scroll */
+        }
+
+        .hero-container {
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600"><path fill="url(#grad)" d="M0,90C30,75,60,50,90,60C120,75,150,50,180,60C210,75,240,50,270,60C300,75,330,50,360,60C390,75,420,50,450,60C480,75,510,50,540,60C570,75,600,50,630,60C660,75,690,50,720,60C750,75,780,50,810,60C840,75,870,50,900,60C930,75,960,50,990,60C1020,75,1050,50,1080,60C1110,75,1140,50,1170,60C1200,75,1230,50,1260,60C1290,75,1320,50,1350,60C1380,75,1410,50,1440,60Z"/><defs><linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#0a1932;stop-opacity:1"></stop><stop offset="100%" style="stop-color:#f7d82c;stop-opacity:1"></stop></linearGradient></defs></svg>');
+            background-size: cover;
+            padding-top: 50px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .hero-header {
+            color: #fff;
+            text-align: center;
+        }
+
+        .nav-container {
+            width: 200px;
+            height: 100vh;
+            position: fixed;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .nav-item {
+            margin-top: 20px;
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .main-content {
+            padding-left: 200px;
+        }
+
+        .tabbed-views {
+            display: flex;
+            gap: 10px;
+        }
+
+        .tab {
+            cursor: pointer;
+            background-color: #f7d82c;
+            color: #0a1932;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        .tab.active {
+            background-color: #fff;
+            color: #0a1932;
+        }
+
+        .schedule-table {
+            width: 100%;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero-container">
+    <div class="hero-header">
+        <h1>Morning Brew</h1>
+        <p>Artisanal Espresso Drinks & Fresh Pastries</p>
+    </div>
+</div>
+
+<nav class="nav-container">
+    <a href="#coffee" class="nav-item">Coffee Types</a>
+    <a href="#pastries" class="nav-item">Pastries</a>
+    <a href="#events" class="nav-item">Events & Promotions</a>
+</nav>
+
+<main class="main-content">
+    <div class="tabbed-views">
+        <button id="coffee-tab" class="tab active" onclick="showTab('coffee')">Coffee Types</button>
+        <button id="pastries-tab" class="tab" onclick="showTab('pastries')">Pastries</button>
+        <button id="events-tab" class="tab" onclick="showTab('events')">Events & Promotions</button>
+    </div>
+
+    <div id="coffee">
+        <h2>Coffee Types</h2>
+        <!-- Coffee type cards here -->
+    </div>
+
+    <div id="pastries" style="display: none;">
+        <h2>Pastries</h2>
+        <!-- Pastry cards here -->
+    </div>
+
+    <div id="events" style="display: none;">
+        <h2>Events & Promotions</h2>
+        <table class="schedule-table">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Event/Activity</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Schedule data here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        function showTab(tabId) {
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            document.getElementById(tabId).style.display = 'block';
+            document.getElementById(`tab-${tabId}`).classList.add('active');
+        }
+    </script>
+</body>
+</html>

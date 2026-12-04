@@ -1,0 +1,56 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#96b37d",
+  "bodyColor": "#f4f0e7",
+  "bodyLum": 0.4020489796245361,
+  "bodyFont": "Roboto, Arial",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\"",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 5,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 25,
+  "styleTextSample": "\n\n        :root {\n            --background-color: #96b37d;\n            --text-color: #f4f0e7;\n            --heading-font-family: 'Georgia', 'Times New Roman';\n            --body-font-family: 'Roboto', 'Arial';\n            --hero-bg-color: #ffffff;\n        }\n        body {\n            font-family: var(--body-font-family);\n            margin: 0;\n            padding: 0;\n            background-color: var(--background-color);\n            color: var(--text-color);\n        }\n        .container {\n            max-width: 1440px;\n            margin: auto;\n            padding: 20px;\n        }\n        .hero {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            background-color: var(--hero-bg-color);\n            color: #333;\n            padding: 50px;\n        }\n        .hero h1 {\n            font-family: var(--heading-font-family);\n            font-size: 3rem;\n            margin-bottom: 20px;\n        }\n        .reservation-form {\n            max-width: 400px;\n            margin: 0 auto;\n        }\n        .table-select {\n            padding: 15px;\n            font-size: 1.2rem;\n            border: 1px solid #ddd;\n            border-radius: 5px;\n        }\n        .reservation-confirmation {\n            text-align: center;\n            margin-top: 40px;\n            font-weight: bold;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "header:M",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "qwen2.5-coder_3b__C4_sampled_config__task3.1__r1"
+}

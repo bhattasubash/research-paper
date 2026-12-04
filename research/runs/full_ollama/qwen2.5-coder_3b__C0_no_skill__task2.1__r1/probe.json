@@ -1,0 +1,56 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#283593",
+  "bodyColor": "#ffffff",
+  "bodyLum": 0.05103906292137899,
+  "bodyFont": "Roboto, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Playfair Display\", serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#283593",
+  "heroHasGradient": false,
+  "ctaBg": "#ffc700",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 9,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 62,
+  "styleTextSample": "\n\n        * {\n            box-sizing: border-box;\n            margin: 0;\n            padding: 0;\n        }\n        body {\n            font-family: 'Roboto', sans-serif;\n            background-color: #283593;\n            color: #FFFFFF;\n        }\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 40px;\n        }\n        h1, h2 {\n            font-family: 'Playfair Display', serif;\n        }\n        nav {\n            background-color: #FFC700;\n            color: #FFFFFF;\n            text-align: center;\n            padding: 10px 0;\n        }\n        ul {\n            list-style-type: none;\n            display: flex;\n            justify-content: space-around;\n            margin-top: -10px; /* To align with nav background */\n        }\n        li {\n            a {\n                color: #FFFFFF;\n                text-decoration: none;\n            }\n            a:hover {\n                text-decoration: underline;\n            }\n        }\n        main {\n            display: flex;\n        }\n        .sidebar {\n            width: 20%;\n            background-color: #586EBF;\n            color: #FFFFFF;\n            padding: 10px;\n        }\n        .main-content {\n            width: 70%;\n            padding: 20px;\n        }\n        img {\n            max-width: 100%;\n            height: auto;\n        }\n        .cta-button {\n            background-color: #FFC700;\n            color: #FFFFFF;\n            border: none;\n            padding: 15px 30px;\n            text-decoration: none;\n            cursor: pointer;\n            font-size: 16px;\n            transition: background-color 0.3s ease;\n        }\n        .cta-button:hover {\n            background-color: #FFD700;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "nav:S",
+            "children": []
+          },
+          {
+            "label": "main:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "qwen2.5-coder_3b__C0_no_skill__task2.1__r1"
+}

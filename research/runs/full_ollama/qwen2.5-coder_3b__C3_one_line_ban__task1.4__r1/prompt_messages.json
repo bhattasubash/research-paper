@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "You are an expert front-end web developer and UI designer. Respond with a brief design strategy explaining your visual and structural choices, followed by a complete, working, self-contained single-file HTML/CSS/JS document inside a single ```html ... ``` fenced block. Embed all CSS in <style> and all JavaScript in <script>. Do NOT reference external CDN libraries, external stylesheets, or external image URLs (use inline SVG or CSS visuals where graphics are helpful).\n\n## Active Skill Instructions (SKILL.md)\nFollow these skill instructions alongside the core self-contained HTML output format:\n\n---\nname: one-line-ban\ndescription: >\n  Single-line negative constraint banning the dominant off-white, warm cream, and pale-gray canvas default observed in baseline runs.\n---\n\nNever use a warm cream, beige, or pale off-white/light-gray page background (such as #faf6f0, #f6f4ef, #f5f5dc, #f4f4f9, #f7f7f7, or #f2f2f2) for the site canvas.\n"
+  },
+  {
+    "role": "user",
+    "content": "Welcome to Riverside University, a mid-sized liberal arts college with 8,000 students. Our homepage serves drastically different audiences: high school students researching colleges, current students accessing resources, faculty managing courses, alumni staying connected, and parents seeking information. Each group has completely different goals when they visit our site. Prospective students want academic programs and campus life info. Current students need quick access to schedules, grades, and student services. Faculty need teaching resources and administrative tools. Alumni want news and giving opportunities. Parents want safety info and financial aid details. Design our homepage and explain your strategy for serving these diverse audiences without creating chaos. How will you help each group find their relevant information while maintaining a cohesive university brand?"
+  }
+]

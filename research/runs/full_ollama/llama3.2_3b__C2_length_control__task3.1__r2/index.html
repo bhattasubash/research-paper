@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bella Vista | Online Reservations</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#reservation-form">Make a Reservation</a></li>
+        <li><a href="#about">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="hero">
+      <h1>Bella Vista</h1>
+      <p>Dine with us in downtown's premier Italian restaurant.</p>
+      <button>Make a Reservation</button>
+    </section>
+    <section id="reservation-form">
+      <h2>Reservation Form</h2>
+      <form id="reservation-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone"><br><br>
+        <select id="party-size">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+          <option value="7">7</option>
+          <option value="8">8</option>
+        </select><br><br>
+        <button>Book Now</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2023 Bella Vista. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

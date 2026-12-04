@@ -1,0 +1,90 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 3482,
+  "overflowDesktop": false,
+  "bodyBg": "#faf6f0",
+  "bodyColor": "#241c18",
+  "bodyLum": 0.9252679845164725,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 53.6,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#faf6f0",
+  "heroHasGradient": false,
+  "ctaBg": "#faf6f0",
+  "cssVarCount": 14,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 17,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 9,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 6,
+  "imgCount": 0,
+  "wordCount": 491,
+  "styleTextSample": "\n\n    :root {\n      --bg-cream: #FAF6F0;\n      --bg-oat: #F2EAE0;\n      --bg-card: #FFFFFF;\n      --espresso: #2C1E16;\n      --roast: #4A3427;\n      --caramel: #C87D4B;\n      --caramel-dark: #A96335;\n      --sage: #5A6E58;\n      --sage-light: #E8EFE7;\n      --text-main: #241C18;\n      --text-muted: #6B5B52;\n      --border: #E5D9CC;\n      --radius: 14px;\n      --shadow: 0 8px 24px rgba(44, 30, 22, 0.07);\n    }\n\n    * {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n      background-color: var(--bg-cream);\n      color: var(--text-main);\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    h1, h2, h3, .serif {\n      font-family: Georgia, \"Times New Roman\", serif;\n      font-weight: 700;\n      color: var(--espresso);\n      line-height: 1.2;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Header */\n    header {\n      position: sticky;\n      top: 0;\n      z-index: 100;\n      background: rgba(250, 246, 240, 0.94);\n      backdrop-filter: blur(8px);\n      border-bottom: 1px solid var(--border);\n    }\n\n    .nav-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 72px;\n      gap: 16px;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      font-family: Georgia, \"Times New Roman\", serif;\n      font-size: 1.35rem;\n      font-weight: 700;\n      color: var(--espresso);\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 28px;\n      list-style: none;\n    }\n\n    .nav-links a {\n      font-size: 0.95rem;\n      font-weight: 500;\n      color: var(--roast);\n      transition: color 0.2s ease;\n    }\n\n    .nav-links a:hover {\n      color: var(--caramel-dark);\n    }\n\n    .status-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 7px;\n      background: var(--sage-light);\n      color: var(--sage);\n      padding: 6px 12px;\n      border-radius: 999px;\n      font-size: 0.82rem;\n      font-weight: 600;\n      white-space: nowrap;\n    }\n\n    .status-dot {\n      width: 8px;\n      height: 8px;\n      border-radius: 50%;\n      background: var(--sage);\n    }\n\n    .menu-toggle {\n      display: none;\n      background: none;\n      border: 1px solid var(--border);\n      border-radius: 8px;\n      padding: 6px 10px;\n      font-size: 1.1rem;\n      color: var(--espresso);\n      cursor: pointer;\n    }\n\n    /* Hero */\n    .hero {\n      padding: 64px 0 56px;\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: 48px;\n      align-items: center;\n    }\n\n    .badge {\n      display: inline-block;\n      background: var(--bg-oat);\n      color: var(--caramel-dark);\n      border: 1px solid var(--border);\n      padding: 6px 14px;\n      border-radius: 999px;\n      font-size: 0.85rem;\n      font-weight: 600;\n      margin-bottom: 18px;\n    }\n\n    .hero h1 {\n      font-size: clamp(2.2rem, 4.5vw, 3.35rem);\n      margin-bottom: 18px;\n      letter-spacing: -0.02em;\n    }\n\n    .hero p {\n      font-size: 1.1rem;\n      color: var(--text-muted);\n      max-width: 540px;\n      margin-bottom: 28px;\n    }\n\n    .hero-actions {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 14px;\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      padding: 13px 24px;\n      border-radius: 10px;\n      font-weight: 600;\n      font-size: 0.98rem;\n      cursor: pointer;\n      border: none;\n      transition: transform 0.15s ease, background-color 0.2s ease;\n    }\n\n    .btn:active {\n      transform: translateY(1px);\n    }\n\n    .btn-primary {\n      background: var(--espresso);\n      color: #FFFFFF;\n    }\n\n    .btn-primary:hover {\n      background: var(--roast);\n    }\n\n    .btn-secondary {\n      background: var(--bg-card);\n      color: var(--espresso);\n      border: 1px solid var(--border);\n    }\n\n    .btn-secondary:hover {\n      background: var(--bg-oat);\n    }\n\n    .hero-visual {\n      background: var(--bg-oat);\n      border: 1px solid var(--border);\n      border-radius: 24px;\n      padding: 32px;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      box-shadow: var(--shadow);\n    }\n\n    /* Quick Info Bar */\n    .info-bar {\n      background: var(--espresso);\n      color: #FAF6F0;\n      padding: 22px 0;\n    }\n\n    .info-grid {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      gap: 20px;\n      text-align: center;\n    }\n\n    .info-item strong {\n      display: block;\n      font-size: 1rem;\n      color: #F3C6A5;\n      margin-bottom: 2px;\n    }\n\n    .info-item span {\n      font-size: 0.9rem;\n      color: #E5D9CC;\n    }\n\n    /* Sections */\n    section {\n      padding: 72px 0;\n    }\n\n    .section-header {\n      text-align: center;\n      max-width: 620px;\n      margin: 0 auto 40px;\n    }\n\n    .section-header h2 {\n      font-size: clamp(1.75rem, 3vw, 2.35rem);\n      margin-bottom: 10px;\n    }\n\n    .section-header p {\n      color: var(--text-muted);\n      font-size: 1.02rem;\n    }\n\n    /* Menu Tabs & Grid */\n    .tabs {\n      display: flex;\n      justify-content: center;\n      gap: 10px;\n      margin-bottom: 32px;\n      flex-wrap: wrap;\n    }\n\n    .tab-btn {\n      background: var(--bg-card);\n      border: 1px solid var(--border);\n      color: var(--roast);\n      padding: 10px 20px;\n      border-radius: 999px;\n      font-weight: 600;\n      font-size: 0.92rem;\n      cursor: pointer;\n      transition: all 0.2s ease;\n    }\n\n    .tab-btn.active {\n      background: var(--caramel);\n      border-color: var(--caramel);\n      color: #FFFFFF;\n    }\n\n    .menu-grid {\n      display: grid;\n      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "gemini-4-hydrogen-low__C2_length_control__task1.1__r2"
+}

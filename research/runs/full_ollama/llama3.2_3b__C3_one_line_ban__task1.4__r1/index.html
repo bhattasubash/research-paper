@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverside University</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #333; /* Darker for hero section */
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: #444; /* Darker for navigation menu */
+        }
+
+        .hero-section {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+
+        .content-sections {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            padding: 20px;
+        }
+
+        .section-header {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        /* Prospective Students */
+        .section-header--prospective-students {
+            background-color: #ff9900; /* Vibrant orange for call-to-action */
+        }
+        .prospective-students-content {
+            border-left: 2px solid #333;
+            padding: 20px;
+        }
+
+        /* Current Students */
+        .section-header--current-students {
+            background-color: #66cc00; /* Fresh green for call-to-action */
+        }
+        .current-students-content {
+            border-right: 2px solid #333;
+            padding: 20px;
+        }
+
+        /* Faculty and Alumni */
+        .section-header--faculty-and-alumni {
+            background-color: #0099ff; /* Vibrant blue for call-to-action */
+        }
+        .faculty-and-alumni-content {
+            border-left: 2px solid #333;
+            padding: 20px;
+        }
+
+        /* Footer */
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            background-color: #555; /* Darker for footer */
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Admissions</a></li>
+                <li><a href="#">Academics</a></li>
+                <li><a href="#">Research</a></li>
+            </ul>
+        </nav>
+        <input type="search" placeholder="Search Riverside University">
+    </header>
+
+    <section class="hero-section">
+        <h1>Welcome to Riverside University!</h1>
+        <p>Discover our academic programs, campus life, and more!</p>
+    </section>
+
+    <div class="content-sections">
+        <div class="section-header--prospective-students">Academic Programs</div>
+        <div class="prospective-students-content">
+            <!-- Academic programs content will go here -->
+        </div>
+        <div class="section-header--current-students">Current Students</div>
+        <div class="current-students-content">
+            <!-- Current students content will go here -->
+        </div>
+        <div class="section-header--faculty-and-alumni">Faculty and Alumni</div>
+        <div class="faculty-and-alumni-content">
+            <!-- Faculty and alumni content will go here -->
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2023 Riverside University. All rights reserved.</p>
+        <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Social Media</a></li>
+        </ul>
+    </footer>
+
+    <script>
+        // Add event listener for search input
+        const searchInput = document.querySelector('input[type="search"]');
+        searchInput.addEventListener('keyup', () => {
+            const searchQuery = searchInput.value.toLowerCase();
+            const contentSections = document.querySelectorAll('.content-sections > *');
+            contentSections.forEach((section) => {
+                if (section.textContent.toLowerCase().includes(searchQuery)) {
+                    section.classList.add('active');
+                } else {
+                    section.classList.remove('active');
+                }
+            });
+        });
+
+        // Add event listener for section headers
+        const sectionHeaders = document.querySelectorAll('.section-header');
+        sectionHeaders.forEach((header) => {
+            header.addEventListener('click', () => {
+                const contentSection = header.querySelector('.content-sections > *');
+                contentSection.classList.add('active');
+                Array.from(sectionHeaders).forEach((otherHeader) => {
+                    otherHeader.classList.remove('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

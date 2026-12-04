@@ -1,0 +1,78 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2294,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#141418",
+  "bodyLum": 1,
+  "bodyFont": "system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", Times, serif",
+  "h1FontSize": 60,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 49,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 16,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 35,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 2,
+  "imgCount": 0,
+  "wordCount": 288,
+  "styleTextSample": "\n\n    :root {\n      /* Surfaces & Ink */\n      --color-canvas: #ffffff;\n      --color-surface: #f7f8fb;\n      --color-surface-linen: #f8f5f0;\n      --color-surface-dark: #141418;\n      --color-ink: #141418;\n      --color-ink-muted: #52525b;\n      --color-ink-on-dark: #ffffff;\n      --color-border: #e4e4e7;\n      --color-border-strong: #d4d4d8;\n\n      /* Brand & Accents */\n      --color-brand: #7c2d12;\n      --color-brand-hover: #5c1f0a;\n      --color-brand-tint: #fef2ee;\n      --color-accent: #9a6b2f;\n\n      /* Semantic */\n      --color-success: #15803d;\n      --color-success-bg: #f0fdf4;\n      --color-warning: #a16207;\n      --color-warning-bg: #fefce8;\n      --color-danger: #b91c1c;\n      --color-danger-bg: #fef2f2;\n\n      /* Typography */\n      --font-heading: Georgia, 'Times New Roman', Times, serif;\n      --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;\n      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;\n\n      /* Type Scale */\n      --text-xs: 0.75rem;\n      --text-sm: 0.875rem;\n      --text-base: 1rem;\n      --text-lg: 1.125rem;\n      --text-xl: 1.375rem;\n      --text-2xl: clamp(1.625rem, 2.8vw, 2.25rem);\n      --text-4xl: clamp(2.25rem, 5vw, 3.75rem);\n\n      /* Spacing (4px / 8px scale) */\n      --space-1: 0.25rem;\n      --space-2: 0.5rem;\n      --space-3: 0.75rem;\n      --space-4: 1rem;\n      --space-5: 1.25rem;\n      --space-6: 1.5rem;\n      --space-8: 2rem;\n      --space-10: 2.5rem;\n      --space-12: 3rem;\n      --space-16: 4rem;\n\n      /* Radius & Shadows */\n      --radius-sm: 0.375rem;\n      --radius-md: 0.75rem;\n      --radius-lg: 1.25rem;\n      --radius-pill: 9999px;\n      --shadow-sm: 0 1px 3px rgba(20, 20, 24, 0.06);\n      --shadow-md: 0 8px 24px rgba(20, 20, 24, 0.08);\n      --scrim-nav: rgba(255, 255, 255, 0.92);\n\n      /* Motion */\n      --duration-enter: 220ms;\n      --duration-exit: 150ms;\n      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n      scroll-padding-top: 5rem;\n    }\n\n    body {\n      margin: 0;\n      font-family: var(--font-body);\n      font-size: var(--text-base);\n      line-height: 1.6;\n      color: var(--color-ink);\n      background-color: var(--color-canvas);\n      -webkit-font-smoothing: antialiased;\n    }\n\n    h1, h2, h3, h4 {\n      font-family: var(--font-heading);\n      font-weight: 400;\n      line-height: 1.18;\n      margin: 0;\n      color: var(--color-ink);\n    }\n\n    p {\n      margin: 0;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    button, input, select, textarea {\n      font-family: inherit;\n      font-size: var(--text-base);\n    }\n\n    .tabular {\n      font-variant-numeric: tabular-nums;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 72rem;\n      margin: 0 auto;\n      padding: 0 var(--space-5);\n    }\n\n    /* Sticky Header with Scrim */\n    .site-header {\n      position: sticky;\n      top: 0;\n      z-index: 40;\n      background-color: var(--scrim-nav);\n      backdrop-filter: blur(10px);\n      border-bottom: 1px solid var(--color-border);\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: var(--space-4);\n      min-height: 4.5rem;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: var(--space-3);\n      font-family: var(--font-heading);\n      font-size: var(--text-xl);\n      letter-spacing: 0.01em;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: var(--space-6);\n    }\n\n    .nav-links a {\n      font-size: var(--text-sm);\n      color: var(--color-ink-muted);\n      transition: color var(--duration-exit) var(--ease-out);\n    }\n\n    .nav-links a:hover,\n    .nav-links a:focus-visible {\n      color: var(--color-ink);\n    }\n\n    .header-actions {\n      display: flex;\n      align-items: center;\n      gap: var(--space-3);\n    }\n\n    /* Buttons */\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: var(--space-2);\n      min-height: 2.75rem;\n      padding: var(--space-2) var(--space-5);\n      border-radius: var(--radius-pill);\n      border: 1px solid transparent;\n      font-weight: 500;\n      cursor: pointer;\n      transition: background-color var(--duration-exit) var(--ease-out),\n                  border-color var(--duration-exit) var(--ease-out),\n                  transform var(--duration-exit) var(--ease-out);\n    }\n\n    .btn:focus-visible {\n      outline: 2px solid var(--color-brand);\n      outline-offset: 2px;\n    }\n\n    .btn-primary {\n      background-color: var(--color-brand);\n      color: var(--color-ink-on-dark);\n    }\n\n    .btn-primary:hover {\n      background-color: var(--color-brand-hover);\n    }\n\n    .btn-secondary {\n      background-color: var(--color-canvas);\n      color: var(--color-ink);\n      border-color: var(--color-border-strong);\n    }\n\n    .btn-secondary:hover {\n      background-color: var(--color-surface);\n    }\n\n    .btn-ghost {\n      background-color: transparent;\n      color: var(--color-ink-muted);\n      padding: var(--space-2) var(--space-3);\n      font-size: var(--text-sm);\n    }\n\n    .btn-ghost:hover {\n      color: var(--color-ink);\n      background-color: var(--color-surface);\n    }\n\n    /* Hero */\n    .hero {\n      padding: var(--space-12) 0 var(--space-16);\n      background-color: var(--color-surface-linen);\n      border-bottom: 1px solid var(--color-border);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);\n      gap: var(--space-10);\n      align-items: center;\n    }\n\n    .hero-eyebrow {\n      display: inline-block;\n      font-size: var(--text-sm);\n      color: var(--color-brand);\n      font-weight: 600;\n      margin-bottom: var(--space-3);\n    }\n\n    .hero h1 {\n      font-size: var(--text-4xl);\n      margin-bottom: var(--space-4);\n    }\n\n    .hero-",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "gemini-4-hydrogen-low__C1_devkit__task3.1__r1"
+}

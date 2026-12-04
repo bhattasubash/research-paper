@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverside University</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+        }
+        header {
+            background-color: #285e96;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: space-around;
+        }
+        nav li a {
+            color: white;
+            text-decoration: none;
+        }
+        main {
+            padding: 2em;
+        }
+        .content-section {
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2em;
+            padding: 2em;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Riverside University</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#programs">Programs &amp; Life</a></li>
+                <li><a href="#students">Students</a></li>
+                <li><a href="#faculty">Faculty</a></li>
+                <li><a href="#alumni">Alumni</a></li>
+                <li><a href="#parents">Parents</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="content-section">
+            <h2>Welcome to Riverside University</h2>
+            <p>Our mid-sized liberal arts college offers a unique blend of academic excellence and personal attention.</p>
+            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTEwIiBoZWlnaHQ9IjExMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3R5bGVzaCIgd2lkdGg9IjEwMCUiIGZpbGw9IiNDRSI+PC9zdmc+" alt="Welcome Image">
+        </section>
+
+        <section id="programs" class="content-section">
+            <h2>Programs &amp; Life</h2>
+            <!-- Content for prospective students -->
+        </section>
+
+        <section id="students" class="content-section">
+            <h2>Students</h2>
+            <!-- Content for current students -->
+        </section>
+
+        <section id="faculty" class="content-section">
+            <h2>Faculty</h2>
+            <!-- Content for faculty -->
+        </section>
+
+        <section id="alumni" class="content-section">
+            <h2>Alumni</h2>
+            <!-- Content for alumni -->
+        </section>
+
+        <section id="parents" class="content-section">
+            <h2>Parents</h2>
+            <!-- Content for parents -->
+        </section>
+    </main>
+
+    <script>
+        // Placeholder JavaScript for interactivity
+        document.addEventListener('DOMContentLoaded', () => {
+            const navLinks = document.querySelectorAll('nav ul li a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', (event) => {
+                    event.preventDefault();
+                    const targetId = link.getAttribute('href').substring(1);
+                    document.getElementById(targetId).scrollIntoView({ behavior: 'smooth' });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

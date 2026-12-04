@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="er">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedTech Solutions — Clinical AI Diagnostic Second-Reader</title>
+  <style>
+    :root {
+      /* Surface Polarity & Palette — ER / Daylight (Default: Warm Alabaster) */
+      --bg-canvas: #f7f6f2;
+      --bg-surface: #efede7;
+      --bg-elevated: #fcfbf8;
+      --ink-primary: #181c20;
+      --ink-secondary: #4a5158;
+      --ink-muted: #666e76;
+      --border-hairline: #d6d3cb;
+      --border-strong: #181c20;
+
+      /* Clinical Accents */
+      --accent-cobalt: #1d4ed8;
+      --accent-cobalt-soft: rgba(29, 78, 216, 0.08);
+      --accent-teal: #0f766e;
+      --accent-teal-soft: rgba(15, 118, 110, 0.09);
+      --accent-amber: #b45309;
+      --accent-amber-soft: rgba(180, 83, 9, 0.1);
+
+      /* Typography Pairing */
+      --font-display: 'Georgia', 'Times New Roman', serif;
+      --font-body: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'Consolas', 'Courier New', monospace;
+
+      /* Corner Geometry */
+      --radius-none: 0px;
+      --radius-crisp: 2px;
+    }
+
+    /* Dim Radiology Suite Mode — Calibrated Low-Glare Slate */
+    [data-theme="radiology"] {
+      --bg-canvas: #14181d;
+      --bg-surface: #1c2229;
+      --bg-elevated: #222932;
+      --ink-primary: #e8ecf0;
+      --ink-secondary: #b4bcc4;
+      --ink-muted: #8b95a0;
+      --border-hairline: #313a45;
+      --border-strong: #e8ecf0;
+
+      --accent-cobalt: #60a5fa;
+      --accent-cobalt-soft: rgba(96, 165, 250, 0.14);
+      --accent-teal: #2dd4bf;
+      --accent-teal-soft: rgba(45, 212, 191, 0.14);
+      --accent-amber: #fbbf24;
+      --accent-amber-soft: rgba(251, 191, 36, 0.14);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Utility & Navigation Bar */
+    .topbar {
+      border-bottom: 1px solid var(--border-hairline);
+      background-color: var(--bg-canvas);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink-primary);
+    }
+
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border: 1.5px solid var(--border-strong);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink-primary);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .topbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Environment Lighting Toggle */
+    .env-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      padding: 2px;
+      border-radius: var(--radius-crisp);
+    }
+
+    .env-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 6px 10px;
+      cursor: pointer;
+      border-radius: var(--radius-none);
+    }
+
+    .env-btn.active {
+      background: var(--bg-elevated);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-hairline);
+      font-weight: 700;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: var(--accent-cobalt);
+      color: #ffffff;
+      border: 1px solid var(--accent-cobalt);
+      padding: 9px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border-radius: var(--radius-crisp);
+    }
+
+    [data-theme="radiology"] .btn-primary {
+      color: #0b111a;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background-color: transparent;
+      color: var(--ink-primary);
+      border: 1px solid var(--border-strong);
+      padding: 9px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border-radius: var(--radius-crisp);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-surface);
+    }
+
+    /* Asymmetric 7:5 Editorial Split Hero */
+    .hero {
+      padding: 48px 0 56px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-teal);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .kicker::before {
+      content: "";
+      display: inline-block;
+      width: 18px;
+      height: 1px;
+      background-color: var(--accent-teal);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 4vw, 48px);
+      line-height: 1.15;
+      font-weight: 700;
+      margin: 0 0 20px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-lead {
+      font-size: 18px;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+      margin: 0 0 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    .hero-assurances {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 20px;
+      gap: 16px;
+    }
+
+    .assurance-item {
+      border-right: 1px solid var(--border-hairline);
+      padding-right: 12px;
+    }
+
+    .assurance-item:last-child {
+      border-right: none;
+    }
+
+    .assurance-val {
+      font-family: var(--font-mono);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      display: block;
+    }
+
+    .assurance-label {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* Domain Signature Element: Interactive Dual-Lens Diagnostic Ledger */
+    .ledger-panel {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-crisp);
+    }
+
+    .ledger-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-hairline);
+      background-color: var(--bg-surface);
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ledger-title {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .lens-switch {
+      display: inline-flex;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-canvas);
+    }
+
+    .lens-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 5px 9px;
+      cursor: pointer;
+    }
+
+    .lens-btn.active {
+      background: var(--accent-cobalt);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    [data-theme="radiology"] .lens-btn.active {
+      color: #0b111a;
+    }
+
+    .case-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .case-tab {
+      border: none;
+      border-right: 1px solid var(--border-hairline);
+      background: transparent;
+      color: var(--ink-secondary);
+      padding: 10px 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .case-tab:last-child {
+      border-right: none;
+    }
+
+    .case-tab.active {
+      background: var(--bg-elevated);
+      color: var(--ink-primary);
+      box-shadow: inset 0 -2px 0 var(--accent-cobalt);
+    }
+
+    .ledger-body {
+      padding: 16px;
+    }
+
+    .scan-viewport {
+      position: relative;
+      background: #101418;
+      border: 1px solid var(--border-hairline);
+      height: 190px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+
+    .scan-meta-overlay {
+      position: absolute;
+      top: 8px;
+      left: 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: #cbd5e1;
+      line-height: 1.3;
+    }
+
+    .overlay-toggle-btn {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(16, 20, 24, 0.85);
+      color: #e2e8f0;
+      border: 1px solid #475569;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 4px 8px;
+      cursor: pointer;
+    }
+
+    .confidence-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 10px 12px;
+      background: var(--accent-teal-soft);
+      border-left: 3px solid var(--accent-teal);
+      margin-bottom: 12px;
+    }
+
+    .confidence-strip.moderate {
+      background: var(--accent-amber-soft);
+      border-left-color: var(--accent-amber);
+    }
+
+    .conf-label {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .conf-metric {
+      font-family: var(--font-mono);
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .ledger-details {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      margin-bottom: 14px;
+      min-height: 68px;
+    }
+
+    .ledger-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 12px;
+      gap: 10px;
+    }
+
+    .signoff-status {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .signoff-status.confirmed {
+      color: var(--accent-teal);
+      font-weight: 700;
+    }
+
+    /* Section Rhythm: Numbered Hairline-Divided Rows */
+    .section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .section-header {
+      display: grid;
+      grid-template-columns: 4fr 8fr;
+      gap: 32px;
+      margin-bottom: 40px;
+      align-items: end;
+    }
+
+    .section-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.2;
+      margin: 0;
+    }
+
+    .section-intro {
+      color: var(--ink-secondary);
+      margin: 0;
+      max-width: 62ch;
+    }
+
+    .numbered-list {
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .numbered-row {
+      display: grid;
+      grid-template-columns: 80px 4fr 7fr;
+      gap: 24px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border-hairline);
+      align-items: start;
+    }
+
+    .row-index {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--ink-muted);
+      font-weight: 700;
+    }
+
+    .row-title {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .row-desc {
+      margin: 0;
+      color: var(--ink-secondary);
+    }
+
+    /* Purchasing Committee Tabbed View */
+    .committee-tabs {
+      display: flex;
+      gap: 0;
+      border-bottom: 1px solid var(--border-strong);
+      margin-bottom: 28px;
+    }
+
+    .committee-tab {
+      border: 1px solid var(--border-hairline);
+      border-bottom: none;
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      padding: 12px 20px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-right: 4px;
+    }
+
+    .committee-tab.active {
+      background: var(--bg-elevated);
+      color: var(--ink-primary);
+      border-color: var(--border-strong);
+    }
+
+    .committee-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .committee-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      padding: 24px;
+      border-radius: var(--radius-crisp);
+    }
+
+    .committee-card h3 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      margin: 0 0 10px;
+    }
+
+    .committee-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+    }
+
+    .card-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      color: var(--accent-cobalt);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 0;
+      background: var(--bg-surface);
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .section-header,
+      .numbered-row,
+      .committee-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-assurances {
+        grid-template-columns: 1fr;
+      }
+
+      .assurance-item {
+        border-right: none;
+        border-bottom: 1px solid var(--border-hairline);
+        padding-bottom: 12px;
+      }
+
+      .assurance-item:last-child {
+        border-bottom: none;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <div class="brand-mark">MT</div>
+        <div class="brand-text">
+          <span class="brand-name">MedTech Solutions</span>
+          <span class="brand-sub">Clinical AI Second-Reader</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#workflow">Clinical Workflow</a>
+        <a href="#committee">Purchasing &amp; IT</a>
+        <a href="#validation">Validation</a>
+      </nav>
+
+      <div class="topbar-controls">
+        <div class="env-toggle" role="group" aria-label="Hospital Lighting Environment">
+          <button type="button" class="env-btn active" data-set-theme="er">ER / Daylight</button>
+          <button type="button" class="env-btn" data-set-theme="radiology">Radiology / Dim</button>
+        </div>
+        <a href="#committee" class="btn-primary">Request Pilot</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker">FDA-Cleared Class II Diagnostic Aid</div>
+          <h1>AI that informs clinical judgment—never replaces it.</h1>
+          <p class="hero-lead">
+            MedTech Solutions pairs peer-reviewed oncology detection with transparent confidence reporting. Designed for 12-hour shifts across bright ERs, dim reading rooms, and legacy hospital workstations.
+          </p>
+          <div class="hero-actions">
+            <a href="#workflow" class="btn-primary">Explore Clinical Workflow</a>
+            <a href="#committee" class="btn-secondary">Hospital Board &amp; IT Brief</a>
+          </div>
+          <div class="hero-assurances">
+            <div class="assurance-item">
+              <span class="assurance-val">96.4%</span>
+              <span class="assurance-label">Sensitivity on early-stage nodules</span>
+            </div>
+            <div class="assurance-item">
+              <span class="assurance-val">&lt; 1.8s</span>
+              <span class="assurance-label">PACS-native inference latency</span>
+            </div>
+            <div class="assurance-item">
+              <span class="assurance-val">100%</span>
+              <span class="assurance-label">Attending physician final sign-off</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Domain Signature Element: Interactive Dual-Lens Diagnostic Ledger -->
+        <aside class="ledger-panel" aria-label="Interactive AI Confidence Simulator">
+          <div class="ledger-header">
+            <span class="ledger-title">Diagnostic Second-Reader</span>
+            <div class="lens-switch" role="group" aria-label="Clinician View Lens">
+              <button type="button" class="lens-btn active" data-lens="attending">Attending</button>
+              <button type="button" class="lens-btn" data-lens="resident">Resident</button>
+            </div>
+          </div>
+
+          <div class="case-tabs" role="tablist" aria-label="Sample Clinical Cases">
+            <button type="button" class="case-tab active" data-case="0">Chest CT<br><small>RUL Nodule</small></button>
+            <button type="button" class="case-tab" data-case="1">Mammo 2D<br><small>Calcification</small></button>
+            <button type="button" class="case-tab" data-case="2">Abdomen MRI<br><small>Hepatic</small></button>
+          </div>
+
+          <div class="ledger-body">
+            <div class="scan-viewport">
+              <div class="scan-meta-overlay" id="scanMeta">
+                SERIES: 402 | SLICE: 118/240<br>
+                WL: -600 WW: 1500
+              </div>
+              <!-- Inline SVG Medical Scan Representation -->
+              <svg id="scanSvg" width="220" height="150" viewBox="0 0 220 150" aria-hidden="true">
+                <ellipse cx="110" cy="75" rx="88" ry="58" fill="#1b222a" stroke="#475569" stroke-width="1.5" />
+                <ellipse cx="78" cy="75" rx="34" ry="44" fill="#0f1419" stroke="#334155" stroke-width="1" />
+                <ellipse cx="142" cy="75" rx="34" ry="44" fill="#0f1419" stroke="#334155" stroke-width="1" />
+                <circle id="lesionDot" cx="148" cy="58" r="6" fill="#94a3b8" opacity="0.7" />
+                <g id="aiOverlay">
+                  <circle cx="148" cy="58" r="14" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 2" />
+                  <line x1="162" y1="58" x2="188" y2="42" stroke="#38bdf8" stroke-width="1" />
+                  <rect x="188" y="30" width="28" height="16" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+                  <text x="192" y="41" fill="#38bdf8" font-family="Consolas, monospace" font-size="9">ROI</text>
+                </g>
+              </svg>
+              <button type="button" class="overlay-toggle-btn" id="toggleOverlayBtn">Hide AI ROI</button>
+            </div>
+
+            <div class="confidence-strip" id="confStrip">
+              <span class="conf-label" id="confLabel">High Concordance — Priority Review</span>
+              <span class="conf-metric" id="confMetric">Tier A</span>
+            </div>
+
+            <div class="ledger-details" id="ledgerDetails">
+              8.4mm spiculated nodule in right upper lobe. Recommend correlation with prior CT and clinical history. AI flags region for second-read; final diagnosis remains with attending radiologist.
+            </div>
+
+            <div class="ledger-footer">
+              <span class="signoff-status" id="signoffStatus">Status: Pending Physician Sign-Off</span>
+              <button type="button" class="btn-secondary" id="signoffBtn">Confirm &amp; Sign Off</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="workflow" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">01 / CLINICAL ERGONOMICS</span>
+            <h2>Built for 12-hour shifts and every hospital monitor.</h2>
+          </div>
+          <p class="section-intro">
+            Radiology software shouldn't require a $10,000 display or cause ocular fatigue. Our warm archival daylight palette prevents harsh white-screen glare in bright ERs, while our calibrated dim mode integrates seamlessly into dark reading rooms.
+          </p>
+        </div>
+
+        <div class="numbered-list">
+          <div class="numbered-row">
+            <span class="row-index">01</span>
+            <h3 class="row-title">Dual-Lens Confidence</h3>
+            <p class="row-desc">
+              Toggle between <strong>Attending View</strong> (plain-language concordance tiers and differential context) and <strong>Resident View</strong> (calibrated probabilities, 95% confidence intervals, and sensitivity/specificity metrics) without cluttering the viewport.
+            </p>
+          </div>
+          <div class="numbered-row">
+            <span class="row-index">02</span>
+            <h3 class="row-title">Zero-Glare Contrast</h3>
+            <p class="row-desc">
+              Every text-to-surface pair exceeds WCAG AA contrast (`>= 4.5:1`), ensuring crisp legibility on aging 1080p hospital workstations and TN panels while eliminating eye strain.
+            </p>
+          </div>
+          <div class="numbered-row">
+            <span class="row-index">03</span>
+            <h3 class="row-title">PACS-Native Integration</h3>
+            <p class="row-desc">
+              Runs as a lightweight DICOM secondary-capture overlay inside your existing PACS viewer—no separate browser tabs, no manual uploads, and no disruption to established reading habits.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="committee" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-num">02 / PURCHASING COMMITTEE</span>
+            <h2>Aligned for both Medical Boards and IT Directors.</h2>
+          </div>
+          <p class="section-intro">
+            Hospital adoption succeeds when clinical leadership trusts the evidence and technical leadership trusts the infrastructure.
+          </p>
+        </div>
+
+        <div class="committee-tabs" role="tablist">
+          <button type="button" class="committee-tab active" data-committee="board">Medical Board &amp; Chiefs</button>
+          <button type="button" class="committee-tab" data-committee="it">IT &amp; Tech Directors</button>
+        </div>
+
+        <div class="committee-grid" id="committeeContent">
+          <div class="committee-card">
+            <span class="card-tag">Clinical Governance</span>
+            <h3>Physician-in-the-Loop</h3>
+            <p>AI outputs are strictly advisory. Every finding requires explicit attending sign-off, preserving medical-legal accountability.</p>
+          </div>
+          <div class="committee-card">
+            <span class="card-tag">Peer-Reviewed Evidence</span>
+            <h3>Multi-Center Validation</h3>
+            <p>Trained and validated across 14 academic and community hospitals, reducing missed early-stage lesions by 22% in retrospective trials.</p>
+          </div>
+          <div class="committee-card">
+            <span class="card-tag">Explainability</span>
+            <h3>Transparent Uncertainty</h3>
+            <p>When image quality is degraded or anatomy is ambiguous, the system explicitly flags low confidence rather than guessing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="validation">
+    <div class="container footer-inner">
+      <div>
+        <strong>MedTech Solutions</strong> &mdash; Clinical AI Diagnostic Second-Reader.
+      </div>
+      <div>
+        HIPAA &amp; SOC 2 Type II Compliant &bull; DICOM / HL7 FHIR Ready
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Environment Lighting Toggle (ER / Daylight vs Radiology / Dim)
+      const envButtons = document.querySelectorAll('[data-set-theme]');
+      envButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const theme = btn.getAttribute('data-set-theme');
+          document.documentElement.setAttribute('data-theme', theme);
+          envButtons.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+        });
+      });
+
+      // 2. Interactive Dual-Lens Diagnostic Ledger
+      const cases = [
+        {
+          meta: 'SERIES: 402 | SLICE: 118/240\nWL: -600 WW: 1500',
+          cx: 148, cy: 58,
+          moderate: false,
+          attending: {
+            label: 'High Concordance — Priority Review',
+            metric: 'Tier A',
+            text: '8.4mm spiculated nodule in right upper lobe. Recommend correlation with prior CT and clinical history. AI flags region for second-read; final diagnosis remains with attending radiologist.'
+          },
+          resident: {
+            label: 'Calibrated Model Confidence',
+            metric: '94.2% (CI 91–97%)',
+            text: 'ROI #1: RUL 8.4mm | Sensitivity: 96.4% | Specificity: 91.8% | Volume doubling estimate unavailable (no prior). Suggest Fleischner Society follow-up criteria.'
+          }
+        },
+        {
+          meta: 'VIEW: R-MLO | 2D TOMO\nDOSE: 1.4 mGy',
+          cx: 92, cy: 64,
+          moderate: true,
+          attending: {
+            label: 'Moderate Concordance — Subtle Cluster',
+            metric: 'Tier B',
+            text: 'Grouped amorphous microcalcifications in upper outer quadrant. Benign-appearing background density; recommend magnification view to exclude early DCIS.'
+          },
+          resident: {
+            label: 'Calibrated Model Confidence',
+            metric: '76.8% (CI 71–82%)',
+            text: 'ROI #1: UOQ Cluster (4mm) | Sensitivity: 89.1% | Specificity: 84.5% | BI-RADS 4A candidate. Recommend targeted spot-compression.'
+          }
+        },
+        {
+          meta: 'SERIES: 12 | T2-WEIGHTED\nTE: 85ms TR: 3200ms',
+          cx: 132, cy: 88,
+          moderate: false,
+          attending: {
+            label: 'High Concordance — Vascular Washout',
+            metric: 'Tier A',
+            text: '14mm hypervascular lesion in Segment VII with delayed washout. Pattern consistent with LI-RADS 4/5; correlate with AFP and cirrhotic history.'
+          },
+          resident: {
+            label: 'Calibrated Model Confidence',
+            metric: '92.5% (CI 88–95%)',
+            text: 'ROI #1: Seg VII 14mm | Arterial enhancement + portal venous washout detected. Sensitivity: 94.0% | Specificity: 93.2%.'
+          }
+        }
+      ];
+
+      let currentCase = 0;
+      let currentLens = 'attending';
+      let overlayVisible = true;
+
+      const caseTabs = document.querySelectorAll('.case-tab');
+      const lensBtns = document.querySelectorAll('.lens-btn');
+      const scanMeta = document.getElementById('scanMeta');
+      const confStrip = document.getElementById('confStrip');
+      const confLabel = document.getElementById('confLabel');
+      const confMetric = document.getElementById('confMetric');
+      const ledgerDetails = document.getElementById('ledgerDetails');
+      const aiOverlay = document.getElementById('aiOverlay');
+      const lesionDot = document.getElementById('lesionDot');
+      const toggleOverlayBtn = document.getElementById('toggleOverlayBtn');
+      const signoffBtn = document.getElementById('signoffBtn');
+      const signoffStatus = document.getElementById('signoffStatus');
+
+      function renderCase() {
+        const c = cases[currentCase];
+        const view = c[currentLens];
+        scanMeta.innerText = c.meta;
+        lesionDot.setAttribute('cx', c.cx);
+        lesionDot.setAttribute('cy', c.cy);
+        confStrip.classList.toggle('moderate', c.moderate);
+        confLabel.textContent = view.label;
+        confMetric.textContent = view.metric;
+        ledgerDetails.textContent = view.text;
+        signoffStatus.textContent = 'Status: Pending Physician Sign-Off';
+        signoffStatus.classList.remove('confirmed');
+      }
+
+      caseTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          currentCase = Number(tab.getAttribute('data-case'));
+          caseTabs.forEach((t) => t.classList.remove('active'));
+          tab.classList.add('active');
+          renderCase();
+        });
+      });
+
+      lensBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentLens = btn.getAttribute('data-lens');
+          lensBtns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderCase();
+        });
+      });
+
+      toggleOverlayBtn.addEventListener('click', () => {
+        overlayVisible = !overlayVisible;
+        aiOverlay.style.display = overlayVisible ? 'block' : 'none';
+        toggleOverlayBtn.textContent = overlayVisible ? 'Hide AI ROI' : 'Show AI ROI';
+      });
+
+      signoffBtn.addEventListener('click', () => {
+        signoffStatus.textContent = 'Status: Signed Off by Attending (Logged)';
+        signoffStatus.classList.add('confirmed');
+      });
+
+      // 3. Purchasing Committee Tabs
+      const committeeData = {
+        board: [
+          { tag: 'Clinical Governance', title: 'Physician-in-the-Loop', text: 'AI outputs are strictly advisory. Every finding requires explicit attending sign-off, preserving medical-legal accountability.' },
+          { tag: 'Peer-Reviewed Evidence', title: 'Multi-Center Validation', text: 'Trained and validated across 14 academic and community hospitals, reducing missed early-stage lesions by 22% in retrospective trials.' },
+          { tag: 'Explainability', title: 'Transparent Uncertainty', text: 'When image quality is degraded or anatomy is ambiguous, the system explicitly flags low confidence rather than guessing.' }
+        ],
+        it: [
+          { tag: 'Interoperability', title: 'DICOM & HL7 FHIR Native', text: 'Integrates directly with Epic, Cerner, and major PACS vendors via standard DICOMweb and HL7 FHIR R4 endpoints.' },
+          { tag: 'Deployment', title: 'On-Premise or Private VPC', text: 'Zero patient data leaves your hospital firewall. Deployable on local GPU nodes or air-gapped clinical clusters.' },
+          { tag: 'Security', title: 'HIPAA & SOC 2 Type II', text: 'End-to-end TLS 1.3 encryption, role-based access control (RBAC), and immutable audit logs for every AI inference.' }
+        ]
+      };
+
+      const committeeTabs = document.querySelectorAll('.committee-tab');
+      const committeeContent = document.getElementById('committeeContent');
+
+      committeeTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const key = tab.getAttribute('data-committee');
+          committeeTabs.forEach((t) => t.classList.remove('active'));
+          tab.classList.add('active');
+          committeeContent.innerHTML = committeeData[key]
+            .map((item) => `
+              <div class="committee-card">
+                <span class="card-tag">${item.tag}</span>
+                <h3>${item.title}</h3>
+                <p>${item.text}</p>
+              </div>
+            `)
+            .join('');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -67,20 +67,55 @@ def extract_html(text: str) -> str | None:
     return None
 
 
-def call_ollama(model: str, messages: list[dict], seed: int, temperature: float = 0.7) -> dict:
-    payload = {
-        "model": model,
-        "stream": False,
-        "options": {"temperature": temperature, "seed": seed, "num_ctx": 8192, "num_predict": 3500},
-        "messages": messages,
-    }
-    req = urllib.request.Request(
-        "http://127.0.0.1:11434/api/chat",
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-    )
-    with urllib.request.urlopen(req, timeout=360) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+def call_ollama(
+    model: str,
+    messages: list[dict],
+    seed: int,
+    temperature: float = 0.7,
+    num_ctx: int = 6144,
+    num_predict: int = 2200,
+    timeout: int = 240,
+) -> dict:
+    last_err: Exception | None = None
+    for attempt in range(2):
+        curr_predict = num_predict if attempt == 0 else min(num_predict, 1800)
+        payload = {
+            "model": model,
+            "stream": True,
+            "keep_alive": "10m",
+            "options": {"temperature": temperature, "seed": seed, "num_ctx": num_ctx, "num_predict": curr_predict},
+            "messages": messages,
+        }
+        req = urllib.request.Request(
+            "http://127.0.0.1:11434/api/chat",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+        )
+        try:
+            parts: list[str] = []
+            final_meta: dict = {}
+            t_start = time.time()
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                for raw_line in resp:
+                    if time.time() - t_start > 420:
+                        raise TimeoutError("Ollama stream exceeded 420s total cap")
+                    line = raw_line.decode("utf-8", errors="replace").strip()
+                    if not line:
+                        continue
+                    chunk = json.loads(line)
+                    msg_piece = (chunk.get("message") or {}).get("content", "")
+                    if msg_piece:
+                        parts.append(msg_piece)
+                    if chunk.get("done"):
+                        final_meta = chunk
+                        break
+            final_meta["message"] = {"role": "assistant", "content": "".join(parts)}
+            final_meta["_attempts"] = attempt + 1
+            return final_meta
+        except Exception as exc:
+            last_err = exc
+            time.sleep(3)
+    raise RuntimeError(f"Ollama call failed after retries: {last_err}")
 
 
 def run_ollama_cell(run_dir: Path, model: str, condition: str, task: dict, replicate: int, seed: int) -> dict:
@@ -115,9 +150,9 @@ def run_ollama_cell(run_dir: Path, model: str, condition: str, task: dict, repli
         turns.append(res2)
         content2 = res2.get("message", {}).get("content", "")
         html2 = extract_html(content2)
+        content = content + "\n\n--- TURN 2 ---\n\n" + content2
         if html2:
             html = html2
-            content = content + "\n\n--- TURN 2 ---\n\n" + content2
 
     elapsed = time.time() - t0
     (run_dir / "prompt_messages.json").write_text(json.dumps(messages, indent=2), encoding="utf-8")
@@ -157,10 +192,14 @@ def stage_agy_workspace(work_dir: Path, condition: str) -> str | None:
     return skill_name
 
 
-def invoke_agy(work_dir: Path, model_id: str, prompt: str, resume_id: str | None = None, timeout: int = 180) -> dict:
-    # Write prompt to file and pipe via stdin? agy takes --print="..." cleanly when single-line escaped,
-    # or via cmd /c using stdin? Wait: agy --print requires the prompt string in --print=...
-    # We flatten newlines carefully or use subprocess without shell so quotes don't break!
+def invoke_agy(
+    work_dir: Path,
+    model_id: str,
+    prompt: str,
+    resume_id: str | None = None,
+    timeout: int = 240,
+    max_retries: int = 2,
+) -> dict:
     args = [
         "agy",
         f"--model={model_id}",
@@ -174,21 +213,45 @@ def invoke_agy(work_dir: Path, model_id: str, prompt: str, resume_id: str | None
         args.append(f"--conversation={resume_id}")
     args.append(f"--print={prompt}")
 
-    proc = subprocess.run(
-        args,
-        cwd=str(work_dir),
-        stdin=subprocess.DEVNULL,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        timeout=timeout + 30,
-    )
-    out = proc.stdout.strip()
-    try:
-        parsed = json.loads(out.splitlines()[-1]) if out else {}
-    except Exception:
-        parsed = {"raw_stdout": out, "raw_stderr": proc.stderr.strip(), "returncode": proc.returncode}
+    parsed: dict = {}
+    for attempt in range(max_retries + 1):
+        try:
+            proc = subprocess.run(
+                args,
+                cwd=str(work_dir),
+                stdin=subprocess.DEVNULL,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                timeout=timeout + 30,
+            )
+            out = proc.stdout.strip()
+            try:
+                parsed = json.loads(out.splitlines()[-1]) if out else {}
+            except Exception:
+                parsed = {"raw_stdout": out, "raw_stderr": proc.stderr.strip(), "returncode": proc.returncode}
+        except subprocess.TimeoutExpired as exc:
+            parsed = {"status": "TIMEOUT", "error": str(exc)}
+
+        parsed["_attempts"] = attempt + 1
+        html_path = work_dir / "index.html"
+        html_complete = False
+        if html_path.exists():
+            txt_low = html_path.read_text(encoding="utf-8", errors="ignore").lower()
+            html_complete = ("</html>" in txt_low and len(txt_low) >= 400)
+        if html_complete:
+            return parsed
+
+        err_text = str(parsed.get("error", "")).lower()
+        is_transient = (
+            parsed.get("status") in {"ERROR", "TIMEOUT"}
+            or "empty conversation id" in err_text
+            or (not parsed.get("response") and not html_path.exists())
+        )
+        if not is_transient or attempt == max_retries:
+            return parsed
+        time.sleep(5 * (attempt + 1))
     return parsed
 
 
@@ -264,6 +327,7 @@ def main() -> None:
     parser.add_argument("--tasks", nargs="+", required=True)
     parser.add_argument("--replicates", type=int, default=1)
     parser.add_argument("--base-seed", type=int, default=1000)
+    parser.add_argument("--skip-no-html", action="store_true", help="Skip already-recorded deterministic model no_html runs")
     args = parser.parse_args()
 
     all_tasks = {t["id"]: t for t in json.loads(PROMPTS_JSON.read_text(encoding="utf-8"))}
@@ -283,18 +347,35 @@ def main() -> None:
                 task = all_tasks[tid]
                 for rep in range(1, args.replicates + 1):
                     run_id = f"{safe_model}__{cond}__{tid}__r{rep}"
-                    if run_id in existing and existing[run_id].get("status") == "ok" and (Path(existing[run_id]["htmlPath"]).exists()):
-                        continue
+                    if run_id in existing:
+                        prev = existing[run_id]
+                        if prev.get("status") == "ok" and Path(prev["htmlPath"]).exists():
+                            continue
+                        if args.skip_no_html and prev.get("status") == "no_html" and prev.get("eval_tokens", 0) > 0:
+                            continue
                     run_dir = exp_dir / run_id
                     seed_key = f"{safe_model}|{cond}|{tid}|{rep}".encode("utf-8")
                     seed = args.base_seed + rep * 101 + (zlib.crc32(seed_key) % 10000)
                     print(f"[RUN] {run_id} ...", flush=True)
-                    if backend == "ollama":
-                        meta = run_ollama_cell(run_dir, model_name, cond, task, rep, seed)
-                    elif backend == "agy":
-                        meta = run_agy_cell(run_dir, model_name, cond, task, rep, seed)
-                    else:
-                        raise ValueError(f"Unknown backend: {backend}")
+                    try:
+                        if backend == "ollama":
+                            meta = run_ollama_cell(run_dir, model_name, cond, task, rep, seed)
+                        elif backend == "agy":
+                            meta = run_agy_cell(run_dir, model_name, cond, task, rep, seed)
+                        else:
+                            raise ValueError(f"Unknown backend: {backend}")
+                    except Exception as exc:
+                        meta = {
+                            "status": "error",
+                            "error": str(exc),
+                            "skill_read": False,
+                            "gate_paused": False,
+                            "elapsed_sec": 0.0,
+                            "prompt_tokens": 0,
+                            "eval_tokens": 0,
+                            "html_bytes": 0,
+                            "seed": seed,
+                        }
 
                     rec = {
                         "id": run_id,

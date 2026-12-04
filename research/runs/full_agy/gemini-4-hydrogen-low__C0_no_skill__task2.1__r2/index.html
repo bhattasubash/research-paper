@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Essence Jewelry — Timeless Scandinavian Minimalism</title>
+  <style>
+    :root {
+      --bg-primary: #FAF9F6;
+      --bg-secondary: #F2EFE9;
+      --bg-card: #FFFFFF;
+      --text-primary: #1C1C1B;
+      --text-secondary: #6B6661;
+      --text-muted: #9A948D;
+      --accent-gold: #B89B6A;
+      --accent-gold-dark: #9A7E4F;
+      --border-subtle: #E6E1D8;
+      --font-serif: Georgia, "Times New Roman", Times, serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --space-xs: 0.5rem;
+      --space-sm: 1rem;
+      --space-md: 2rem;
+      --space-lg: 4rem;
+      --space-xl: 7rem;
+      --max-width: 1200px;
+      --transition: 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 var(--space-md);
+    }
+
+    /* Typography */
+    .eyebrow {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.15;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 249, 246, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .brand {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.25rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      transition: color var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .bag-btn {
+      font-size: 0.82rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.55rem 1.1rem;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .bag-btn:hover {
+      border-color: var(--text-primary);
+      background-color: var(--bg-secondary);
+    }
+
+    /* Hero */
+    .hero {
+      padding: var(--space-xl) 0 var(--space-lg);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: var(--space-lg);
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.5rem, 4.8vw, 4rem);
+      margin: var(--space-sm) 0 var(--space-md);
+    }
+
+    .hero-content p {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 46ch;
+      margin-bottom: var(--space-md);
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: var(--space-sm);
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: var(--text-primary);
+      color: var(--bg-primary);
+      padding: 0.95rem 2.1rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transition: background-color var(--transition), transform var(--transition);
+    }
+
+    .btn-primary:hover {
+      background-color: #333230;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      padding: 0.95rem 1.6rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--text-primary);
+      transition: color var(--transition), border-color var(--transition);
+    }
+
+    .btn-secondary:hover {
+      color: var(--accent-gold-dark);
+      border-color: var(--accent-gold-dark);
+    }
+
+    .hero-visual {
+      background-color: var(--bg-secondary);
+      aspect-ratio: 4 / 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: var(--space-md);
+    }
+
+    .hero-visual svg {
+      width: 78%;
+      height: auto;
+      max-height: 80%;
+    }
+
+    .hero-caption {
+      position: absolute;
+      bottom: 1.25rem;
+      left: 1.5rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    /* Values Strip */
+    .values-strip {
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: var(--space-md) 0;
+      background-color: var(--bg-primary);
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-md);
+      text-align: center;
+    }
+
+    .value-item h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .value-item p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* Collection */
+    .section {
+      padding: var(--space-xl) 0;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: var(--space-lg);
+      gap: var(--space-md);
+      flex-wrap: wrap;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.85rem, 3vw, 2.5rem);
+      margin-top: 0.5rem;
+    }
+
+    .filter-tabs {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-tab {
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid transparent;
+      transition: color var(--transition), border-color var(--transition);
+    }
+
+    .filter-tab.active,
+    .filter-tab:hover {
+      color: var(--text-primary);
+      border-bottom-color: var(--text-primary);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem;
+    }
+
+    .product-card {
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition);
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .product-media {
+      background-color: var(--bg-secondary);
+      aspect-ratio: 4 / 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.1rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-media svg {
+      width: 62%;
+      height: auto;
+      transition: transform var(--transition);
+    }
+
+    .product-card:hover .product-media svg {
+      transform: scale(1.04);
+    }
+
+    .product-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.25rem;
+    }
+
+    .product-title {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+    }
+
+    .product-price {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .product-material {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 0.9rem;
+    }
+
+    .add-to-bag {
+      align-self: flex-start;
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 0.2rem;
+      transition: border-color var(--transition), color var(--transition);
+    }
+
+    .add-to-bag:hover {
+      border-color: var(--text-primary);
+      color: var(--accent-gold-dark);
+    }
+
+    /* Craftsmanship & Ethics */
+    .craft-section {
+      background-color: var(--bg-secondary);
+      padding: var(--space-xl) 0;
+    }
+
+    .craft-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-lg);
+      align-items: center;
+    }
+
+    .craft-visual {
+      background-color: var(--bg-primary);
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-md);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .craft-visual svg {
+      width: 72%;
+      height: auto;
+    }
+
+    .craft-content h2 {
+      font-size: clamp(1.85rem, 3vw, 2.5rem);
+      margin: 0.6rem 0 var(--space-md);
+    }
+
+    .craft-content p {
+      color: var(--text-secondary);
+      margin-bottom: var(--space-md);
+      max-width: 48ch;
+    }
+
+    .craft-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--space-md);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .stat-num {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      color: var(--text-primary);
+      display: block;
+    }
+
+    .stat-label {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    /* Newsletter */
+    .newsletter {
+      padding: var(--space-xl) 0;
+      text-align: center;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .newsletter h2 {
+      font-size: clamp(1.75rem, 2.8vw, 2.25rem);
+      margin: 0.5rem 0 0.8rem;
+    }
+
+    .newsletter p {
+      color: var(--text-secondary);
+      max-width: 46ch;
+      margin: 0 auto var(--space-md);
+    }
+
+    .newsletter-form {
+      display: flex;
+      justify-content: center;
+      max-width: 440px;
+      margin: 0 auto;
+      border-bottom: 1px solid var(--text-primary);
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      padding: 0.85rem 0.5rem;
+      font-size: 0.95rem;
+      color: var(--text-primary);
+      outline: none;
+    }
+
+    .newsletter-form button {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.85rem 1rem;
+      color: var(--text-primary);
+    }
+
+    .form-feedback {
+      margin-top: 0.9rem;
+      font-size: 0.85rem;
+      color: var(--accent-gold-dark);
+      min-height: 1.2em;
+    }
+
+    /* Footer */
+    footer {
+      padding: var(--space-lg) 0 var(--space-md);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    /* Bag Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 28, 27, 0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--transition);
+      z-index: 200;
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .bag-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: min(400px, 100vw);
+      height: 100vh;
+      background: var(--bg-primary);
+      border-left: 1px solid var(--border-subtle);
+      transform: translateX(100%);
+      transition: transform var(--transition);
+      z-index: 210;
+      display: flex;
+      flex-direction: column;
+      padding: var(--space-md);
+    }
+
+    .bag-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: var(--space-sm);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .drawer-header h3 {
+      font-size: 1.35rem;
+    }
+
+    .close-drawer {
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--text-secondary);
+      padding: 0.25rem;
+    }
+
+    .bag-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: var(--space-md) 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .bag-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .bag-item-title {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+    }
+
+    .bag-item-sub {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .remove-item {
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .remove-item:hover {
+      color: var(--text-primary);
+    }
+
+    .drawer-footer {
+      border-top: 1px solid var(--border-subtle);
+      padding-top: var(--space-sm);
+    }
+
+    .bag-total {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      margin-bottom: var(--space-sm);
+    }
+
+    .drawer-footer .btn-primary {
+      width: 100%;
+      text-align: center;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .craft-grid,
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .values-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-sm);
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">Essence</a>
+      <ul class="nav-links">
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#craftsmanship">Craftsmanship</a></li>
+        <li><a href="#journal">Journal</a></li>
+      </ul>
+      <button class="bag-btn" id="openBagBtn" aria-label="Open shopping bag">
+        Bag (<span id="bagCount">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Scandinavian Minimalism &bull; Ethical Gold</span>
+          <h1>Quiet luxury, crafted to outlast trends.</h1>
+          <p>
+            Architectural silhouettes cast in 100% recycled 18k gold and conflict-free stones.
+            Designed in Stockholm for women who invest in fewer, finer pieces.
+          </p>
+          <div class="hero-actions">
+            <a href="#collection" class="btn-primary">Explore Collection</a>
+            <a href="#craftsmanship" class="btn-secondary">Our Provenance</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 320 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#D9C398" />
+                <stop offset="50%" stop-color="#B89B6A" />
+                <stop offset="100%" stop-color="#8C7144" />
+              </linearGradient>
+            </defs>
+            <rect x="40" y="30" width="240" height="320" rx="120" stroke="#E6E1D8" stroke-width="1.5" />
+            <circle cx="160" cy="185" r="78" stroke="url(#goldGrad)" stroke-width="14" />
+            <circle cx="160" cy="185" r="64" stroke="#FAF9F6" stroke-width="1.5" opacity="0.7" />
+            <ellipse cx="160" cy="107" rx="16" ry="9" fill="url(#goldGrad)" />
+            <line x1="160" y1="30" x2="160" y2="100" stroke="#B89B6A" stroke-width="1.5" />
+          </svg>
+          <span class="hero-caption">No. 01 — The Solis Pendant</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Values -->
+    <section class="values-strip">
+      <div class="container values-grid">
+        <div class="value-item">
+          <h3>100% Recycled Gold</h3>
+          <p>Refined from post-consumer precious metals with zero new mining.</p>
+        </div>
+        <div class="value-item">
+          <h3>Traceable Provenance</h3>
+          <p>Every gemstone is accompanied by an independent origin certificate.</p>
+        </div>
+        <div class="value-item">
+          <h3>Lifetime Care</h3>
+          <p>Complimentary annual polishing and structural inspection included.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section id="collection" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Signature Pieces</span>
+            <h2>The Permanent Collection</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter jewelry by category">
+            <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-tab" data-filter="rings" role="tab" aria-selected="false">Rings</button>
+            <button class="filter-tab" data-filter="necklaces" role="tab" aria-selected="false">Necklaces</button>
+            <button class="filter-tab" data-filter="earrings" role="tab" aria-selected="false">Earrings</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Products rendered via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Craftsmanship Section -->
+    <section id="craftsmanship" class="craft-section">
+      <div class="container craft-grid">
+        <div class="craft-visual" aria-hidden="true">
+          <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="150" cy="150" r="110" stroke="#D9C398" stroke-width="1" />
+            <circle cx="150" cy="150" r="82" stroke="#1C1C1B" stroke-width="1" stroke-dasharray="4 6" />
+            <path d="M150 68 L178 150 L150 232 L122 150 Z" stroke="#B89B6A" stroke-width="1.5" fill="none" />
+            <circle cx="150" cy="150" r="6" fill="#B89B6A" />
+          </svg>
+        </div>
+        <div class="craft-content">
+          <span class="eyebrow">Ethics &amp; Craft</span>
+          <h2>Made slowly, worn for decades.</h2>
+          <p>
+            We partner exclusively with family-owned Nordic workshops where master goldsmiths
+            finish each piece by hand. By producing in small, numbered batches, we eliminate
+            overproduction and honor the integrity of raw materials.
+          </p>
+          <div class="craft-stats">
+            <div>
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Recycled 18k Gold &amp; Sterling Silver</span>
+            </div>
+            <div>
+              <span class="stat-num">0%</span>
+              <span class="stat-label">Conflict-Free, Traceable Gemstones</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="journal" class="newsletter">
+      <div class="container">
+        <span class="eyebrow">The Essence Journal</span>
+        <h2>Notes on form, provenance, and care.</h2>
+        <p>
+          Receive quiet dispatches on new small-batch releases and private atelier appointments.
+        </p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <input type="email" id="emailInput" placeholder="Enter your email" aria-label="Email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span class="brand" style="font-size: 1rem;">Essence</span>
+      <span>&copy; 2026 Essence Jewelry. Stockholm &bull; Copenhagen.</span>
+    </div>
+  </footer>
+
+  <!-- Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping bag">
+    <div class="drawer-header">
+      <h3>Your Bag</h3>
+      <button class="close-drawer" id="closeBagBtn" aria-label="Close bag">&times;</button>
+    </div>
+    <div class="bag-items" id="bagItems">
+      <p style="color: var(--text-muted); font-size: 0.9rem;">Your bag is currently empty.</p>
+    </div>
+    <div class="drawer-footer">
+      <div class="bag-total">
+        <span>Subtotal</span>
+        <span id="bagTotal">$0</span>
+      </div>
+      <button class="btn-primary" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <script>
+    const products = [
+      {
+        id: 1,
+        name: "Klara Signet Ring",
+        category: "rings",
+        price: 420,
+        material: "Recycled 18k Yellow Gold",
+        svg: `<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="80" cy="92" rx="44" ry="30" stroke="#B89B6A" stroke-width="10"/>
+                <ellipse cx="80" cy="64" rx="22" ry="12" fill="#D9C398" stroke="#9A7E4F" stroke-width="1.5"/>
+              </svg>`
+      },
+      {
+        id: 2,
+        name: "Solis Pendant",
+        category: "necklaces",
+        price: 540,
+        material: "Recycled 18k Gold, Lab-Grown Diamond",
+        svg: `<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="80" y1="15" x2="80" y2="75" stroke="#B89B6A" stroke-width="1.5"/>
+                <circle cx="80" cy="100" r="24" stroke="#B89B6A" stroke-width="6"/>
+                <circle cx="80" cy="100" r="4" fill="#FAF9F6" stroke="#9A7E4F" stroke-width="1.5"/>
+              </svg>`
+      },
+      {
+        id: 3,
+        name: "Aino Architectural Hoops",
+        category: "earrings",
+        price: 380,
+        material: "Recycled 18k Gold Vermeil",
+        svg: `<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="62" cy="80" r="28" stroke="#B89B6A" stroke-width="7"/>
+                <circle cx="98" cy="80" r="28" stroke="#9A7E4F" stroke-width="7"/>
+              </svg>`
+      },
+      {
+        id: 4,
+        name: "Linnea Stacking Band",
+        category: "rings",
+        price: 290,
+        material: "Recycled 18k Rose Gold",
+        svg: `<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="80" cy="72" rx="40" ry="18" stroke="#B89B6A" stroke-width="5"/>
+                <ellipse cx="80" cy="92" rx="40" ry="18" stroke="#9A7E4F" stroke-width="5"/>
+              </svg>`
+      },
+      {
+        id: 5,
+        name: "Vesper Bar Necklace",
+        category: "necklaces",
+        price: 460,
+        material: "Recycled 18k Yellow Gold",
+        svg: `<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M35 30 Q80 105 125 30" stroke="#B89B6A" stroke-width="1.5" fill="none"/>
+                <rect x="56" y="76" width="48" height="8" rx="4" fill="#B89B6A"/>
+              </svg>`
+      },
+      {
+        id: 6,
+        name: "Maren Pearl Drops",
+        category: "earrings",
+        price: 340,
+        material: "Recycled 18k Gold, Freshwater Pearl",
+        svg: `<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="65" y1="35" x2="65" y2="88" stroke="#B89B6A" stroke-width="2"/>
+                <circle cx="65" cy="98" r="12" fill="#FAF9F6" stroke="#D9C398" stroke-width="2"/>
+                <line x1="95" y1="35" x2="95" y2="88" stroke="#B89B6A" stroke-width="2"/>
+                <circle cx="95" cy="98" r="12" fill="#FAF9F6" stroke="#D9C398" stroke-width="2"/>
+              </svg>`
+      }
+    ];
+
+    const productGrid = document.getElementById("productGrid");
+    const filterTabs = document.querySelectorAll(".filter-tab");
+    const bagCount = document.getElementById("bagCount");
+    const bagItemsEl = document.getElementById("bagItems");
+    const bagTotalEl = document.getElementById("bagTotal");
+    const bagDrawer = document.getElementById("bagDrawer");
+    const drawerBackdrop = document.getElementById("drawerBackdrop");
+    const openBagBtn = document.getElementById("openBagBtn");
+    const closeBagBtn = document.getElementById("closeBagBtn");
+    const checkoutBtn = document.getElementById("checkoutBtn");
+    const newsletterForm = document.getElementById("newsletterForm");
+    const emailInput = document.getElementById("emailInput");
+    const formFeedback = document.getElementById("formFeedback");
+
+    let bag = [];
+
+    function renderProducts(filter = "all") {
+      const filtered = filter === "all" ? products : products.filter(p => p.category === filter);
+      productGrid.innerHTML = filtered.map(product => `
+        <article class="product-card">
+          <div class="product-media">${product.svg}</div>
+          <div class="product-meta">
+            <h3 class="product-title">${product.name}</h3>
+            <span class="product-price">$${product.price}</span>
+          </div>
+          <p class="product-material">${product.material}</p>
+          <button class="add-to-bag" data-id="${product.id}">Add to Bag</button>
+        </article>
+      `).join("");
+
+      document.querySelectorAll(".add-to-bag").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = Number(btn.dataset.id);
+          const item = products.find(p => p.id === id);
+          if (item) {
+            bag.push(item);
+            updateBagUI();
+            openDrawer();
+          }
+        });
+      });
+    }
+
+    function updateBagUI() {
+      bagCount.textContent = bag.length;
+      const total = bag.reduce((sum, item) => sum + item.price, 0);
+      bagTotalEl.textContent = `$${total}`;
+
+      if (bag.length === 0) {
+        bagItemsEl.innerHTML = `<p style="color: var(--text-muted); font-size: 0.9rem;">Your bag is currently empty.</p>`;
+        return;
+      }
+
+      bagItemsEl.innerHTML = bag.map((item, index) => `
+        <div class="bag-item">
+          <div>
+            <div class="bag-item-title">${item.name}</div>
+            <div class="bag-item-sub">${item.material} &bull; $${item.price}</div>
+          </div>
+          <button class="remove-item" data-index="${index}">Remove</button>
+        </div>
+      `).join("");
+
+      document.querySelectorAll(".remove-item").forEach(btn => {
+        btn.addEventListener("click", () => {
+          bag.splice(Number(btn.dataset.index), 1);
+          updateBagUI();
+        });
+      });
+    }
+
+    function openDrawer() {
+      bagDrawer.classList.add("open");
+      drawerBackdrop.classList.add("open");
+    }
+
+    function closeDrawer() {
+      bagDrawer.classList.remove("open");
+      drawerBackdrop.classList.remove("open");
+    }
+
+    filterTabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        filterTabs.forEach(t => {
+          t.classList.remove("active");
+          t.setAttribute("aria-selected", "false");
+        });
+        tab.classList.add("active");
+        tab.setAttribute("aria-selected", "true");
+        renderProducts(tab.dataset.filter);
+      });
+    });
+
+    openBagBtn.addEventListener("click", openDrawer);
+    closeBagBtn.addEventListener("click", closeDrawer);
+    drawerBackdrop.addEventListener("click", closeDrawer);
+
+    checkoutBtn.addEventListener("click", () => {
+      if (bag.length === 0) return;
+      alert("Thank you for your interest in Essence Jewelry. Checkout is disabled in this preview.");
+    });
+
+    newsletterForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const email = emailInput.value.trim();
+      if (!email || !email.includes("@")) {
+        formFeedback.textContent = "Please enter a valid email address.";
+        return;
+      }
+      formFeedback.textContent = "Thank you. You are subscribed to The Essence Journal.";
+      emailInput.value = "";
+    });
+
+    renderProducts();
+  </script>
+</body>
+</html>

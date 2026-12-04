@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Essence Jewelry — Scandinavian Minimalist Fine Jewelry</title>
+  <style>
+    :root {
+      --bg-canvas: #f4f2ee;
+      --bg-surface: #ebe7df;
+      --bg-elevated: #faf9f6;
+      --ink-primary: #1c2023;
+      --ink-secondary: #4a5056;
+      --ink-muted: #666c72;
+      --accent-pine: #2d4438;
+      --accent-brass: #8c734b;
+      --hairline: #d6d1c7;
+      --hairline-strong: #1c2023;
+
+      --font-display: 'Didot', 'Bodoni MT', 'Playfair Display', 'Georgia', serif;
+      --font-body: 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --font-mono: 'Consolas', 'Courier New', monospace;
+
+      --radius: 0px;
+      --max-w: 1320px;
+      --gutter: clamp(1.25rem, 4vw, 3.5rem);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+    }
+
+    body {
+      font-family: var(--font-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding-left: var(--gutter);
+      padding-right: var(--gutter);
+    }
+
+    .mono-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(244, 242, 238, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .brand-mark {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 400;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink-primary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .bag-btn {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.55rem 1rem;
+      border: 1px solid var(--ink-primary);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .bag-btn:hover {
+      background: var(--ink-primary);
+      color: var(--bg-canvas);
+    }
+
+    .menu-toggle {
+      display: none;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.5rem 0.75rem;
+      border: 1px solid var(--hairline-strong);
+    }
+
+    /* Hero: Asymmetric 7:5 Editorial Split */
+    .hero {
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      min-height: calc(100vh - 73px);
+      max-height: 820px;
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(2.5rem, 6vw, 5rem) clamp(1.5rem, 4vw, 4rem) clamp(2.5rem, 5vw, 4rem) 0;
+      border-right: 1px solid var(--hairline);
+    }
+
+    .hero-kicker {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .hero-kicker::before {
+      content: "";
+      display: inline-block;
+      width: 28px;
+      height: 1px;
+      background: var(--accent-brass);
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.75rem, 5.4vw, 4.75rem);
+      line-height: 1.04;
+      font-weight: 400;
+      letter-spacing: -0.015em;
+      margin: 2rem 0 1.5rem;
+      max-width: 14ch;
+    }
+
+    .hero-subtitle {
+      font-size: 1.05rem;
+      color: var(--ink-secondary);
+      max-width: 44ch;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent-pine);
+      color: var(--bg-elevated);
+      padding: 1rem 2rem;
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transition: background 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--ink-primary);
+    }
+
+    .btn-text {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--ink-primary);
+      padding-bottom: 0.2rem;
+    }
+
+    .hero-meta-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      padding-top: 2rem;
+      margin-top: 3rem;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .meta-item strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 400;
+      margin-bottom: 0.2rem;
+    }
+
+    .hero-visual {
+      background: var(--bg-surface);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(2rem, 4vw, 3.5rem);
+      position: relative;
+    }
+
+    .hero-svg-frame {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem 0;
+    }
+
+    .hero-svg-frame svg {
+      width: 100%;
+      max-width: 360px;
+      height: auto;
+    }
+
+    .hero-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-top: 1px solid var(--hairline);
+      padding-top: 1rem;
+    }
+
+    /* Section Header */
+    .section-block {
+      padding: clamp(3.5rem, 7vw, 6rem) 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 2rem;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 400;
+      line-height: 1.12;
+      margin-top: 0.6rem;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.55rem 1rem;
+      border: 1px solid var(--hairline);
+      color: var(--ink-secondary);
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--ink-primary);
+      color: var(--ink-primary);
+    }
+
+    .filter-btn.active {
+      background: var(--ink-primary);
+      color: var(--bg-canvas);
+      border-color: var(--ink-primary);
+    }
+
+    /* Numbered Hairline-Divided Collection Rows */
+    .collection-list {
+      border-top: 1px solid var(--hairline);
+    }
+
+    .piece-row {
+      display: grid;
+      grid-template-columns: 70px 140px 1.4fr 1fr 140px;
+      align-items: center;
+      gap: 2rem;
+      padding: 2rem 0;
+      border-bottom: 1px solid var(--hairline);
+      transition: background 0.2s ease;
+    }
+
+    .piece-row:hover {
+      background: rgba(235, 231, 223, 0.45);
+    }
+
+    .piece-num {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--accent-brass);
+    }
+
+    .piece-thumb {
+      width: 120px;
+      height: 120px;
+      background: var(--bg-surface);
+      border: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.75rem;
+    }
+
+    .piece-thumb svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .piece-info h3 {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 400;
+      margin-bottom: 0.35rem;
+    }
+
+    .piece-info p {
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+      max-width: 42ch;
+    }
+
+    .piece-specs {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .piece-actions {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.65rem;
+    }
+
+    .piece-price {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+    }
+
+    .inspect-btn {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.5rem 0.9rem;
+      border: 1px solid var(--ink-primary);
+      transition: all 0.2s ease;
+    }
+
+    .inspect-btn:hover {
+      background: var(--ink-primary);
+      color: var(--bg-canvas);
+    }
+
+    /* Provenance & Craftsmanship Asymmetric Ledger */
+    .provenance-grid {
+      display: grid;
+      grid-template-columns: 5fr 7fr;
+      gap: clamp(2rem, 5vw, 5rem);
+      align-items: start;
+    }
+
+    .provenance-sticky {
+      position: sticky;
+      top: 104px;
+    }
+
+    .provenance-sticky p {
+      color: var(--ink-secondary);
+      margin-top: 1.25rem;
+      max-width: 40ch;
+    }
+
+    .ledger-table {
+      border-top: 1px solid var(--hairline-strong);
+    }
+
+    .ledger-row {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 1.5rem;
+      padding: 1.75rem 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .ledger-key {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+    }
+
+    .ledger-val {
+      font-size: 0.95rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 4rem 0 2.5rem;
+      background: var(--bg-surface);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 1.75rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* Modal / Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 32, 35, 0.45);
+      z-index: 60;
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open {
+      display: flex;
+    }
+
+    .drawer-panel {
+      width: 100%;
+      max-width: 460px;
+      background: var(--bg-elevated);
+      height: 100%;
+      border-left: 1px solid var(--hairline-strong);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 2rem;
+      overflow-y: auto;
+    }
+
+    .drawer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .close-btn {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.65rem;
+      border: 1px solid var(--hairline);
+    }
+
+    .drawer-body {
+      flex: 1;
+      padding: 1.5rem 0;
+    }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 1.5rem 0;
+      padding: 1.25rem 0;
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .bag-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .remove-btn {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        max-height: none;
+      }
+      .hero-copy {
+        border-right: none;
+        border-bottom: 1px solid var(--hairline);
+        padding-right: 0;
+      }
+      .piece-row {
+        grid-template-columns: 50px 100px 1fr;
+        gap: 1.25rem;
+      }
+      .piece-specs, .piece-actions {
+        grid-column: 2 / -1;
+        text-align: left;
+        align-items: flex-start;
+      }
+      .provenance-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .provenance-sticky {
+        position: static;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: var(--bg-canvas);
+        flex-direction: column;
+        padding: 1.5rem var(--gutter);
+        border-bottom: 1px solid var(--hairline);
+        align-items: flex-start;
+        gap: 1rem;
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .menu-toggle {
+        display: inline-block;
+      }
+      .hero-meta-strip {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+      .piece-row {
+        grid-template-columns: 1fr;
+      }
+      .piece-specs, .piece-actions {
+        grid-column: 1 / -1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-mark">Essence</a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#collection">Collection</a>
+        <a href="#provenance">Provenance</a>
+        <a href="#atelier">Atelier</a>
+      </nav>
+      <div class="header-actions">
+        <button class="bag-btn" id="openBagBtn" aria-label="Open Private Bag">Bag (<span id="bagCount">0</span>)</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Asymmetric 7:5 Editorial Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div>
+            <div class="hero-kicker mono-label">Stockholm &amp; Copenhagen Atelier</div>
+            <h1 class="hero-title">Form distilled to its quietest essence.</h1>
+            <p class="hero-subtitle">
+              Architectural fine jewelry crafted from 100% recycled 18k gold and conflict-free lab-grown stones. Designed for daily permanence, not seasonal turnover.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#collection" class="btn-primary">Explore the Collection</a>
+              <a href="#provenance" class="btn-text">Read Material Ledger</a>
+            </div>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="meta-item">
+              <strong>100%</strong>
+              <span class="mono-label">Recycled Precious Metals</span>
+            </div>
+            <div class="meta-item">
+              <strong>Lifetime</strong>
+              <span class="mono-label">Refinishing &amp; Care</span>
+            </div>
+            <div class="meta-item">
+              <strong>Traceable</strong>
+              <span class="mono-label">Nordic Assay Certified</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="mono-label">Featured Study — No. 01</div>
+          <div class="hero-svg-frame" aria-hidden="true">
+            <!-- Bespoke Minimalist Architectural Jewelry SVG -->
+            <svg viewBox="0 0 320 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="40" y="250" width="240" height="60" fill="#dcd6ca" />
+              <line x1="40" y1="250" x2="280" y2="250" stroke="#1c2023" stroke-width="1" />
+              <circle cx="160" cy="145" r="78" stroke="#8c734b" stroke-width="10" />
+              <circle cx="160" cy="145" r="78" stroke="#1c2023" stroke-width="0.75" stroke-dasharray="3 3" />
+              <ellipse cx="160" cy="182" rx="46" ry="22" stroke="#1c2023" stroke-width="1.5" fill="none" />
+              <circle cx="160" cy="67" r="7" fill="#faf9f6" stroke="#1c2023" stroke-width="1.5" />
+            </svg>
+          </div>
+          <div class="hero-caption">
+            <span class="mono-label">Vinter Signet &amp; Halo</span>
+            <span class="mono-label">18k Recycled Gold</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Collection: Numbered Hairline-Divided Rows -->
+    <section id="collection" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label">Permanent Archive</span>
+            <h2 class="section-title">Signature Pieces</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter by material">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="gold">18k Recycled Gold</button>
+            <button class="filter-btn" data-filter="silver">Recycled Sterling</button>
+            <button class="filter-btn" data-filter="diamond">Lab-Grown Diamond</button>
+          </div>
+        </div>
+
+        <div class="collection-list" id="collectionList">
+          <!-- Populated by JS for clean data-driven filtering & inspection -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Provenance & Craftsmanship Ledger -->
+    <section id="provenance" class="section-block">
+      <div class="container provenance-grid">
+        <div class="provenance-sticky">
+          <span class="mono-label">Ethical Transparency</span>
+          <h2 class="section-title">Every gram accounted for.</h2>
+          <p>
+            True luxury requires nothing hidden. We publish the exact origin, refining method, and carbon footprint of every alloy and stone we set.
+          </p>
+        </div>
+
+        <div class="ledger-table">
+          <div class="ledger-row">
+            <div class="ledger-key">18k Recycled Gold</div>
+            <div class="ledger-val">
+              Refined in Sweden from post-consumer medical and electronic gold. Zero newly mined ore, reducing water and land displacement by 99%.
+            </div>
+          </div>
+          <div class="ledger-row">
+            <div class="ledger-key">925 Recycled Sterling</div>
+            <div class="ledger-val">
+              Hallmarked Nordic sterling silver alloyed for higher tarnish resistance and a cool, architectural luster.
+            </div>
+          </div>
+          <div class="ledger-row">
+            <div class="ledger-key">Lab-Grown Diamonds</div>
+            <div class="ledger-val">
+              Type IIa optical-grade diamonds grown using 100% renewable hydroelectric power, graded VS1+ clarity and E–F color.
+            </div>
+          </div>
+          <div class="ledger-row">
+            <div class="ledger-key">Small-Batch Casting</div>
+            <div class="ledger-val">
+              Each piece is cast to order in Copenhagen, eliminating overproduction and ensuring individual hand-finishing by master goldsmiths.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="atelier" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-mark" style="margin-bottom: 1rem;">Essence</div>
+          <p style="color: var(--ink-secondary); max-width: 36ch; font-size: 0.92rem;">
+            Scandinavian minimalist fine jewelry. Crafted for longevity, transparency, and quiet daily elegance.
+          </p>
+        </div>
+        <div>
+          <div class="mono-label" style="margin-bottom: 0.85rem;">Atelier</div>
+          <p style="font-size: 0.9rem; color: var(--ink-secondary);">
+            Bredgade 42, 1260 København<br />
+            Tue–Sat, 11:00–18:00
+          </p>
+        </div>
+        <div>
+          <div class="mono-label" style="margin-bottom: 0.85rem;">Client Care</div>
+          <p style="font-size: 0.9rem; color: var(--ink-secondary);">
+            atelier@essencejewelry.example<br />
+            Lifetime Polishing Included
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="mono-label">© 2026 Essence Jewelry</span>
+        <span class="mono-label">Nordic Assay &amp; RJC Certified</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Piece Inspector / Private Bag Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-panel">
+      <div>
+        <div class="drawer-header">
+          <span class="mono-label" id="drawerTitle">Piece Provenance</span>
+          <button class="close-btn" id="closeDrawerBtn">Close [ESC]</button>
+        </div>
+        <div class="drawer-body" id="drawerBody"></div>
+      </div>
+      <div id="drawerFooter"></div>
+    </div>
+  </div>
+
+  <script>
+    const PIECES = [
+      {
+        id: 'solis-band',
+        num: '01',
+        name: 'Solis Architectural Band',
+        material: 'gold',
+        materialLabel: '18k Recycled Gold',
+        weight: '6.4g',
+        origin: 'Refined in Stockholm',
+        price: 680,
+        desc: 'A knife-edge profile with a satin-brushed interior, engineered for stacking or solitary wear.',
+        svg: '<svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="28" stroke="#8c734b" stroke-width="7"/><circle cx="50" cy="50" r="28" stroke="#1c2023" stroke-width="0.75"/></svg>'
+      },
+      {
+        id: 'fjord-cuff',
+        num: '02',
+        name: 'Fjord Tension Cuff',
+        material: 'silver',
+        materialLabel: 'Recycled Sterling',
+        weight: '22.0g',
+        origin: 'Cast in Copenhagen',
+        price: 420,
+        desc: 'Hand-forged open cuff with subtle architectural taper that conforms naturally to the wrist.',
+        svg: '<svg viewBox="0 0 100 100" fill="none"><path d="M25 65 C 20 35, 80 35, 75 65" stroke="#4a5056" stroke-width="6" stroke-linecap="square"/><path d="M25 65 C 20 35, 80 35, 75 65" stroke="#1c2023" stroke-width="0.75" stroke-linecap="square"/></svg>'
+      },
+      {
+        id: 'nord-pendant',
+        num: '03',
+        name: 'Nord Solitaire Pendant',
+        material: 'diamond',
+        materialLabel: 'Lab-Grown Diamond',
+        weight: '0.45ct / 18k Gold',
+        origin: 'Hydro-Grown / Sweden',
+        price: 1150,
+        desc: 'Bezel-set 0.45ct Type IIa diamond suspended on a fine 45cm recycled gold box chain.',
+        svg: '<svg viewBox="0 0 100 100" fill="none"><line x1="50" y1="12" x2="50" y2="48" stroke="#8c734b" stroke-width="1.2"/><circle cx="50" cy="58" r="11" stroke="#8c734b" stroke-width="3" fill="#faf9f6"/><circle cx="50" cy="58" r="5" stroke="#1c2023" stroke-width="0.8"/></svg>'
+      },
+      {
+        id: 'skagen-hoops',
+        num: '04',
+        name: 'Skagen Linear Hoops',
+        material: 'gold',
+        materialLabel: '18k Recycled Gold',
+        weight: '4.8g',
+        origin: 'Refined in Stockholm',
+        price: 540,
+        desc: 'Featherlight rectangular-section hoops with hidden click-hinge closures for all-day comfort.',
+        svg: '<svg viewBox="0 0 100 100" fill="none"><rect x="30" y="24" width="16" height="52" stroke="#8c734b" stroke-width="3"/><rect x="54" y="24" width="16" height="52" stroke="#8c734b" stroke-width="3"/></svg>'
+      }
+    ];
+
+    let activeFilter = 'all';
+    let bag = [];
+
+    const collectionList = document.getElementById('collectionList');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const drawerBackdrop = document.getElementById('drawerBackdrop');
+    const drawerTitle = document.getElementById('drawerTitle');
+    const drawerBody = document.getElementById('drawerBody');
+    const drawerFooter = document.getElementById('drawerFooter');
+    const bagCount = document.getElementById('bagCount');
+
+    function renderCollection() {
+      const filtered = activeFilter === 'all'
+        ? PIECES
+        : PIECES.filter(p => p.material === activeFilter);
+
+      collectionList.innerHTML = filtered.map(piece => `
+        <article class="piece-row">
+          <div class="piece-num">${piece.num}</div>
+          <div class="piece-thumb" aria-hidden="true">${piece.svg}</div>
+          <div class="piece-info">
+            <h3>${piece.name}</h3>
+            <p>${piece.desc}</p>
+          </div>
+          <div class="piece-specs">
+            <span class="mono-label">${piece.materialLabel}</span>
+            <span class="mono-label">${piece.weight} · ${piece.origin}</span>
+          </div>
+          <div class="piece-actions">
+            <span class="piece-price">$${piece.price.toLocaleString()}</span>
+            <button class="inspect-btn" onclick="openPieceDrawer('${piece.id}')">Inspect</button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFilter = btn.dataset.filter;
+        renderCollection();
+      });
+    });
+
+    window.openPieceDrawer = function(id) {
+      const piece = PIECES.find(p => p.id === id);
+      if (!piece) return;
+
+      drawerTitle.textContent = `Piece ${piece.num} — Provenance`;
+      drawerBody.innerHTML = `
+        <div style="background: var(--bg-surface); border: 1px solid var(--hairline); padding: 2rem; display: flex; justify-content: center; margin-bottom: 1.5rem;">
+          <div style="width: 140px; height: 140px;">${piece.svg}</div>
+        </div>
+        <h3 style="font-family: var(--font-display); font-size: 1.8rem; font-weight: 400; margin-bottom: 0.5rem;">${piece.name}</h3>
+        <p style="color: var(--ink-secondary); font-size: 0.95rem;">${piece.desc}</p>
+        <div class="spec-grid">
+          <div>
+            <div class="mono-label">Material</div>
+            <div style="margin-top: 0.25rem; font-size: 0.92rem;">${piece.materialLabel}</div>
+          </div>
+          <div>
+            <div class="mono-label">Specification</div>
+            <div style="margin-top: 0.25rem; font-size: 0.92rem;">${piece.weight}</div>
+          </div>
+          <div>
+            <div class="mono-label">Origin</div>
+            <div style="margin-top: 0.25rem; font-size: 0.92rem;">${piece.origin}</div>
+          </div>
+          <div>
+            <div class="mono-label">Investment</div>
+            <div style="margin-top: 0.25rem; font-size: 0.92rem;">$${piece.price.toLocaleString()}</div>
+          </div>
+        </div>
+      `;
+      drawerFooter.innerHTML = `
+        <button class="btn-primary" style="width: 100%; text-align: center;" onclick="addToBag('${piece.id}')">
+          Add to Private Bag — $${piece.price.toLocaleString()}
+        </button>
+      `;
+      drawerBackdrop.classList.add('open');
+    };
+
+    window.addToBag = function(id) {
+      const piece = PIECES.find(p => p.id === id);
+      if (!piece) return;
+      bag.push(piece);
+      bagCount.textContent = bag.length;
+      openBagDrawer();
+    };
+
+    window.removeFromBag = function(index) {
+      bag.splice(index, 1);
+      bagCount.textContent = bag.length;
+      openBagDrawer();
+    };
+
+    function openBagDrawer() {
+      drawerTitle.textContent = `Private Bag (${bag.length})`;
+      if (bag.length === 0) {
+        drawerBody.innerHTML = `<p style="color: var(--ink-secondary); padding: 2rem 0;">Your private bag is currently empty. Select a piece from the archive to inspect its provenance or add it here.</p>`;
+        drawerFooter.innerHTML = '';
+      } else {
+        const total = bag.reduce((sum, item) => sum + item.price, 0);
+        drawerBody.innerHTML = bag.map((item, idx) => `
+          <div class="bag-item">
+            <div>
+              <div style="font-family: var(--font-display); font-size: 1.15rem;">${item.name}</div>
+              <div class="mono-label">${item.materialLabel}</div>
+            </div>
+            <div style="text-align: right;">
+              <div style="font-size: 0.95rem; margin-bottom: 0.25rem;">$${item.price.toLocaleString()}</div>
+              <button class="remove-btn" onclick="removeFromBag(${idx})">Remove</button>
+            </div>
+          </div>
+        `).join('');
+        drawerFooter.innerHTML = `
+          <div style="border-top: 1px solid var(--hairline-strong); padding-top: 1.25rem;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+              <span class="mono-label">Subtotal</span>
+              <span style="font-family: var(--font-display); font-size: 1.35rem;">$${total.toLocaleString()}</span>
+            </div>
+            <button class="btn-primary" style="width: 100%;" onclick="alert('Thank you. Your private atelier inquiry has been prepared.')">
+              Request Atelier Consultation
+            </button>
+          </div>
+        `;
+      }
+      drawerBackdrop.classList.add('open');
+    }
+
+    document.getElementById('openBagBtn').addEventListener('click', openBagDrawer);
+    document.getElementById('closeDrawerBtn').addEventListener('click', () => drawerBackdrop.classList.remove('open'));
+    drawerBackdrop.addEventListener('click', (e) => {
+      if (e.target === drawerBackdrop) drawerBackdrop.classList.remove('open');
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') drawerBackdrop.classList.remove('open');
+    });
+
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    renderCollection();
+  </script>
+</body>
+</html>

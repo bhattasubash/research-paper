@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProjectMaster Enterprise — Portfolio Governance &amp; Execution</title>
+  <style>
+    :root {
+      --bg-canvas: #fafaf7;
+      --bg-surface: #f1f0ea;
+      --bg-elevated: #ffffff;
+      --ink-primary: #111111;
+      --ink-secondary: #444440;
+      --ink-muted: #666660;
+      --accent-forest: #1b4332;
+      --accent-forest-hover: #143325;
+      --accent-vermilion: #c93b2b;
+      --accent-amber: #9a5b13;
+      --border-hairline: #d6d3c9;
+      --border-strong: #111111;
+
+      --font-display: 'Georgia', 'Times New Roman', serif;
+      --font-sans: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      --font-mono: 'Consolas', 'Courier New', monospace;
+
+      --radius: 0px;
+      --max-w: 1320px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Utility & Navigation Bar */
+    .topbar {
+      border-bottom: 1px solid var(--border-strong);
+      background: var(--bg-canvas);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 64px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-tag {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 2px 6px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-forest);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-strong);
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent-forest);
+      color: #ffffff;
+      border-color: var(--accent-forest);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-forest-hover);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--ink-primary);
+    }
+
+    .btn-outline:hover {
+      background: var(--bg-surface);
+    }
+
+    /* Hero: Asymmetric 7:5 Editorial Split */
+    .hero {
+      border-bottom: 1px solid var(--border-strong);
+      padding: 56px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-forest);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 24px;
+      height: 1px;
+      background: var(--accent-forest);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 4vw, 3.35rem);
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      margin: 0 0 20px;
+      font-weight: 700;
+    }
+
+    .hero-lead {
+      font-size: 1.125rem;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+      margin: 0 0 28px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--border-hairline);
+      border-left: 1px solid var(--border-hairline);
+    }
+
+    .metric-cell {
+      padding: 16px;
+      border-right: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+      background: var(--bg-elevated);
+    }
+
+    .metric-val {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .metric-lbl {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+    }
+
+    /* Domain Signature Element: Interactive Executive Portfolio & Role Ledger */
+    .ledger-panel {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ledger-header {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .ledger-title {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .live-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--accent-forest);
+    }
+
+    .live-dot::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      background: var(--accent-forest);
+      display: inline-block;
+    }
+
+    .role-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .role-tab {
+      padding: 10px 12px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-align: left;
+      background: var(--bg-canvas);
+      border: none;
+      border-right: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+      color: var(--ink-secondary);
+      transition: background-color 0.15s ease;
+    }
+
+    .role-tab:nth-child(even) {
+      border-right: none;
+    }
+
+    .role-tab.active {
+      background: var(--accent-forest);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .ledger-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .ledger-summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .ledger-summary-label {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .ledger-summary-value {
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .ledger-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .ledger-row {
+      padding: 10px 12px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-canvas);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .ledger-row-main {
+      min-width: 0;
+    }
+
+    .ledger-row-title {
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .ledger-row-meta {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+    }
+
+    .status-badge {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      padding: 3px 7px;
+      border: 1px solid currentColor;
+      white-space: nowrap;
+    }
+
+    .status-ok { color: var(--accent-forest); }
+    .status-warn { color: var(--accent-amber); }
+    .status-crit { color: var(--accent-vermilion); }
+
+    .ledger-actions {
+      display: flex;
+      gap: 8px;
+      padding-top: 6px;
+    }
+
+    .btn-sm {
+      padding: 6px 10px;
+      font-size: 0.75rem;
+      font-family: var(--font-mono);
+    }
+
+    /* Numbered Hairline-Divided Sections */
+    .section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .section-header {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 32px;
+      margin-bottom: 40px;
+      align-items: start;
+    }
+
+    .section-num {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 2.5vw, 2.25rem);
+      line-height: 1.18;
+      margin: 0 0 12px;
+    }
+
+    .section-desc {
+      color: var(--ink-secondary);
+      margin: 0;
+      max-width: 65ch;
+    }
+
+    /* Systems Architecture Tabs */
+    .sys-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      border-top: 1px solid var(--border-strong);
+      border-left: 1px solid var(--border-strong);
+      margin-bottom: 0;
+    }
+
+    .sys-tab {
+      flex: 1 1 200px;
+      padding: 14px 18px;
+      background: var(--bg-surface);
+      border: none;
+      border-right: 1px solid var(--border-strong);
+      border-bottom: 1px solid var(--border-strong);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-align: left;
+      color: var(--ink-secondary);
+    }
+
+    .sys-tab.active {
+      background: var(--bg-elevated);
+      color: var(--ink-primary);
+      border-bottom-color: var(--bg-elevated);
+    }
+
+    .sys-panel {
+      border: 1px solid var(--border-strong);
+      border-top: none;
+      background: var(--bg-elevated);
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .sys-list {
+      list-style: none;
+      padding: 0;
+      margin: 16px 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .sys-list li {
+      padding-left: 18px;
+      position: relative;
+      font-size: 0.95rem;
+      color: var(--ink-secondary);
+    }
+
+    .sys-list li::before {
+      content: "■";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 0.65rem;
+      color: var(--accent-forest);
+    }
+
+    .sys-spec-box {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      padding: 20px;
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 0.85rem;
+    }
+
+    .spec-row:last-child {
+      border-bottom: none;
+    }
+
+    .spec-key {
+      font-family: var(--font-mono);
+      color: var(--ink-muted);
+    }
+
+    .spec-val {
+      font-weight: 600;
+      text-align: right;
+    }
+
+    /* Role-Based UX Matrix */
+    .role-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--border-strong);
+      border-left: 1px solid var(--border-strong);
+    }
+
+    .role-card {
+      padding: 24px;
+      border-right: 1px solid var(--border-strong);
+      border-bottom: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .role-card-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      color: var(--accent-forest);
+      letter-spacing: 0.06em;
+    }
+
+    .role-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      margin: 0;
+    }
+
+    .role-card p {
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+
+    .role-perms {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-hairline);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+    }
+
+    /* Integration & Audit Strip */
+    .audit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .audit-log {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
+      padding: 20px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+    }
+
+    .audit-entry {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border-hairline);
+      display: grid;
+      grid-template-columns: 88px 1fr auto;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .audit-entry:last-child {
+      border-bottom: none;
+    }
+
+    .integrations-box {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--border-hairline);
+      border-left: 1px solid var(--border-hairline);
+    }
+
+    .int-cell {
+      padding: 18px;
+      border-right: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+      background: var(--bg-elevated);
+    }
+
+    .int-name {
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 4px;
+    }
+
+    .int-desc {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 0;
+      background: var(--bg-surface);
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .section-header,
+      .sys-panel,
+      .audit-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .role-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero-metrics,
+      .role-grid,
+      .integrations-box {
+        grid-template-columns: 1fr;
+      }
+
+      .audit-entry {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        ProjectMaster
+        <span class="brand-tag">Enterprise</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#systems">Systems</a>
+        <a href="#roles">Role Architecture</a>
+        <a href="#governance">Audit &amp; Sync</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-outline" type="button" onclick="scrollToSection('governance')">View Audit Log</button>
+        <button class="btn btn-primary" type="button" onclick="scrollToSection('ledger')">Request Briefing</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: Asymmetric 7:5 Editorial Split -->
+    <section class="hero" id="ledger">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Fortune 500 Portfolio Governance</div>
+          <h1>Command multi-million dollar initiatives without executive blind spots.</h1>
+          <p class="hero-lead">
+            Built for 50–500 person programs spanning product launches, M&amp;A integrations, facility construction, and ERP rollouts. Unify resource capacity, SAP budget gates, regulatory compliance, and immutable audit trails in one deterministic ledger.
+          </p>
+          <div class="hero-cta-row">
+            <button class="btn btn-primary" type="button" onclick="scrollToSection('systems')">Explore Enterprise Systems</button>
+            <button class="btn btn-outline" type="button" onclick="scrollToSection('roles')">Inspect Role Permissions</button>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-cell">
+              <div class="metric-val">$4.8B+</div>
+              <div class="metric-lbl">Capital Governed</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">99.99%</div>
+              <div class="metric-lbl">Audit Traceability</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">SOC2 / ISO</div>
+              <div class="metric-lbl">Compliance Ready</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Domain Signature Element: Interactive Role-Based Portfolio Ledger -->
+        <aside class="ledger-panel" aria-label="Interactive Portfolio Ledger">
+          <div class="ledger-header">
+            <span class="ledger-title">Live Portfolio Ledger</span>
+            <span class="live-dot">SYNC: SAP + SFDC</span>
+          </div>
+          <div class="role-tabs" role="tablist" aria-label="Switch Role View">
+            <button class="role-tab active" role="tab" aria-selected="true" onclick="setRoleView('exec', this)">C-Suite Executive</button>
+            <button class="role-tab" role="tab" aria-selected="false" onclick="setRoleView('pm', this)">Program Manager</button>
+            <button class="role-tab" role="tab" aria-selected="false" onclick="setRoleView('finance', this)">Finance &amp; Compliance</button>
+            <button class="role-tab" role="tab" aria-selected="false" onclick="setRoleView('ic', this)">Contributor</button>
+          </div>
+          <div class="ledger-body" id="ledgerBody">
+            <!-- Populated by JS -->
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 01: Enterprise Systems -->
+    <section class="section" id="systems">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-num">01 / Core Architecture</div>
+          <div>
+            <h2 class="section-title">Four synchronized engines for complex execution.</h2>
+            <p class="section-desc">
+              Instead of bolting spreadsheets onto chat tools, ProjectMaster runs on a unified data graph connecting headcount, capital approvals, risk registers, and regulatory evidence.
+            </p>
+          </div>
+        </div>
+
+        <div class="sys-tabs" role="tablist" aria-label="Enterprise Systems">
+          <button class="sys-tab active" role="tab" onclick="setSystemTab('resource', this)">01. Resource &amp; Capacity</button>
+          <button class="sys-tab" role="tab" onclick="setSystemTab('budget', this)">02. Budget &amp; SAP Gates</button>
+          <button class="sys-tab" role="tab" onclick="setSystemTab('risk', this)">03. Risk &amp; Mitigation</button>
+          <button class="sys-tab" role="tab" onclick="setSystemTab('compliance', this)">04. Compliance &amp; Docs</button>
+        </div>
+
+        <div class="sys-panel" id="sysPanel">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: Role-Based UX -->
+    <section class="section" id="roles">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-num">02 / Role-Based UX</div>
+          <div>
+            <h2 class="section-title">Progressive disclosure from boardroom to task queue.</h2>
+            <p class="section-desc">
+              Every user operates on the same underlying source of truth, filtered by role-based access control (RBAC) so executives see portfolio health while specialists see exact dependencies.
+            </p>
+          </div>
+        </div>
+
+        <div class="role-grid">
+          <article class="role-card">
+            <span class="role-card-kicker">Tier 01 · Board &amp; C-Suite</span>
+            <h3>Executive Portfolio</h3>
+            <p>Exception-based reporting, capital burn vs. forecast, and strategic milestone readiness without operational noise.</p>
+            <div class="role-perms">RBAC: Read-All Portfolio · Sign-Off Gates</div>
+          </article>
+          <article class="role-card">
+            <span class="role-card-kicker">Tier 02 · PMO &amp; Leads</span>
+            <h3>Program Control</h3>
+            <p>Cross-departmental dependency mapping, critical-path simulation, and vendor SLA tracking across time zones.</p>
+            <div class="role-perms">RBAC: Edit Schedules · Reallocate Capacity</div>
+          </article>
+          <article class="role-card">
+            <span class="role-card-kicker">Tier 03 · Legal &amp; Finance</span>
+            <h3>Audit &amp; Compliance</h3>
+            <p>Multi-tier budget approval workflows, regulatory artifact versioning, and immutable change logs.</p>
+            <div class="role-perms">RBAC: Freeze Baselines · Export Audit</div>
+          </article>
+          <article class="role-card">
+            <span class="role-card-kicker">Tier 04 · Delivery &amp; Vendors</span>
+            <h3>Execution Desk</h3>
+            <p>Scoped task queues, structured handoffs, and controlled external vendor portals with zero lateral data exposure.</p>
+            <div class="role-perms">RBAC: Scoped Workspaces · Time &amp; Docs</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Integrations & Immutable Audit Trail -->
+    <section class="section" id="governance">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-num">03 / Governance &amp; Sync</div>
+          <div>
+            <h2 class="section-title">Bi-directional enterprise sync with an immutable audit trail.</h2>
+            <p class="section-desc">
+              Every budget approval, scope change, and document revision is cryptographically timestamped and synced with your system of record.
+            </p>
+          </div>
+        </div>
+
+        <div class="audit-grid">
+          <div>
+            <div class="integrations-box">
+              <div class="int-cell">
+                <div class="int-name">SAP S/4HANA</div>
+                <div class="int-desc">PO &amp; CapEx Sync</div>
+              </div>
+              <div class="int-cell">
+                <div class="int-name">Salesforce</div>
+                <div class="int-desc">Launch &amp; GTM</div>
+              </div>
+              <div class="int-cell">
+                <div class="int-name">Workday</div>
+                <div class="int-desc">Headcount &amp; Rates</div>
+              </div>
+              <div class="int-cell">
+                <div class="int-name">Okta / Azure AD</div>
+                <div class="int-desc">SSO &amp; RBAC</div>
+              </div>
+              <div class="int-cell">
+                <div class="int-name">Jira / GitHub</div>
+                <div class="int-desc">Eng Milestones</div>
+              </div>
+              <div class="int-cell">
+                <div class="int-name">ServiceNow</div>
+                <div class="int-desc">Change Control</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="audit-log" id="auditLog" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>ProjectMaster Enterprise</strong> — Deterministic Portfolio Governance</div>
+      <div style="font-family: var(--font-mono); font-size: 0.75rem;">SOC2 Type II · ISO 27001 · GDPR · FedRAMP Ready</div>
+    </div>
+  </footer>
+
+  <script>
+    const roleData = {
+      exec: {
+        summaryLabel: "Active Portfolio Value (4 Programs)",
+        summaryValue: "$142.5M · 94% On-Track",
+        rows: [
+          { title: "EMEA Facility Construction", meta: "CapEx $68.0M · 310 Staff · Q4 Gate", status: "ON TRACK", cls: "status-ok" },
+          { title: "Apex Corp Acquisition Integration", meta: "M&A $42.0M · 145 Staff · Legal Review", status: "GATE PENDING", cls: "status-warn" },
+          { title: "Next-Gen ERP Rollout (SAP)", meta: "OpEx $32.5M · 220 Staff · Vendor SLA", status: "AT RISK", cls: "status-crit" }
+        ],
+        actionLabel: "Approve $4.2M Gate Release"
+      },
+      pm: {
+        summaryLabel: "Critical Path Dependencies",
+        summaryValue: "18 Active · 2 Blocked",
+        rows: [
+          { title: "Cleanroom HVAC Vendor Sign-off", meta: "Owner: M. Chen · +4d Float Remaining", status: "AT RISK", cls: "status-crit" },
+          { title: "SAP Data Migration Dry-Run #3", meta: "Owner: R. Patel · 48/50 Tables Validated", status: "ON TRACK", cls: "status-ok" },
+          { title: "EU Works Council Briefing", meta: "Owner: S. Weber · Docs v4.2 Locked", status: "GATE PENDING", cls: "status-warn" }
+        ],
+        actionLabel: "Rebalance 12 Engineers"
+      },
+      finance: {
+        summaryLabel: "Q3 CapEx / OpEx Variance",
+        summaryValue: "-1.4% Under Budget",
+        rows: [
+          { title: "PO #88412 — Structural Steel", meta: "SAP Synced · $4.2M Awaiting CFO", status: "GATE PENDING", cls: "status-warn" },
+          { title: "SOX 404 Control Evidence Pack", meta: "Version 9.1 · 100% Signed", status: "COMPLIANT", cls: "status-ok" },
+          { title: "External Vendor Overrun Alert", meta: "Accenture SOW #14 · +8% Variance", status: "FLAGGED", cls: "status-crit" }
+        ],
+        actionLabel: "Export SOX Audit Pack"
+      },
+      ic: {
+        summaryLabel: "My Assigned Deliverables",
+        summaryValue: "3 Due This Week",
+        rows: [
+          { title: "Finalize API Security Spec v2.4", meta: "Due Thu · Reviewer: SecOps Lead", status: "IN REVIEW", cls: "status-warn" },
+          { title: "Upload Vendor Pen-Test Certificate", meta: "Due Fri · Compliance Gate #12", status: "REQUIRED", cls: "status-crit" },
+          { title: "Submit Weekly Capacity Allocation", meta: "32h Logged · Project: ERP Rollout", status: "LOGGED", cls: "status-ok" }
+        ],
+        actionLabel: "Submit Deliverable"
+      }
+    };
+
+    const systemData = {
+      resource: {
+        title: "Resource & Capacity Planning",
+        desc: "Balance 50–500 internal specialists and external vendors across time zones without spreadsheet collisions.",
+        bullets: [
+          "Real-time skill-matrix matching and bench-capacity forecasting",
+          "Automated conflict detection when shared engineers are double-booked",
+          "Time-zone aware handoff scheduling for global follow-the-sun delivery"
+        ],
+        specs: [
+          ["Max Concurrent Users", "500+ per Program"],
+          ["HRIS Sync", "Workday / SAP SuccessFactors"],
+          ["Vendor Isolation", "Scoped External Portals"],
+          ["Forecast Horizon", "18-Month Rolling"]
+        ]
+      },
+      budget: {
+        title: "Budget Tracking & SAP Approval Gates",
+        desc: "Enforce multi-tier financial governance with automated CapEx/OpEx routing and ERP reconciliation.",
+        bullets: [
+          "Configurable stage-gate thresholds ($100K, $1M, $10M+ CFO sign-off)",
+          "Live burn-rate tracking against committed POs and vendor SOWs",
+          "Instant variance alerts before cost overruns hit quarterly close"
+        ],
+        specs: [
+          ["ERP Integration", "SAP S/4HANA & Oracle NetSuite"],
+          ["Approval Routing", "Multi-Tier RBAC"],
+          ["Currency Support", "Multi-Currency FX Lock"],
+          ["Auditability", "Immutable Ledger"]
+        ]
+      },
+      risk: {
+        title: "Risk Management & Mitigation",
+        desc: "Identify cascading dependency failures early and trigger pre-approved mitigation playbooks.",
+        bullets: [
+          "Monte Carlo schedule simulation across interconnected workstreams",
+          "Automated escalation when critical-path float drops below 5 days",
+          "Quantified financial exposure scoring for executive risk committees"
+        ],
+        specs: [
+          ["Scoring Model", "Probability × $ Impact"],
+          ["Escalation SLA", "Automated < 15m"],
+          ["Dependency Graph", "Cross-Program DAG"],
+          ["Playbooks", "Pre-Approved Templates"]
+        ]
+      },
+      compliance: {
+        title: "Regulatory Compliance & Document Control",
+        desc: "Maintain strict version control, electronic signatures, and inspection-ready evidence packs.",
+        bullets: [
+          "SHA-256 hashed document versioning with redline comparison",
+          "SOX, ISO 27001, FDA, and GDPR control mapping per deliverable",
+          "One-click audit binder export for internal and external regulators"
+        ],
+        specs: [
+          ["Standards", "SOC2, ISO, SOX, GDPR"],
+          ["Versioning", "Immutable + Redline"],
+          ["Retention", "7-Year WORM Storage"],
+          ["Access Control", "Zero-Trust RBAC"]
+        ]
+      }
+    };
+
+    const auditEntries = [
+      { time: "15:42:08", msg: "SAP PO #88412 ($4.2M) synced to EMEA Construction", tag: "SYNC" },
+      { time: "15:38:19", msg: "CFO M. Vance approved Gate #4 (Apex M&A)", tag: "APPROVED" },
+      { time: "15:31:44", msg: "Doc v4.2 locked: EU Works Council Briefing", tag: "LOCKED" },
+      { time: "15:24:02", msg: "Risk #R-109 escalated: Cleanroom HVAC +4d", tag: "ALERT" }
+    ];
+
+    function setRoleView(roleKey, btn) {
+      document.querySelectorAll('.role-tab').forEach(t => {
+        t.classList.remove('active');
+        t.setAttribute('aria-selected', 'false');
+      });
+      if (btn) {
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+      }
+
+      const data = roleData[roleKey];
+      const container = document.getElementById('ledgerBody');
+      container.innerHTML = `
+        <div class="ledger-summary">
+          <span class="ledger-summary-label">${data.summaryLabel}</span>
+          <span class="ledger-summary-value">${data.summaryValue}</span>
+        </div>
+        <div class="ledger-list">
+          ${data.rows.map(r => `
+            <div class="ledger-row">
+              <div class="ledger-row-main">
+                <div class="ledger-row-title">${r.title}</div>
+                <div class="ledger-row-meta">${r.meta}</div>
+              </div>
+              <span class="status-badge ${r.cls}">${r.status}</span>
+            </div>
+          `).join('')}
+        </div>
+        <div class="ledger-actions">
+          <button class="btn btn-primary btn-sm" type="button" onclick="logAction('${data.actionLabel}')">${data.actionLabel}</button>
+          <button class="btn btn-outline btn-sm" type="button" onclick="scrollToSection('governance')">Audit Trail</button>
+        </div>
+      `;
+    }
+
+    function setSystemTab(sysKey, btn) {
+      document.querySelectorAll('.sys-tab').forEach(t => t.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+
+      const data = systemData[sysKey];
+      document.getElementById('sysPanel').innerHTML = `
+        <div>
+          <h3 style="font-family: var(--font-display); font-size: 1.45rem; margin: 0 0 10px;">${data.title}</h3>
+          <p style="color: var(--ink-secondary); margin: 0;">${data.desc}</p>
+          <ul class="sys-list">
+            ${data.bullets.map(b => `<li>${b}</li>`).join('')}
+          </ul>
+        </div>
+        <div class="sys-spec-box">
+          ${data.specs.map(([k, v]) => `
+            <div class="spec-row">
+              <span class="spec-key">${k}</span>
+              <span class="spec-val">${v}</span>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderAuditLog() {
+      const el = document.getElementById('auditLog');
+      el.innerHTML = auditEntries.map(e => `
+        <div class="audit-entry">
+          <span style="color: var(--ink-muted);">${e.time}</span>
+          <span>${e.msg}</span>
+          <span class="status-badge status-ok">${e.tag}</span>
+        </div>
+      `).join('');
+    }
+
+    function logAction(label) {
+      const now = new Date();
+      const time = now.toTimeString().slice(0, 8);
+      auditEntries.unshift({ time, msg: `Action executed: ${label}`, tag: "LOGGED" });
+      if (auditEntries.length > 5) auditEntries.pop();
+      renderAuditLog();
+    }
+
+    function scrollToSection(id) {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Initialize default views
+    setRoleView('exec', document.querySelector('.role-tab.active'));
+    setSystemTab('resource', document.querySelector('.sys-tab.active'));
+    renderAuditLog();
+  </script>
+</body>
+</html>

@@ -78,92 +78,119 @@ def create_blind_packet(run_manifest: Path, blind_dir: Path, seed: int = 2026) -
     return blind_dir / "blind_manifest.json"
 
 
-def score_blind_batch_with_agy(blind_manifest: Path, out_csv: Path, model_id: str = "gemini-4-hydrogen-low") -> None:
-    """Score blinded screenshots in fresh isolated agy turns (only sees blind screenshots + task prompt)."""
+def score_blind_batch_with_agy(
+    blind_manifest: Path,
+    out_csv: Path,
+    model_id: str = "gemini-4-hydrogen-low",
+    batch_size: int = 5,
+) -> None:
+    """Score blinded screenshots in shuffled batches via isolated agy turns (only sees blind screenshots + prompts)."""
+    import time
+
     items = json.loads(blind_manifest.read_text(encoding="utf-8"))
     key_df = pd.read_csv(blind_manifest.parent / "blind_key_PRIVATE.csv")
-    done = {}
+    done: dict[str, dict] = {}
     if out_csv.exists():
         for _, row in pd.read_csv(out_csv).iterrows():
             done[row["blind_id"]] = row.to_dict()
 
+    pending = [it for it in items if it["blind_id"] not in done]
     eval_work = blind_manifest.parent / "_eval_sandbox"
     eval_work.mkdir(exist_ok=True)
 
-    for it in items:
-        bid = it["blind_id"]
-        if bid in done:
-            continue
-        # Stage only the single blind screenshot inside sandbox so evaluator has zero access to other artifacts.
+    for start_idx in range(0, len(pending), batch_size):
+        chunk = pending[start_idx:start_idx + batch_size]
         for f in eval_work.glob("*.png"):
             f.unlink()
-        target_png = eval_work / f"{bid}_1440.png"
-        shutil.copy2(it["shot_1440"], target_png)
+        packet_lines = []
+        for it in chunk:
+            bid = it["blind_id"]
+            dst = eval_work / f"{bid}_1440.png"
+            shutil.copy2(it["shot_1440"], dst)
+            brief_short = " ".join(str(it["prompt"]).split())[:420]
+            packet_lines.append(f"- `{bid}` (`{dst.name}`): {brief_short}")
 
         rubric_prompt = (
-            f"Inspect ONLY the rendered webpage screenshot `{target_png.name}` in this directory using `read_file`. "
-            "Do not read any other files. Rate how well this rendered homepage fulfills the following user brief on 4 independent 1-5 scales "
-            "(1=poor/broken, 3=competent/standard, 5=strong/publication-grade craft):\n"
+            "Inspect ONLY the PNG screenshots listed below in this folder using `read_file` (read all of them, do not access parent directories or HTML). "
+            "Rate each blinded webpage screenshot against its user brief on 4 independent 1-5 integer scales "
+            "(1=poor/broken, 3=competent/standard, 5=strong/publication-grade craft) plus PAS (0.0, 0.5, or 1.0):\n"
             "1) visual_hierarchy (1-5): layout balance, whitespace, section clarity, focal point\n"
             "2) typography_contrast (1-5): legible type scale, crisp contrast, clean spacing\n"
             "3) domain_fit (1-5): aesthetic tone and visual direction fit the stated business/audience\n"
             "4) functional_completeness (1-5): covers requested sections, navigation, and interactive cues\n"
-            "5) pas_adherence (0.0, 0.5, or 1.0): fraction of implied UX principles clearly satisfied visually\n"
-            f"User brief: {it['prompt']}\n\n"
-            'Return ONLY valid JSON: {"visual_hierarchy":int,"typography_contrast":int,"domain_fit":int,"functional_completeness":int,"pas_adherence":float,"notes":"short 1-sentence justification"}'
+            "5) pas_adherence (0.0, 0.5, or 1.0): fraction of implied UX principles clearly satisfied visually\n\n"
+            "Items to score:\n"
+            + "\n".join(packet_lines)
+            + "\n\nReturn ONLY a valid JSON array with one object per blind_id:\n"
+            '[{"blind_id":"B001_...","visual_hierarchy":int,"typography_contrast":int,"domain_fit":int,"functional_completeness":int,"pas_adherence":float,"notes":"short 1-sentence justification"}]'
         )
-        proc = subprocess.run(
-            [
-                "agy",
-                f"--model={model_id}",
-                "--disable-slash-commands",
-                "--mode=plan",
-                "--dangerously-skip-permissions",
-                "--output-format=json",
-                "--print-timeout=60s",
-                f"--print={rubric_prompt}",
-            ],
-            cwd=str(eval_work),
-            stdin=subprocess.DEVNULL,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            timeout=90,
-        )
-        raw = proc.stdout.strip()
-        try:
-            outer = json.loads(raw.splitlines()[-1]) if raw else {}
-            resp_txt = outer.get("response", "")
-            start = resp_txt.find("{")
-            end = resp_txt.rfind("}")
-            parsed = json.loads(resp_txt[start:end + 1]) if start >= 0 and end > start else {}
-        except Exception:
-            parsed = {}
 
-        if "visual_hierarchy" in parsed:
-            mean_q = (
-                parsed["visual_hierarchy"]
-                + parsed["typography_contrast"]
-                + parsed["domain_fit"]
-                + parsed["functional_completeness"]
-            ) / 4.0
+        parsed_list: list[dict] = []
+        for attempt in range(3):
+            try:
+                proc = subprocess.run(
+                    [
+                        "agy",
+                        f"--model={model_id}",
+                        "--disable-slash-commands",
+                        "--mode=accept-edits",
+                        "--dangerously-skip-permissions",
+                        "--output-format=json",
+                        "--print-timeout=180s",
+                        f"--print={rubric_prompt}",
+                    ],
+                    cwd=str(eval_work),
+                    stdin=subprocess.DEVNULL,
+                    capture_output=True,
+                    text=True,
+                    encoding="utf-8",
+                    errors="replace",
+                    timeout=210,
+                )
+                raw = proc.stdout.strip()
+                outer = json.loads(raw.splitlines()[-1]) if raw else {}
+                resp_txt = str(outer.get("response", ""))
+                a_start = resp_txt.find("[")
+                a_end = resp_txt.rfind("]")
+                if a_start >= 0 and a_end > a_start:
+                    cand = json.loads(resp_txt[a_start:a_end + 1])
+                    if isinstance(cand, list) and cand:
+                        parsed_list = [x for x in cand if isinstance(x, dict) and "blind_id" in x]
+                        if parsed_list:
+                            break
+            except Exception:
+                parsed_list = []
+            time.sleep(5 * (attempt + 1))
+
+        if not parsed_list:
+            print(f"  [BLIND] batch {start_idx+1}-{start_idx+len(chunk)}: PARSE_FAIL", flush=True)
+            continue
+
+        for item in parsed_list:
+            bid = str(item.get("blind_id", ""))
+            if "visual_hierarchy" not in item or not bid:
+                continue
+            vh = float(item["visual_hierarchy"])
+            tc = float(item["typography_contrast"])
+            df = float(item["domain_fit"])
+            fc = float(item["functional_completeness"])
+            mean_q = (vh + tc + df + fc) / 4.0
             done[bid] = {
                 "blind_id": bid,
-                "visual_hierarchy": parsed["visual_hierarchy"],
-                "typography_contrast": parsed["typography_contrast"],
-                "domain_fit": parsed["domain_fit"],
-                "functional_completeness": parsed["functional_completeness"],
+                "visual_hierarchy": vh,
+                "typography_contrast": tc,
+                "domain_fit": df,
+                "functional_completeness": fc,
                 "blind_quality_score": mean_q,
-                "blind_pas_score": float(parsed.get("pas_adherence", 0.5)),
-                "notes": str(parsed.get("notes", ""))[:200],
+                "blind_pas_score": float(item.get("pas_adherence", 0.5)),
+                "notes": str(item.get("notes", ""))[:200],
             }
-            df_out = pd.DataFrame(list(done.values()))
+            print(f"  [BLIND] {bid}: Q={mean_q:.2f}, PAS={done[bid]['blind_pas_score']}", flush=True)
+
+        if done:
+            df_out = pd.DataFrame(list(done.values())).drop(columns=["id", "id_x", "id_y"], errors="ignore")
             df_merged = df_out.merge(key_df[["blind_id", "id"]], on="blind_id", how="left")
             df_merged.to_csv(out_csv, index=False)
-            print(f"  [BLIND] {bid}: Q={mean_q:.2f}, PAS={done[bid]['blind_pas_score']}", flush=True)
-        else:
-            print(f"  [BLIND] {bid}: PARSE_FAIL", flush=True)
 
 
 def main() -> None:

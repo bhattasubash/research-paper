@@ -1,0 +1,86 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1123,
+  "overflowDesktop": false,
+  "bodyBg": "#f6f4ef",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9052619253804892,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#e9ebec",
+  "heroHasGradient": false,
+  "ctaBg": "#f6f4ef",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 5,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 126,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #F6F4EF;\n            color: #333333;\n        }\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n        }\n        h1, h2, h3, p, a {\n            margin: 0;\n            padding: 0;\n        }\n        header {\n            background-color: #E9EBEC;\n            color: #333333;\n            text-align: center;\n            padding: 20px 0;\n        }\n        .hero {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            height: 450px;\n            background-image: url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1920 1080\"><rect width=\"100%\" height=\"100%\" fill=\"#F6F4EF\"/><circle cx=\"50%\" cy=\"50%\" r=\"450\" stroke-width=\"40\" stroke=\"#E9EBEC\" fill=\"none\"/></svg>');\n            background-size: cover;\n            background-position: center;\n        }\n        .hero-content {\n            text-align: left;\n            padding: 20px;\n        }\n        .about-us, .menu, .location-hours, .contact-us {\n            padding: 40px;\n            background-color: #FFFFFF;\n            margin-top: -15px; /* To offset negative border-radius */\n        }\n        .footer {\n            text-align: center;\n            padding: 20px 0;\n            background-color: #E9EBEC;\n            color: #333333;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:S",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "qwen2.5-coder_3b__C1_devkit__task1.1__r2"
+}

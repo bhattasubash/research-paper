@@ -1,0 +1,115 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2839,
+  "overflowDesktop": false,
+  "bodyBg": "#0d131f",
+  "bodyColor": "#e6ecf5",
+  "bodyLum": 0.006502392569010199,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "h1FontSize": 40,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#141c2c",
+  "heroHasGradient": false,
+  "ctaBg": "#2dd4bf",
+  "cssVarCount": 25,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 17,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 10,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 2,
+  "imgCount": 0,
+  "wordCount": 459,
+  "styleTextSample": "\n\n    /* ==========================================================================\n       1. DESIGN TOKENS & ENVIRONMENT THEMES\n       Designed for 12-hour shifts across dark radiology suites, bright ERs,\n       and legacy hospital monitors.\n       ========================================================================== */\n    :root {\n      /* Default: Radiology Suite (Low-Light, Anti-Glare) */\n      --bg-primary: #0d131f;\n      --bg-secondary: #141c2c;\n      --bg-elevated: #1b2538;\n      --bg-inset: #090e17;\n      --border-subtle: #28354d;\n      --border-strong: #3b4d6e;\n\n      --text-primary: #e6ecf5;\n      --text-secondary: #a3b3cc;\n      --text-muted: #7688a6;\n\n      --accent-primary: #2dd4bf;      /* Clinical Teal */\n      --accent-primary-hover: #14b8a6;\n      --accent-subtle: rgba(45, 212, 191, 0.12);\n      --accent-text: #091417;\n\n      --status-high: #f59e0b;         /* Amber for attention (avoids harsh alarm red) */\n      --status-high-bg: rgba(245, 158, 11, 0.14);\n      --status-clear: #34d399;        /* Muted Emerald */\n      --status-clear-bg: rgba(52, 211, 153, 0.14);\n      --status-uncertain: #60a5fa;    /* Calm Blue */\n      --status-uncertain-bg: rgba(96, 165, 250, 0.14);\n\n      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);\n      --radius-sm: 4px;\n      --radius-md: 8px;\n      --radius-lg: 12px;\n\n      --font-sans: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n      --font-mono: \"SFMono-Regular\", Consolas, \"Liberation Mono\", Menlo, Courier, monospace;\n    }\n\n    /* ER / Bright Room Mode: Warm off-white, high contrast, zero glare */\n    [data-theme=\"er\"] {\n      --bg-primary: #f4f6f9;\n      --bg-secondary: #ffffff;\n      --bg-elevated: #ffffff;\n      --bg-inset: #e9eef5;\n      --border-subtle: #cbd5e1;\n      --border-strong: #94a3b8;\n\n      --text-primary: #0f172a;\n      --text-secondary: #334155;\n      --text-muted: #64748b;\n\n      --accent-primary: #0f766e;\n      --accent-primary-hover: #115e59;\n      --accent-subtle: rgba(15, 118, 110, 0.1);\n      --accent-text: #ffffff;\n\n      --status-high: #b45309;\n      --status-high-bg: #fef3c7;\n      --status-clear: #047857;\n      --status-clear-bg: #d1fae5;\n      --status-uncertain: #1d4ed8;\n      --status-uncertain-bg: #dbeafe;\n\n      --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.06);\n    }\n\n    /* Legacy Display Mode: Crisp 1px borders, maximum contrast, no subtle translucency */\n    [data-theme=\"legacy\"] {\n      --bg-primary: #ffffff;\n      --bg-secondary: #f8fafc;\n      --bg-elevated: #ffffff;\n      --bg-inset: #e2e8f0;\n      --border-subtle: #475569;\n      --border-strong: #0f172a;\n\n      --text-primary: #000000;\n      --text-secondary: #1e293b;\n      --text-muted: #334155;\n\n      --accent-primary: #005a52;\n      --accent-primary-hover: #00403a;\n      --accent-subtle: #e0f2f1;\n      --accent-text: #ffffff;\n\n      --status-high: #92400e;\n      --status-high-bg: #fde68a;\n      --status-clear: #065f46;\n      --status-clear-bg: #a7f3d0;\n      --status-uncertain: #1e40af;\n      --status-uncertain-bg: #bfdbfe;\n\n      --shadow-card: none;\n    }\n\n    /* ==========================================================================\n       2. BASE & RESET\n       ========================================================================== */\n    *, *::before, *::after {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    html {\n      scroll-behavior: smooth;\n      font-size: 16px;\n    }\n\n    body {\n      font-family: var(--font-sans);\n      background-color: var(--bg-primary);\n      color: var(--text-primary);\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n      transition: background-color 0.2s ease, color 0.2s ease;\n    }\n\n    a {\n      color: var(--accent-primary);\n      text-decoration: none;\n    }\n\n    a:hover {\n      text-decoration: underline;\n    }\n\n    button {\n      font-family: inherit;\n      cursor: pointer;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1180px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* ==========================================================================\n       3. ENVIRONMENT UTILITY BAR & HEADER\n       ========================================================================== */\n    .utility-bar {\n      background-color: var(--bg-inset);\n      border-bottom: 1px solid var(--border-subtle);\n      font-size: 0.8125rem;\n      padding: 8px 0;\n    }\n\n    .utility-inner {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 12px;\n    }\n\n    .compliance-badges {\n      display: flex;\n      gap: 16px;\n      color: var(--text-muted);\n      font-family: var(--font-mono);\n      font-size: 0.75rem;\n    }\n\n    .compliance-badges span {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n    }\n\n    .env-switcher {\n      display: flex;\n      align-items: center;\n      gap: 8px;\n    }\n\n    .env-label {\n      color: var(--text-muted);\n      font-size: 0.75rem;\n      font-weight: 600;\n      text-transform: uppercase;\n      letter-spacing: 0.04em;\n    }\n\n    .env-btn {\n      background: transparent;\n      border: 1px solid var(--border-subtle);\n      color: var(--text-secondary);\n      padding: 4px 10px;\n      border-radius: var(--radius-sm);\n      font-size: 0.75rem;\n      font-weight: 500;\n      transition: all 0.15s ease;\n    }\n\n    .env-btn:hover {\n      border-color: var(--border-strong);\n      color: var(--text-primary);\n    }\n\n    .env-btn.active {\n      background-color: var(--accent-primary);\n      border-color: var(--accent-primary);\n      color: var(--accent-text);\n      font-weight: 600;\n    }\n\n    header {\n      background-color: var(--bg-secondary);\n      border-bottom: 1px solid var(--border-subtle);\n      position: sticky;\n      top: 0;\n      z-index: 100;\n    }\n\n    .nav-inner {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      height: 68px;\n    }\n\n    .brand {\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "gemini-4-hydrogen-low__C2_length_control__task2.6__r2"
+}

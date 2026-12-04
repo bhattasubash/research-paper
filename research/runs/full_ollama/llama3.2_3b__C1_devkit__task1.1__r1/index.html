@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Brew</title>
+  <style>
+    /* Color Scheme */
+    body {
+      background-color: #F5F5F7;
+      font-family: 'Lato', sans-serif;
+    }
+
+    /* Hero Section */
+    header {
+      padding: 2rem;
+      text-align: center;
+      color: #333;
+    }
+    header img {
+      width: 100%;
+      height: auto;
+      border-radius: 0.5rem;
+    }
+
+    /* Welcome Message */
+    section {
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-weight: bold;
+      margin-bottom: 0.25rem;
+    }
+    p {
+      color: #666;
+      line-height: 1.5;
+    }
+
+    /* Menu and About Us */
+    ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+    }
+    li {
+      display: inline-block;
+      margin-right: 0.25rem;
+    }
+    li:last-child {
+      margin-right: 0;
+    }
+
+    /* Call-to-Action */
+    button {
+      background-color: #333;
+      color: #FFF;
+      border: none;
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #444;
+    }
+
+    /* Testimonials */
+    ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+    }
+    li {
+      display: inline-block;
+      margin-right: 1rem;
+    }
+    li:last-child {
+      margin-right: 0;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      header {
+        padding: 1rem;
+      }
+      h2 {
+        font-size: 1.25rem;
+      }
+      p {
+        line-height: 1.5;
+      }
+      button {
+        padding: 0.75rem 1.25rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header {
+        padding: 0.75rem;
+      }
+      h2 {
+        font-size: 1rem;
+      }
+      p {
+        line-height: 1.5;
+      }
+      button {
+        padding: 0.25rem 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="morning-brew-coffee-shop-hero.jpg" alt="Morning Brew Coffee Shop">
+    <h1>Welcome to Morning Brew</h1>
+    <p>Artisanal Espresso, Fresh Pastries, and a Cozy Atmosphere</p>
+    <button>Learn More</button>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p>At Morning Brew, we're passionate about serving the best artisanal espresso drinks and fresh pastries in town. Our cozy atmosphere is designed to make you feel right at home.</p>
+  </section>
+
+  <section>
+    <h3>Our Menu</h3>
+    <ul>
+      <li>Espresso Drinks (e.g., Cappuccino, Latte)</li>
+      <li>Pastries (e.g., Croissants, Muffins)</li>
+      <li>Breakfast Options (e.g., Eggs Benedict, Overnight Oats)</li>
+    </ul>
+
+    <h3>About Us</h3>
+    <p>We're a small, independent coffee shop committed to serving high-quality drinks and fostering a sense of community.</p>
+  </section>
+
+  <section>
+    <h2>Get in Touch</h2>
+    <p>Find us on social media or visit us today!</p>
+    <button>Visit Us</button>
+  </section>
+
+  <section>
+    <h3>What Our Customers Say</h3>
+    <ul>
+      <li>"The best coffee I've ever had!" - John D.</li>
+      <li>"Love the cozy atmosphere and friendly baristas!" - Sarah K.</li>
+    </ul>
+  </section>
+
+  <script>
+    // Add event listener to button
+    const learnMoreButton = document.querySelector('button');
+    learnMoreButton.addEventListener('click', () => {
+      alert('Learn more about Morning Brew!');
+    });
+  </script>
+</body>
+</html>

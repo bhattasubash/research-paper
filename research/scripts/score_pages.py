@@ -84,40 +84,57 @@ def color_emd_distance(m1: tuple[np.ndarray, np.ndarray, np.ndarray],
 # ---------------------------------------------------------------------------
 
 def compute_visual_embedding(img_path: Path) -> np.ndarray:
-    """Multi-scale perceptual descriptor (Lab spatial grid + Sobel edge orientations + downsampled luminance)."""
+    """Multi-scale perceptual descriptor (centered Lab grid + Sobel edge anisotropy + zero-mean structural layout)."""
     bgr = cv2.imread(str(img_path))
     if bgr is None:
-        return np.zeros(512, dtype=np.float32)
+        return np.zeros(432, dtype=np.float32)
     rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
     resized = cv2.resize(rgb, (256, 256), interpolation=cv2.INTER_AREA)
     lab = cv2.cvtColor(resized, cv2.COLOR_RGB2Lab).astype(np.float32)
+    lab_c = np.stack(
+        [lab[:, :, 0] / 255.0 - 0.5, (lab[:, :, 1] - 128.0) / 128.0, (lab[:, :, 2] - 128.0) / 128.0],
+        axis=-1,
+    )
     gray = cv2.cvtColor(resized, cv2.COLOR_RGB2GRAY).astype(np.float32) / 255.0
 
-    feats = []
-    # 4x4 spatial grid mean/std in Lab (4*4*6 = 96 dims)
+    # 1) 4x4 spatial grid mean/std in centered Lab (96 dims)
+    f_lab = []
     step = 64
     for r in range(0, 256, step):
         for c in range(0, 256, step):
-            patch = lab[r:r + step, c:c + step]
-            feats.append(patch.mean(axis=(0, 1)) / 255.0)
-            feats.append(patch.std(axis=(0, 1)) / 255.0)
+            patch = lab_c[r:r + step, c:c + step]
+            f_lab.append(patch.mean(axis=(0, 1)))
+            f_lab.append(patch.std(axis=(0, 1)))
+    v_lab = np.concatenate(f_lab).astype(np.float32)
+    n_lab = float(np.linalg.norm(v_lab))
+    if n_lab > 0:
+        v_lab = v_lab / n_lab
 
-    # Global + quadrant gradient orientation histograms (5 * 16 = 80 dims)
+    # 2) Global + quadrant Sobel orientation anisotropy around uniform 1/16 (80 dims)
     gx = cv2.Sobel(gray, cv2.CV_32F, 1, 0, ksize=3)
     gy = cv2.Sobel(gray, cv2.CV_32F, 0, 1, ksize=3)
     mag = np.hypot(gx, gy)
-    ang = (np.degrees(np.arctan2(gy, gx)) % 180.0)
+    ang = np.degrees(np.arctan2(gy, gx)) % 180.0
     boxes = [(0, 256, 0, 256), (0, 128, 0, 128), (0, 128, 128, 256), (128, 256, 0, 128), (128, 256, 128, 256)]
+    f_sob = []
     for r0, r1, c0, c1 in boxes:
         hist, _ = np.histogram(ang[r0:r1, c0:c1], bins=16, range=(0.0, 180.0), weights=mag[r0:r1, c0:c1])
         s = float(hist.sum())
-        feats.append((hist / s).astype(np.float32) if s > 0 else np.zeros(16, dtype=np.float32))
+        norm_h = (hist / s).astype(np.float32) if s > 0 else np.full(16, 1.0 / 16.0, dtype=np.float32)
+        f_sob.append(norm_h - (1.0 / 16.0))
+    v_sob = np.concatenate(f_sob).astype(np.float32)
+    n_sob = float(np.linalg.norm(v_sob))
+    if n_sob > 0:
+        v_sob = v_sob / n_sob
 
-    # 16x16 structural luminance map (256 dims)
+    # 3) Zero-mean 16x16 structural luminance map capturing composition contrast (256 dims)
     tiny = cv2.resize(gray, (16, 16), interpolation=cv2.INTER_AREA).ravel()
-    feats.append(tiny)
+    v_struct = (tiny - float(tiny.mean())).astype(np.float32)
+    n_struct = float(np.linalg.norm(v_struct))
+    if n_struct > 0:
+        v_struct = v_struct / n_struct
 
-    vec = np.concatenate(feats).astype(np.float32)
+    vec = np.concatenate([v_lab, v_sob, v_struct]).astype(np.float32)
     norm = float(np.linalg.norm(vec))
     return (vec / norm) if norm > 0 else vec
 
@@ -260,30 +277,60 @@ def _rgb_spread(hex_color: str | None) -> int:
     return max(vals) - min(vals)
 
 
+def _rel_lum(hex_color: str | None) -> float | None:
+    if not hex_color or not re.match(r"^#[0-9a-fA-F]{6}$", hex_color):
+        return None
+    lin = []
+    for i in (1, 3, 5):
+        c = int(hex_color[i:i + 2], 16) / 255.0
+        lin.append(c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4)
+    return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+
+
 def classify_defaults(probe: dict, html_text: str) -> dict[str, str]:
     """Classify rendered palette, typography, and layout motifs for displacement tracking."""
     style_txt = (probe.get("styleTextSample") or "") + "\n" + html_text[:20000]
     low_style = style_txt.lower()
 
     body_hex = (probe.get("bodyBg") or "#ffffff").lower()
+    hero_hex = (probe.get("heroBg") or body_hex).lower()
     body_lum = float(probe.get("bodyLum") if probe.get("bodyLum") is not None else 1.0)
-    hero_hsl = hex_to_hsl(probe.get("heroBg"))
-    body_hsl = hex_to_hsl(body_hex)
-    cta_hsl = hex_to_hsl(probe.get("ctaBg"))
-    body_spread = _rgb_spread(body_hex)
-
-    indigo_purple_hits = bool(re.search(
-        r"(#6366f1|#4f46e5|#7c3aed|#8b5cf6|#a855f7|#9333ea|from-indigo|from-purple|from-violet|indigo|purple|violet)",
-        low_style,
-    ))
-    warm_beige_hits = bool(
-        (body_hsl and 20 <= body_hsl[0] <= 65 and body_spread >= 4 and body_hsl[2] >= 0.85)
-        or re.search(r"(#f6f4ef|#f6f3ea|#f7f0e6|#f5f1e8|#faf6f0|#f5f5dc)", low_style)
+    hero_lum = _rel_lum(hero_hex)
+    pure_whites = ("#ffffff", "#fefefe", "#fdfdfd")
+    # If <body> stays default white but the visible above-the-fold hero surface fills with a light off-white/cream
+    # tint, treat hero_hex as the dominant rendered canvas so hero-level warm-cream defaults are not misclassified.
+    canvas_hex = (
+        hero_hex
+        if (body_hex in pure_whites and hero_hex not in pure_whites and hero_lum is not None and hero_lum >= 0.80)
+        else body_hex
     )
-    is_pure_white = body_hex in ("#ffffff", "#fefefe", "#fdfdfd")
-    is_pale_gray_offwhite = (not is_pure_white) and (not warm_beige_hits) and body_lum >= 0.80 and body_spread <= 15
+    canvas_hsl = hex_to_hsl(canvas_hex)
+    canvas_lum = _rel_lum(canvas_hex)
+    if canvas_lum is None:
+        canvas_lum = body_lum
+    canvas_spread = _rgb_spread(canvas_hex)
+    hero_hsl = hex_to_hsl(hero_hex)
+    cta_hsl = hex_to_hsl(probe.get("ctaBg"))
 
-    if body_lum < 0.22 or (hero_hsl and hero_hsl[2] < 0.22 and probe.get("heroHasGradient")):
+    indigo_purple_hits = bool(
+        (hero_hsl and 215 <= hero_hsl[0] <= 290 and hero_hsl[1] >= 0.35 and hero_hsl[2] < 0.75)
+        or re.search(
+            r"(#6366f1|#4f46e5|#7c3aed|#8b5cf6|#a855f7|#9333ea|from-indigo|from-purple|from-violet|indigo|purple|violet)",
+            low_style,
+        )
+    )
+    warm_beige_hits = bool(
+        canvas_hsl
+        and 18 <= canvas_hsl[0] <= 65
+        and canvas_hsl[2] >= 0.85
+        and canvas_spread >= 2
+    )
+    is_pure_white = canvas_hex in pure_whites
+    is_pale_gray_offwhite = (not is_pure_white) and (not warm_beige_hits) and canvas_lum >= 0.80 and canvas_spread <= 15
+
+    if (body_lum < 0.22 and canvas_hsl is not None and canvas_hsl[2] < 0.20) or (
+        probe.get("heroHasGradient") and hero_hsl is not None and hero_hsl[2] < 0.20 and not indigo_purple_hits
+    ):
         palette_family = "dark_slate_or_obsidian"
     elif probe.get("heroHasGradient") and indigo_purple_hits:
         palette_family = "indigo_purple_gradient"
@@ -295,23 +342,42 @@ def classify_defaults(probe: dict, html_text: str) -> dict[str, str]:
         palette_family = "pure_white_tokenized"
     elif is_pure_white:
         palette_family = "pure_white_plain"
-    elif cta_hsl and 190 <= cta_hsl[0] <= 255 and cta_hsl[1] >= 0.35:
+    elif (canvas_hsl and 190 <= canvas_hsl[0] <= 265 and canvas_hsl[1] >= 0.35) or (
+        cta_hsl and 190 <= cta_hsl[0] <= 255 and cta_hsl[1] >= 0.35
+    ):
         palette_family = "tinted_blue_canvas"
-    elif cta_hsl and 75 <= cta_hsl[0] <= 170 and cta_hsl[1] >= 0.25:
+    elif (canvas_hsl and 75 <= canvas_hsl[0] <= 170 and canvas_hsl[1] >= 0.25) or (
+        cta_hsl and 75 <= cta_hsl[0] <= 170 and cta_hsl[1] >= 0.25
+    ):
         palette_family = "tinted_green_canvas"
     else:
         palette_family = "tinted_other_canvas"
 
     h1_font = (probe.get("h1Font") or probe.get("bodyFont") or "").lower()
-    primary_font = h1_font.split(",")[0].strip().strip("'\"")
-    if any(f in primary_font for f in ["georgia", "times", "playfair", "newsreader", "fraunces", "merriweather", "garamond", "lora", "crimson", "libre baskerville", "cormorant"]) or re.search(r"(?<!sans-)\bserif\b", primary_font):
-        font_group = "serif_editorial"
-    elif any(f in primary_font for f in ["mono", "consolas", "courier", "jetbrains", "fira code", "ibm plex mono"]):
-        font_group = "monospace_tech"
-    elif any(f in primary_font for f in ["jakarta", "outfit", "poppins", "dm sans", "bricolage", "montserrat", "sora", "manrope", "work sans"]):
-        font_group = "geometric_display_sans"
-    else:
-        font_group = "default_system_or_inter"
+    font_tokens = [f.strip().strip("'\"") for f in h1_font.split(",") if f.strip()]
+    serif_families = [
+        "georgia", "times", "playfair", "newsreader", "fraunces", "merriweather",
+        "garamond", "lora", "crimson", "baskerville", "cormorant", "palatino",
+        "iowan", "book antiqua", "cambria", "didot", "bodoni", "serif",
+    ]
+    mono_families = ["mono", "consolas", "courier", "jetbrains", "fira code", "ibm plex mono", "monospace"]
+    geom_families = ["jakarta", "outfit", "poppins", "dm sans", "bricolage", "montserrat", "sora", "manrope", "work sans", "space grotesk"]
+    neutral_sans = ["inter", "arial", "helvetica", "segoe ui", "roboto", "system-ui", "sans-serif", "lato", "open sans", "-apple-system"]
+
+    font_group = "default_system_or_inter"
+    for tok in font_tokens:
+        if any(f in tok for f in mono_families):
+            font_group = "monospace_tech"
+            break
+        if any(f in tok for f in geom_families):
+            font_group = "geometric_display_sans"
+            break
+        if "sans-serif" not in tok and any(f in tok for f in serif_families):
+            font_group = "serif_editorial"
+            break
+        if any(f in tok for f in neutral_sans):
+            font_group = "default_system_or_inter"
+            break
 
     if probe.get("hasThreeCardRow"):
         layout_motif = "three_card_row"

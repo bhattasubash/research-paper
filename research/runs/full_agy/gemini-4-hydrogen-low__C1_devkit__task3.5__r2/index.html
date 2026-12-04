@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProjectMaster Enterprise — Fortune 500 Portfolio &amp; Program Governance</title>
+  <style>
+    :root {
+      /* Surface & Ink Tokens */
+      --bg-canvas: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-ink: #0b1120;
+      --bg-ink-elevated: #111827;
+      --bg-ink-card: #172033;
+
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --text-on-ink: #f8fafc;
+      --text-on-ink-muted: #94a3b8;
+
+      /* Borders */
+      --border-light: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --border-ink: #1e293b;
+
+      /* Brand & Semantic Accents */
+      --accent-primary: #1d4ed8;
+      --accent-primary-hover: #1e40af;
+      --accent-soft: #eff6ff;
+      --accent-teal: #0d9488;
+      --accent-teal-soft: #f0fdfa;
+      --accent-amber: #d97706;
+      --accent-amber-soft: #fffbeb;
+      --accent-crimson: #dc2626;
+      --accent-crimson-soft: #fef2f2;
+
+      /* Typography */
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+      /* Radii & Spacing */
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 12px;
+      --container-max: 1240px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.08);
+      --shadow-ink: 0 20px 50px rgba(2, 6, 23, 0.45);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      line-height: 1.55;
+      font-size: 15px;
+    }
+
+    .container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-tag {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+      background: var(--accent-soft);
+      padding: 2px 7px;
+      border-radius: var(--radius-sm);
+      border: 1px solid #bfdbfe;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent-primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-primary-hover);
+    }
+
+    .btn-secondary {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-subtle);
+    }
+
+    .btn-ghost-ink {
+      background: transparent;
+      color: var(--text-on-ink);
+      border-color: var(--border-ink);
+    }
+
+    .btn-ghost-ink:hover {
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    /* Hero + Interactive Command Center */
+    .hero-section {
+      background: var(--bg-ink);
+      color: var(--text-on-ink);
+      padding: 64px 0 80px;
+      border-bottom: 1px solid var(--border-ink);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .hero-top {
+      max-width: 820px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #60a5fa;
+      margin-bottom: 16px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #10b981;
+    }
+
+    .hero-title {
+      font-size: clamp(32px, 4.2vw, 50px);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+
+    .hero-subtitle {
+      font-size: 17px;
+      color: var(--text-on-ink-muted);
+      max-width: 680px;
+      margin-bottom: 28px;
+      line-height: 1.6;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Role Switcher & Live Command Preview */
+    .command-shell {
+      background: var(--bg-ink-elevated);
+      border: 1px solid var(--border-ink);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-ink);
+      overflow: hidden;
+    }
+
+    .command-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 20px;
+      background: #0f172a;
+      border-bottom: 1px solid var(--border-ink);
+    }
+
+    .command-bar-label {
+      font-size: 12px;
+      color: var(--text-on-ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 600;
+    }
+
+    .role-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .role-tab {
+      background: transparent;
+      color: var(--text-on-ink-muted);
+      border: 1px solid transparent;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .role-tab:hover {
+      color: var(--text-on-ink);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .role-tab.active {
+      background: var(--accent-primary);
+      color: #ffffff;
+      border-color: #3b82f6;
+    }
+
+    .command-body {
+      padding: 24px;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .kpi-card {
+      background: var(--bg-ink-card);
+      border: 1px solid var(--border-ink);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+
+    .kpi-label {
+      font-size: 12px;
+      color: var(--text-on-ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .kpi-value {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-on-ink);
+      letter-spacing: -0.02em;
+    }
+
+    .kpi-delta {
+      font-size: 12px;
+      margin-top: 6px;
+      display: inline-block;
+    }
+
+    .delta-good { color: #34d399; }
+    .delta-warn { color: #fbbf24; }
+    .delta-neutral { color: #94a3b8; }
+
+    .command-split {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 20px;
+    }
+
+    .panel-box {
+      background: var(--bg-ink-card);
+      border: 1px solid var(--border-ink);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-ink);
+    }
+
+    .panel-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-on-ink);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .panel-meta {
+      font-size: 12px;
+      color: var(--text-on-ink-muted);
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .data-table th {
+      text-align: left;
+      font-weight: 600;
+      color: var(--text-on-ink-muted);
+      padding: 8px 6px;
+      border-bottom: 1px solid var(--border-ink);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .data-table td {
+      padding: 10px 6px;
+      border-bottom: 1px solid rgba(30, 41, 59, 0.7);
+      color: var(--text-on-ink);
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .pill-green { background: rgba(16, 185, 129, 0.15); color: #34d399; }
+    .pill-amber { background: rgba(245, 158, 11, 0.15); color: #fbbf24; }
+    .pill-blue { background: rgba(59, 130, 246, 0.15); color: #60a5fa; }
+
+    .feed-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .feed-item {
+      padding: 10px 12px;
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid var(--border-ink);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+    }
+
+    .feed-item-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--text-on-ink-muted);
+      margin-bottom: 4px;
+    }
+
+    /* Section Base */
+    .section {
+      padding: 80px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .section-alt {
+      background: var(--bg-surface);
+    }
+
+    .section-header {
+      max-width: 720px;
+      margin-bottom: 44px;
+    }
+
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-primary);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: clamp(26px, 3vw, 34px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      font-size: 16px;
+      color: var(--text-secondary);
+    }
+
+    /* Systems Architecture Tabs */
+    .arch-layout {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .arch-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .arch-btn {
+      text-align: left;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      padding: 16px;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .arch-btn:hover {
+      border-color: var(--border-strong);
+    }
+
+    .arch-btn.active {
+      border-color: var(--accent-primary);
+      background: var(--accent-soft);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .arch-btn-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .arch-btn-sub {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .arch-detail {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .arch-detail-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .arch-detail-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .arch-badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-light);
+    }
+
+    .arch-specs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .spec-item {
+      padding: 14px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+    }
+
+    .spec-item h4 {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .spec-item p {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    /* Initiative Explorer */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .filter-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+      padding: 7px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--text-primary);
+      color: #ffffff;
+      border-color: var(--text-primary);
+    }
+
+    .initiative-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .initiative-card {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .initiative-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .initiative-type {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+    }
+
+    .initiative-name {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .initiative-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .progress-track {
+      height: 6px;
+      background: var(--border-light);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--accent-primary);
+      border-radius: 999px;
+    }
+
+    .initiative-foot {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Integrations & RBAC */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    .card-surface {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+
+    .integration-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .integration-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      background: var(--bg-canvas);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .sync-dot {
+      font-size: 11px;
+      color: var(--accent-teal);
+      font-weight: 600;
+    }
+
+    .rbac-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-top: 16px;
+    }
+
+    .rbac-table th, .rbac-table td {
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border-light);
+      text-align: left;
+    }
+
+    .rbac-table th {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-ink);
+      color: var(--text-on-ink-muted);
+      padding: 48px 0;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--bg-surface);
+      border-radius: var(--radius-lg);
+      max-width: 480px;
+      width: 100%;
+      padding: 28px;
+      box-shadow: var(--shadow-ink);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--text-primary);
+    }
+
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
+      font-size: 14px;
+    }
+
+    @media (max-width: 960px) {
+      .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+      .command-split, .arch-layout, .initiative-grid, .two-col { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 560px) {
+      .kpi-strip, .arch-specs, .integration-list { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="9" height="9" rx="1.5" fill="#1D4ED8"/>
+          <rect x="13" y="2" width="9" height="9" rx="1.5" fill="#0F172A"/>
+          <rect x="2" y="13" width="9" height="9" rx="1.5" fill="#0F172A"/>
+          <rect x="13" y="13" width="9" height="9" rx="1.5" fill="#0D9488"/>
+        </svg>
+        <span>ProjectMaster</span>
+        <span class="brand-tag">Enterprise</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#command">Command Center</a></li>
+        <li><a href="#architecture">Systems</a></li>
+        <li><a href="#initiatives">Initiatives</a></li>
+        <li><a href="#governance">Integrations &amp; RBAC</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <button class="btn btn-secondary" onclick="openModal()">Architecture Brief</button>
+        <button class="btn btn-primary" onclick="openModal()">Request Demo</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero + Role-Adaptive Command Center -->
+  <section class="hero-section" id="command">
+    <div class="container hero-grid">
+      <div class="hero-top">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Fortune 500 Program &amp; Portfolio Governance</span>
+        </div>
+        <h1 class="hero-title">Command multi-million dollar initiatives without executive blind spots.</h1>
+        <p class="hero-subtitle">
+          Built for 50–500 person cross-functional programs spanning departments, time zones, and external vendors.
+          Unify resource allocation, capex approvals, regulatory compliance, and real-time board reporting in one auditable system.
+        </p>
+        <div class="hero-cta-row">
+          <button class="btn btn-primary" onclick="openModal()">Schedule Executive Briefing</button>
+          <a href="#architecture" class="btn btn-ghost-ink">Explore Platform Architecture</a>
+        </div>
+      </div>
+
+      <!-- Interactive Role-Based Command Preview -->
+      <div class="command-shell" aria-label="Interactive Role-Based Command Center">
+        <div class="command-bar">
+          <span class="command-bar-label">Preview Role Perspective:</span>
+          <div class="role-tabs" role="tablist">
+            <button class="role-tab active" data-role="executive" onclick="switchRole('executive')">C-Suite Executive</button>
+            <button class="role-tab" data-role="director" onclick="switchRole('director')">Program Director</button>
+            <button class="role-tab" data-role="pm" onclick="switchRole('pm')">Project Manager</button>
+            <button class="role-tab" data-role="compliance" onclick="switchRole('compliance')">Compliance &amp; Finance</button>
+          </div>
+        </div>
+
+        <div class="command-body">
+          <div class="kpi-strip" id="kpi-strip"></div>
+          <div class="command-split">
+            <div class="panel-box">
+              <div class="panel-header">
+                <span class="panel-title" id="table-title">Portfolio Health</span>
+                <span class="panel-meta mono" id="table-meta">LIVE SYNC: SAP / WORKDAY</span>
+              </div>
+              <table class="data-table" id="role-table"></table>
+            </div>
+            <div class="panel-box">
+              <div class="panel-header">
+                <span class="panel-title" id="feed-title">Governance &amp; Escalations</span>
+                <span class="panel-meta mono">AUDIT-LOCKED</span>
+              </div>
+              <ul class="feed-list" id="role-feed"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Enterprise Systems -->
+  <section class="section" id="architecture">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Enterprise Systems</div>
+        <h2 class="section-title">Engineered for cross-departmental scale and zero-ambiguity accountability.</h2>
+        <p class="section-desc">
+          Select a core subsystem below to inspect how ProjectMaster Enterprise coordinates 50–500 contributors, external vendors, and multi-tier approvals.
+        </p>
+      </div>
+
+      <div class="arch-layout">
+        <div class="arch-nav" role="tablist">
+          <button class="arch-btn active" data-sys="resources" onclick="switchSystem('resources')">
+            <div class="arch-btn-title">Resource &amp; Capacity Planning</div>
+            <div class="arch-btn-sub">Cross-timezone allocation &amp; vendor staffing</div>
+          </button>
+          <button class="arch-btn" data-sys="budgets" onclick="switchSystem('budgets')">
+            <div class="arch-btn-title">Budget &amp; Approval Workflows</div>
+            <div class="arch-btn-sub">Capex/Opex gates &amp; SAP ERP reconciliation</div>
+          </button>
+          <button class="arch-btn" data-sys="risk" onclick="switchSystem('risk')">
+            <div class="arch-btn-title">Risk, Compliance &amp; Audit</div>
+            <div class="arch-btn-sub">Immutable trails &amp; regulatory sign-offs</div>
+          </button>
+          <button class="arch-btn" data-sys="comms" onclick="switchSystem('comms')">
+            <div class="arch-btn-title">Multi-Level Reporting</div>
+            <div class="arch-btn-sub">Board digests &amp; contributor task views</div>
+          </button>
+        </div>
+
+        <div class="arch-detail" id="arch-detail"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Initiative & Dependency Explorer -->
+  <section class="section section-alt" id="initiatives">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Initiative Blueprints</div>
+        <h2 class="section-title">Built for complex, high-stakes enterprise programs.</h2>
+        <p class="section-desc">
+          Filter active program templates to see how dependencies, vendor SLAs, and compliance gates are structured.
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterInitiatives('all', this)">All Initiatives</button>
+        <button class="filter-btn" onclick="filterInitiatives('launch', this)">Product Launch</button>
+        <button class="filter-btn" onclick="filterInitiatives('ma', this)">Corporate M&amp;A</button>
+        <button class="filter-btn" onclick="filterInitiatives('facility', this)">Facility Construction</button>
+        <button class="filter-btn" onclick="filterInitiatives('erp', this)">ERP / Software</button>
+      </div>
+
+      <div class="initiative-grid" id="initiative-grid"></div>
+    </div>
+  </section>
+
+  <!-- Integrations & RBAC -->
+  <section class="section" id="governance">
+    <div class="container">
+      <div class="two-col">
+        <div class="card-surface">
+          <div class="section-kicker">Enterprise Ecosystem</div>
+          <h3 class="arch-detail-title">Bidirectional Tooling &amp; Audit Sync</h3>
+          <p class="section-desc" style="font-size: 14px; margin-top: 6px;">
+            Eliminate manual status spreadsheets. ProjectMaster ingests financial actuals, engineering velocity, and vendor milestones in real time.
+          </p>
+          <div class="integration-list">
+            <div class="integration-item"><span>SAP S/4HANA</span><span class="sync-dot">● Ledger Sync</span></div>
+            <div class="integration-item"><span>Salesforce CRM</span><span class="sync-dot">● Launch Ops</span></div>
+            <div class="integration-item"><span>Workday HCM</span><span class="sync-dot">● Capacity Sync</span></div>
+            <div class="integration-item"><span>Jira / Azure DevOps</span><span class="sync-dot">● Sprint Gates</span></div>
+            <div class="integration-item"><span>ServiceNow</span><span class="sync-dot">● Change Control</span></div>
+            <div class="integration-item"><span>SharePoint / Box</span><span class="sync-dot">● Doc Versioning</span></div>
+          </div>
+        </div>
+
+        <div class="card-surface">
+          <div class="section-kicker">Role-Based Access Control</div>
+          <h3 class="arch-detail-title">Granular Permissions &amp; Auditability</h3>
+          <p class="section-desc" style="font-size: 14px; margin-top: 6px;">
+            Every view, approval, and document revision is scoped by role and logged to an immutable compliance ledger.
+          </p>
+          <table class="rbac-table">
+            <thead>
+              <tr>
+                <th>Role Tier</th>
+                <th>Portfolio Scope</th>
+                <th>Approval Authority</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>C-Suite / Board</strong></td>
+                <td>Global Portfolio</td>
+                <td>Capex &gt; $5M, Stage-Gate Sign-off</td>
+              </tr>
+              <tr>
+                <td><strong>Program Director</strong></td>
+                <td>Multi-Department</td>
+                <td>Resource Reallocation, Vendor SLA</td>
+              </tr>
+              <tr>
+                <td><strong>Project Manager</strong></td>
+                <td>Assigned Program</td>
+                <td>Milestones, Risk Mitigation, Docs</td>
+              </tr>
+              <tr>
+                <td><strong>External Vendor</strong></td>
+                <td>Scoped Workstream</td>
+                <td>Deliverable Submission Only</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: #f8fafc;">ProjectMaster Enterprise</strong> — Multi-Million Dollar Program &amp; Portfolio Governance
+      </div>
+      <div>
+        SOC 2 Type II · ISO 27001 · FedRAMP Ready · Immutable Audit Trails
+      </div>
+    </div>
+  </footer>
+
+  <!-- Briefing Request Modal -->
+  <div class="modal-backdrop" id="briefing-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title" style="font-size: 18px; font-weight: 700;">Schedule Executive Briefing</h3>
+        <button class="btn btn-secondary" style="padding: 4px 10px;" onclick="closeModal()">✕</button>
+      </div>
+      <form id="briefing-form" onsubmit="submitBriefing(event)">
+        <div class="form-group">
+          <label for="org-name">Organization / Enterprise</label>
+          <input type="text" id="org-name" required placeholder="e.g., Global Manufacturing Corp" />
+        </div>
+        <div class="form-group">
+          <label for="work-email">Corporate Email</label>
+          <input type="email" id="work-email" required placeholder="name@enterprise.com" />
+        </div>
+        <div class="form-group">
+          <label for="program-scale">Typical Program Scale</label>
+          <select id="program-scale">
+            <option>50–150 Contributors ($5M–$25M)</option>
+            <option>150–300 Contributors ($25M–$100M)</option>
+            <option>300–500+ Contributors ($100M+)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Request Architecture Briefing</button>
+      </form>
+      <div id="modal-confirm" style="display: none; padding: 12px; background: var(--accent-teal-soft); color: var(--accent-teal); border-radius: var(--radius-sm); font-size: 13px; font-weight: 600;">
+        Briefing request logged. An Enterprise Solutions Architect will respond within 1 business day.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const roleData = {
+      executive: {
+        kpis: [
+          { label: "Active Portfolio Capex", value: "$418.4M", delta: "+2.1% vs Q3 plan", cls: "delta-good" },
+          { label: "Programs On-Track", value: "14 / 17", delta: "3 require board review", cls: "delta-warn" },
+          { label: "Enterprise Utilization", value: "88.4%", delta: "Across 12 time zones", cls: "delta-neutral" },
+          { label: "Compliance Readiness", value: "99.2%", delta: "Zero critical audit gaps", cls: "delta-good" }
+        ],
+        tableTitle: "Executive Portfolio Summary",
+        tableMeta: "UPDATED: REAL-TIME",
+        headers: ["Program", "Budget", "Status", "Variance"],
+        rows: [
+          ["APAC Facility Construction", "$142.0M", '<span class="status-pill pill-green">On Track</span>', "-0.8%"],
+          ["EMEA ERP Consolidation (SAP)", "$86.5M", '<span class="status-pill pill-amber">At Risk</span>', "+4.2%"],
+          ["MedTech Gen-4 Product Launch", "$112.0M", '<span class="status-pill pill-green">On Track</span>', "-1.4%"],
+          ["Nordic Logistics Acquisition", "$77.9M", '<span class="status-pill pill-blue">Gate Review</span>', "0.0%"]
+        ],
+        feedTitle: "Board Escalations",
+        feed: [
+          { time: "14m ago", tag: "CAPEX GATE", text: "EMEA ERP Consolidation requests $3.6M contingency release (CFO sign-off pending)." },
+          { time: "2h ago", tag: "COMPLIANCE", text: "FDA 21 CFR Part 11 audit package signed for MedTech Gen-4 Launch." },
+          { time: "5h ago", tag: "M&A", text: "Nordic Logistics Day-1 IT cutover readiness verified at 96%." }
+        ]
+      },
+      director: {
+        kpis: [
+          { label: "Cross-Team Dependencies", value: "342", delta: "11 critical path", cls: "delta-warn" },
+          { label: "Active Contributors", value: "486", delta: "312 internal · 174 vendor", cls: "delta-neutral" },
+          { label: "Vendor SLA Adherence", value: "94.6%", delta: "+1.8% MoM", cls: "delta-good" },
+          { label: "Resource Conflicts", value: "4", delta: "Auto-mitigation queued", cls: "delta-warn" }
+        ],
+        tableTitle: "Department & Vendor Capacity",
+        tableMeta: "SYNC: WORKDAY + VENDOR PORTAL",
+        headers: ["Workstream", "Headcount", "Utilization", "Risk"],
+        rows: [
+          ["Cloud Infrastructure (US/EU)", "118 FTE", '<span class="status-pill pill-amber">98% Peak</span>', "High"],
+          ["Regulatory & QA", "64 FTE", '<span class="status-pill pill-green">82% Optimal</span>', "Low"],
+          ["External EPC Vendor (APAC)", "140 Ext", '<span class="status-pill pill-green">89% Optimal</span>', "Low"],
+          ["SAP Data Migration", "72 FTE", '<span class="status-pill pill-blue">91% Balanced</span>', "Medium"]
+        ],
+        feedTitle: "Dependency & Capacity Alerts",
+        feed: [
+          { time: "22m ago", tag: "CONFLICT", text: "Security Architecture team double-booked between ERP Cutover and M&A Day-1." },
+          { time: "1h ago", tag: "VENDOR SLA", text: "Apex Civil Engineering submitted structural sign-off v4.2 ahead of schedule." },
+          { time: "4h ago", tag: "TIMEZONE", text: "Handover protocol activated: Frankfurt → Singapore → San Francisco." }
+        ]
+      },
+      pm: {
+        kpis: [
+          { label: "Milestone Velocity", value: "92%", delta: "24 of 26 gates hit", cls: "delta-good" },
+          { label: "Open Risk Items", value: "9", delta: "2 high-severity", cls: "delta-warn" },
+          { label: "Doc Revisions (7d)", value: "128", delta: "100% version-locked", cls: "delta-neutral" },
+          { label: "Blocked Tasks", value: "3", delta: "Escalated to Director", cls: "delta-warn" }
+        ],
+        tableTitle: "Critical Path Milestones",
+        tableMeta: "PROGRAM: MEDTECH GEN-4",
+        headers: ["Milestone", "Owner", "Target", "State"],
+        rows: [
+          ["Hardware EVT Sign-off", "J. Vance", "Dec 12", '<span class="status-pill pill-green">Approved</span>'],
+          ["Cleanroom Validation", "M. Chen", "Dec 19", '<span class="status-pill pill-amber">In Review</span>'],
+          ["SAP BOM Integration", "R. Patel", "Jan 04", '<span class="status-pill pill-blue">In Progress</span>'],
+          ["Global Channel Readiness", "S. Lindqvist", "Jan 18", '<span class="status-pill pill-blue">Scheduled</span>']
+        ],
+        feedTitle: "Document & Risk Activity",
+        feed: [
+          { time: "9m ago", tag: "DOC v3.8", text: "Sterilization_Protocol_EU.pdf locked for regulatory submission." },
+          { time: "1h ago", tag: "RISK-104", text: "Mitigation plan approved for Tier-2 sensor supplier lead-time." },
+          { time: "3h ago", tag: "TASK", text: "Automated Jira sync closed 18 firmware verification tickets." }
+        ]
+      },
+      compliance: {
+        kpis: [
+          { label: "Audit Trail Events", value: "1.42M", delta: "Immutable SHA-256", cls: "delta-good" },
+          { label: "Pending Approvals", value: "7", delta: "Avg SLA: 4.2 hrs", cls: "delta-neutral" },
+          { label: "SAP Ledger Match", value: "100%", delta: "Reconciled 08:00 UTC", cls: "delta-good" },
+          { label: "Policy Exceptions", value: "0", delta: "Zero unapproved spend", cls: "delta-good" }
+        ],
+        tableTitle: "Approval & Compliance Queue",
+        tableMeta: "LEDGER: IMMUTABLE",
+        headers: ["Request ID", "Category", "Amount / Scope", "Status"],
+        rows: [
+          ["APR-9042", "Capex Release", "$3.60M", '<span class="status-pill pill-amber">CFO Review</span>'],
+          ["CMP-4410", "ISO 27001 Gate", "EMEA ERP", '<span class="status-pill pill-green">Verified</span>'],
+          ["VND-2219", "Vendor Onboarding", "SOC2 Check", '<span class="status-pill pill-green">Cleared</span>'],
+          ["APR-9038", "Change Order #14", "$420K", '<span class="status-pill pill-blue">VP Signed</span>']
+        ],
+        feedTitle: "Immutable Audit Log",
+        feed: [
+          { time: "2m ago", tag: "AUDIT", text: "User #8841 (CFO) viewed APAC Facility Capex Variance Report." },
+          { time: "45m ago", tag: "ERP SYNC", text: "SAP S/4HANA PO #45009122 matched to Milestone M-14." },
+          { time: "2h ago", tag: "RBAC", text: "External vendor access for Nordic Logistics auto-expired per schedule." }
+        ]
+      }
+    };
+
+    const systemData = {
+      resources: {
+        title: "Resource Planning & Cross-Timezone Allocation",
+        badge: "50–500 Contributors",
+        desc: "Balance specialized internal engineering, finance, and legal teams alongside external vendors across global time zones without over-allocation.",
+        specs: [
+          { title: "Skill-Matrix & Capacity Heatmaps", body: "Real-time visibility into FTE and contractor bandwidth across departments." },
+          { title: "Automated Conflict Detection", body: "Flags double-booked critical specialists before sprint or phase commitments." },
+          { title: "Follow-the-Sun Handovers", body: "Structured timezone handoff checklists for US, EMEA, and APAC teams." },
+          { title: "Vendor Seat Isolation", body: "External partners see only their assigned workstreams and SLA deliverables." }
+        ]
+      },
+      budgets: {
+        title: "Budget Tracking & Multi-Tier Approval Workflows",
+        badge: "SAP & Oracle Ready",
+        desc: "Enforce financial discipline on multi-million dollar initiatives with automated stage-gate approvals and live ERP actuals.",
+        specs: [
+          { title: "Threshold-Based Routing", body: "Automatically routes >$1M change orders to VP/CFO while fast-tracking minor ops." },
+          { title: "Capex vs. Opex Tracking", body: "Live burn-rate, committed POs, and forecast-at-completion variance." },
+          { title: "Bidirectional ERP Sync", body: "Reconciles purchase orders and invoices directly with SAP S/4HANA." },
+          { title: "Contingency Governance", body: "Locks reserve funds behind formal risk-trigger approvals." }
+        ]
+      },
+      risk: {
+        title: "Risk Management, Compliance & Audit Trails",
+        badge: "SOC 2 · ISO 27001",
+        desc: "Every decision, document revision, and approval is cryptographically logged for internal audit and external regulators.",
+        specs: [
+          { title: "Immutable Audit Ledger", body: "Timestamped, tamper-evident history of all permission, budget, and scope changes." },
+          { title: "Document Version Control", body: "Strict check-in/check-out, redline comparison, and regulatory sign-off locking." },
+          { title: "Weighted Risk Matrix", body: "Quantifies financial and schedule impact with assigned mitigation owners." },
+          { title: "Regulatory Gate Checklists", body: "Pre-built compliance gates for FDA, SOX, GDPR, and construction safety." }
+        ]
+      },
+      comms: {
+        title: "Multi-Level Stakeholder Communication",
+        badge: "Executive to IC",
+        desc: "Eliminate manual status decks. Automatically roll up granular task execution into board-ready executive summaries.",
+        specs: [
+          { title: "Role-Adaptive Dashboards", body: "C-suite sees portfolio ROI and red/amber/green health; PMs see critical path." },
+          { title: "Automated Executive Digests", body: "Scheduled weekly PDF/email briefings generated from live system data." },
+          { title: "Escalation Routing", body: "Auto-notifies program sponsors when critical-path milestones slip >48 hours." },
+          { title: "Vendor & Client Portals", body: "Curated status views for external stakeholders without exposing internal notes." }
+        ]
+      }
+    };
+
+    const initiatives = [
+      { type: "launch", label: "Product Launch", name: "Global MedTech Gen-4 Hardware & Cloud Launch", budget: "$112M", team: "320 Members", progress: 74, gates: "18/24 Compliance Gates" },
+      { type: "ma", label: "Corporate M&A", name: "Nordic Logistics Post-Merger IT & Ops Integration", budget: "$78M", team: "185 Members", progress: 62, gates: "Day-1 Cutover Ready" },
+      { type: "facility", label: "Facility Construction", name: "APAC Automated Semiconductor Packaging Plant", budget: "$142M", team: "460 Members", progress: 81, gates: "OSHA & ISO Cleared" },
+      { type: "erp", label: "ERP / Software", name: "EMEA Multi-Entity SAP S/4HANA Consolidation", budget: "$86M", team: "240 Members", progress: 55, gates: "SOX Audit In-Flight" }
+    ];
+
+    function switchRole(roleKey) {
+      document.querySelectorAll('.role-tab').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.role === roleKey);
+      });
+      const data = roleData[roleKey];
+
+      document.getElementById('kpi-strip').innerHTML = data.kpis.map(k => `
+        <div class="kpi-card">
+          <div class="kpi-label">${k.label}</div>
+          <div class="kpi-value mono">${k.value}</div>
+          <span class="kpi-delta ${k.cls}">${k.delta}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('table-title').textContent = data.tableTitle;
+      document.getElementById('table-meta').textContent = data.tableMeta;
+      document.getElementById('role-table').innerHTML = `
+        <thead><tr>${data.headers.map(h => `<th>${h}</th>`).join('')}</tr></thead>
+        <tbody>${data.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody>
+      `;
+
+      document.getElementById('feed-title').textContent = data.feedTitle;
+      document.getElementById('role-feed').innerHTML = data.feed.map(f => `
+        <li class="feed-item">
+          <div class="feed-item-top"><span class="mono">${f.tag}</span><span>${f.time}</span></div>
+          <div>${f.text}</div>
+        </li>
+      `).join('');
+    }
+
+    function switchSystem(sysKey) {
+      document.querySelectorAll('.arch-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.sys === sysKey);
+      });
+      const s = systemData[sysKey];
+      document.getElementById('arch-detail').innerHTML = `
+        <div class="arch-detail-header">
+          <div>
+            <h3 class="arch-detail-title">${s.title}</h3>
+            <p class="section-desc" style="font-size: 15px; margin-top: 6px;">${s.desc}</p>
+          </div>
+          <span class="arch-badge mono">${s.badge}</span>
+        </div>
+        <div class="arch-specs">
+          ${s.specs.map(sp => `
+            <div class="spec-item">
+              <h4>${sp.title}</h4>
+              <p>${sp.body}</p>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function filterInitiatives(filter, btnEl) {
+      if (btnEl) {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btnEl.classList.add('active');
+      }
+      const list = filter === 'all' ? initiatives : initiatives.filter(i => i.type === filter);
+      document.getElementById('initiative-grid').innerHTML = list.map(i => `
+        <div class="initiative-card">
+          <div class="initiative-top">
+            <span class="initiative-type">${i.label}</span>
+            <span class="mono" style="font-size: 13px; font-weight: 700;">${i.budget}</span>
+          </div>
+          <h3 class="initiative-name">${i.name}</h3>
+          <div class="initiative-meta">
+            <span>${i.team}</span>
+            <span>·</span>
+            <span>${i.gates}</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: ${i.progress}%"></div>
+          </div>
+          <div class="initiative-foot">
+            <span>Overall Completion</span>
+            <span class="mono">${i.progress}%</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openModal() {
+      document.getElementById('briefing-modal').classList.add('open');
+      document.getElementById('briefing-form').style.display = 'block';
+      document.getElementById('modal-confirm').style.display = 'none';
+    }
+
+    function closeModal() {
+      document.getElementById('briefing-modal').classList.remove('open');
+    }
+
+    function submitBriefing(e) {
+      e.preventDefault();
+      document.getElementById('briefing-form').style.display = 'none';
+      document.getElementById('modal-confirm').style.display = 'block';
+    }
+
+    // Initialize default views
+    switchRole('executive');
+    switchSystem('resources');
+    filterInitiatives('all');
+  </script>
+</body>
+</html>

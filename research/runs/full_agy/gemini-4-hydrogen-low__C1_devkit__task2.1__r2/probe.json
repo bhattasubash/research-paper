@@ -1,0 +1,95 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 3064,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#141418",
+  "bodyLum": 1,
+  "bodyFont": "system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 72,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 53,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 13,
+  "lowContrastCount": 5,
+  "brokenImages": 0,
+  "interactiveCount": 19,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 6,
+  "imgCount": 0,
+  "wordCount": 342,
+  "styleTextSample": "\n\n    :root {\n      /* Canvas, Surface & Ink */\n      --color-canvas: #ffffff;\n      --color-surface-mist: #f6f7f5;\n      --color-surface-stone: #eceee9;\n      --color-surface-obsidian: #141418;\n      --color-ink: #141418;\n      --color-ink-muted: #55575c;\n      --color-ink-subtle: #76787e;\n      --color-ink-inverse: #ffffff;\n      --color-border: #e2e4df;\n      --color-border-strong: #c8cbc4;\n\n      /* Brand & Precious Metal Accents */\n      --color-gold-600: #8c6a38;\n      --color-gold-500: #a6824c;\n      --color-gold-300: #d4b98c;\n      --color-gold-100: #f6f0e4;\n      --color-silver-400: #9da1a8;\n      --color-silver-200: #d8dbe0;\n      --color-pearl: #f9f8f4;\n\n      /* Semantic */\n      --color-success: #25603d;\n      --color-success-bg: #eef7f1;\n\n      /* Scrim */\n      --scrim-nav: rgba(255, 255, 255, 0.86);\n\n      /* Typography */\n      --font-heading: Georgia, 'Times New Roman', serif;\n      --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;\n      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;\n\n      /* Fluid & Fixed Type Scale */\n      --text-xs: 0.75rem;\n      --text-sm: 0.875rem;\n      --text-base: 1rem;\n      --text-lg: 1.1875rem;\n      --text-xl: 1.5rem;\n      --text-2xl: clamp(1.75rem, 3vw, 2.5rem);\n      --text-display: clamp(2.5rem, 5.2vw, 4.5rem);\n      --measure-body: 62ch;\n\n      /* Spacing (4px / 8px base) */\n      --space-1: 0.25rem;\n      --space-2: 0.5rem;\n      --space-3: 0.75rem;\n      --space-4: 1rem;\n      --space-5: 1.25rem;\n      --space-6: 1.5rem;\n      --space-8: 2rem;\n      --space-10: 2.5rem;\n      --space-12: 3rem;\n      --space-16: 4rem;\n      --space-20: 5rem;\n      --space-24: 6rem;\n\n      /* Radius & Shadow */\n      --radius-none: 0px;\n      --radius-sm: 4px;\n      --radius-md: 12px;\n      --radius-lg: 20px;\n      --radius-pill: 9999px;\n      --shadow-whisper: 0 1px 2px rgba(20, 20, 24, 0.04), 0 8px 24px rgba(20, 20, 24, 0.04);\n      --shadow-elevated: 0 16px 40px rgba(20, 20, 24, 0.08);\n\n      /* Asymmetric Motion */\n      --duration-enter: 240ms;\n      --duration-exit: 150ms;\n      --ease-out-quint: cubic-bezier(0.23, 1, 0.32, 1);\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n      -webkit-font-smoothing: antialiased;\n      -moz-osx-font-smoothing: grayscale;\n    }\n\n    body {\n      margin: 0;\n      background-color: var(--color-canvas);\n      color: var(--color-ink);\n      font-family: var(--font-body);\n      font-size: var(--text-base);\n      line-height: 1.6;\n      overflow-x: hidden;\n    }\n\n    img, svg {\n      display: block;\n      max-width: 100%;\n    }\n\n    button, input {\n      font-family: inherit;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    /* Focus visibility */\n    :focus-visible {\n      outline: 2px solid var(--color-gold-600);\n      outline-offset: 3px;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1240px;\n      margin-inline: auto;\n      padding-inline: var(--space-6);\n    }\n\n    /* Header / Navigation */\n    .site-header {\n      position: sticky;\n      top: 0;\n      z-index: 40;\n      background-color: var(--scrim-nav);\n      backdrop-filter: blur(12px);\n      -webkit-backdrop-filter: blur(12px);\n      border-bottom: 1px solid var(--color-border);\n    }\n\n    .nav-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 72px;\n      gap: var(--space-6);\n    }\n\n    .brand-mark {\n      display: inline-flex;\n      align-items: center;\n      gap: var(--space-3);\n      font-family: var(--font-heading);\n      font-size: 1.125rem;\n      letter-spacing: 0.14em;\n      text-transform: uppercase;\n      font-weight: 400;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: var(--space-8);\n      list-style: none;\n      margin: 0;\n      padding: 0;\n    }\n\n    .nav-links a {\n      font-size: var(--text-sm);\n      color: var(--color-ink-muted);\n      letter-spacing: 0.04em;\n      transition: color var(--duration-exit) var(--ease-out-quint);\n    }\n\n    .nav-links a:hover {\n      color: var(--color-ink);\n    }\n\n    .nav-actions {\n      display: flex;\n      align-items: center;\n      gap: var(--space-4);\n    }\n\n    .bag-btn {\n      display: inline-flex;\n      align-items: center;\n      gap: var(--space-2);\n      background: transparent;\n      border: 1px solid var(--color-border-strong);\n      border-radius: var(--radius-pill);\n      padding: var(--space-2) var(--space-4);\n      font-size: var(--text-sm);\n      color: var(--color-ink);\n      cursor: pointer;\n      transition: border-color var(--duration-exit) var(--ease-out-quint),\n                  background-color var(--duration-exit) var(--ease-out-quint);\n    }\n\n    .bag-btn:hover {\n      border-color: var(--color-ink);\n      background-color: var(--color-surface-mist);\n    }\n\n    .bag-count {\n      font-variant-numeric: tabular-nums;\n      font-weight: 600;\n    }\n\n    /* Hero Section */\n    .hero {\n      padding-block: var(--space-16) var(--space-20);\n      border-bottom: 1px solid var(--color-border);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);\n      gap: var(--space-12);\n      align-items: center;\n    }\n\n    .eyebrow {\n      display: inline-flex;\n      align-items: center;\n      gap: var(--space-2);\n      font-size: var(--text-xs);\n      letter-spacing: 0.16em;\n      text-transform: uppercase;\n      color: var(--color-gold-600);\n      margin-bottom: var(--space-5);\n      font-weight: 600;\n    }\n\n    .hero-title {\n      font-family: var(--font-heading);\n      font-size: var(--text-display);\n      line-height: 1.06;\n      letter-spacing: -0.02em;\n      font-weight: 400;\n      margin: 0 0 var(--space-6);\n    }\n\n    .hero-title em {\n      font-style: italic;\n      color: var(--color-gold-600);\n    }\n\n    .hero-lead {\n      font-size: var(--text-lg);\n      color: var(--col",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:L",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "gemini-4-hydrogen-low__C1_devkit__task2.1__r2"
+}

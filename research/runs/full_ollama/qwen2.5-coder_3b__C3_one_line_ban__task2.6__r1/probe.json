@@ -1,0 +1,81 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#ffffff",
+  "bodyLum": 1,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#283648",
+  "heroHasGradient": true,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 7,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 88,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Arial', sans-serif;\n            margin: 0;\n            padding: 0;\n            background: linear-gradient(to bottom, #30475a, #4ca14c);\n            color: white;\n            text-align: center;\n        }\n        header, footer {\n            background-color: #283648;\n            color: white;\n            padding: 20px 0;\n            width: 100%;\n        }\n        main {\n            padding: 50px;\n            max-width: 800px;\n            margin: auto;\n        }\n        h1, h2 {\n            color: #4ca14c;\n        }\n        .feature {\n            display: flex;\n            justify-content: space-around;\n            align-items: center;\n            padding: 30px 0;\n        }\n        .icon {\n            width: 50px;\n            height: 50px;\n            background-color: white;\n            border-radius: 50%;\n            margin-bottom: 10px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "footer:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "qwen2.5-coder_3b__C3_one_line_ban__task2.6__r1"
+}

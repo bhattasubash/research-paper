@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riverside University | Liberal Arts &amp; Sciences</title>
+  <style>
+    :root {
+      --navy: #142838;
+      --navy-deep: #0d1b26;
+      --slate: #2b4257;
+      --teal: #2a6b6b;
+      --terracotta: #b8532a;
+      --terracotta-hover: #9e431f;
+      --gold: #c9973b;
+      --ivory: #faf8f4;
+      --sand: #f1ede4;
+      --border: #e2dcd0;
+      --text: #1e293b;
+      --muted: #5b6775;
+      --white: #ffffff;
+      --radius: 10px;
+      --shadow-sm: 0 2px 8px rgba(20, 40, 56, 0.06);
+      --shadow-md: 0 10px 30px rgba(20, 40, 56, 0.1);
+      --font-serif: Georgia, "Times New Roman", Times, serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      color: var(--text);
+      background: var(--ivory);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute; left: -9999px; top: 0;
+      background: var(--terracotta); color: var(--white);
+      padding: 10px 16px; z-index: 1000; font-weight: 600;
+    }
+    .skip-link:focus { left: 12px; top: 12px; border-radius: 6px; }
+
+    /* Top Audience Utility Bar */
+    .utility-bar {
+      background: var(--navy-deep);
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 0.82rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .utility-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 40px;
+      flex-wrap: wrap;
+      padding: 6px 0;
+    }
+    .audience-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .audience-label {
+      color: rgba(255, 255, 255, 0.6);
+      margin-right: 4px;
+      font-weight: 500;
+    }
+    .audience-btn {
+      color: rgba(255, 255, 255, 0.85);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      transition: background 0.2s, color 0.2s;
+    }
+    .audience-btn:hover { background: rgba(255, 255, 255, 0.12); color: var(--white); }
+    .audience-btn.active {
+      background: var(--terracotta);
+      color: var(--white);
+      font-weight: 600;
+    }
+    .utility-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .utility-link {
+      color: rgba(255, 255, 255, 0.85);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.8rem;
+    }
+    .utility-link:hover { color: var(--white); text-decoration: underline; }
+
+    /* Main Header */
+    .site-header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: var(--shadow-sm);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-text { display: flex; flex-direction: column; }
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.01em;
+      line-height: 1.15;
+    }
+    .brand-sub {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+    }
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .main-nav a {
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--navy);
+      padding: 6px 0;
+      border-bottom: 2px solid transparent;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .main-nav a:hover { color: var(--terracotta); border-bottom-color: var(--terracotta); }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 7px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .btn-primary {
+      background: var(--terracotta);
+      color: var(--white);
+    }
+    .btn-primary:hover { background: var(--terracotta-hover); transform: translateY(-1px); }
+    .btn-outline {
+      border: 1.5px solid var(--navy);
+      color: var(--navy);
+      background: transparent;
+    }
+    .btn-outline:hover { background: var(--navy); color: var(--white); }
+    .btn-light {
+      background: var(--white);
+      color: var(--navy);
+    }
+    .btn-light:hover { background: var(--sand); }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #1d3a4f 60%, #244a54 100%);
+      color: var(--white);
+      padding: 56px 0 64px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #f3c87b;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.6vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 56ch;
+      margin-bottom: 24px;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .hero-search {
+      display: flex;
+      background: var(--white);
+      border-radius: 8px;
+      padding: 5px;
+      max-width: 520px;
+      box-shadow: var(--shadow-md);
+    }
+    .hero-search input {
+      flex: 1;
+      border: none;
+      outline: none;
+      padding: 10px 14px;
+      font-size: 0.95rem;
+      color: var(--text);
+      background: transparent;
+    }
+    .hero-search button {
+      background: var(--navy);
+      color: var(--white);
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    .hero-search button:hover { background: var(--terracotta); }
+
+    .hero-visual {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 20px;
+      backdrop-filter: blur(6px);
+    }
+    .hero-visual svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .hero-caption {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.75);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Audience Hub (Dynamic Role-Based Gateway) */
+    .audience-hub {
+      margin-top: -28px;
+      position: relative;
+      z-index: 10;
+      margin-bottom: 56px;
+    }
+    .hub-card {
+      background: var(--white);
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+    .hub-tabs {
+      display: flex;
+      background: var(--sand);
+      border-bottom: 1px solid var(--border);
+      overflow-x: auto;
+    }
+    .hub-tab {
+      flex: 1;
+      min-width: 150px;
+      padding: 15px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--muted);
+      border-bottom: 3px solid transparent;
+      transition: all 0.2s;
+      text-align: center;
+      white-space: nowrap;
+    }
+    .hub-tab:hover { color: var(--navy); background: rgba(255, 255, 255, 0.5); }
+    .hub-tab.active {
+      color: var(--navy);
+      background: var(--white);
+      border-bottom-color: var(--terracotta);
+    }
+    .hub-body {
+      padding: 28px;
+    }
+    .hub-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+    .hub-header h2 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      color: var(--navy);
+    }
+    .hub-header p { color: var(--muted); font-size: 0.95rem; }
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .resource-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      background: var(--ivory);
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .resource-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--terracotta);
+      box-shadow: var(--shadow-sm);
+      background: var(--white);
+    }
+    .resource-tag {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+      font-weight: 700;
+    }
+    .resource-card h3 {
+      font-size: 1.02rem;
+      color: var(--navy);
+      margin: 4px 0;
+    }
+    .resource-card p {
+      font-size: 0.86rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .resource-link {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--terracotta);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* Search Results Drawer */
+    .search-results {
+      margin-top: 16px;
+      padding: 16px;
+      background: var(--sand);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      display: none;
+    }
+    .search-results.open { display: block; }
+    .search-results-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .search-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 10px;
+    }
+    .search-item {
+      background: var(--white);
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-size: 0.86rem;
+    }
+    .search-item strong { display: block; color: var(--navy); }
+    .search-item span { font-size: 0.76rem; color: var(--teal); font-weight: 600; }
+
+    /* Stats Band */
+    .stats-band {
+      background: var(--navy);
+      color: var(--white);
+      padding: 40px 0;
+      margin-bottom: 64px;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      text-align: center;
+    }
+    .stat-num {
+      font-family: var(--font-serif);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #f3c87b;
+      line-height: 1.1;
+    }
+    .stat-label {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.82);
+      margin-top: 6px;
+    }
+
+    /* Section Headings */
+    .section { margin-bottom: 64px; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      color: var(--navy);
+    }
+    .section-head p { color: var(--muted); max-width: 58ch; }
+
+    /* Academic Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .pillar-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .pillar-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--sand);
+      color: var(--terracotta);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    .pillar-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .pillar-card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 14px; }
+
+    /* News & Events */
+    .filter-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+    .filter-pill {
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--white);
+      color: var(--muted);
+    }
+    .filter-pill.active {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+    }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .news-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .news-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .news-badge { color: var(--terracotta); text-transform: uppercase; letter-spacing: 0.06em; }
+    .news-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      color: var(--navy);
+      line-height: 1.35;
+    }
+    .news-card p { font-size: 0.88rem; color: var(--muted); }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy-deep);
+      color: rgba(255, 255, 255, 0.82);
+      padding: 52px 0 28px;
+      font-size: 0.88rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 32px;
+      margin-bottom: 36px;
+    }
+    .footer-title {
+      color: var(--white);
+      font-weight: 700;
+      margin-bottom: 12px;
+      font-size: 0.95rem;
+    }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .footer-links a:hover { color: var(--white); text-decoration: underline; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hub-grid { grid-template-columns: repeat(2, 1fr); }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .pillars-grid, .news-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .main-nav { display: none; }
+    }
+    @media (max-width: 560px) {
+      .hub-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Audience Utility Bar -->
+  <div class="utility-bar" role="region" aria-label="Audience quick switcher">
+    <div class="container utility-inner">
+      <div class="audience-nav">
+        <span class="audience-label">I am a:</span>
+        <button class="audience-btn active" data-audience="prospective">Prospective Student</button>
+        <button class="audience-btn" data-audience="current">Current Student</button>
+        <button class="audience-btn" data-audience="faculty">Faculty &amp; Staff</button>
+        <button class="audience-btn" data-audience="alumni">Alumni</button>
+        <button class="audience-btn" data-audience="parents">Parents &amp; Families</button>
+      </div>
+      <div class="utility-right">
+        <a class="utility-link" href="#audience-hub">Campus Directory</a>
+        <a class="utility-link" href="#footer">Emergency &amp; Safety</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Brand Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="8" fill="#142838"/>
+          <path d="M10 12h20v10c0 6.5-4.5 11-10 13-5.5-2-10-6.5-10-13V12z" stroke="#f3c87b" stroke-width="2" fill="#1d3a4f"/>
+          <path d="M13 21c2.5-2 4.5-2 7 0s4.5 2 7 0" stroke="#b8532a" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M13 25c2.5-1.5 4.5-1.5 7 0s4.5 1.5 7 0" stroke="#f3c87b" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Riverside University</span>
+          <span class="brand-sub">Est. 1892 &bull; Liberal Arts &amp; Sciences</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#academics">Academics</a>
+        <a href="#audience-hub">Admissions &amp; Aid</a>
+        <a href="#audience-hub">Campus Life</a>
+        <a href="#news">News &amp; Events</a>
+        <a href="#footer">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-outline" href="#audience-hub" id="portalBtn">MyRiverside</a>
+        <a class="btn btn-primary" href="#audience-hub">Apply</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow">8,000 Students &bull; 65+ Majors &bull; Riverbend Campus</span>
+          <h1>Where Inquiry Meets Purpose</h1>
+          <p>
+            A vibrant mid-sized liberal arts university uniting close faculty mentorship,
+            hands-on research, and a welcoming residential community.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#audience-hub" onclick="setAudience('prospective')">Explore Programs</a>
+            <a class="btn btn-light" href="#audience-hub" onclick="setAudience('current')">Student Portal</a>
+          </div>
+          <form class="hero-search" id="searchForm" role="search">
+            <input type="search" id="searchInput" placeholder="Search majors, schedules, financial aid, faculty tools..." aria-label="Search Riverside University" />
+            <button type="submit">Search</button>
+          </form>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustration of Riverside University Old Main and Riverfront">
+          <svg viewBox="0 0 480 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="480" height="300" rx="8" fill="#122433"/>
+            <circle cx="390" cy="64" r="28" fill="#f3c87b" fill-opacity="0.22"/>
+            <circle cx="390" cy="64" r="18" fill="#f3c87b" fill-opacity="0.45"/>
+            <!-- Campus buildings -->
+            <rect x="60" y="130" width="90" height="100" fill="#1e3c52" stroke="#3c627d"/>
+            <polygon points="55,130 105,92 155,130" fill="#b8532a"/>
+            <rect x="170" y="100" width="140" height="130" fill="#254861" stroke="#477291"/>
+            <polygon points="162,100 240,56 318,100" fill="#b8532a"/>
+            <rect x="225" y="165" width="30" height="65" rx="15" fill="#f3c87b" fill-opacity="0.85"/>
+            <rect x="330" y="138" width="90" height="92" fill="#1e3c52" stroke="#3c627d"/>
+            <polygon points="325,138 375,104 425,138" fill="#b8532a"/>
+            <!-- Windows -->
+            <g fill="#f3c87b" fill-opacity="0.65">
+              <rect x="80" y="150" width="14" height="22" rx="2"/>
+              <rect x="116" y="150" width="14" height="22" rx="2"/>
+              <rect x="192" y="122" width="16" height="26" rx="2"/>
+              <rect x="232" y="122" width="16" height="26" rx="2"/>
+              <rect x="272" y="122" width="16" height="26" rx="2"/>
+              <rect x="350" y="156" width="14" height="22" rx="2"/>
+              <rect x="386" y="156" width="14" height="22" rx="2"/>
+            </g>
+            <!-- Riverfront -->
+            <rect x="0" y="230" width="480" height="70" fill="#1a4e57"/>
+            <path d="M0 250 Q 120 238 240 250 T 480 250" stroke="#7ec4c4" stroke-width="2" stroke-opacity="0.5"/>
+            <path d="M0 272 Q 120 260 240 272 T 480 272" stroke="#7ec4c4" stroke-width="2" stroke-opacity="0.35"/>
+          </svg>
+          <div class="hero-caption">
+            <span>Old Main &amp; Riverbend Quad</span>
+            <span>Fall Semester &bull; Open Campus</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Audience Hub -->
+    <section class="audience-hub" id="audience-hub" aria-label="Role-based quick access">
+      <div class="container">
+        <div class="hub-card">
+          <div class="hub-tabs" role="tablist" aria-label="Select your role">
+            <button class="hub-tab active" role="tab" aria-selected="true" data-audience="prospective">Prospective Students</button>
+            <button class="hub-tab" role="tab" aria-selected="false" data-audience="current">Current Students</button>
+            <button class="hub-tab" role="tab" aria-selected="false" data-audience="faculty">Faculty &amp; Staff</button>
+            <button class="hub-tab" role="tab" aria-selected="false" data-audience="alumni">Alumni</button>
+            <button class="hub-tab" role="tab" aria-selected="false" data-audience="parents">Parents &amp; Families</button>
+          </div>
+
+          <div class="hub-body">
+            <div class="hub-header">
+              <div>
+                <h2 id="hubTitle">For Prospective Students</h2>
+                <p id="hubSubtitle">Discover 65+ liberal arts majors, campus life, and how to apply.</p>
+              </div>
+              <a class="btn btn-outline" id="hubAction" href="#academics">Request Info</a>
+            </div>
+
+            <div class="hub-grid" id="hubGrid"></div>
+
+            <div class="search-results" id="searchResults" aria-live="polite">
+              <div class="search-results-header">
+                <span id="searchCount">Search results</span>
+                <button type="button" id="clearSearch" style="color:var(--terracotta);font-weight:600;">Clear</button>
+              </div>
+              <div class="search-list" id="searchList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Institutional Stats -->
+    <section class="stats-band" aria-label="Riverside University by the numbers">
+      <div class="container stats-grid">
+        <div>
+          <div class="stat-num">8,000</div>
+          <div class="stat-label">Undergraduate &amp; Graduate Students</div>
+        </div>
+        <div>
+          <div class="stat-num">11:1</div>
+          <div class="stat-label">Student-to-Faculty Ratio</div>
+        </div>
+        <div>
+          <div class="stat-num">65+</div>
+          <div class="stat-label">Majors, Minors &amp; Honors Tracks</div>
+        </div>
+        <div>
+          <div class="stat-num">94%</div>
+          <div class="stat-label">Employed or in Grad School within 6 Months</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cohesive Brand Pillars -->
+    <section class="section" id="academics">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>The Riverside Liberal Arts Experience</h2>
+            <p>One unified academic community connecting classroom inquiry, research, and civic life.</p>
+          </div>
+        </div>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              </svg>
+            </div>
+            <h3>Interdisciplinary Academics</h3>
+            <p>From Environmental Humanities to Data Science, pair deep disciplinary study with cross-field seminars.</p>
+            <a class="resource-link" href="#audience-hub" onclick="setAudience('prospective')">Browse Majors &rarr;</a>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+            </div>
+            <h3>Student-Centered Support</h3>
+            <p>24/7 campus safety, advising, wellness, and career coaching designed to help every student thrive.</p>
+            <a class="resource-link" href="#audience-hub" onclick="setAudience('current')">Student Services &rarr;</a>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Lifelong Community</h3>
+            <p>A global network of 42,000+ alumni mentoring students, funding scholarships, and shaping communities.</p>
+            <a class="resource-link" href="#audience-hub" onclick="setAudience('alumni')">Alumni Network &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- News & Events -->
+    <section class="section" id="news">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Campus News &amp; Upcoming Events</h2>
+            <p>Highlights across research, student life, alumni, and family programming.</p>
+          </div>
+          <div class="filter-pills" role="group" aria-label="Filter news">
+            <button class="filter-pill active" data-filter="all">All</button>
+            <button class="filter-pill" data-filter="academics">Academics</button>
+            <button class="filter-pill" data-filter="campus">Campus Life</button>
+            <button class="filter-pill" data-filter="alumni">Alumni &amp; Giving</button>
+          </div>
+        </div>
+        <div class="news-grid" id="newsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">Riverside University</div>
+          <p>100 Riverbend Way, Riverside, NY 12500<br/>Main Switchboard: (555) 234-8000<br/>Campus Safety (24/7): (555) 234-9111</p>
+        </div>
+        <div>
+          <div class="footer-title">Prospective &amp; Parents</div>
+          <ul class="footer-links">
+            <li><a href="#audience-hub" onclick="setAudience('prospective')">Admissions &amp; Visits</a></li>
+            <li><a href="#audience-hub" onclick="setAudience('parents')">Financial Aid &amp; Tuition</a></li>
+            <li><a href="#audience-hub" onclick="setAudience('parents')">Campus Safety Report</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Campus Portals</div>
+          <ul class="footer-links">
+            <li><a href="#audience-hub" onclick="setAudience('current')">Student Schedule &amp; Grades</a></li>
+            <li><a href="#audience-hub" onclick="setAudience('faculty')">Faculty Course Tools</a></li>
+            <li><a href="#audience-hub" onclick="setAudience('current')">Library &amp; IT Help</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Alumni &amp; Giving</div>
+          <ul class="footer-links">
+            <li><a href="#audience-hub" onclick="setAudience('alumni')">Make a Gift</a></li>
+            <li><a href="#audience-hub" onclick="setAudience('alumni')">Alumni Magazine</a></li>
+            <li><a href="#news">Homecoming Weekend</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Riverside University. All rights reserved.</span>
+        <span>Accessibility &bull; Privacy Policy &bull; Non-Discrimination Statement</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const AUDIENCE_DATA = {
+      prospective: {
+        title: "For Prospective Students",
+        subtitle: "Discover 65+ liberal arts majors, residential life, and how to apply.",
+        cta: "Schedule a Visit",
+        cards: [
+          { tag: "Academics", title: "Majors & Programs", desc: "Explore 65+ undergraduate majors, honors tracks, and pre-professional advising.", link: "Browse Catalog" },
+          { tag: "Campus Life", title: "Housing, Clubs & Athletics", desc: "120+ student organizations, 18 varsity teams, and guaranteed 4-year housing.", link: "See Student Life" },
+          { tag: "Admissions", title: "Apply & Deadlines", desc: "Early Decision, Regular Decision, and test-optional application checklist.", link: "Start Application" },
+          { tag: "Affordability", title: "Merit Scholarships", desc: "88% of incoming students receive merit or need-based financial aid.", link: "Estimate Aid" }
+        ]
+      },
+      current: {
+        title: "For Current Students",
+        subtitle: "Quick access to your courses, grades, dining, and campus support.",
+        cta: "Open MyRiverside",
+        cards: [
+          { tag: "Academics", title: "Course Schedule & Registration", desc: "View your weekly timetable, add/drop classes, and check degree progress.", link: "Open Scheduler" },
+          { tag: "Portal", title: "Grades & Canvas LMS", desc: "Check midterm/final grades, syllabi, and assignment submissions.", link: "Go to Canvas" },
+          { tag: "Services", title: "Health, Counseling & Advising", desc: "Book wellness appointments, tutoring, or academic advising sessions.", link: "Book Appointment" },
+          { tag: "Daily Life", title: "Dining Menus & Campus Map", desc: "Live dining hall hours, shuttle tracker, and building directory.", link: "View Campus Info" }
+        ]
+      },
+      faculty: {
+        title: "For Faculty & Staff",
+        subtitle: "Teaching resources, course management, governance, and research support.",
+        cta: "Faculty Portal",
+        cards: [
+          { tag: "Teaching", title: "Course Management & Roster", desc: "Manage syllabi, submit final grades, and message enrolled students.", link: "Manage Courses" },
+          { tag: "Research", title: "Grants & Sponsored Programs", desc: "Internal research stipends, IRB protocols, and external grant support.", link: "Research Office" },
+          { tag: "Technology", title: "Classroom AV & IT Helpdesk", desc: "Request classroom tech support, software licenses, and Canvas training.", link: "IT Support" },
+          { tag: "Administration", title: "HR, Payroll & Governance", desc: "Benefits portal, faculty senate minutes, and sabbatical applications.", link: "HR & Governance" }
+        ]
+      },
+      alumni: {
+        title: "For Alumni",
+        subtitle: "Stay connected with classmates, campus news, and giving opportunities.",
+        cta: "Make a Gift",
+        cards: [
+          { tag: "Giving", title: "Support the Annual Fund", desc: "Directly fund student scholarships, faculty research, and campus initiatives.", link: "Give Today" },
+          { tag: "News", title: "Riverside Magazine", desc: "Read alumni profiles, faculty breakthroughs, and campus updates.", link: "Read Stories" },
+          { tag: "Events", title: "Homecoming & Regional Chapters", desc: "Register for reunion weekend or connect with chapters in 30+ cities.", link: "View Events" },
+          { tag: "Career", title: "Alumni Career Network", desc: "Mentor current seniors or post internships and full-time roles.", link: "Join Network" }
+        ]
+      },
+      parents: {
+        title: "For Parents & Families",
+        subtitle: "Essential information on campus safety, billing, aid, and family events.",
+        cta: "Family Portal",
+        cards: [
+          { tag: "Safety", title: "Campus Safety & Alerts", desc: "24/7 campus police, blue-light system, and emergency alert sign-up.", link: "Safety Resources" },
+          { tag: "Finance", title: "Financial Aid & Tuition Billing", desc: "Payment plans, FAFSA updates, and authorized payer portal access.", link: "Billing & Aid" },
+          { tag: "Dates", title: "Academic Calendar", desc: "Move-in days, family weekend, exam schedules, and break dates.", link: "View Calendar" },
+          { tag: "Community", title: "Parent & Family Association", desc: "Monthly newsletters, regional meetups, and student transition guides.", link: "Join Association" }
+        ]
+      }
+    };
+
+    const NEWS_DATA = [
+      { category: "academics", date: "Oct 18, 2026", title: "Riverside Launches New Center for Environmental & Data Studies", desc: "A $12M interdisciplinary hub uniting biology, policy, and data science." },
+      { category: "campus", date: "Oct 14, 2026", title: "Fall Family Weekend & Riverbend Arts Festival", desc: "Over 1,400 family members welcomed for open classes, concerts, and athletics." },
+      { category: "alumni", date: "Oct 09, 2026", title: "Alumni Challenge Unlocks 50 New First-Gen Scholarships", desc: "Record participation from the Classes of 1986–2024 expands need-based aid." }
+    ];
+
+    let activeAudience = "prospective";
+
+    function setAudience(key) {
+      if (!AUDIENCE_DATA[key]) return;
+      activeAudience = key;
+
+      document.querySelectorAll("[data-audience]").forEach(btn => {
+        const isMatch = btn.dataset.audience === key;
+        btn.classList.toggle("active", isMatch);
+        if (btn.getAttribute("role") === "tab") {
+          btn.setAttribute("aria-selected", String(isMatch));
+        }
+      });
+
+      const data = AUDIENCE_DATA[key];
+      document.getElementById("hubTitle").textContent = data.title;
+      document.getElementById("hubSubtitle").textContent = data.subtitle;
+      document.getElementById("hubAction").textContent = data.cta;
+
+      const grid = document.getElementById("hubGrid");
+      grid.innerHTML = data.cards.map(card => `
+        <article class="resource-card">
+          <div>
+            <span class="resource-tag">${card.tag}</span>
+            <h3>${card.title}</h3>
+            <p>${card.desc}</p>
+          </div>
+          <a class="resource-link" href="#audience-hub">${card.link} &rarr;</a>
+        </article>
+      `).join("");
+    }
+
+    document.querySelectorAll("[data-audience]").forEach(btn => {
+      btn.addEventListener("click", () => setAudience(btn.dataset.audience));
+    });
+
+    function renderNews(filter = "all") {
+      const items = filter === "all" ? NEWS_DATA : NEWS_DATA.filter(n => n.category === filter);
+      document.getElementById("newsGrid").innerHTML = items.map(item => `
+        <article class="news-card">
+          <div>
+            <div class="news-meta">
+              <span class="news-badge">${item.category}</span>
+              <span>${item.date}</span>
+            </div>
+            <h3>${item.title}</h3>
+            <p>${item.desc}</p>
+          </div>
+          <a class="resource-link" href="#news">Read more &rarr;</a>
+        </article>
+      `).join("");
+    }
+
+    document.querySelectorAll(".filter-pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        document.querySelectorAll(".filter-pill").forEach(p => p.classList.remove("active"));
+        pill.classList.add("active");
+        renderNews(pill.dataset.filter);
+      });
+    });
+
+    // Role-aware client-side search across all audiences
+    document.getElementById("searchForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const box = document.getElementById("searchResults");
+      const list = document.getElementById("searchList");
+      if (!q) { box.classList.remove("open"); return; }
+
+      const matches = [];
+      Object.entries(AUDIENCE_DATA).forEach(([role, group]) => {
+        group.cards.forEach(c => {
+          const hay = `${c.title} ${c.desc} ${c.tag} ${group.title}`.toLowerCase();
+          if (hay.includes(q)) {
+            matches.push({ role, groupTitle: group.title, ...c });
+          }
+        });
+      });
+
+      document.getElementById("searchCount").textContent = `${matches.length} result${matches.length === 1 ? "" : "s"} for "${q}"`;
+      list.innerHTML = matches.length
+        ? matches.map(m => `
+            <div class="search-item">
+              <span>${m.groupTitle} &bull; ${m.tag}</span>
+              <strong>${m.title}</strong>
+              <p style="color:var(--muted);margin-top:4px;">${m.desc}</p>
+            </div>
+          `).join("")
+        : `<div class="search-item">No exact matches found. Try "aid", "schedule", "safety", or "giving".</div>`;
+      box.classList.add("open");
+      document.getElementById("audience-hub").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    document.getElementById("clearSearch").addEventListener("click", () => {
+      document.getElementById("searchInput").value = "";
+      document.getElementById("searchResults").classList.remove("open");
+    });
+
+    setAudience("prospective");
+    renderNews("all");
+  </script>
+</body>
+</html>

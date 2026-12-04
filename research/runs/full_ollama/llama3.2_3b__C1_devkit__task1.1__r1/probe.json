@@ -1,0 +1,128 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f5f7",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9143269331086399,
+  "bodyFont": "Lato, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Lato, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f5f5f7",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 119,
+  "styleTextSample": "\n\n    /* Color Scheme */\n    body {\n      background-color: #F5F5F7;\n      font-family: 'Lato', sans-serif;\n    }\n\n    /* Hero Section */\n    header {\n      padding: 2rem;\n      text-align: center;\n      color: #333;\n    }\n    header img {\n      width: 100%;\n      height: auto;\n      border-radius: 0.5rem;\n    }\n\n    /* Welcome Message */\n    section {\n      margin-bottom: 1rem;\n    }\n\n    h2 {\n      font-weight: bold;\n      margin-bottom: 0.25rem;\n    }\n    p {\n      color: #666;\n      line-height: 1.5;\n    }\n\n    /* Menu and About Us */\n    ul {\n      list-style-type: none;\n      padding: 0;\n      margin: 0;\n    }\n    li {\n      display: inline-block;\n      margin-right: 0.25rem;\n    }\n    li:last-child {\n      margin-right: 0;\n    }\n\n    /* Call-to-Action */\n    button {\n      background-color: #333;\n      color: #FFF;\n      border: none;\n      padding: 0.5rem 1rem;\n      font-size: 1rem;\n      cursor: pointer;\n    }\n    button:hover {\n      background-color: #444;\n    }\n\n    /* Testimonials */\n    ul {\n      list-style-type: none;\n      padding: 0;\n      margin: 0;\n    }\n    li {\n      display: inline-block;\n      margin-right: 1rem;\n    }\n    li:last-child {\n      margin-right: 0;\n    }\n\n    /* Responsive Design */\n    @media (max-width: 768px) {\n      header {\n        padding: 1rem;\n      }\n      h2 {\n        font-size: 1.25rem;\n      }\n      p {\n        line-height: 1.5;\n      }\n      button {\n        padding: 0.75rem 1.25rem;\n      }\n    }\n\n    @media (max-width: 480px) {\n      header {\n        padding: 0.75rem;\n      }\n      h2 {\n        font-size: 1rem;\n      }\n      p {\n        line-height: 1.5;\n      }\n      button {\n        padding: 0.25rem 0.5rem;\n      }\n    }\n  ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h3:S",
+            "children": []
+          },
+          {
+            "label": "ul:S",
+            "children": []
+          },
+          {
+            "label": "h3:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h3:S",
+            "children": []
+          },
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "llama3.2_3b__C1_devkit__task1.1__r1"
+}

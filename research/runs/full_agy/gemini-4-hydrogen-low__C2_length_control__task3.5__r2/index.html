@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProjectMaster Enterprise — Fortune 500 Portfolio & Program Governance</title>
+  <style>
+    :root {
+      --bg-dark: #090e1a;
+      --bg-navy: #0f172a;
+      --bg-slate: #1e293b;
+      --bg-light: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --border-dark: #334155;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-light: #94a3b8;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --indigo: #4f46e5;
+      --success: #10b981;
+      --success-bg: #d1fae5;
+      --warning: #f59e0b;
+      --warning-bg: #fef3c7;
+      --danger: #ef4444;
+      --danger-bg: #fee2e2;
+      --radius: 10px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 20px 40px -15px rgba(2, 6, 23, 0.35);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--text-main);
+      background: var(--bg-light);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(9, 14, 26, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+    }
+
+    .brand-badge {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: rgba(37, 99, 235, 0.25);
+      color: #93c5fd;
+      border: 1px solid rgba(59, 130, 246, 0.4);
+      padding: 0.15rem 0.45rem;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.55rem 1.1rem;
+      border-radius: 7px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: #e2e8f0;
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--text-main);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      background: #f1f5f9;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: radial-gradient(circle at 75% 20%, rgba(37, 99, 235, 0.22), transparent 45%),
+                  radial-gradient(circle at 20% 80%, rgba(79, 70, 229, 0.18), transparent 45%),
+                  var(--bg-dark);
+      color: #fff;
+      padding: 4.5rem 1.5rem 5rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .hero-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 1.15fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #93c5fd;
+      background: rgba(37, 99, 235, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 3.6vw, 3.15rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+      margin-bottom: 1.15rem;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+      max-width: 560px;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .hero-stat span {
+      font-size: 0.78rem;
+      color: var(--text-light);
+    }
+
+    /* Interactive Role-Adaptive Console */
+    .console-card {
+      background: var(--bg-navy);
+      border: 1px solid var(--border-dark);
+      border-radius: 14px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .console-header {
+      background: rgba(30, 41, 59, 0.75);
+      padding: 0.85rem 1.1rem;
+      border-bottom: 1px solid var(--border-dark);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .console-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 8px var(--success);
+    }
+
+    .role-tabs {
+      display: flex;
+      gap: 0.35rem;
+      background: #090e1a;
+      padding: 0.25rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-dark);
+    }
+
+    .role-tab {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.35rem 0.65rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .role-tab.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .console-body {
+      padding: 1.25rem;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .kpi-box {
+      background: rgba(30, 41, 59, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 8px;
+      padding: 0.8rem;
+    }
+
+    .kpi-label {
+      font-size: 0.7rem;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.25rem;
+    }
+
+    .kpi-val {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .kpi-delta {
+      font-size: 0.72rem;
+      margin-top: 0.15rem;
+    }
+
+    .delta-up { color: #34d399; }
+    .delta-warn { color: #fbbf24; }
+
+    .console-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .console-row {
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 8px;
+      padding: 0.7rem 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.82rem;
+    }
+
+    .console-row-main strong {
+      display: block;
+      color: #f8fafc;
+      font-weight: 600;
+    }
+
+    .console-row-main span {
+      font-size: 0.74rem;
+      color: #94a3b8;
+    }
+
+    .badge {
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge-green { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
+    .badge-amber { background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
+    .badge-red { background: rgba(239, 68, 68, 0.15); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.3); }
+    .badge-blue { background: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
+
+    /* Sections */
+    .section {
+      padding: 4.5rem 1.5rem;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      max-width: 720px;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.75rem;
+      color: var(--text-main);
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* Capabilities Grid */
+    .cap-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+    }
+
+    .cap-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .cap-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .cap-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      background: #eff6ff;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .cap-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+    }
+
+    .cap-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    /* Portfolio & Governance Workbench */
+    .workbench-wrap {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .workbench-bar {
+      padding: 1rem 1.35rem;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .filter-group {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 0.4rem 0.85rem;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--bg-navy);
+      color: #fff;
+      border-color: var(--bg-navy);
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      text-align: left;
+    }
+
+    th {
+      background: #f8fafc;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.85rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .progress-track {
+      width: 110px;
+      height: 7px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      display: inline-block;
+      vertical-align: middle;
+      margin-right: 0.5rem;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 999px;
+    }
+
+    /* Two-column Governance & Audit Section */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    .panel-sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .approval-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      margin-bottom: 0.85rem;
+      background: #f8fafc;
+    }
+
+    .approval-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .approval-actions {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+    }
+
+    .btn-sm {
+      padding: 0.35rem 0.75rem;
+      font-size: 0.78rem;
+      border-radius: 5px;
+    }
+
+    .audit-log {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      background: var(--bg-navy);
+      color: #cbd5e1;
+      border-radius: 8px;
+      padding: 1rem;
+      max-height: 270px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .audit-entry {
+      border-left: 2px solid var(--primary);
+      padding-left: 0.65rem;
+      line-height: 1.45;
+    }
+
+    .audit-time {
+      color: #60a5fa;
+    }
+
+    /* Integrations */
+    .integrations-bar {
+      background: var(--bg-navy);
+      color: #fff;
+      padding: 4rem 1.5rem;
+    }
+
+    .integrations-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .int-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .int-card {
+      background: rgba(30, 41, 59, 0.7);
+      border: 1px solid var(--border-dark);
+      border-radius: 10px;
+      padding: 1.2rem;
+      text-align: center;
+    }
+
+    .int-card strong {
+      display: block;
+      font-size: 0.95rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .int-card span {
+      font-size: 0.76rem;
+      color: var(--text-light);
+    }
+
+    /* Footer */
+    footer {
+      background: #050811;
+      color: #94a3b8;
+      padding: 2.5rem 1.5rem;
+      font-size: 0.84rem;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: #fff;
+      border-radius: 12px;
+      max-width: 460px;
+      width: 100%;
+      padding: 1.75rem;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal h3 {
+      margin-bottom: 0.4rem;
+    }
+
+    .modal p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+    }
+
+    .form-group {
+      margin-bottom: 0.9rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 0.55rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-inner,
+      .split-grid {
+        grid-template-columns: 1fr;
+      }
+      .cap-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .int-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      nav {
+        display: none;
+      }
+      .cap-grid,
+      .kpi-grid,
+      .int-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect width="28" height="28" rx="6" fill="#2563EB"/>
+          <path d="M7 19V9h5.5a3.5 3.5 0 0 1 0 7H7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M16 19v-7l3 4 3-4v7" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        ProjectMaster <span class="brand-badge">Enterprise</span>
+      </a>
+      <nav>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#portfolio">Portfolio Matrix</a>
+        <a href="#governance">Governance &amp; Audit</a>
+        <a href="#integrations">Integrations</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-ghost" onclick="openModal('sso')">Enterprise SSO</button>
+        <button class="btn btn-primary" onclick="openModal('demo')">Request Executive Demo</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-pill">SOC 2 Type II • ISO 27001 • FedRAMP Ready</div>
+        <h1>Command Multi-Million Dollar Initiatives Without the Complexity.</h1>
+        <p>
+          Built for Fortune 500 enterprises coordinating 50–500 team members across departments, time zones, and external vendors. One unified platform—role-adapted from C-suite boardrooms to daily execution.
+        </p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" onclick="openModal('demo')">Schedule Architecture Review</button>
+          <a href="#portfolio" class="btn btn-ghost">Explore Live Portfolio</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <strong>$42B+</strong>
+            <span>Capital Initiatives Governed</span>
+          </div>
+          <div class="hero-stat">
+            <strong>99.99%</strong>
+            <span>Immutable Audit Uptime</span>
+          </div>
+          <div class="hero-stat">
+            <strong>140+</strong>
+            <span>Countries &amp; Time Zones</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Role-Adaptive Interactive Console -->
+      <div class="console-card" aria-label="Role-Adaptive Platform Preview">
+        <div class="console-header">
+          <div class="console-title">
+            <span class="status-dot"></span>
+            Live Role-Adaptive Workspace
+          </div>
+          <div class="role-tabs" role="tablist">
+            <button class="role-tab active" onclick="switchRole('exec', this)">C-Suite</button>
+            <button class="role-tab" onclick="switchRole('pm', this)">Program Mgr</button>
+            <button class="role-tab" onclick="switchRole('ic', this)">Contributor</button>
+            <button class="role-tab" onclick="switchRole('compliance', this)">Compliance</button>
+          </div>
+        </div>
+        <div class="console-body" id="role-console">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="capabilities">
+    <div class="section-header">
+      <div class="section-eyebrow">Enterprise Architecture</div>
+      <h2 class="section-title">Eight Core Systems Engineered for Scale</h2>
+      <p class="section-desc">
+        Every module shares a single source of truth with granular Role-Based Access Control (RBAC), automated cross-timezone handoffs, and cryptographic audit trails.
+      </p>
+    </div>
+
+    <div class="cap-grid">
+      <div class="cap-card">
+        <div class="cap-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Resource &amp; Capacity Planning</h3>
+        <p>Detect cross-department skill bottlenecks and overallocation across 500-person programs before milestones slip.</p>
+      </div>
+
+      <div class="cap-card">
+        <div class="cap-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <h3>Budget &amp; Approval Workflows</h3>
+        <p>Multi-tier CapEx/OpEx variance tracking with automated VP/CFO sign-off routing synced to SAP.</p>
+      </div>
+
+      <div class="cap-card">
+        <div class="cap-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        </div>
+        <h3>Risk &amp; Mitigation Matrix</h3>
+        <p>Automated dependency-chain impact scoring with pre-approved contingency playbooks and escalation SLAs.</p>
+      </div>
+
+      <div class="cap-card">
+        <div class="cap-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h3>Document Version Control</h3>
+        <p>Locked check-in/check-out for contracts, CAD specs, and M&amp;A playbooks with full diff history.</p>
+      </div>
+
+      <div class="cap-card">
+        <div class="cap-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        </div>
+        <h3>Vendor &amp; External Portals</h3>
+        <p>Scoped external workspaces for contractors and suppliers—zero exposure to internal IP or M&amp;A financials.</p>
+      </div>
+
+      <div class="cap-card">
+        <div class="cap-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Regulatory Compliance</h3>
+        <p>Built-in SOX, HIPAA, GDPR, and OSHA gate checks that block phase transitions until evidence is verified.</p>
+      </div>
+
+      <div class="cap-card">
+        <div class="cap-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3>Multi-Tier Stakeholder Comms</h3>
+        <p>Auto-generated weekly executive briefs, steering committee decks, and timezone-aware team digests.</p>
+      </div>
+
+      <div class="cap-card">
+        <div class="cap-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3>Real-Time Executive Telemetry</h3>
+        <p>Live portfolio RAG health, burn-rate forecasting, and board-ready KPIs without manual spreadsheet rollups.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="portfolio" style="padding-top: 1rem;">
+    <div class="section-header">
+      <div class="section-eyebrow">Live Portfolio Simulation</div>
+      <h2 class="section-title">Global Initiative Command Matrix</h2>
+      <p class="section-desc">
+        Filter active Fortune 500 programs by category to inspect budget allocation, team scale, compliance gates, and RAG health.
+      </p>
+    </div>
+
+    <div class="workbench-wrap">
+      <div class="workbench-bar">
+        <div class="filter-group" role="group" aria-label="Filter initiatives">
+          <button class="filter-btn active" onclick="filterPortfolio('all', this)">All Initiatives (4)</button>
+          <button class="filter-btn" onclick="filterPortfolio('launch', this)">Product Launch</button>
+          <button class="filter-btn" onclick="filterPortfolio('ma', this)">M&amp;A</button>
+          <button class="filter-btn" onclick="filterPortfolio('construction', this)">Facility Build</button>
+          <button class="filter-btn" onclick="filterPortfolio('software', this)">ERP / Software</button>
+        </div>
+        <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Total Active Capital: $312.5M</span>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Initiative Name</th>
+              <th>Team &amp; Vendors</th>
+              <th>Budget / Burn</th>
+              <th>Completion</th>
+              <th>Compliance Gate</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="portfolio-body">
+            <!-- Populated by JS -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="governance" style="padding-top: 1rem;">
+    <div class="section-header">
+      <div class="section-eyebrow">Controls &amp; Traceability</div>
+      <h2 class="section-title">Approval Workflows &amp; Immutable Audit Trail</h2>
+      <p class="section-desc">
+        Test how ProjectMaster enforces financial governance and records every state change for external auditors.
+      </p>
+    </div>
+
+    <div class="split-grid">
+      <div class="panel">
+        <div class="panel-title">Pending Executive Approvals</div>
+        <div class="panel-sub">Multi-tier budget &amp; scope changes requiring RBAC sign-off.</div>
+
+        <div class="approval-item" id="req-1">
+          <div class="approval-top">
+            <div>
+              <strong>CR-4092: APAC Cleanroom HVAC Contingency</strong>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Facility Construction • +$2.4M CapEx • Requested by M. Chen</div>
+            </div>
+            <span class="badge badge-amber" id="req-1-badge">Pending CFO</span>
+          </div>
+          <div class="approval-actions">
+            <button class="btn btn-primary btn-sm" onclick="handleApproval('req-1', 'CR-4092', 'Approved')">Approve</button>
+            <button class="btn btn-outline btn-sm" onclick="handleApproval('req-1', 'CR-4092', 'Escalated')">Escalate to Board</button>
+          </div>
+        </div>
+
+        <div class="approval-item" id="req-2">
+          <div class="approval-top">
+            <div>
+              <strong>CR-4105: SAP S/4HANA Vendor Extension</strong>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">ERP Implementation • +180h External • Requested by R. Patel</div>
+            </div>
+            <span class="badge badge-amber" id="req-2-badge">Pending VP Eng</span>
+          </div>
+          <div class="approval-actions">
+            <button class="btn btn-primary btn-sm" onclick="handleApproval('req-2', 'CR-4105', 'Approved')">Approve</button>
+            <button class="btn btn-outline btn-sm" onclick="handleApproval('req-2', 'CR-4105', 'Escalated')">Escalate to Board</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">Cryptographic Audit Stream</div>
+        <div class="panel-sub">Tamper-evident ledger of permissions, approvals, and document versions.</div>
+        <div class="audit-log" id="audit-log">
+          <div class="audit-entry"><span class="audit-time">[14:12:04 UTC]</span> <strong>SYSTEM</strong> verified SOX Gate #4 for <em>Project Helios (M&amp;A)</em>.</div>
+          <div class="audit-entry"><span class="audit-time">[14:08:51 UTC]</span> <strong>E. Vance (CFO)</strong> exported Q4 Board Portfolio Deck (PDF/A).</div>
+          <div class="audit-entry"><span class="audit-time">[13:55:19 UTC]</span> <strong>SAP-Connector</strong> synced $14.2M PO ledger to <em>Fab-7 Build</em>.</div>
+          <div class="audit-entry"><span class="audit-time">[13:41:02 UTC]</span> <strong>Vendor-Portal</strong> locked <em>MSA_v4.2.pdf</em> (SHA-256: 9f8a...3c1d).</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="integrations-bar" id="integrations">
+    <div class="integrations-inner">
+      <div class="section-eyebrow" style="color: #93c5fd;">Bi-Directional Enterprise Mesh</div>
+      <h2 class="section-title" style="color: #fff;">Native Integration with Your Core Stack</h2>
+      <p style="color: #cbd5e1; max-width: 680px;">
+        Zero-rip-and-replace deployment. ProjectMaster synchronizes financials, CRM pipelines, HR capacity, and engineering backlogs in real time.
+      </p>
+      <div class="int-grid">
+        <div class="int-card">
+          <strong>SAP S/4HANA</strong>
+          <span>CapEx, OpEx &amp; PO Sync</span>
+        </div>
+        <div class="int-card">
+          <strong>Salesforce</strong>
+          <span>GTM &amp; Launch Readiness</span>
+        </div>
+        <div class="int-card">
+          <strong>Workday</strong>
+          <span>Org Chart &amp; Capacity</span>
+        </div>
+        <div class="int-card">
+          <strong>Jira / Azure DevOps</strong>
+          <span>Engineering Dependencies</span>
+        </div>
+        <div class="int-card">
+          <strong>ServiceNow</strong>
+          <span>ITSM &amp; Change Control</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong>ProjectMaster Enterprise</strong> — Global Portfolio &amp; Program Governance</div>
+      <div>SOC 2 Type II • ISO 27001 • GDPR • SAML 2.0 / OIDC</div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <h3 id="modal-title">Request Executive Demo</h3>
+      <p id="modal-desc">Connect with our enterprise solutions architects for a tailored portfolio walkthrough.</p>
+      <form onsubmit="submitModal(event)">
+        <div class="form-group">
+          <label for="work-email">Corporate Email</label>
+          <input type="email" id="work-email" required placeholder="name@company.com" />
+        </div>
+        <div class="form-group">
+          <label for="org-size">Program Scale</label>
+          <select id="org-size">
+            <option>50 – 150 Team Members</option>
+            <option>150 – 500 Team Members</option>
+            <option>500+ Global Portfolio</option>
+          </select>
+        </div>
+        <div style="display: flex; justify-content: flex-end; gap: 0.6rem; margin-top: 1.25rem;">
+          <button type="button" class="btn btn-outline" onclick="closeModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Submit Request</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const roleData = {
+      exec: {
+        kpis: [
+          { label: "Portfolio Health", val: "92% On-Track", delta: "+3.2% vs Q3", cls: "delta-up" },
+          { label: "Capital Burn", val: "$184.2M", delta: "1.4% under budget", cls: "delta-up" },
+          { label: "Compliance Score", val: "99.4%", delta: "2 gates pending", cls: "delta-warn" }
+        ],
+        rows: [
+          { title: "Project Helios — EU Pharma Acquisition", sub: "340 members • $110M • Steering Committee Ready", badge: "On Track", bCls: "badge-green" },
+          { title: "Fab-7 Semiconductor Facility Build", sub: "480 members • $145M • HVAC Vendor Delay", badge: "At Risk", bCls: "badge-amber" },
+          { title: "Global SAP S/4HANA Migration", sub: "210 members • $42M • Cutover in 18 days", badge: "On Track", bCls: "badge-green" }
+        ]
+      },
+      pm: {
+        kpis: [
+          { label: "Critical Path Slip", val: "4 Days", delta: "Fab-7 Cleanroom", cls: "delta-warn" },
+          { label: "Resource Conflicts", val: "7 Alerts", delta: "Cloud Sec & QA", cls: "delta-warn" },
+          { label: "Pending Approvals", val: "2 Items", delta: "$2.4M CapEx", cls: "delta-up" }
+        ],
+        rows: [
+          { title: "Dependency: ERP Cutover -> EMEA Payroll", sub: "Blocked by Data Migration Sign-off • Owner: R. Patel", badge: "Blocked", bCls: "badge-red" },
+          { title: "Resource Conflict: 4 Senior Architects", sub: "Overallocated 135% across Helios & Launch-X", badge: "Rebalance", bCls: "badge-amber" },
+          { title: "Vendor SLA: Apex Logistics", sub: "98.2% on-time delivery • Next audit Nov 12", badge: "Healthy", bCls: "badge-green" }
+        ]
+      },
+      ic: {
+        kpis: [
+          { label: "My Active Tasks", val: "6 Due", delta: "2 due today", cls: "delta-warn" },
+          { label: "Handoff Window", val: "LON → NYC", delta: "Starts in 2h 15m", cls: "delta-up" },
+          { label: "Doc Check-outs", val: "1 Locked", delta: "API_Spec_v3.md", cls: "delta-up" }
+        ],
+        rows: [
+          { title: "Finalize OAuth2 Token Rotation Spec", sub: "Global SAP Migration • Due Today 17:00 EST", badge: "In Progress", bCls: "badge-blue" },
+          { title: "Review Vendor Security Questionnaire", sub: "Project Helios • Assigned by Compliance", badge: "Review", bCls: "badge-amber" },
+          { title: "Upload Q4 Load Test Benchmarks", sub: "Launch-X • Completed & Verified", badge: "Done", bCls: "badge-green" }
+        ]
+      },
+      compliance: {
+        kpis: [
+          { label: "Audit Events (24h)", val: "14,820", delta: "100% signed", cls: "delta-up" },
+          { label: "SOX / ISO Gates", val: "18 / 19", delta: "1 awaiting evidence", cls: "delta-warn" },
+          { label: "Vendor Access", val: "42 External", delta: "Zero-trust scoped", cls: "delta-up" }
+        ],
+        rows: [
+          { title: "SOX Control #4.2 — CapEx Dual-Approval", sub: "Verified across 12/12 Q4 change requests", badge: "Passed", bCls: "badge-green" },
+          { title: "GDPR Data Residency Check (EU-West)", sub: "Awaiting DPO signature for Helios Integration", badge: "Pending", bCls: "badge-amber" },
+          { title: "Vendor Access Expiry: BuildCorp Ltd", sub: "Auto-revokes in 72 hours unless renewed", badge: "Scheduled", bCls: "badge-blue" }
+        ]
+      }
+    };
+
+    function switchRole(role, btn) {
+      document.querySelectorAll('.role-tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      const data = roleData[role];
+      const container = document.getElementById('role-console');
+      container.innerHTML = `
+        <div class="kpi-grid">
+          ${data.kpis.map(k => `
+            <div class="kpi-box">
+              <div class="kpi-label">${k.label}</div>
+              <div class="kpi-val">${k.val}</div>
+              <div class="kpi-delta ${k.cls}">${k.delta}</div>
+            </div>
+          `).join('')}
+        </div>
+        <div class="console-list">
+          ${data.rows.map(r => `
+            <div class="console-row">
+              <div class="console-row-main">
+                <strong>${r.title}</strong>
+                <span>${r.sub}</span>
+              </div>
+              <span class="badge ${r.bCls}">${r.badge}</span>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    const portfolioItems = [
+      { cat: "ma", name: "Project Helios — EU Pharma Acquisition", team: "340 (12 Vendors)", budget: "$110.0M / 64%", pct: 64, gate: "SOX & Antitrust", status: "On Track", sCls: "badge-green" },
+      { cat: "construction", name: "Fab-7 Semiconductor Facility Build", team: "480 (28 Vendors)", budget: "$145.0M / 48%", pct: 48, gate: "OSHA & ISO 14001", status: "At Risk", sCls: "badge-amber" },
+      { cat: "software", name: "Global SAP S/4HANA Cloud Migration", team: "210 (6 Vendors)", budget: "$42.5M / 82%", pct: 82, gate: "SOC 2 & GDPR", status: "On Track", sCls: "badge-green" },
+      { cat: "launch", name: "NextGen EV Battery Product Launch", team: "165 (9 Vendors)", budget: "$15.0M / 91%", pct: 91, gate: "UL & EPA Cert", status: "On Track", sCls: "badge-green" }
+    ];
+
+    function filterPortfolio(cat, btn) {
+      if (btn) {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+      const filtered = cat === 'all' ? portfolioItems : portfolioItems.filter(i => i.cat === cat);
+      document.getElementById('portfolio-body').innerHTML = filtered.map(i => `
+        <tr>
+          <td><strong>${i.name}</strong></td>
+          <td>${i.team}</td>
+          <td>${i.budget}</td>
+          <td>
+            <div class="progress-track"><div class="progress-fill" style="width:${i.pct}%"></div></div>
+            <span>${i.pct}%</span>
+          </td>
+          <td>${i.gate}</td>
+          <td><span class="badge ${i.sCls}">${i.status}</span></td>
+        </tr>
+      `).join('');
+    }
+
+    function handleApproval(id, code, action) {
+      const badge = document.getElementById(id + '-badge');
+      badge.textContent = action;
+      badge.className = 'badge ' + (action === 'Approved' ? 'badge-green' : 'badge-blue');
+      const log = document.getElementById('audit-log');
+      const now = new Date().toISOString().split('T')[1].slice(0, 8);
+      const entry = document.createElement('div');
+      entry.className = 'audit-entry';
+      entry.innerHTML = `<span class="audit-time">[${now} UTC]</span> <strong>Executive User</strong> marked <em>${code}</em> as <strong>${action}</strong>.`;
+      log.prepend(entry);
+    }
+
+    function openModal(type) {
+      const modal = document.getElementById('modal');
+      const title = document.getElementById('modal-title');
+      const desc = document.getElementById('modal-desc');
+      if (type === 'sso') {
+        title.textContent = 'Enterprise SSO Login';
+        desc.textContent = 'Enter your corporate email to route to your Okta, Azure AD, or PingIdentity tenant.';
+      } else {
+        title.textContent = 'Request Executive Demo';
+        desc.textContent = 'Connect with our enterprise solutions architects for a tailored portfolio walkthrough.';
+      }
+      modal.classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.remove('open');
+    }
+
+    function submitModal(e) {
+      e.preventDefault();
+      closeModal();
+      alert('Request received. Your enterprise solutions architect will follow up shortly.');
+    }
+
+    // Initialize defaults
+    switchRole('exec', document.querySelector('.role-tab'));
+    filterPortfolio('all');
+  </script>
+</body>
+</html>

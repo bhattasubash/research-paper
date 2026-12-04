@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedTech Solutions</title>
+    <style>
+        :root {
+            --primary-color: #005687;
+            --accent-color: #FEDCBA;
+            --font-family-body: 'Roboto Condensed', sans-serif;
+            --font-family-display: 'Verdana', sans-serif;
+            --hero-font-family: 'Georgia', serif;
+        }
+        
+        body {
+            font-family: var(--font-family-body);
+            background-color: var(--primary-color);
+            color: #fff;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        
+        .hero {
+            background-color: var(--accent-color);
+            color: #fff;
+            width: 80%;
+            max-width: 1440px;
+            padding: 2rem;
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-family: var(--hero-font-family);
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .content-sections {
+            width: 80%;
+            max-width: 1440px;
+            padding: 2rem;
+        }
+        
+        .section {
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+            padding: 1rem;
+        }
+        
+        .section h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2rem;
+        }
+        
+        .table th, .table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Welcome to MedTech Solutions</h1>
+        <p>Our AI-powered diagnostic tools are revolutionizing cancer detection.</p>
+    </div>
+    
+    <div class="content-sections">
+        <div class="section">
+            <h2>About Us</h2>
+            <p>We're dedicated to providing innovative, evidence-based solutions that help radiologists detect cancer earlier and improve patient outcomes.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Our Team</h2>
+            <p>Our team includes experts in AI, medicine, and healthcare technology. Our commitment to quality and patient care is unwavering.</p>
+        </div>
+        
+        <div class="table">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Event</th>
+                    <th>Venue</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2023-10-05</td>
+                    <td>Award Ceremony</td>
+                    <td>City Hall, New York</td>
+                </tr>
+                <tr>
+                    <td>2023-10-20</td>
+                    <td>Webinar Series</td>
+                    <td>Online</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <script>
+        // Example of interactive behavior for a booking/calculator panel
+        const bookingButton = document.getElementById('booking-button');
+        const bookingPanel = document.getElementById('booking-panel');
+
+        bookingButton.addEventListener('click', function() {
+            if (bookingPanel.style.display === 'block') {
+                bookingPanel.style.display = 'none';
+            } else {
+                bookingPanel.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista - Reserve Your Table</title>
+    <style>
+        :root {
+            --background-color: #96b37d;
+            --text-color: #f4f0e7;
+            --heading-font-family: 'Georgia', 'Times New Roman';
+            --body-font-family: 'Roboto', 'Arial';
+            --hero-bg-color: #ffffff;
+        }
+        body {
+            font-family: var(--body-font-family);
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+        }
+        .container {
+            max-width: 1440px;
+            margin: auto;
+            padding: 20px;
+        }
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--hero-bg-color);
+            color: #333;
+            padding: 50px;
+        }
+        .hero h1 {
+            font-family: var(--heading-font-family);
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .reservation-form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .table-select {
+            padding: 15px;
+            font-size: 1.2rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .reservation-confirmation {
+            text-align: center;
+            margin-top: 40px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="hero">
+            <h1>Reserve Your Table at Bella Vista</h1>
+        </header>
+        <div class="reservation-form">
+            <label for="table-select">Select a table:</label>
+            <select id="table-select" name="table-select">
+                <option value="table-1">Table 1 - Window Seat, 4 Seats</option>
+                <option value="table-2">Table 2 - Private Corner, 3 Seats</option>
+                <!-- Add more tables as needed -->
+            </select>
+            <button>Reserve Table</button>
+        </div>
+        <div class="reservation-confirmation" id="reservation-confirmation">
+            <!-- Reservation confirmation message will be displayed here -->
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('table-select').addEventListener('change', function() {
+            const selectedTable = this.value;
+            const confirmationMessage = `You have reserved Table ${selectedTable}. Please confirm your reservation.`;
+            document.getElementById('reservation-confirmation').textContent = confirmationMessage;
+        });
+    </script>
+</body>
+</html>

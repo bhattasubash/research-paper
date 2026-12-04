@@ -1,0 +1,40 @@
+[
+  {
+    "id": "qwen2.5-coder_3b__C1_devkit__task1.1__r1",
+    "model": "qwen2.5-coder_3b",
+    "backend": "ollama",
+    "condition": "C1_devkit",
+    "task_id": "task1.1",
+    "tier": "tier1",
+    "replicate": 1,
+    "htmlPath": "c:\\Users\\SUBASH\\Desktop\\research paper\\research\\runs\\smoke_c1\\qwen2.5-coder_3b__C1_devkit__task1.1__r1\\index.html",
+    "outDir": "c:\\Users\\SUBASH\\Desktop\\research paper\\research\\runs\\smoke_c1\\qwen2.5-coder_3b__C1_devkit__task1.1__r1",
+    "status": "ok",
+    "skill_read": true,
+    "gate_paused": true,
+    "elapsed_sec": 270.08,
+    "prompt_tokens": 4281,
+    "eval_tokens": 2255,
+    "html_bytes": 5056,
+    "seed": 11085
+  },
+  {
+    "id": "gemini-4-hydrogen-low__C1_devkit__task1.1__r1",
+    "model": "gemini-4-hydrogen-low",
+    "backend": "agy",
+    "condition": "C1_devkit",
+    "task_id": "task1.1",
+    "tier": "tier1",
+    "replicate": 1,
+    "htmlPath": "c:\\Users\\SUBASH\\Desktop\\research paper\\research\\runs\\smoke_c1\\gemini-4-hydrogen-low__C1_devkit__task1.1__r1\\index.html",
+    "outDir": "c:\\Users\\SUBASH\\Desktop\\research paper\\research\\runs\\smoke_c1\\gemini-4-hydrogen-low__C1_devkit__task1.1__r1",
+    "status": "ok",
+    "skill_read": true,
+    "gate_paused": false,
+    "elapsed_sec": 84.04,
+    "prompt_tokens": 40533,
+    "eval_tokens": 12180,
+    "html_bytes": 32236,
+    "seed": 11065
+  }
+]

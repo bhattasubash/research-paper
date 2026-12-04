@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectMaster Enterprise</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2; /* Avoiding warm cream, beige, or pale off-white/light-gray */
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1em;
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 1em;
+        }
+        .sidebar {
+            width: 25%;
+            background-color: #fff;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            overflow-y: auto;
+        }
+        .content {
+            margin-left: 30%;
+            padding: 2em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ProjectMaster Enterprise</h1>
+        <nav>
+            <ul>
+                <li><a href="#project-managers">Project Managers</a></li>
+                <li><a href="#executives">Executives</a></li>
+                <li><a href="#team-members">Team Members</a></li>
+                <li><a href="#vendors">External Vendors</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="sidebar">
+        <h2>Menu</h2>
+        <ul>
+            <li><a href="#resource-planning">Resource Planning</a></li>
+            <li><a href="#budget-tracking">Budget Tracking</a></li>
+            <li><a href="#risk-management">Risk Management</a></li>
+            <li><a href="#stakeholder-communication">Stakeholder Communication</a></li>
+            <li><a href="#document-version-control">Document Version Control</a></li>
+            <li><a href="#vendor-coordination">Vendor Coordination</a></li>
+            <li><a href="#regulatory-compliance-tracking">Regulatory Compliance Tracking</a></li>
+        </ul>
+    </div>
+    <div class="content">
+        <h2>Project Management Dashboard</h2>
+        <!-- Placeholder for dashboard content -->
+    </div>
+
+    <script>
+        // Example JavaScript to handle user interactions
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('.sidebar a');
+            links.forEach(link => {
+                link.addEventListener('click', function(event) {
+                    event.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    document.querySelector('#' + targetId).scrollIntoView({ behavior: 'smooth' });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

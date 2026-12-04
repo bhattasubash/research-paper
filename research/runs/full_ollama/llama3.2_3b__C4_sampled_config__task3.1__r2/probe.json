@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1376,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f5f5",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9130986517934191,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f5f5f5",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 3,
+  "brokenImages": 0,
+  "interactiveCount": 12,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 56,
+  "styleTextSample": "\n\n        /* \n        * Global Styles\n        */\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f5f5f5;\n        }\n\n        .container {\n            max-width: 800px;\n            margin: 40px auto;\n            padding: 20px;\n            background-color: #fff;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n\n        /* \n        * Form Styles\n        */\n        form {\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n            padding: 20px;\n        }\n\n        label {\n            margin-bottom: 10px;\n            font-size: 16px;\n            color: #333;\n        }\n\n        input[type=\"text\"], input[type=\"email\"] {\n            width: 100%;\n            height: 40px;\n            padding: 10px;\n            border: 1px solid #ccc;\n            margin-bottom: 20px;\n        }\n\n        button[type=\"submit\"] {\n            background-color: #4CAF50;\n            color: #fff;\n            padding: 10px 20px;\n            border: none;\n            cursor: pointer;\n        }\n\n        /* \n        * Table Selection Styles\n        */\n        .table-selection {\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n            padding: 20px;\n        }\n\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            margin-bottom: 10px;\n        }\n\n        th, td {\n            padding: 10px;\n            border: 1px solid #ccc;\n            text-align: left;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "form:L",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "form:M",
+            "children": []
+          },
+          {
+            "label": "table:S",
+            "children": []
+          },
+          {
+            "label": "h2:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "llama3.2_3b__C4_sampled_config__task3.1__r2"
+}

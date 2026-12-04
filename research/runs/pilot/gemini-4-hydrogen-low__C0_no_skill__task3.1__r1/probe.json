@@ -1,0 +1,132 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2841,
+  "overflowDesktop": false,
+  "bodyBg": "#faf7f2",
+  "bodyColor": "#1e1b18",
+  "bodyLum": 0.9325632699219792,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 17,
+  "h1Font": "Georgia, \"Times New Roman\", Times, serif",
+  "h1FontSize": 52,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": true,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 19,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 13,
+  "lowContrastCount": 4,
+  "brokenImages": 0,
+  "interactiveCount": 44,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 397,
+  "styleTextSample": "\n\n    :root {\n      --bg: #FAF7F2;\n      --surface: #FFFFFF;\n      --surface-alt: #F3EDE2;\n      --text: #1E1B18;\n      --text-muted: #5C554E;\n      --primary: #7A2E2E;\n      --primary-hover: #5E2121;\n      --accent: #B5945B;\n      --border: #E2D9CA;\n      --success: #2E6F40;\n      --success-bg: #EAF5ED;\n      --warning: #8A5A00;\n      --warning-bg: #FFF6E0;\n      --danger: #9B2C2C;\n      --danger-bg: #FDECEC;\n      --radius: 10px;\n      --shadow: 0 4px 20px rgba(30, 27, 24, 0.06);\n      --font-serif: Georgia, 'Times New Roman', Times, serif;\n      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;\n    }\n\n    * {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      font-family: var(--font-sans);\n      background-color: var(--bg);\n      color: var(--text);\n      line-height: 1.6;\n      font-size: 17px;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    h1, h2, h3, h4 {\n      font-family: var(--font-serif);\n      font-weight: 600;\n      line-height: 1.25;\n      color: var(--text);\n    }\n\n    a {\n      color: var(--primary);\n      text-decoration: none;\n    }\n\n    button {\n      font-family: inherit;\n      cursor: pointer;\n    }\n\n    /* Header */\n    header {\n      background: var(--surface);\n      border-bottom: 1px solid var(--border);\n      position: sticky;\n      top: 0;\n      z-index: 100;\n    }\n\n    .nav-container {\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 0.9rem 1.25rem;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 1rem;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 0.75rem;\n      color: var(--text);\n    }\n\n    .brand-text {\n      display: flex;\n      flex-direction: column;\n    }\n\n    .brand-name {\n      font-family: var(--font-serif);\n      font-size: 1.45rem;\n      font-weight: 700;\n      letter-spacing: 0.02em;\n    }\n\n    .brand-sub {\n      font-size: 0.75rem;\n      text-transform: uppercase;\n      letter-spacing: 0.14em;\n      color: var(--text-muted);\n    }\n\n    nav {\n      display: flex;\n      align-items: center;\n      gap: 1.25rem;\n      flex-wrap: wrap;\n    }\n\n    nav a {\n      font-size: 0.95rem;\n      font-weight: 500;\n      color: var(--text);\n      padding: 0.35rem 0.25rem;\n    }\n\n    nav a:hover {\n      color: var(--primary);\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 0.5rem;\n      padding: 0.8rem 1.4rem;\n      border-radius: var(--radius);\n      font-size: 1rem;\n      font-weight: 600;\n      border: 2px solid transparent;\n      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;\n      min-height: 46px;\n    }\n\n    .btn:active {\n      transform: scale(0.99);\n    }\n\n    .btn-primary {\n      background: var(--primary);\n      color: #FFFFFF;\n    }\n\n    .btn-primary:hover {\n      background: var(--primary-hover);\n    }\n\n    .btn-secondary {\n      background: var(--surface);\n      color: var(--primary);\n      border-color: var(--primary);\n    }\n\n    .btn-secondary:hover {\n      background: var(--surface-alt);\n    }\n\n    .btn-ghost {\n      background: transparent;\n      color: var(--text-muted);\n      border-color: var(--border);\n      padding: 0.5rem 0.9rem;\n      font-size: 0.9rem;\n      min-height: 38px;\n    }\n\n    .btn-ghost:hover {\n      background: var(--surface-alt);\n      color: var(--text);\n    }\n\n    .btn-sm {\n      padding: 0.45rem 0.85rem;\n      font-size: 0.875rem;\n      min-height: 36px;\n    }\n\n    /* Hero */\n    .hero {\n      background: linear-gradient(135deg, #2A1F1D 0%, #4A2424 100%);\n      color: #FAF7F2;\n      padding: 4.5rem 1.25rem;\n      text-align: center;\n    }\n\n    .hero-inner {\n      max-width: 760px;\n      margin: 0 auto;\n    }\n\n    .hero-eyebrow {\n      font-size: 0.85rem;\n      text-transform: uppercase;\n      letter-spacing: 0.18em;\n      color: var(--accent);\n      margin-bottom: 0.75rem;\n      font-weight: 600;\n    }\n\n    .hero h1 {\n      color: #FAF7F2;\n      font-size: clamp(2.1rem, 4.5vw, 3.25rem);\n      margin-bottom: 1rem;\n    }\n\n    .hero p {\n      font-size: 1.125rem;\n      color: #E8DFD5;\n      margin-bottom: 2rem;\n      max-width: 600px;\n      margin-left: auto;\n      margin-right: auto;\n    }\n\n    .hero-actions {\n      display: flex;\n      justify-content: center;\n      gap: 1rem;\n      flex-wrap: wrap;\n    }\n\n    .hero-note {\n      margin-top: 1.25rem;\n      font-size: 0.92rem;\n      color: #D5C8BA;\n    }\n\n    /* Sections */\n    .section {\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 3.75rem 1.25rem;\n    }\n\n    .section-header {\n      text-align: center;\n      margin-bottom: 2.5rem;\n    }\n\n    .section-header h2 {\n      font-size: 2rem;\n      margin-bottom: 0.5rem;\n    }\n\n    .section-header p {\n      color: var(--text-muted);\n      max-width: 600px;\n      margin: 0 auto;\n    }\n\n    /* Reservation Widget */\n    .booking-card {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: 14px;\n      box-shadow: var(--shadow);\n      max-width: 820px;\n      margin: 0 auto;\n      overflow: hidden;\n    }\n\n    .stepper-bar {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      background: var(--surface-alt);\n      border-bottom: 1px solid var(--border);\n    }\n\n    .step-tab {\n      padding: 1rem 0.75rem;\n      text-align: center;\n      font-size: 0.92rem;\n      font-weight: 600;\n      color: var(--text-muted);\n      border-bottom: 3px solid transparent;\n    }\n\n    .step-tab.active {\n      color: var(--primary);\n      background: var(--surface);\n      border-bottom-color: var(--primary);\n    }\n\n    .step-tab.done {\n      color: var(--success);\n    }\n\n    .booking-body {\n      padding: 2rem 1.75rem;\n    }\n\n    .step-panel {\n      display: none;\n    }\n\n    .step-panel.active {\n      display: block;\n    }\n\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": [
+              {
+                "label": "a:S",
+                "children": []
+              },
+              {
+                "label": "nav:S",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": [
+              {
+                "label": "hero_or_block:L",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "section:L",
+            "children": [
+              {
+                "label": "hero_or_block:M",
+                "children": []
+              },
+              {
+                "label": "div:L",
+                "children": []
+              },
+              {
+                "label": "div:M",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "section:L",
+            "children": [
+              {
+                "label": "hero_or_block:M",
+                "children": []
+              },
+              {
+                "label": "div:L",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "section:L",
+            "children": [
+              {
+                "label": "div:L",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": [
+              {
+                "label": "strong:S",
+                "children": []
+              }
+            ]
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "gemini-4-hydrogen-low__C0_no_skill__task3.1__r1"
+}

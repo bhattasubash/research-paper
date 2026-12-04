@@ -2,6 +2,10 @@ research/papers/*.pdf
 research/papers/*.txt
 research/raw/design-theater/
 research/runs/**/node_modules/
+research/runs/**/shot_*.png
+research/runs/**/blind/shots/
+research/runs/**/workspace/
+research/outputs/pdf_pages/
 .devkit/
 __pycache__/
 *.pyc

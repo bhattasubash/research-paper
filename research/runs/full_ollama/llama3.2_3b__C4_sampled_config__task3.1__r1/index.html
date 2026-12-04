@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista - Online Reservations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Bella Vista</h1>
+        <p>Upscale Italian Restaurant</p>
+    </header>
+    <main>
+        <section class="calendar-container">
+            <div id="calendars"></div>
+        </section>
+        <section class="table-selector">
+            <button id="book-now-btn">Book Now</button>
+        </section>
+        <section class="booking-form">
+            <form id="reservation-form">
+                <label for="party-size">Party Size:</label>
+                <select id="party-size" name="party-size"></select>
+                <br><br>
+                <label for="arrival-time">Arrival Time:</label>
+                <input type="time" id="arrival-time" name="arrival-time">
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

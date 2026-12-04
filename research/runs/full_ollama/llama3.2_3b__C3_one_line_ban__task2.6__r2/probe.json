@@ -1,0 +1,78 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 3,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 3,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 44,
+  "styleTextSample": "\n\n        /* Color palette */\n        :root {\n            --primary-color: #4567b7;\n            --secondary-color-1: #f2c464;\n            --secondary-color-2: #333333;\n        }\n\n        /* Typography */\n        body, h1, h2, p {\n            font-family: 'Open Sans', sans-serif;\n        }\n        \n        /* Headings */\n        h1 {\n            color: var(--primary-color);\n        }\n        \n        /* Confidence indicator */\n        .confidence-indicator {\n            width: 50px;\n            height: 50px;\n            border-radius: 50%;\n            display: inline-block;\n            margin: 10px;\n        }\n\n        /* Score display */\n        .score-display {\n            font-size: 18px;\n            color: var(--secondary-color-2);\n            margin-left: 20px;\n        }\n        \n        /* Responsive design */\n        @media (max-width: 768px) {\n            /* Mobile layout */\n            body {\n                padding: 20px;\n            }\n            \n            .confidence-indicator, .score-display {\n                width: 30px;\n                height: 30px;\n            }\n            \n            /* Desktop layout */\n            @media (min-width: 1024px) {\n                body {\n                    padding: 40px;\n                }\n                \n                /* Remove mobile styles on larger screens */\n                .confidence-indicator, .score-display {\n                    width: 50px;\n                    height: 50px;\n                }\n            }\n        }\n\n        /* Icons */\n        .icon {\n            fill: var(--secondary-color-2);\n            margin-right: 10px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:S",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "llama3.2_3b__C3_one_line_ban__task2.6__r2"
+}

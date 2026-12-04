@@ -1,0 +1,7 @@
+scope,model,condition,task_id,id_a,id_b,dhi_visual,dhi_color,dhi_layout
+across_tasks,gemini-4-hydrogen-low,C0_no_skill,ALL,gemini-4-hydrogen-low__C0_no_skill__task1.1__r1,gemini-4-hydrogen-low__C0_no_skill__task1.4__r1,0.13483589887619019,50.44068518518518,0.6666666666666666
+across_tasks,gemini-4-hydrogen-low,C0_no_skill,ALL,gemini-4-hydrogen-low__C0_no_skill__task1.1__r1,gemini-4-hydrogen-low__C0_no_skill__task2.1__r1,0.004067182540893555,6.488351851851849,0.4375
+across_tasks,gemini-4-hydrogen-low,C0_no_skill,ALL,gemini-4-hydrogen-low__C0_no_skill__task1.1__r1,gemini-4-hydrogen-low__C0_no_skill__task3.1__r1,0.13626575469970703,23.173518518518517,0.46153846153846156
+across_tasks,gemini-4-hydrogen-low,C0_no_skill,ALL,gemini-4-hydrogen-low__C0_no_skill__task1.4__r1,gemini-4-hydrogen-low__C0_no_skill__task2.1__r1,0.13643735647201538,53.252740740740734,0.9375
+across_tasks,gemini-4-hydrogen-low,C0_no_skill,ALL,gemini-4-hydrogen-low__C0_no_skill__task1.4__r1,gemini-4-hydrogen-low__C0_no_skill__task3.1__r1,0.05990612506866455,28.756388888888882,0.6666666666666666
+across_tasks,gemini-4-hydrogen-low,C0_no_skill,ALL,gemini-4-hydrogen-low__C0_no_skill__task2.1__r1,gemini-4-hydrogen-low__C0_no_skill__task3.1__r1,0.14091193675994873,29.4207962962963,0.5

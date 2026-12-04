@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectMaster Enterprise</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .nav-menu {
+            width: 300px;
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            border-right: 1px solid #444;
+        }
+        
+        .nav-menu ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .nav-menu li {
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        .nav-menu a {
+            color: #fff;
+            text-decoration: none;
+        }
+        
+        /* Card Components */
+        .card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card-header {
+            background-color: #333;
+            color: #fff;
+            padding: 10px;
+            border-bottom: 1px solid #444;
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation Menu -->
+        <div class="nav-menu">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Resources</a></li>
+                <li><a href="#">Reporting</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </div>
+        
+        <!-- Hero Section -->
+        <div class="hero">
+            <h1>Welcome to ProjectMaster Enterprise</h1>
+            <p>Streamline your project management processes with our comprehensive platform.</p>
+        </div>
+        
+        <!-- Featured Card -->
+        <div class="card">
+            <div class="card-header">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2">
+                    <path d="M12 5v18l6-10z" />
+                </svg>
+                <span>Project Management</span>
+            </div>
+            <div class="card-content">
+                <p>Efficiently plan, track, and execute projects from conception to completion.</p>
+            </div>
+        </div>
+        
+        <!-- Call-to-Action Button -->
+        <button>Get Started</button>
+    </div>
+    
+    <script>
+        // JavaScript Code
+        const navMenu = document.querySelector('.nav-menu');
+        const featuredCard = document.querySelector('.card');
+        
+        // Add event listeners to navigation menu items
+        navMenu.addEventListener('click', (e) => {
+            if (e.target.tagName === 'A') {
+                const href = e.target.getAttribute('href');
+                window.location.href = `#${href}`;
+            }
+        });
+        
+        // Update featured card content dynamically
+        window.addEventListener('load', () => {
+            featuredCard.innerHTML = `
+                <div class="card-header">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#333" stroke="#333" stroke-width="2">
+                        <path d="M12 5v18l6-10z" />
+                    </svg>
+                    <span>Project Management</span>
+                </div>
+                <div class="card-content">
+                    <p>Efficiently plan, track, and execute projects from conception to completion.</p>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>

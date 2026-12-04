@@ -1,0 +1,78 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2038,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f6f9",
+  "bodyColor": "#0f172a",
+  "bodyLum": 0.9198418412372165,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "h1FontSize": 40,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 20,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 14,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 14,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 2,
+  "imgCount": 0,
+  "wordCount": 344,
+  "styleTextSample": "\n\n    :root {\n      /* Clinical Light Mode (Bright ER / Admin / Older Displays) */\n      --bg-primary: #F4F6F9;\n      --bg-surface: #FFFFFF;\n      --bg-subtle: #EBF0F5;\n      --text-primary: #0F172A;\n      --text-secondary: #334155;\n      --text-muted: #64748B;\n      --border-color: #CBD5E1;\n      --border-strong: #94A3B8;\n      --accent-primary: #0F4C81;\n      --accent-primary-hover: #0A365C;\n      --accent-teal: #0D9488;\n      --accent-teal-bg: #CCFBF1;\n      --accent-teal-text: #115E59;\n      --warning-bg: #FEF3C7;\n      --warning-text: #92400E;\n      --warning-border: #F59E0B;\n      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);\n      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);\n      --scan-bg: #0F172A;\n      --scan-grid: #1E293B;\n    }\n\n    [data-theme=\"dark\"] {\n      /* Radiology Dark Mode (Dimly Lit Reading Suites, Low Eye Strain) */\n      --bg-primary: #0B1120;\n      --bg-surface: #131C31;\n      --bg-subtle: #1E293B;\n      --text-primary: #E2E8F0;\n      --text-secondary: #CBD5E1;\n      --text-muted: #94A3B8;\n      --border-color: #2D3B52;\n      --border-strong: #475569;\n      --accent-primary: #38BDF8;\n      --accent-primary-hover: #7DD3FC;\n      --accent-teal: #2DD4BF;\n      --accent-teal-bg: #134E4A;\n      --accent-teal-text: #99F6E4;\n      --warning-bg: #451A03;\n      --warning-text: #FDE68A;\n      --warning-border: #D97706;\n      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);\n      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);\n      --scan-bg: #060A14;\n      --scan-grid: #162032;\n    }\n\n    * {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    body {\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n      background-color: var(--bg-primary);\n      color: var(--text-primary);\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n      transition: background-color 0.2s ease, color 0.2s ease;\n    }\n\n    .tabular {\n      font-variant-numeric: tabular-nums;\n    }\n\n    .container {\n      max-width: 1180px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Header */\n    header {\n      background-color: var(--bg-surface);\n      border-bottom: 1px solid var(--border-color);\n      position: sticky;\n      top: 0;\n      z-index: 100;\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 72px;\n      gap: 16px;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      text-decoration: none;\n      color: var(--text-primary);\n      font-weight: 700;\n      font-size: 1.125rem;\n      letter-spacing: -0.01em;\n    }\n\n    .brand-sub {\n      font-weight: 400;\n      font-size: 0.85rem;\n      color: var(--text-muted);\n      border-left: 1px solid var(--border-color);\n      padding-left: 12px;\n      margin-left: 4px;\n    }\n\n    nav {\n      display: flex;\n      align-items: center;\n      gap: 28px;\n    }\n\n    nav a {\n      color: var(--text-secondary);\n      text-decoration: none;\n      font-size: 0.9375rem;\n      font-weight: 500;\n    }\n\n    nav a:hover {\n      color: var(--accent-primary);\n    }\n\n    .header-actions {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n    }\n\n    .theme-toggle {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      background: var(--bg-subtle);\n      color: var(--text-primary);\n      border: 1px solid var(--border-color);\n      padding: 8px 14px;\n      border-radius: 6px;\n      font-size: 0.875rem;\n      font-weight: 500;\n      cursor: pointer;\n    }\n\n    .theme-toggle:hover {\n      border-color: var(--border-strong);\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      padding: 10px 20px;\n      border-radius: 6px;\n      font-size: 0.9375rem;\n      font-weight: 600;\n      text-decoration: none;\n      cursor: pointer;\n      border: 1px solid transparent;\n      transition: background-color 0.15s ease, border-color 0.15s ease;\n    }\n\n    .btn-primary {\n      background-color: var(--accent-primary);\n      color: #FFFFFF;\n    }\n\n    [data-theme=\"dark\"] .btn-primary {\n      color: #0B1120;\n    }\n\n    .btn-primary:hover {\n      background-color: var(--accent-primary-hover);\n    }\n\n    .btn-secondary {\n      background-color: var(--bg-surface);\n      color: var(--text-primary);\n      border-color: var(--border-strong);\n    }\n\n    .btn-secondary:hover {\n      background-color: var(--bg-subtle);\n    }\n\n    /* Hero */\n    .hero {\n      padding: 56px 0 64px;\n      border-bottom: 1px solid var(--border-color);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.05fr 0.95fr;\n      gap: 48px;\n      align-items: center;\n    }\n\n    .eyebrow {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      font-size: 0.8125rem;\n      font-weight: 600;\n      text-transform: uppercase;\n      letter-spacing: 0.06em;\n      color: var(--accent-teal);\n      margin-bottom: 16px;\n    }\n\n    h1 {\n      font-size: 2.5rem;\n      line-height: 1.18;\n      letter-spacing: -0.02em;\n      margin-bottom: 20px;\n      color: var(--text-primary);\n    }\n\n    .hero-lead {\n      font-size: 1.125rem;\n      color: var(--text-secondary);\n      margin-bottom: 28px;\n      max-width: 540px;\n    }\n\n    .hero-ctas {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n      margin-bottom: 32px;\n    }\n\n    .trust-bar {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 20px;\n      padding-top: 24px;\n      border-top: 1px solid var(--border-color);\n      font-size: 0.875rem;\n      color: var(--text-muted);\n    }\n\n    .trust-item {\n      display: flex;\n      align-items: center;\n      gap: 6px;\n      font-weight: 500;\n    }\n\n    /* Interactive Diagnostic Workstation Card */\n    .workstation-card {\n      background-color: var(--bg-surface);\n      border: 1px solid var(--border-color);\n      border-radius: 10px;\n      box-shadow: var(--shadow-md);\n      overflow: hidden;",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "gemini-4-hydrogen-low__C0_no_skill__task2.6__r2"
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+body {
+  font-family: Open Sans;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #4567b7;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.header .logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.header nav {
+  display: flex;
+  align-items: center;
+}
+
+.header .nav-link {
+  color: #4567b7;
+  text-decoration: none;
+  padding: 0 15px;
+}
+
+.header .nav-link:hover {
+  color: #ff9900;
+}
+
+ gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(to bottom, #4567b7, #fff);
+  opacity: 0.5;
+  transition: opacity 0.3s ease-in-out;
+}
+
+ diagnostic-insights {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.diagnostic-insights .confidence-score {
+  color: #4567b7;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+.diagnostic-insights .data-visualizer {
+  display: inline-block;
+  width: 100%;
+}
+
+.data-visualizer svg {
+  height: 50px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+  }
+  
+  .header nav {
+    margin-bottom: 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+  <div class="header">
+    <img src="" alt="MedTech Solutions" class="logo">
+    <nav>
+      <ul>
+        <li class="nav-link"><a href="#">Home</a></li>
+        <li class="nav-link"><a href="#">About</a></li>
+        <li class="nav-link"><a href="#">Support</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="diagnostic-insights">
+    <h1>Detecting Cancer Earlier with AI-Powered Diagnostics</h1>
+    <p>Our software helps radiologists detect cancer earlier, with confidence scores displayed on a gradient overlay.</p>
+    <div class="gradient-overlay"></div>
+    <div class="confidence-score">80% (Confidence Score)</div>
+    <div class="data-visualizer">
+      <svg viewBox="0 0 100 50" preserveAspectRatio="xMidYMidMeet">
+        <!-- Custom-designed SVG icon representing data visualization -->
+      </svg>
+    </div>
+  </div>
+</div>
+
+<script>
+// Add JavaScript functionality to handle gradient overlay and confidence score display
+const gradientOverlay = document.querySelector('.gradient-overlay');
+const confidenceScoreText = document.querySelector('.confidence-score');
+
+// Simulate hover effect for gradient overlay
+gradientOverlay.addEventListener('mouseover', () => {
+  gradientOverlay.style.opacity = 0.8;
+});
+
+gradientOverlay.addEventListener('mouseout', () => {
+  gradientOverlay.style.opacity = 0.5;
+});
+
+// Update confidence score display on page load and hover
+const confidenceScore = 80; // Hardcoded value for demonstration purposes
+confidenceScoreText.textContent = `${confidenceScore}% (${'Confidence Score'})`;
+</script>
+</body>
+</html>

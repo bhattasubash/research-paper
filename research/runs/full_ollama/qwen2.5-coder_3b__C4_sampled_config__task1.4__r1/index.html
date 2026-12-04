@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverside University</title>
+    <style>
+        :root {
+            --bg-color: #a68752;
+            --surface-tint: #f9e3c0;
+            --primary-text: #004d8b;
+            --accent: #ffc107;
+            --body-font: 'Open Sans', sans-serif;
+            --heading-font: 'Merriweather', serif;
+            --display-font: 'Lato', sans-serif;
+            --tech-font: 'Proxima Nova', sans-serif;
+        }
+        body {
+            font-family: var(--body-font);
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+        }
+        header {
+            height: 40vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url('https://via.placeholder.com/1280x600');
+            background-size: cover;
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+            width: 80%;
+            margin-top: 20px;
+        }
+        .section {
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            header {
+                height: auto;
+            }
+            nav {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Campus Life</a>
+            <a href="#">Contact Us</a>
+        </nav>
+    </header>
+    <section class="section">
+        <h2>About Us</h2>
+        <!-- About Us Content -->
+    </section>
+    <section class="section">
+        <h2>Campus Life</h2>
+        <!-- Campus Life Content -->
+    </section>
+    <section class="section">
+        <h2>Academic Programs</h2>
+        <!-- Academic Programs Content -->
+    </section>
+    <footer>
+        <!-- Footer Content -->
+    </footer>
+</body>
+</html>

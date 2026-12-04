@@ -65,6 +65,10 @@ class ScorePagesTests(unittest.TestCase):
         self.assertEqual(classify_defaults(p_gray, "")["palette_family"], "pale_gray_offwhite")
         p_white = {"bodyLum": 1.0, "bodyBg": "#ffffff", "heroBg": "#ffffff", "heroHasGradient": False, "ctaBg": "#111111", "h1Font": "Georgia, serif", "hasThreeCardRow": False, "cssVarCount": 12}
         self.assertEqual(classify_defaults(p_white, "")["palette_family"], "pure_white_tokenized")
+        p_hero_cream = {"bodyLum": 1.0, "bodyBg": "#ffffff", "heroBg": "#faf7f2", "heroHasGradient": False, "ctaBg": "#8c4a27", "h1Font": '"Iowan Old Style", "Palatino Linotype", Georgia, serif', "hasThreeCardRow": True, "cssVarCount": 33}
+        cls_hc = classify_defaults(p_hero_cream, "")
+        self.assertEqual(cls_hc["palette_family"], "warm_cream_beige")
+        self.assertEqual(cls_hc["font_group"], "serif_editorial")
 
 
 if __name__ == "__main__":

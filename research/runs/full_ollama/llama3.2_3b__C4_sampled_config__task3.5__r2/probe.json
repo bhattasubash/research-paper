@@ -1,0 +1,99 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 41,
+  "styleTextSample": "\n\n    /* Global Styles */\n    body {\n      font-family: Arial, sans-serif;\n      margin: 20px;\n    }\n    \n    .project-overview {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      padding: 20px;\n      border-bottom: 1px solid #ddd;\n    }\n    \n    .stakeholder-portal {\n      width: 30%;\n      float: left;\n      margin-right: 10px;\n    }\n    \n    .task-management {\n      width: 40%;\n      float: left;\n      margin-right: 10px;\n    }\n    \n    .executive-insights {\n      width: 30%;\n      float: right;\n    }\n    \n    /* Responsive Design */\n    @media (max-width: 768px) {\n      .project-overview {\n        flex-direction: column;\n      }\n      \n      .stakeholder-portal, .task-management, .executive-insights {\n        width: 100%;\n        margin-bottom: 20px;\n      }\n    }\n  ",
+  "layoutTree": {
+    "label": "body:M",
+    "children": [
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:S",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "table:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:S",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "id": "llama3.2_3b__C4_sampled_config__task3.5__r2"
+}

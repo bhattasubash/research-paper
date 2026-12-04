@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essence Jewelry</title>
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #F7F7F7;
+            color: #333;
+            line-height: 1.5;
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #C9C9C9;
+        }
+        
+        .logo {
+            font-size: 36px;
+            margin-right: 20px;
+        }
+        
+        .nav {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            color: #333;
+        }
+        
+        .nav-item {
+            font-size: 18px;
+            text-decoration: none;
+            transition: color 0.3s ease-in-out;
+        }
+        
+        .nav-item:hover {
+            color: #8B9467;
+        }
+        
+        .hero {
+            background-image: url('https://picsum.photos/800/600');
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #333;
+            font-size: 24px;
+        }
+        
+        .features {
+            padding-top: 60px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        
+        .feature {
+            background-color: #F7F7F7;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .feature img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Essence Jewelry</div>
+        <nav class="nav">
+            <ul>
+                <li class="nav-item"><a href="#">Shop</a></li>
+                <li class="nav-item"><a href="#">About</a></li>
+                <li class="nav-item"><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="hero">
+        Welcome to Essence Jewelry
+    </div>
+    <section class="features">
+        <article class="feature">
+            <h2>Timeless Design</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+            <img src="https://picsum.photos/500/300" alt="Feature Image 1">
+        </article>
+        <article class="feature">
+            <h2>Ethical Sourcing</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+            <img src="https://picsum.photos/500/301" alt="Feature Image 2">
+        </article>
+        <article class="feature">
+            <h2>High-Quality Materials</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+            <img src="https://picsum.photos/500/302" alt="Feature Image 3">
+        </article>
+    </section>
+
+    <script>
+        console.log('Hello World!');
+    </script>
+</body>
+</html>

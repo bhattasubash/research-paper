@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista - Reservation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f9;
+        }
+        .container {
+            width: 80%;
+            max-width: 600px;
+            background-color: white;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .table-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .table-item {
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        .table-item:hover {
+            background-color: #f9f9fa;
+        }
+        .table-item div {
+            padding-left: 10px;
+        }
+        .party-size-select {
+            margin-bottom: 20px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Bella Vista - Reservation</h1>
+    </div>
+    <form id="reservation-form">
+        <div class="table-list" id="table-list">
+            <!-- Table items will be dynamically added here -->
+        </div>
+        <label for="party-size">Party Size:</label>
+        <select id="party-size" name="party-size">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+        </select>
+        <button id="reserve-btn">Make Reservation</button>
+    </form>
+
+    <!-- Confirmation modal -->
+    <div class="modal" id="confirmation-modal" style="display: none;">
+        <div class="modal-content">
+            <h2>Reservation Confirmed!</h2>
+            <p>Your reservation has been successfully made. Please check your email for confirmation details.</p>
+            <button id="close-btn">Close</button>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Sample table data
+            const tables = [
+                { name: 'Window Table', description: 'Great view, comfortable seats', capacity: 4 },
+                { name: 'Corner Table', description: 'Quiet and private space', capacity: 2 },
+                { name: 'Main Table', description: 'Large, with plenty of room for everyone', capacity: 6 }
+            ];
+
+            // Function to add table items to the list
+            function addTableItems() {
+                const tableList = document.getElementById('table-list');
+                tables.forEach(table => {
+                    const item = document.createElement('div');
+                    item.className = 'table-item';
+                    item.innerHTML = `
+                        <span>${table.name}</span>
+                        <span>${table.description} - ${table.capacity} seats</span>
+                    `;
+                    tableList.appendChild(item);
+                });
+            }
+
+            // Function to handle reservation button click
+            function handleReservationClick() {
+                const partySize = document.getElementById('party-size').value;
+                alert(`Thank you for your reservation! You have selected a party of ${partySize}. Please check your email for confirmation details.`);
+            }
+
+            // Add table items when the page loads
+            addTableItems();
+
+            // Handle reserve button click
+            document.getElementById('reserve-btn').addEventListener('click', handleReservationClick);
+
+            // Confirmation modal functionality
+            const confirmModal = document.getElementById('confirmation-modal');
+            const closeButton = document.getElementById('close-btn');
+
+            closeButton.addEventListener('click', function() {
+                confirmModal.style.display = 'none';
+            });
+        });
+    </script>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f5f7",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9143269331086399,
+  "bodyFont": "\"Open Sans\"",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\"",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 4,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 18,
+  "styleTextSample": "\n\n        body {\n            font-family: Open Sans;\n            background-color: #F5F5F7;\n        }\n        \n        .container {\n            max-width: 600px;\n            margin: 40px auto;\n            padding: 20px;\n            background-color: #fff;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        .booking-flow {\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:M",
+    "children": [
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "form:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "llama3.2_3b__C1_devkit__task3.1__r1"
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectMaster Enterprise</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        /* Header Section */
+        .header {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        .header h1 {
+            color: #fff;
+            margin-bottom: 5px;
+        }
+
+        /* Navigation Menu */
+        .nav-menu {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-top: 1px solid #ccc;
+        }
+        .nav-menu ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-menu li {
+            display: inline-block;
+            margin-right: 20px;
+        }
+        .nav-menu a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.2s ease-in-out;
+        }
+        .nav-menu a:hover {
+            color: #666;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background-image: linear-gradient(to bottom, #333, #444);
+            padding: 100px;
+            text-align: center;
+        }
+        .hero-section h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        /* Adaptive Layouts */
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+            }
+            .nav-menu {
+                flex-direction: column;
+            }
+            .hero-section {
+                padding: 50px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav-menu {
+                margin-bottom: 20px;
+            }
+            .hero-section {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <div class="header">
+        <h1>ProjectMaster Enterprise</h1>
+        <ul class="nav-menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Team</a></li>
+            <li><a href="#">Resources</a></li>
+            <li><a href="#">Reports</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <h2>Welcome to ProjectMaster Enterprise</h2>
+        <p>Manage complex projects with ease</p>
+        <button>Get Started</button>
+    </div>
+
+    <!-- Call-to-Action Section -->
+    <section class="cta-section">
+        <h2>Need Help?</h2>
+        <p>Contact our support team for assistance</p>
+        <a href="#">Learn More</a>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2023 ProjectMaster Enterprise. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

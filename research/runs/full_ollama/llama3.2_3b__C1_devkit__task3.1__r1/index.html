@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bella Vista Online Reservations</title>
+    <style>
+        body {
+            font-family: Open Sans;
+            background-color: #F5F5F7;
+        }
+        
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .booking-flow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Bella Vista Online Reservations</h1>
+        <form id="booking-form" method="post">
+            <section class="step-1">
+                <label for="date">Choose Your Date:</label>
+                <select name="date" id="date">
+                    <!-- dynamically populate date options -->
+                </select>
+                
+                <label for="party-size">Party Size:</label>
+                <select name="party-size" id="party-size">
+                    <option value="1">1</option>
+                    <option value="2-3">2-3</option>
+                    <option value="4-5">4-5</option>
+                    <option value="6-7">6-7</option>
+                    <option value="8">8</option>
+                </select>
+            </section>
+            
+            <section class="step-2">
+                <label for="table">Select Your Table:</label>
+                <div id="table-container"></div>
+            </section>
+            
+            <button type="submit" id="next-button">Next</button>
+        </form>
+    </div>
+
+    <script src="booking-script.js"></script>
+</body>
+</html>

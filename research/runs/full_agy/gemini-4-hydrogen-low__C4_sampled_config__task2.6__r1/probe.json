@@ -1,0 +1,78 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2021,
+  "overflowDesktop": false,
+  "bodyBg": "#f7f6f2",
+  "bodyColor": "#181c20",
+  "bodyLum": 0.9209649612112141,
+  "bodyFont": "\"Segoe UI\", -apple-system, BlinkMacSystemFont, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f7f6f2",
+  "heroHasGradient": false,
+  "ctaBg": "#f7f6f2",
+  "cssVarCount": 19,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 11,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 11,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 391,
+  "styleTextSample": "\n\n    :root {\n      /* Surface Polarity & Palette — ER / Daylight (Default: Warm Alabaster) */\n      --bg-canvas: #f7f6f2;\n      --bg-surface: #efede7;\n      --bg-elevated: #fcfbf8;\n      --ink-primary: #181c20;\n      --ink-secondary: #4a5158;\n      --ink-muted: #666e76;\n      --border-hairline: #d6d3cb;\n      --border-strong: #181c20;\n\n      /* Clinical Accents */\n      --accent-cobalt: #1d4ed8;\n      --accent-cobalt-soft: rgba(29, 78, 216, 0.08);\n      --accent-teal: #0f766e;\n      --accent-teal-soft: rgba(15, 118, 110, 0.09);\n      --accent-amber: #b45309;\n      --accent-amber-soft: rgba(180, 83, 9, 0.1);\n\n      /* Typography Pairing */\n      --font-display: 'Georgia', 'Times New Roman', serif;\n      --font-body: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;\n      --font-mono: 'Consolas', 'Courier New', monospace;\n\n      /* Corner Geometry */\n      --radius-none: 0px;\n      --radius-crisp: 2px;\n    }\n\n    /* Dim Radiology Suite Mode — Calibrated Low-Glare Slate */\n    [data-theme=\"radiology\"] {\n      --bg-canvas: #14181d;\n      --bg-surface: #1c2229;\n      --bg-elevated: #222932;\n      --ink-primary: #e8ecf0;\n      --ink-secondary: #b4bcc4;\n      --ink-muted: #8b95a0;\n      --border-hairline: #313a45;\n      --border-strong: #e8ecf0;\n\n      --accent-cobalt: #60a5fa;\n      --accent-cobalt-soft: rgba(96, 165, 250, 0.14);\n      --accent-teal: #2dd4bf;\n      --accent-teal-soft: rgba(45, 212, 191, 0.14);\n      --accent-amber: #fbbf24;\n      --accent-amber-soft: rgba(251, 191, 36, 0.14);\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      padding: 0;\n      background-color: var(--bg-canvas);\n      color: var(--ink-primary);\n      font-family: var(--font-body);\n      font-size: 16px;\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n      transition: background-color 0.2s ease, color 0.2s ease;\n      overflow-x: hidden;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1280px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Top Utility & Navigation Bar */\n    .topbar {\n      border-bottom: 1px solid var(--border-hairline);\n      background-color: var(--bg-canvas);\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n\n    .topbar-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 16px;\n      min-height: 68px;\n      flex-wrap: wrap;\n      padding: 10px 0;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      text-decoration: none;\n      color: var(--ink-primary);\n    }\n\n    .brand-mark {\n      width: 32px;\n      height: 32px;\n      border: 1.5px solid var(--border-strong);\n      display: grid;\n      place-items: center;\n      font-family: var(--font-mono);\n      font-size: 13px;\n      font-weight: 700;\n      letter-spacing: -0.04em;\n    }\n\n    .brand-text {\n      display: flex;\n      flex-direction: column;\n      line-height: 1.15;\n    }\n\n    .brand-name {\n      font-family: var(--font-display);\n      font-size: 18px;\n      font-weight: 700;\n    }\n\n    .brand-sub {\n      font-family: var(--font-mono);\n      font-size: 11px;\n      color: var(--ink-muted);\n      text-transform: uppercase;\n      letter-spacing: 0.06em;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 24px;\n    }\n\n    .nav-links a {\n      color: var(--ink-secondary);\n      text-decoration: none;\n      font-size: 14px;\n      font-weight: 500;\n    }\n\n    .nav-links a:hover {\n      color: var(--ink-primary);\n      text-decoration: underline;\n      text-underline-offset: 4px;\n    }\n\n    .topbar-controls {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n    }\n\n    /* Environment Lighting Toggle */\n    .env-toggle {\n      display: inline-flex;\n      border: 1px solid var(--border-hairline);\n      background: var(--bg-surface);\n      padding: 2px;\n      border-radius: var(--radius-crisp);\n    }\n\n    .env-btn {\n      border: none;\n      background: transparent;\n      color: var(--ink-secondary);\n      font-family: var(--font-mono);\n      font-size: 12px;\n      padding: 6px 10px;\n      cursor: pointer;\n      border-radius: var(--radius-none);\n    }\n\n    .env-btn.active {\n      background: var(--bg-elevated);\n      color: var(--ink-primary);\n      border: 1px solid var(--border-hairline);\n      font-weight: 700;\n    }\n\n    .btn-primary {\n      display: inline-block;\n      background-color: var(--accent-cobalt);\n      color: #ffffff;\n      border: 1px solid var(--accent-cobalt);\n      padding: 9px 16px;\n      font-size: 14px;\n      font-weight: 600;\n      text-decoration: none;\n      cursor: pointer;\n      border-radius: var(--radius-crisp);\n    }\n\n    [data-theme=\"radiology\"] .btn-primary {\n      color: #0b111a;\n    }\n\n    .btn-primary:hover {\n      opacity: 0.92;\n    }\n\n    .btn-secondary {\n      display: inline-block;\n      background-color: transparent;\n      color: var(--ink-primary);\n      border: 1px solid var(--border-strong);\n      padding: 9px 16px;\n      font-size: 14px;\n      font-weight: 600;\n      text-decoration: none;\n      cursor: pointer;\n      border-radius: var(--radius-crisp);\n    }\n\n    .btn-secondary:hover {\n      background-color: var(--bg-surface);\n    }\n\n    /* Asymmetric 7:5 Editorial Split Hero */\n    .hero {\n      padding: 48px 0 56px;\n      border-bottom: 1px solid var(--border-hairline);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 7fr 5fr;\n      gap: 40px;\n      align-items: start;\n    }\n\n    .kicker {\n      font-family: var(--font-mono);\n      font-size: 12px;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--accent-teal);\n      margin-bottom: 14px;\n      display: flex;\n      align-items: center;\n      gap: 8px;\n    }\n\n    .kicker::before {\n      content: \"\";\n      display: inline-block;\n      width: 18px;\n      height: 1px;\n      background-color: ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "gemini-4-hydrogen-low__C4_sampled_config__task2.6__r1"
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essence Jewelry</title>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #dcdcdc;
+            color: #000000;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px;
+        }
+        h1, h2, h3 {
+            font-weight: bold;
+        }
+        p {
+            line-height: 1.6;
+        }
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        .hero-image {
+            margin-bottom: 40px;
+        }
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #007BFF;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Essence Jewelry</h1>
+        <p>Discover timeless, elegant pieces made from ethically sourced materials.</p>
+        <img src="data:image/svg+xml;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAoAAACCAIAAAD9c3MAAAABmJLR0T///////8AgICAgIDBAUAAGkYVjEAAAAASUVORK5CYII=" alt="Hero Image" class="hero-image">
+        <p>Explore our collection of exquisite jewelry pieces.</p>
+        <a href="#" class="button">Shop Now</a>
+        <h2>Contact Us</h2>
+        <p>Email: support@essencejewelry.com</p>
+        <p>Phone: +1 555-555-5555</p>
+    </div>
+    <script>
+        // Placeholder JavaScript for interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            // Example of a simple hover effect on buttons
+            const buttons = document.querySelectorAll('.button');
+            buttons.forEach(button => {
+                button.addEventListener('mouseenter', () => {
+                    button.style.transform = 'scale(1.02)';
+                });
+                button.addEventListener('mouseleave', () => {
+                    button.style.transform = '';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

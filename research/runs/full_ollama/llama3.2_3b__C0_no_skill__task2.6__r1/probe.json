@@ -1,0 +1,56 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "\"Open Sans\"",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\"",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": true,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 1,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 1,
+  "imgCount": 1,
+  "wordCount": 27,
+  "styleTextSample": "\n\nbody {\n  font-family: Open Sans;\n  margin: 0;\n  padding: 0;\n}\n\n.header {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  color: #4567b7;\n  font-size: 18px;\n  margin-bottom: 20px;\n}\n\n.header .logo {\n  height: 40px;\n  margin-right: 10px;\n}\n\n.header nav {\n  display: flex;\n  align-items: center;\n}\n\n.header .nav-link {\n  color: #4567b7;\n  text-decoration: none;\n  padding: 0 15px;\n}\n\n.header .nav-link:hover {\n  color: #ff9900;\n}\n\n gradient-overlay {\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  background-image: linear-gradient(to bottom, #4567b7, #fff);\n  opacity: 0.5;\n  transition: opacity 0.3s ease-in-out;\n}\n\n diagnostic-insights {\n  display: flex;\n  align-items: center;\n  padding: 20px;\n  border-bottom: 1px solid #e5e5e5;\n}\n\n.diagnostic-insights .confidence-score {\n  color: #4567b7;\n  font-size: 16px;\n  margin-right: 10px;\n}\n\n.diagnostic-insights .data-visualizer {\n  display: inline-block;\n  width: 100%;\n}\n\n.data-visualizer svg {\n  height: 50px;\n}\n\n/* Responsive design */\n@media (max-width: 768px) {\n  .header {\n    flex-direction: column;\n  }\n  \n  .header nav {\n    margin-bottom: 10px;\n  }\n}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "llama3.2_3b__C0_no_skill__task2.6__r1"
+}

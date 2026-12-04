@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="daylight">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedTech Solutions — Clinical AI Diagnostic Support for Radiology</title>
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS — Calibrated for 12-Hour Shifts, ERs & Radiology Suites
+       ========================================================================== */
+    :root {
+      /* Surface & Ink: Daylight / Bright ER Mode (Default) */
+      --bg-canvas: #F4F6F9;
+      --bg-surface: #FFFFFF;
+      --bg-surface-muted: #EBEEF3;
+      --bg-navy: #0B1F3A;
+      --bg-navy-elevated: #132C4E;
+
+      --ink-primary: #0F172A;
+      --ink-secondary: #334155;
+      --ink-muted: #526071;
+      --ink-on-navy: #F8FAFC;
+      --ink-on-navy-muted: #CBD5E1;
+
+      /* Clinical Accents */
+      --accent-clinical: #0B5ED7;
+      --accent-clinical-hover: #094DB3;
+      --accent-clinical-soft: #E7F0FD;
+      --accent-teal: #0D7A6F;
+      --accent-teal-soft: #E6F4F2;
+      --accent-amber: #B45309;
+      --accent-amber-soft: #FEF3C7;
+      --accent-crimson: #B91C1C;
+      --accent-crimson-soft: #FEE2E2;
+
+      /* Borders & Hairlines (Crisp on older/low-DPI hospital monitors) */
+      --border-hairline: #CBD5E1;
+      --border-strong: #94A3B8;
+      --focus-ring: #0B5ED7;
+
+      /* Typography */
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+
+      /* Spacing & Radii */
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --container-max: 1180px;
+      --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 12px rgba(15, 23, 42, 0.04);
+    }
+
+    /* Radiology Suite Mode: Low-glare, reduced blue-light, high-legibility dark */
+    [data-theme="radiology"] {
+      --bg-canvas: #0D1117;
+      --bg-surface: #161B22;
+      --bg-surface-muted: #1F2630;
+      --bg-navy: #090D12;
+      --bg-navy-elevated: #161B22;
+
+      --ink-primary: #E6EDF3;
+      --ink-secondary: #C9D1D9;
+      --ink-muted: #8B949E;
+      --ink-on-navy: #E6EDF3;
+      --ink-on-navy-muted: #9BA3AE;
+
+      --accent-clinical: #4C9AFF;
+      --accent-clinical-hover: #79B8FF;
+      --accent-clinical-soft: #13233A;
+      --accent-teal: #2DD4BF;
+      --accent-teal-soft: #112A27;
+      --accent-amber: #F59E0B;
+      --accent-amber-soft: #2D210B;
+      --accent-crimson: #F87171;
+      --accent-crimson-soft: #331416;
+
+      --border-hairline: #30363D;
+      --border-strong: #484F58;
+      --focus-ring: #4C9AFF;
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.4);
+    }
+
+    /* ==========================================================================
+       2. BASE & ACCESSIBILITY
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink-primary);
+      background-color: var(--bg-canvas);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .tabular {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    a {
+      color: var(--accent-clinical);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    .container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ==========================================================================
+       3. TOP NAVIGATION & ENVIRONMENT SWITCHER
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--ink-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-navy);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      color: var(--ink-secondary);
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink-primary);
+      text-decoration: none;
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Environment Mode Toggle (ER Daylight vs Radiology Suite) */
+    .env-toggle {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--bg-surface-muted);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      padding: 2px;
+    }
+
+    .env-btn {
+      border: 0;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .env-btn[aria-pressed="true"] {
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-clinical);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-clinical-hover);
+      text-decoration: none;
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-surface-muted);
+      text-decoration: none;
+    }
+
+    /* ==========================================================================
+       4. HERO SECTION — Clinical Authority + Interactive Diagnostic Preview
+       ========================================================================== */
+    .hero {
+      padding: 56px 0 64px;
+      border-bottom: 1px solid var(--border-hairline);
+      background-color: var(--bg-surface);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-teal);
+      background-color: var(--accent-teal-soft);
+      padding: 5px 12px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      margin: 0 0 18px;
+      font-size: clamp(2rem, 3.6vw, 2.85rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: var(--ink-primary);
+    }
+
+    .hero-lead {
+      margin: 0 0 28px;
+      font-size: 1.1rem;
+      color: var(--ink-secondary);
+      max-width: 56ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-hairline);
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 500;
+    }
+
+    /* ==========================================================================
+       5. INTERACTIVE DIAGNOSTIC WORKSTATION VIGNETTE
+       ========================================================================== */
+    .workstation-card {
+      background-color: var(--bg-navy);
+      color: var(--ink-on-navy);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-hairline);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .workstation-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      background-color: var(--bg-navy-elevated);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.8rem;
+    }
+
+    .workstation-title {
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #2DD4BF;
+      display: inline-block;
+    }
+
+    .case-tabs {
+      display: flex;
+      gap: 6px;
+    }
+
+    .case-tab {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--ink-on-navy-muted);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 4px;
+      padding: 4px 10px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .case-tab[aria-selected="true"] {
+      background-color: var(--accent-clinical);
+      color: #FFFFFF;
+      border-color: var(--accent-clinical);
+    }
+
+    .workstation-body {
+      padding: 18px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .scan-viewport {
+      background-color: #05080D;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 240px;
+    }
+
+    .scan-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: #94A3B8;
+    }
+
+    .scan-svg {
+      width: 100%;
+      height: 170px;
+      display: block;
+    }
+
+    .confidence-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .confidence-box {
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+    }
+
+    .confidence-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-on-navy-muted);
+      margin-bottom: 4px;
+    }
+
+    .confidence-score-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .confidence-number {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .confidence-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+
+    .badge-high {
+      background-color: rgba(248, 113, 113, 0.2);
+      color: #FCA5A5;
+      border: 1px solid rgba(248, 113, 113, 0.4);
+    }
+
+    .badge-moderate {
+      background-color: rgba(245, 158, 11, 0.2);
+      color: #FCD34D;
+      border: 1px solid rgba(245, 158, 11, 0.4);
+    }
+
+    .badge-low {
+      background-color: rgba(45, 212, 191, 0.2);
+      color: #5EEAD4;
+      border: 1px solid rgba(45, 212, 191, 0.4);
+    }
+
+    .meter-track {
+      height: 6px;
+      background-color: rgba(255, 255, 255, 0.12);
+      border-radius: 3px;
+      margin-top: 8px;
+      overflow: hidden;
+    }
+
+    .meter-fill {
+      height: 100%;
+      background-color: #4C9AFF;
+      border-radius: 3px;
+      transition: width 0.25s ease;
+    }
+
+    .clinical-translation {
+      font-size: 0.84rem;
+      line-height: 1.45;
+      color: var(--ink-on-navy);
+      margin: 6px 0 0;
+    }
+
+    .workstation-footer {
+      padding: 10px 16px;
+      background-color: rgba(0, 0, 0, 0.25);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.76rem;
+      color: var(--ink-on-navy-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ==========================================================================
+       6. DUAL-AUDIENCE VALUE & CONFIDENCE TRANSLATION SECTION
+       ========================================================================== */
+    .section {
+      padding: 64px 0;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+
+    .section-header h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--ink-secondary);
+      font-size: 1rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .card-kicker {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-clinical);
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: var(--ink-primary);
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+    }
+
+    /* ==========================================================================
+       7. CLINICAL EVIDENCE & COMMITTEE READINESS TABLE
+       ========================================================================== */
+    .evidence-section {
+      background-color: var(--bg-surface);
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .spec-table th,
+    .spec-table td {
+      text-align: left;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .spec-table th {
+      background-color: var(--bg-surface-muted);
+      font-weight: 600;
+      color: var(--ink-primary);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .spec-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    /* ==========================================================================
+       8. CTA BANNER & FOOTER
+       ========================================================================== */
+    .cta-banner {
+      background-color: var(--bg-navy);
+      color: var(--ink-on-navy);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .cta-banner h2 {
+      margin: 0 0 8px;
+      font-size: 1.6rem;
+      color: #FFFFFF;
+    }
+
+    .cta-banner p {
+      margin: 0;
+      color: var(--ink-on-navy-muted);
+      max-width: 54ch;
+    }
+
+    .site-footer {
+      padding: 36px 0;
+      border-top: 1px solid var(--border-hairline);
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* ==========================================================================
+       9. RESPONSIVE
+       ========================================================================== */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .grid-3,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .workstation-body {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="MedTech Solutions Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M2 12h20" />
+            <circle cx="12" cy="12" r="7" opacity="0.45" />
+          </svg>
+        </span>
+        <span>MedTech Solutions</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#workflow">Clinical Workflow</a></li>
+          <li><a href="#confidence">Confidence Scoring</a></li>
+          <li><a href="#governance">Board &amp; IT Governance</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="env-toggle" role="group" aria-label="Display environment mode">
+          <button type="button" class="env-btn" id="btn-daylight" aria-pressed="true" title="High-contrast mode for bright ERs and standard monitors">
+            ER Daylight
+          </button>
+          <button type="button" class="env-btn" id="btn-radiology" aria-pressed="false" title="Low-glare dark mode for dimly lit radiology suites">
+            Radiology Suite
+          </button>
+        </div>
+        <a href="#request-eval" class="btn btn-primary">Request Clinical Evaluation</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Physician-in-the-Loop Diagnostic Support</div>
+          <h1>Earlier cancer detection that respects clinical judgment.</h1>
+          <p class="hero-lead">
+            MedTech Solutions pairs calibrated AI triage with transparent, guideline-aligned explanations—built for 12-hour shifts across bright ERs, dark radiology suites, and legacy hospital workstations.
+          </p>
+          <div class="hero-actions">
+            <a href="#request-eval" class="btn btn-primary">Schedule Committee Demo</a>
+            <a href="#confidence" class="btn btn-secondary">Inspect Confidence Model</a>
+          </div>
+          <div class="trust-strip">
+            <span class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              HIPAA &amp; DICOMweb Native
+            </span>
+            <span class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+              Zero Autonomous Diagnoses
+            </span>
+            <span class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              1024px+ Legacy Display Safe
+            </span>
+          </div>
+        </div>
+
+        <!-- Interactive Diagnostic Workstation Vignette -->
+        <div class="workstation-card" aria-label="Interactive AI Confidence Translation Preview">
+          <div class="workstation-bar">
+            <div class="workstation-title">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Chest CT Triage &bull; Case Preview</span>
+            </div>
+            <div class="case-tabs" role="tablist" aria-label="Sample clinical cases">
+              <button type="button" class="case-tab" role="tab" aria-selected="true" data-case="high">Case A: RUL Nodule</button>
+              <button type="button" class="case-tab" role="tab" aria-selected="false" data-case="moderate">Case B: Indeterminate</button>
+              <button type="button" class="case-tab" role="tab" aria-selected="false" data-case="low">Case C: Benign</button>
+            </div>
+          </div>
+
+          <div class="workstation-body">
+            <div class="scan-viewport">
+              <div class="scan-meta tabular">
+                <span id="scan-series">SER 04 / IMG 118</span>
+                <span id="scan-window">W:1500 L:-600</span>
+              </div>
+              <!-- Inline SVG Thoracic Cross-Section Schematic -->
+              <svg class="scan-svg" viewBox="0 0 240 160" role="img" aria-label="Schematic thoracic CT slice showing region of interest">
+                <rect x="0" y="0" width="240" height="160" fill="#05080D" />
+                <!-- Ribcage / Thoracic outline -->
+                <ellipse cx="120" cy="82" rx="92" ry="62" fill="#0B121D" stroke="#263244" stroke-width="2" />
+                <!-- Left & Right Lung Fields -->
+                <path d="M112 36 C78 36, 48 56, 48 86 C48 114, 72 130, 104 128 C110 128, 114 116, 114 94 Z" fill="#111B29" stroke="#2D3B4E" stroke-width="1.2" />
+                <path d="M128 36 C162 36, 192 56, 192 86 C192 114, 168 130, 136 128 C130 128, 126 116, 126 94 Z" fill="#111B29" stroke="#2D3B4E" stroke-width="1.2" />
+                <!-- Mediastinum / Spine -->
+                <ellipse cx="120" cy="88" rx="14" ry="24" fill="#1C2838" stroke="#334155" stroke-width="1" />
+                <!-- Region of Interest (ROI) -->
+                <circle id="roi-ring" cx="76" cy="68" r="14" fill="rgba(248, 113, 113, 0.14)" stroke="#F87171" stroke-width="1.8" stroke-dasharray="3 2" />
+                <circle id="roi-dot" cx="76" cy="68" r="4" fill="#FCA5A5" />
+                <text id="roi-label" x="94" y="64" fill="#FCA5A5" font-size="9" font-family="monospace">ROI 6.4mm</text>
+              </svg>
+              <div class="scan-meta tabular">
+                <span>PACS Sync: Active</span>
+                <span>Overlay: Toggleable</span>
+              </div>
+            </div>
+
+            <div class="confidence-panel">
+              <div class="confidence-box">
+                <div class="confidence-label">Calibrated AI Confidence</div>
+                <div class="confidence-score-row">
+                  <span class="confidence-number tabular" id="conf-score">94.2%</span>
+                  <span class="confidence-badge badge-high" id="conf-badge">High Suspicion</span>
+                </div>
+                <div class="meter-track" aria-hidden="true">
+                  <div class="meter-fill" id="conf-meter" style="width: 94.2%;"></div>
+                </div>
+              </div>
+
+              <div class="confidence-box">
+                <div class="confidence-label">Clinical Translation (Attending View)</div>
+                <p class="clinical-translation" id="conf-text">
+                  6.4 mm spiculated nodule in Right Upper Lobe. Features align with Lung-RADS 4B. Recommend senior radiologist priority review.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="workstation-footer">
+            <span>Final sign-off always remains with the attending physician.</span>
+            <span class="tabular">AUC 0.96 &bull; Spec 93.1%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual-Audience Value Section -->
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for both senior attendings and tech-forward residents.</h2>
+          <p>
+            Adoption fails when software forces a workflow change or hides behind black-box scores. We present evidence the way clinicians already think.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-kicker">For Senior Physicians</div>
+            <h3>Transparent Evidence, Zero Black Boxes</h3>
+            <p>
+              Every flag links directly to anatomical coordinates, slice numbers, and morphological descriptors (size, margin, density) so you can verify or dismiss in seconds.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">For Residents &amp; Fellows</div>
+            <h3>Rapid Triage &amp; Quantitative Depth</h3>
+            <p>
+              Access calibrated probability distributions, Lung-RADS / BI-RADS alignment, and automated prior-study comparison without leaving your PACS viewer.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">For 12-Hour Shifts</div>
+            <h3>Ergonomic, Low-Glare Contrast</h3>
+            <p>
+              Switch between <strong>ER Daylight</strong> and <strong>Radiology Suite</strong> modes. Crisp 1px borders and muted neutrals prevent eye fatigue on older 8-bit hospital displays.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Confidence Communication Section -->
+    <section class="section evidence-section" id="confidence">
+      <div class="container">
+        <div class="section-header">
+          <h2>How we communicate AI confidence without ambiguity.</h2>
+          <p>
+            A raw percentage means different things to a data scientist and an on-call radiologist. We pair every score with a standardized clinical action tier.
+          </p>
+        </div>
+
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Confidence Tier</th>
+              <th>Calibrated Score</th>
+              <th>Visual Indicator</th>
+              <th>Recommended Clinical Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Tier 1: High Suspicion</strong></td>
+              <td class="tabular">85.0% – 99.9%</td>
+              <td>Crimson ROI + Priority Queue</td>
+              <td>Immediate attending review; correlate with prior imaging and biopsy guidelines.</td>
+            </tr>
+            <tr>
+              <td><strong>Tier 2: Indeterminate</strong></td>
+              <td class="tabular">45.0% – 84.9%</td>
+              <td>Amber ROI + Standard Queue</td>
+              <td>Secondary inspection recommended; evaluate interval change or follow-up protocol.</td>
+            </tr>
+            <tr>
+              <td><strong>Tier 3: Low Probability</strong></td>
+              <td class="tabular">0.1% – 44.9%</td>
+              <td>Teal Marker (Non-intrusive)</td>
+              <td>Routine workflow; AI findings suppressed unless manually toggled by clinician.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Hospital Purchasing & IT Governance -->
+    <section class="section" id="governance">
+      <div class="container">
+        <div class="section-header">
+          <h2>Ready for Medical Boards and Hospital IT Directors.</h2>
+          <p>
+            Engineered to pass both clinical safety audits and enterprise infrastructure reviews.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-kicker">Medical Board Assurance</div>
+            <h3>Physician-in-the-Loop Governance</h3>
+            <p>
+              The system never writes autonomous diagnostic impressions to the EHR. All outputs are logged as decision-support overlays with full audit trails for morbidity &amp; mortality reviews.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-kicker">IT &amp; Security Directors</div>
+            <h3>Zero-Footprint PACS Integration</h3>
+            <p>
+              Deploys on-premise or in your private hospital VPC via standard DICOMweb and HL7 FHIR. Runs smoothly in standard browsers on legacy hospital workstations with zero GPU client requirements.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section" id="request-eval">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Evaluate MedTech Solutions with your radiology team.</h2>
+            <p>
+              Request a sandboxed clinical walkthrough for your medical board, chief of radiology, and IT security leads.
+            </p>
+          </div>
+          <a href="mailto:clinical-eval@medtech-solutions.example" class="btn btn-primary">Request Committee Walkthrough</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 MedTech Solutions Inc. Clinical Decision Support Software.</span>
+      <span>For investigational &amp; clinical evaluation use.</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Environment Mode Switcher (ER Daylight vs. Radiology Suite)
+      const root = document.documentElement;
+      const btnDaylight = document.getElementById('btn-daylight');
+      const btnRadiology = document.getElementById('btn-radiology');
+
+      function setTheme(theme) {
+        root.setAttribute('data-theme', theme);
+        const isDaylight = theme === 'daylight';
+        btnDaylight.setAttribute('aria-pressed', String(isDaylight));
+        btnRadiology.setAttribute('aria-pressed', String(!isDaylight));
+      }
+
+      btnDaylight.addEventListener('click', () => setTheme('daylight'));
+      btnRadiology.addEventListener('click', () => setTheme('radiology'));
+
+      // 2. Interactive Case Previewer (Communicating AI Confidence)
+      const cases = {
+        high: {
+          series: 'SER 04 / IMG 118',
+          score: '94.2%',
+          width: '94.2%',
+          badgeText: 'High Suspicion',
+          badgeClass: 'confidence-badge badge-high',
+          text: '6.4 mm spiculated nodule in Right Upper Lobe. Features align with Lung-RADS 4B. Recommend senior radiologist priority review.',
+          cx: 76,
+          cy: 68,
+          r: 14,
+          stroke: '#F87171',
+          fill: 'rgba(248, 113, 113, 0.14)',
+          dot: '#FCA5A5',
+          label: 'ROI 6.4mm'
+        },
+        moderate: {
+          series: 'SER 02 / IMG 084',
+          score: '61.8%',
+          width: '61.8%',
+          badgeText: 'Indeterminate',
+          badgeClass: 'confidence-badge badge-moderate',
+          text: '4.1 mm ground-glass opacity in Left Lower Lobe. Indeterminate morphology; recommend comparison with prior 12-month CT.',
+          cx: 158,
+          cy: 96,
+          r: 12,
+          stroke: '#F59E0B',
+          fill: 'rgba(245, 158, 11, 0.14)',
+          dot: '#FCD34D',
+          label: 'ROI 4.1mm'
+        },
+        low: {
+          series: 'SER 01 / IMG 042',
+          score: '12.4%',
+          width: '12.4%',
+          badgeText: 'Low Probability',
+          badgeClass: 'confidence-badge badge-low',
+          text: '3.0 mm calcified granuloma. Benign-appearing stability; suppressed from priority triage queue.',
+          cx: 152,
+          cy: 64,
+          r: 10,
+          stroke: '#2DD4BF',
+          fill: 'rgba(45, 212, 191, 0.14)',
+          dot: '#5EEAD4',
+          label: 'ROI 3.0mm'
+        }
+      };
+
+      const tabs = document.querySelectorAll('.case-tab');
+      const scanSeries = document.getElementById('scan-series');
+      const confScore = document.getElementById('conf-score');
+      const confBadge = document.getElementById('conf-badge');
+      const confMeter = document.getElementById('conf-meter');
+      const confText = document.getElementById('conf-text');
+      const roiRing = document.getElementById('roi-ring');
+      const roiDot = document.getElementById('roi-dot');
+      const roiLabel = document.getElementById('roi-label');
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const key = tab.getAttribute('data-case');
+          const data = cases[key];
+          if (!data) return;
+
+          tabs.forEach((t) => t.setAttribute('aria-selected', 'false'));
+          tab.setAttribute('aria-selected', 'true');
+
+          scanSeries.textContent = data.series;
+          confScore.textContent = data.score;
+          confMeter.style.width = data.width;
+          confBadge.textContent = data.badgeText;
+          confBadge.className = data.badgeClass;
+          confText.textContent = data.text;
+
+          roiRing.setAttribute('cx', data.cx);
+          roiRing.setAttribute('cy', data.cy);
+          roiRing.setAttribute('r', data.r);
+          roiRing.setAttribute('stroke', data.stroke);
+          roiRing.setAttribute('fill', data.fill);
+
+          roiDot.setAttribute('cx', data.cx);
+          roiDot.setAttribute('cy', data.cy);
+          roiDot.setAttribute('fill', data.dot);
+
+          roiLabel.setAttribute('x', data.cx + 16);
+          roiLabel.setAttribute('y', data.cy - 4);
+          roiLabel.setAttribute('fill', data.dot);
+          roiLabel.textContent = data.label;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

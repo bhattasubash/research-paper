@@ -1,0 +1,82 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2127,
+  "overflowDesktop": false,
+  "bodyBg": "#0b1117",
+  "bodyColor": "#e6edf3",
+  "bodyLum": 0.005339068262659352,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "h1FontSize": 44,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#121a24",
+  "heroHasGradient": false,
+  "ctaBg": "#121a24",
+  "cssVarCount": 25,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 11,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 9,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 2,
+  "imgCount": 0,
+  "wordCount": 390,
+  "styleTextSample": "\n\n    /* ==========================================================================\n       DESIGN TOKENS: Dual-Environment Clinical Palette\n       - Radiology Suite (Default Dark): Low-glare slate to prevent 12-hr shift eye strain\n       - ER / Bright Room (Light): High-contrast off-white for bright rooms & older LCDs\n       ========================================================================== */\n    :root {\n      --font-sans: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;\n      --radius-sm: 6px;\n      --radius-md: 10px;\n      --radius-lg: 14px;\n      --transition-fast: 160ms ease;\n    }\n\n    [data-theme=\"radiology\"] {\n      --bg-primary: #0b1117;\n      --bg-secondary: #121a24;\n      --bg-tertiary: #192432;\n      --bg-elevated: #1e2b3c;\n      --border-subtle: #263548;\n      --border-strong: #364b63;\n      --text-primary: #e6edf3;\n      --text-secondary: #9fb0c3;\n      --text-muted: #76889c;\n      --accent-primary: #2dd4bf;\n      --accent-primary-hover: #14b8a6;\n      --accent-primary-text: #042f2e;\n      --accent-secondary: #38bdf8;\n      --status-high: #f59e0b;\n      --status-high-bg: rgba(245, 158, 11, 0.14);\n      --status-clear: #10b981;\n      --status-clear-bg: rgba(16, 185, 129, 0.14);\n      --scan-bg: #060a0e;\n      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);\n    }\n\n    [data-theme=\"er-bright\"] {\n      --bg-primary: #f8fafc;\n      --bg-secondary: #ffffff;\n      --bg-tertiary: #f1f5f9;\n      --bg-elevated: #ffffff;\n      --border-subtle: #cbd5e1;\n      --border-strong: #94a3b8;\n      --text-primary: #0f172a;\n      --text-secondary: #334155;\n      --text-muted: #64748b;\n      --accent-primary: #0f766e;\n      --accent-primary-hover: #115e59;\n      --accent-primary-text: #ffffff;\n      --accent-secondary: #0369a1;\n      --status-high: #b45309;\n      --status-high-bg: #fef3c7;\n      --status-clear: #047857;\n      --status-clear-bg: #d1fae5;\n      --scan-bg: #0f172a;\n      --shadow-card: 0 2px 12px rgba(15, 23, 42, 0.08);\n    }\n\n    /* ==========================================================================\n       BASE & ACCESSIBILITY\n       ========================================================================== */\n    *, *::before, *::after {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    html {\n      scroll-behavior: smooth;\n      font-size: 16px;\n    }\n\n    body {\n      font-family: var(--font-sans);\n      background-color: var(--bg-primary);\n      color: var(--text-primary);\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n      transition: background-color var(--transition-fast), color var(--transition-fast);\n    }\n\n    .tabular-nums {\n      font-variant-numeric: tabular-nums;\n    }\n\n    a {\n      color: var(--accent-secondary);\n      text-decoration: none;\n    }\n\n    a:hover {\n      text-decoration: underline;\n    }\n\n    button {\n      font-family: inherit;\n      cursor: pointer;\n    }\n\n    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {\n      outline: 2px solid var(--accent-primary);\n      outline-offset: 2px;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* ==========================================================================\n       HEADER & ENVIRONMENT TOGGLE\n       ========================================================================== */\n    .site-header {\n      position: sticky;\n      top: 0;\n      z-index: 100;\n      background-color: var(--bg-secondary);\n      border-bottom: 1px solid var(--border-subtle);\n      backdrop-filter: blur(8px);\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 68px;\n      gap: 16px;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      font-weight: 700;\n      font-size: 1.125rem;\n      color: var(--text-primary);\n      letter-spacing: -0.01em;\n    }\n\n    .brand:hover {\n      text-decoration: none;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 24px;\n      list-style: none;\n    }\n\n    .nav-links a {\n      color: var(--text-secondary);\n      font-size: 0.9375rem;\n      font-weight: 500;\n    }\n\n    .nav-links a:hover {\n      color: var(--text-primary);\n      text-decoration: none;\n    }\n\n    .header-actions {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n    }\n\n    .env-toggle {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      padding: 6px 12px;\n      border-radius: var(--radius-sm);\n      border: 1px solid var(--border-strong);\n      background-color: var(--bg-tertiary);\n      color: var(--text-primary);\n      font-size: 0.8125rem;\n      font-weight: 600;\n      transition: border-color var(--transition-fast), background-color var(--transition-fast);\n    }\n\n    .env-toggle:hover {\n      border-color: var(--accent-primary);\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 8px;\n      padding: 10px 18px;\n      border-radius: var(--radius-sm);\n      font-size: 0.9375rem;\n      font-weight: 600;\n      border: 1px solid transparent;\n      transition: background-color var(--transition-fast), border-color var(--transition-fast);\n    }\n\n    .btn-primary {\n      background-color: var(--accent-primary);\n      color: var(--accent-primary-text);\n    }\n\n    .btn-primary:hover {\n      background-color: var(--accent-primary-hover);\n      text-decoration: none;\n    }\n\n    .btn-secondary {\n      background-color: var(--bg-tertiary);\n      color: var(--text-primary);\n      border-color: var(--border-strong);\n    }\n\n    .btn-secondary:hover {\n      border-color: var(--accent-primary);\n      text-decoration: none;\n    }\n\n    /* ==========================================================================\n   ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "gemini-4-hydrogen-low__C0_no_skill__task2.6__r1"
+}

@@ -1,0 +1,56 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#4567b7",
+  "bodyColor": "#000000",
+  "bodyLum": 0.14384602062473917,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#4567b7",
+  "heroHasGradient": true,
+  "ctaBg": null,
+  "cssVarCount": 3,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 10,
+  "styleTextSample": "\n\n        /* Palette */\n        :root {\n            --primary-color: #4567b7;\n            --secondary-color-1: #8e9bb3;\n            --secondary-color-2: #a4d5f4;\n        }\n        \n        /* Typography */\n        body {\n            font-family: 'Open Sans', sans-serif;\n            background-color: var(--primary-color);\n        }\n        \n        h1, h2, h3, p {\n            color: #ffffff;\n        }\n        \n        /* Layout and Composition */\n        .container {\n            display: flex;\n            width: 80%;\n            margin: 40px auto;\n            padding: 20px;\n            background-image: linear-gradient(to bottom, var(--secondary-color-2), var(--primary-color));\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n        \n        .hero-section {\n            width: 50%;\n            display: flex;\n            align-items: center;\n            justify-content: space-between;\n        }\n        \n        /* Visual Hierarchy */\n        .confidence-gauge {\n            display: inline-block;\n            width: 150px;\n            height: 20px;\n            background-color: var(--primary-color);\n            border-radius: 10px;\n            overflow: hidden;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:M",
+    "children": [
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "llama3.2_3b__C4_sampled_config__task2.6__r2"
+}

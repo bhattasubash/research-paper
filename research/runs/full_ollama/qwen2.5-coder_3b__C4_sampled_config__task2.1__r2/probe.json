@@ -1,0 +1,90 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1082,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f4f4f9",
+  "heroHasGradient": true,
+  "ctaBg": "#f4f4f9",
+  "cssVarCount": 4,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 6,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 40,
+  "styleTextSample": "\n\n        :root {\n            --background: #f4f4f9;\n            --tint: #dce5fc;\n            --text: #1a1a1b;\n            --accent: #ffcccf;\n        }\n        \n        body, html { height: 100%; margin: 0; font-family: 'Open Sans', sans-serif; }\n        header, footer { background-color: var(--background); color: var(--text); padding: 20px; text-align: center; }\n        .hero { display: flex; justify-content: space-between; align-items: center; height: 300px; background: linear-gradient(to bottom, var(--tint), var(--background)); }\n        .content-container { max-width: 1440px; margin: 20px auto; padding: 20px; display: grid; gap: 20px; }\n        .section { background-color: #fff; border-radius: 5px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); }\n        @media (max-width: 768px) {\n            header, footer { height: 200px; }\n            .hero { height: 250px; }\n            .content-container { padding: 10px; }\n            .section { box-shadow: none; }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "qwen2.5-coder_3b__C4_sampled_config__task2.1__r2"
+}

@@ -1,0 +1,78 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2985,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#1c2023",
+  "bodyLum": 1,
+  "bodyFont": "\"Helvetica Neue\", \"Segoe UI\", system-ui, -apple-system, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Didot, \"Bodoni MT\", \"Playfair Display\", Georgia, serif",
+  "h1FontSize": 76,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f4f2ee",
+  "heroHasGradient": false,
+  "ctaBg": "#f4f2ee",
+  "cssVarCount": 16,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 8,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 12,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 5,
+  "imgCount": 0,
+  "wordCount": 325,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #f4f2ee;\n      --bg-surface: #ebe7df;\n      --bg-elevated: #faf9f6;\n      --ink-primary: #1c2023;\n      --ink-secondary: #4a5056;\n      --ink-muted: #666c72;\n      --accent-pine: #2d4438;\n      --accent-brass: #8c734b;\n      --hairline: #d6d1c7;\n      --hairline-strong: #1c2023;\n\n      --font-display: 'Didot', 'Bodoni MT', 'Playfair Display', 'Georgia', serif;\n      --font-body: 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, sans-serif;\n      --font-mono: 'Consolas', 'Courier New', monospace;\n\n      --radius: 0px;\n      --max-w: 1320px;\n      --gutter: clamp(1.25rem, 4vw, 3.5rem);\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    html {\n      scroll-behavior: smooth;\n      font-size: 16px;\n      background-color: var(--bg-canvas);\n      color: var(--ink-primary);\n    }\n\n    body {\n      font-family: var(--font-body);\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    button {\n      font-family: inherit;\n      cursor: pointer;\n      border: none;\n      background: none;\n      color: inherit;\n    }\n\n    .container {\n      width: 100%;\n      max-width: var(--max-w);\n      margin: 0 auto;\n      padding-left: var(--gutter);\n      padding-right: var(--gutter);\n    }\n\n    .mono-label {\n      font-family: var(--font-mono);\n      font-size: 0.72rem;\n      letter-spacing: 0.14em;\n      text-transform: uppercase;\n      color: var(--ink-secondary);\n    }\n\n    /* Header */\n    .site-header {\n      position: sticky;\n      top: 0;\n      z-index: 40;\n      background: rgba(244, 242, 238, 0.94);\n      backdrop-filter: blur(8px);\n      border-bottom: 1px solid var(--hairline);\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 72px;\n    }\n\n    .brand-mark {\n      font-family: var(--font-display);\n      font-size: 1.45rem;\n      letter-spacing: 0.12em;\n      text-transform: uppercase;\n      font-weight: 400;\n    }\n\n    .nav-links {\n      display: flex;\n      gap: 2.25rem;\n      align-items: center;\n    }\n\n    .nav-links a {\n      font-size: 0.85rem;\n      letter-spacing: 0.08em;\n      text-transform: uppercase;\n      color: var(--ink-secondary);\n      transition: color 0.2s ease;\n    }\n\n    .nav-links a:hover {\n      color: var(--ink-primary);\n    }\n\n    .header-actions {\n      display: flex;\n      align-items: center;\n      gap: 1.25rem;\n    }\n\n    .bag-btn {\n      font-family: var(--font-mono);\n      font-size: 0.75rem;\n      letter-spacing: 0.12em;\n      text-transform: uppercase;\n      padding: 0.55rem 1rem;\n      border: 1px solid var(--ink-primary);\n      transition: background 0.2s ease, color 0.2s ease;\n    }\n\n    .bag-btn:hover {\n      background: var(--ink-primary);\n      color: var(--bg-canvas);\n    }\n\n    .menu-toggle {\n      display: none;\n      font-family: var(--font-mono);\n      font-size: 0.75rem;\n      letter-spacing: 0.12em;\n      text-transform: uppercase;\n      padding: 0.5rem 0.75rem;\n      border: 1px solid var(--hairline-strong);\n    }\n\n    /* Hero: Asymmetric 7:5 Editorial Split */\n    .hero {\n      border-bottom: 1px solid var(--hairline);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 7fr 5fr;\n      min-height: calc(100vh - 73px);\n      max-height: 820px;\n    }\n\n    .hero-copy {\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n      padding: clamp(2.5rem, 6vw, 5rem) clamp(1.5rem, 4vw, 4rem) clamp(2.5rem, 5vw, 4rem) 0;\n      border-right: 1px solid var(--hairline);\n    }\n\n    .hero-kicker {\n      display: flex;\n      align-items: center;\n      gap: 0.75rem;\n    }\n\n    .hero-kicker::before {\n      content: \"\";\n      display: inline-block;\n      width: 28px;\n      height: 1px;\n      background: var(--accent-brass);\n    }\n\n    .hero-title {\n      font-family: var(--font-display);\n      font-size: clamp(2.75rem, 5.4vw, 4.75rem);\n      line-height: 1.04;\n      font-weight: 400;\n      letter-spacing: -0.015em;\n      margin: 2rem 0 1.5rem;\n      max-width: 14ch;\n    }\n\n    .hero-subtitle {\n      font-size: 1.05rem;\n      color: var(--ink-secondary);\n      max-width: 44ch;\n      margin-bottom: 2.5rem;\n    }\n\n    .hero-cta-row {\n      display: flex;\n      align-items: center;\n      gap: 2rem;\n      flex-wrap: wrap;\n    }\n\n    .btn-primary {\n      display: inline-block;\n      background: var(--accent-pine);\n      color: var(--bg-elevated);\n      padding: 1rem 2rem;\n      font-size: 0.82rem;\n      letter-spacing: 0.14em;\n      text-transform: uppercase;\n      transition: background 0.2s ease;\n    }\n\n    .btn-primary:hover {\n      background: var(--ink-primary);\n    }\n\n    .btn-text {\n      font-family: var(--font-mono);\n      font-size: 0.75rem;\n      letter-spacing: 0.12em;\n      text-transform: uppercase;\n      border-bottom: 1px solid var(--ink-primary);\n      padding-bottom: 0.2rem;\n    }\n\n    .hero-meta-strip {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      gap: 1.5rem;\n      padding-top: 2rem;\n      margin-top: 3rem;\n      border-top: 1px solid var(--hairline);\n    }\n\n    .meta-item strong {\n      display: block;\n      font-family: var(--font-display);\n      font-size: 1.35rem;\n      font-weight: 400;\n      margin-bottom: 0.2rem;\n    }\n\n    .hero-visual {\n      background: var(--bg-surface);\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n      padding: clamp(2rem, 4vw, 3.5rem);\n      position: relative;\n    }\n\n    .hero-svg-frame {\n      flex: 1;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      padding: 1rem 0;\n    }\n\n    .hero-svg-frame svg {\n      width: 100%;\n      max-width: 360px;\n      height: auto;\n    }\n\n    .hero-caption {\n      display: flex;\n      justify-content: space-between;\n      align-items: baseline;\n      b",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:L",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "gemini-4-hydrogen-low__C4_sampled_config__task2.1__r2"
+}

@@ -1,0 +1,97 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f2f2f2",
+  "heroHasGradient": true,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 6,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 29,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: 'Open Sans', sans-serif;\n            background-color: #f2f2f2;\n        }\n        \n        /* Header and Logo */\n        header {\n            background-image: linear-gradient(to bottom, #fff, #f7f7f7);\n            padding: 1em;\n            text-align: center;\n        }\n        \n        .logo {\n            font-weight: bold;\n            font-size: 24px;\n            margin-bottom: 0.5em;\n        }\n        \n        /* Form and Table Options */\n        form {\n            width: 80%;\n            max-width: 600px;\n            margin: 2em auto;\n            padding: 1em;\n            border-radius: 10px;\n            background-color: #fff;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        .table-options {\n            margin-bottom: 1em;\n        }\n        \n        .option {\n            margin-bottom: 0.5em;\n        }\n        \n        /* Confirmation Message */\n        .confirmation-message {\n            background-color: #f7f7f7;\n            padding: 1em;\n            border-radius: 10px;\n            margin-top: 2em;\n            text-align: center;\n        }\n        \n        /* Button Styles */\n        button[type=\"submit\"] {\n            background-color: #4CAF50;\n            color: #fff;\n            padding: 0.5em 1em;\n            border: none;\n            border-radius: 10px;\n            cursor: pointer;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "form:M",
+        "children": [
+          {
+            "label": "label:S",
+            "children": []
+          },
+          {
+            "label": "select:S",
+            "children": []
+          },
+          {
+            "label": "label:S",
+            "children": []
+          },
+          {
+            "label": "select:S",
+            "children": []
+          },
+          {
+            "label": "label:S",
+            "children": []
+          },
+          {
+            "label": "select:S",
+            "children": []
+          },
+          {
+            "label": "label:S",
+            "children": []
+          },
+          {
+            "label": "select:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:S",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "llama3.2_3b__C0_no_skill__task3.1__r1"
+}

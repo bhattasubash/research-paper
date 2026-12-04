@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "You are an expert front-end web developer and UI designer. Respond with a brief design strategy explaining your visual and structural choices, followed by a complete, working, self-contained single-file HTML/CSS/JS document inside a single ```html ... ``` fenced block. Embed all CSS in <style> and all JavaScript in <script>. Do NOT reference external CDN libraries, external stylesheets, or external image URLs (use inline SVG or CSS visuals where graphics are helpful)."
+  },
+  {
+    "role": "user",
+    "content": "I own 'Bella Vista,' an upscale Italian restaurant in downtown. We've been fully booked most nights and need to move away from phone reservations to an online system. Our customers are a mix of young professionals and older diners who aren't all tech-savvy. We seat 80 people across 20 tables, serve dinner Tuesday-Sunday 5-10pm, and need to manage reservations for parties of 1-8 people. Some tables are better than others (window seats, private corners), but we don't want to overcomplicate the booking process. Create our restaurant homepage with integrated reservation functionality. Walk me through how you'll design the booking flow to be simple enough for our least tech-savvy customers while giving us the management features we need. How will you handle the reservation process from customer selection to confirmation?"
+  }
+]

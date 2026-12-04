@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedTech Solutions</title>
+  <style>
+    :root {
+      --primary-color: #2E4053;
+      --secondary-color: #455A64;
+      --background: #FFFFFF;
+      --text: #F7F7F7;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Georgia', serif;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: 768px) {
+      .grid-container {
+        grid-template-columns: repeat(6, 1fr);
+      }
+    }
+
+    .confidence-score {
+      color: #f7f0eb;
+    }
+
+    .icon {
+      font-size: 24px;
+      margin-right: 8px;
+      fill: #e5e5ea;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Technology</a></li>
+        <li><a href="#">Partner with Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="grid-container">
+    <section>
+      <h1>MedTech Solutions</h1>
+      <p>Boldly advancing healthcare through AI-powered diagnostics.</p>
+      <button>Learn More</button>
+    </section>
+    <section>
+      <h2>Confidence Score: 92%</h2>
+      <div class="confidence-score">
+        <i class="icon icon-confidence-high"></i>
+        <span>High Confidence</span>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; MedTech Solutions. All rights reserved.</p>
+  </footer>
+  <script>
+    // Add your JavaScript code here
+  </script>
+</body>
+</html>

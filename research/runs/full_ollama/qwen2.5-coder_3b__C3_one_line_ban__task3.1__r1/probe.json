@@ -1,0 +1,60 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f9f9f9",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9473065367331998,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f9f9f9",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 6,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 32,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f9f9f9;\n        }\n        .container {\n            max-width: 1200px;\n            margin: 50px auto;\n            background-color: white;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n            padding: 20px;\n        }\n        .header {\n            text-align: center;\n            color: #333;\n        }\n        .nav {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            margin-bottom: 40px;\n        }\n        .nav a {\n            color: #333;\n            text-decoration: none;\n            margin-right: 20px;\n        }\n        .nav a:hover {\n            color: #57c6a1;\n        }\n        .reserve-form {\n            max-width: 400px;\n            margin: 0 auto;\n        }\n        .reserve-form label {\n            display: block;\n            margin-bottom: 8px;\n            font-weight: bold;\n        }\n        .reserve-form input[type=\"text\"],\n        .reserve-form input[type=\"number\"] {\n            width: 100%;\n            padding: 10px;\n            box-sizing: border-box;\n            margin-bottom: 20px;\n            border: 1px solid #ddd;\n        }\n        .reserve-form button {\n            background-color: #57c6a1;\n            color: white;\n            padding: 10px 20px;\n            border: none;\n            cursor: pointer;\n        }\n        .reserve-form button:hover {\n            background-color: #4abf93;\n        }\n        .reservation-confirmation {\n            text-align: center;\n            margin-top: 40px;\n        }\n        .reservation-confirmation p {\n            font-size: 1.2em;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "qwen2.5-coder_3b__C3_one_line_ban__task3.1__r1"
+}

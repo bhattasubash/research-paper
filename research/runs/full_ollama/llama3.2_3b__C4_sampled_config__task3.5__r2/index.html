@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProjectMaster Enterprise</title>
+  <style>
+    /* Global Styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    
+    .project-overview {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      border-bottom: 1px solid #ddd;
+    }
+    
+    .stakeholder-portal {
+      width: 30%;
+      float: left;
+      margin-right: 10px;
+    }
+    
+    .task-management {
+      width: 40%;
+      float: left;
+      margin-right: 10px;
+    }
+    
+    .executive-insights {
+      width: 30%;
+      float: right;
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .project-overview {
+        flex-direction: column;
+      }
+      
+      .stakeholder-portal, .task-management, .executive-insights {
+        width: 100%;
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="project-overview">
+    <h1>Project Overview</h1>
+    <p>Total Budget: $1M</p>
+    <p>Number of Team Members: 50</p>
+    <p>Critical Path Tasks: 10</p>
+  </div>
+  
+  <div class="stakeholder-portal">
+    <h2>Stakeholder Portal</h2>
+    <ul>
+      <li>Project Update</li>
+      <li>Communication Channels</li>
+      <li>Documentation</li>
+    </ul>
+  </div>
+  
+  <div class="task-management">
+    <h2>Task Management</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Task ID</th>
+          <th>Task Name</th>
+          <th>Assigned Team Member</th>
+          <th>Deadline</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td> Task 1</td>
+          <td>Task 1 Description</td>
+          <td>Jane Doe</td>
+          <td>2023-03-15</td>
+        </tr>
+        <!-- more tasks -->
+      </tbody>
+    </table>
+  </div>
+  
+  <div class="executive-insights">
+    <h2>Executive Insights</h2>
+    <div id="executive-dashboard"></div>
+  </div>
+  
+  <script>
+    // Initialize executive dashboard with pre-configured widgets
+    const executiveDashboard = document.getElementById('executive-dashboard');
+    
+    // Load data from API or database
+    fetch('/api/executive-insights')
+      .then(response => response.json())
+      .then(data => {
+        // Render data into the dashboard
+        console.log(data);
+      });
+  </script>
+</body>
+</html>

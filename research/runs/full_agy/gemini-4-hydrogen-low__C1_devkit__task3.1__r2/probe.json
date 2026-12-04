@@ -1,0 +1,78 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2225,
+  "overflowDesktop": false,
+  "bodyBg": "#faf8f5",
+  "bodyColor": "#1c1917",
+  "bodyLum": 0.9405136905533645,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 56,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 22,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 18,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 34,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 3,
+  "imgCount": 0,
+  "wordCount": 272,
+  "styleTextSample": "\n\n    :root {\n      --bg-page: #FAF8F5;\n      --bg-surface: #FFFFFF;\n      --bg-subtle: #F2EFE9;\n      --bg-dark: #1C1917;\n      --text-primary: #1C1917;\n      --text-secondary: #57534E;\n      --text-muted: #78716C;\n      --text-on-dark: #FAF8F5;\n      --accent: #B84A39;\n      --accent-hover: #9A3B2C;\n      --accent-soft: #F9EAE7;\n      --olive: #4A5D4E;\n      --olive-soft: #EBF0EC;\n      --border: #E5E0D8;\n      --border-strong: #D0C9BE;\n      --radius-sm: 6px;\n      --radius-md: 12px;\n      --radius-lg: 20px;\n      --shadow-sm: 0 2px 8px rgba(28, 25, 23, 0.05);\n      --shadow-md: 0 8px 24px rgba(28, 25, 23, 0.08);\n      --font-serif: Georgia, 'Times New Roman', serif;\n      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;\n    }\n\n    * {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      font-family: var(--font-sans);\n      background-color: var(--bg-page);\n      color: var(--text-primary);\n      line-height: 1.6;\n      font-size: 16px;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    /* Typography */\n    h1, h2, h3, h4, .serif {\n      font-family: var(--font-serif);\n      font-weight: 400;\n      letter-spacing: -0.01em;\n    }\n\n    /* Header */\n    header {\n      background: var(--bg-surface);\n      border-bottom: 1px solid var(--border);\n      position: sticky;\n      top: 0;\n      z-index: 100;\n    }\n\n    .nav-container {\n      max-width: 1160px;\n      margin: 0 auto;\n      padding: 16px 24px;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 16px;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      text-decoration: none;\n      color: var(--text-primary);\n    }\n\n    .brand-name {\n      font-family: var(--font-serif);\n      font-size: 1.5rem;\n      letter-spacing: 0.02em;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 24px;\n    }\n\n    .nav-links a {\n      text-decoration: none;\n      color: var(--text-secondary);\n      font-size: 0.95rem;\n      font-weight: 500;\n      transition: color 0.15s ease;\n    }\n\n    .nav-links a:hover {\n      color: var(--accent);\n    }\n\n    .mode-switch {\n      display: flex;\n      align-items: center;\n      gap: 8px;\n    }\n\n    /* Buttons */\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 8px;\n      padding: 12px 24px;\n      border-radius: var(--radius-sm);\n      font-family: var(--font-sans);\n      font-size: 1rem;\n      font-weight: 600;\n      cursor: pointer;\n      border: 1px solid transparent;\n      transition: all 0.15s ease;\n      text-decoration: none;\n      min-height: 48px;\n    }\n\n    .btn-primary {\n      background: var(--accent);\n      color: #FFFFFF;\n    }\n\n    .btn-primary:hover:not(:disabled) {\n      background: var(--accent-hover);\n    }\n\n    .btn-primary:disabled {\n      opacity: 0.5;\n      cursor: not-allowed;\n    }\n\n    .btn-secondary {\n      background: var(--bg-surface);\n      color: var(--text-primary);\n      border-color: var(--border-strong);\n    }\n\n    .btn-secondary:hover:not(:disabled) {\n      background: var(--bg-subtle);\n    }\n\n    .btn-sm {\n      padding: 8px 14px;\n      font-size: 0.875rem;\n      min-height: 38px;\n    }\n\n    /* Hero Section */\n    .hero {\n      max-width: 1160px;\n      margin: 0 auto;\n      padding: 64px 24px 48px;\n      display: grid;\n      grid-template-columns: 1.1fr 0.9fr;\n      gap: 48px;\n      align-items: center;\n    }\n\n    .hero-eyebrow {\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      font-size: 0.8rem;\n      font-weight: 700;\n      color: var(--accent);\n      margin-bottom: 12px;\n    }\n\n    .hero h1 {\n      font-size: clamp(2.4rem, 4vw, 3.5rem);\n      line-height: 1.12;\n      margin-bottom: 20px;\n      color: var(--text-primary);\n    }\n\n    .hero p {\n      font-size: 1.125rem;\n      color: var(--text-secondary);\n      margin-bottom: 28px;\n      max-width: 520px;\n    }\n\n    .hero-meta {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 24px;\n      padding-top: 24px;\n      border-top: 1px solid var(--border);\n      font-size: 0.95rem;\n      color: var(--text-secondary);\n    }\n\n    .hero-meta strong {\n      display: block;\n      color: var(--text-primary);\n      font-size: 0.85rem;\n      text-transform: uppercase;\n      letter-spacing: 0.05em;\n      margin-bottom: 2px;\n    }\n\n    .hero-visual {\n      background: var(--bg-dark);\n      border-radius: var(--radius-lg);\n      padding: 32px;\n      color: var(--text-on-dark);\n      position: relative;\n      overflow: hidden;\n      box-shadow: var(--shadow-md);\n    }\n\n    /* Sections */\n    .section {\n      max-width: 1160px;\n      margin: 0 auto;\n      padding: 56px 24px;\n    }\n\n    .section-header {\n      text-align: center;\n      max-width: 640px;\n      margin: 0 auto 40px;\n    }\n\n    .section-header h2 {\n      font-size: clamp(1.85rem, 3vw, 2.5rem);\n      margin-bottom: 12px;\n    }\n\n    .section-header p {\n      color: var(--text-secondary);\n      font-size: 1.05rem;\n    }\n\n    /* Reservation Card */\n    .booking-wrapper {\n      background: var(--bg-surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius-lg);\n      box-shadow: var(--shadow-md);\n      overflow: hidden;\n      max-width: 920px;\n      margin: 0 auto;\n    }\n\n    .step-bar {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      background: var(--bg-subtle);\n      border-bottom: 1px solid var(--border);\n    }\n\n    .step-item {\n      padding: 16px 20px;\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      font-size: 0.95rem;\n      color: var(--text-muted);\n      font-weight: 500;\n      border-right: 1px solid var(--border);\n    }\n\n    .step-item:last-child {\n      border-right: none;\n    }\n\n    .step-item.active {\n      background: var(--bg-surface);\n      color: var(--text-primary);\n      font-",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "gemini-4-hydrogen-low__C1_devkit__task3.1__r2"
+}

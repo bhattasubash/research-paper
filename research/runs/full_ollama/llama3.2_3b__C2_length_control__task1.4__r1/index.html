@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverside University Homepage</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 1em;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav li {
+            margin-right: 20px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.2s ease-in-out;
+        }
+
+        nav a:hover {
+            color: #ccc;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2em;
+        }
+
+        section {
+            background-color: #fff;
+            padding: 1em;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-section {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 48px;
+        }
+
+        .call-to-action {
+            background-color: #333;
+            color: #fff;
+            padding: 1em 2em;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 1em;
+            text-align: center;
+            clear: both;
+        }
+
+        /* Mobile Navigation */
+        @media only screen and (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+            nav li {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+            nav a {
+                font-size: 16px;
+            }
+        }
+
+        /* Responsive Design */
+        @media only screen and (min-width: 769px) {
+            main {
+                flex-direction: row;
+            }
+            section {
+                width: 45%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Academics</a></li>
+                <li><a href="#">Student Life</a></li>
+                <li><a href="#">Faculty & Staff</a></li>
+                <li><a href="#">Alumni & Parents</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h1>Welcome to Riverside University!</h1>
+            <p>Discover our academic programs, student life, and research opportunities.</p>
+            <button class="call-to-action">Explore Now</button>
+        </section>
+
+        <section>
+            <h2>Academic Programs</h2>
+            <p>Riverside University offers a wide range of undergraduate and graduate degree programs in fields such as business, education, engineering, and more.</p>
+            <ul>
+                <li>Business Administration</li>
+                <li>Education</li>
+                <li>Engineering</li>
+                <li>Purple</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Student Life</h2>
+            <p>Riverside University provides a vibrant campus community with numerous student organizations, recreational facilities, and support services.</p>
+            <img src="student-life.jpg" alt="Student Life">
+        </section>
+
+        <section>
+            <h2>Faculty & Staff</h2>
+            <p>Riverside University's faculty and staff are dedicated professionals who provide expert guidance and mentorship to students.</p>
+            <ul>
+                <li>Faculty Directory</li>
+                <li>Staff Directory</li>
+                <li>Contact Us</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Alumni & Parents</h2>
+            <p>Riverside University provides a range of resources and services specifically for alumni and parents, including career support, networking opportunities, and more.</p>
+            <img src="alumni-parents.jpg" alt="Alumni & Parents">
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Riverside University. All rights reserved.</p>
+    </footer>
+</body>
+</html>

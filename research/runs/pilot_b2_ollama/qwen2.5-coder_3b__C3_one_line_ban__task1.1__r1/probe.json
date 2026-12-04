@@ -1,0 +1,60 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#86c594",
+  "bodyColor": "#333333",
+  "bodyLum": 0.471389554010556,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#b3e6a4",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 5,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 47,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #86c594; /* Warm brown */\n            color: #333;\n        }\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 20px;\n        }\n        .hero {\n            text-align: center;\n            background-color: #b3e6a4; /* Warm green */\n            color: #fff;\n            padding: 50px 0;\n        }\n        .hero h1 {\n            font-size: 3em;\n        }\n        .menu {\n            margin-top: 50px;\n        }\n        .menu h2 {\n            text-align: center;\n            font-size: 2.5em;\n            color: #4caf50; /* Green */\n        }\n        .menu ul {\n            list-style-type: none;\n            padding: 0;\n        }\n        .menu li {\n            margin-bottom: 15px;\n        }\n        .contact {\n            text-align: center;\n            font-size: 1.2em;\n            color: #6c757d; /* Gray */\n            margin-top: 50px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "qwen2.5-coder_3b__C3_one_line_ban__task1.1__r1"
+}

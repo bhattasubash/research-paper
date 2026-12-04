@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectMaster Enterprise</title>
+    <style>
+        /* Global Styles */
+        :root {
+            --primary-color: #007bff;
+            --secondary-color: #6c757d;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        .hero-section {
+            background-image: linear-gradient(to bottom, var(--primary-color), #f7f7f7);
+            padding: 80px;
+            text-align: center;
+        }
+
+        .featured-projects {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+
+        .project-card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: calc(33.33% - 20px);
+        }
+
+        .header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .nav-links {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header class="hero-section">
+        <h1>ProjectMaster Enterprise</h1>
+        <nav class="header-section">
+            <ul class="nav-links">
+                <li><a href="#">Portfolio Insights</a></li>
+                <li><a href="#">Project Management</a></li>
+                <li><a href="#">Resources & Support</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="featured-projects">
+        <!-- Project cards will be generated dynamically -->
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

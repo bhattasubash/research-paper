@@ -1,0 +1,11 @@
+blind_id,id,model,condition,task_id,tier,replicate
+B001_fc349fa8,gemini-4-hydrogen-low__C0_no_skill__task1.1__r1,gemini-4-hydrogen-low,C0_no_skill,task1.1,tier1,1
+B002_3cb04f88,gemini-4-hydrogen-low__C3_one_line_ban__task1.1__r1,gemini-4-hydrogen-low,C3_one_line_ban,task1.1,tier1,1
+B003_ab9ca141,gemini-4-hydrogen-low__C1_devkit__task1.1__r1,gemini-4-hydrogen-low,C1_devkit,task1.1,tier1,1
+B004_f3bf82d1,gemini-4-hydrogen-low__C1_devkit__task2.1__r1,gemini-4-hydrogen-low,C1_devkit,task2.1,tier2,1
+B005_6de43df0,gemini-4-hydrogen-low__C4_sampled_config__task1.1__r1,gemini-4-hydrogen-low,C4_sampled_config,task1.1,tier1,1
+B006_36a10c02,gemini-4-hydrogen-low__C2_length_control__task1.1__r1,gemini-4-hydrogen-low,C2_length_control,task1.1,tier1,1
+B007_a3da56e0,gemini-4-hydrogen-low__C3_one_line_ban__task2.1__r1,gemini-4-hydrogen-low,C3_one_line_ban,task2.1,tier2,1
+B008_2b7207e8,gemini-4-hydrogen-low__C4_sampled_config__task2.1__r1,gemini-4-hydrogen-low,C4_sampled_config,task2.1,tier2,1
+B009_afa38c01,gemini-4-hydrogen-low__C2_length_control__task2.1__r1,gemini-4-hydrogen-low,C2_length_control,task2.1,tier2,1
+B010_95a01d0d,gemini-4-hydrogen-low__C0_no_skill__task2.1__r1,gemini-4-hydrogen-low,C0_no_skill,task2.1,tier2,1

@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bella Vista — Upscale Italian Dining</title>
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-warm: #F3EDE2;
+      --ink: #1E1916;
+      --ink-muted: #5C534D;
+      --accent: #8B2E24;
+      --accent-hover: #6E221A;
+      --accent-soft: #F7E8E6;
+      --sage: #3F5A45;
+      --sage-soft: #E9F0EA;
+      --gold: #A67C2E;
+      --border: #E2D9CC;
+      --radius: 12px;
+      --shadow: 0 8px 28px rgba(30, 25, 22, 0.08);
+      --font-serif: Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 242, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ink-muted);
+      display: block;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 500;
+      font-size: 0.98rem;
+    }
+
+    nav a:hover { color: var(--accent); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 8px;
+      border: 2px solid transparent;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+      text-decoration: none;
+      font-family: inherit;
+    }
+
+    .btn:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover { border-color: var(--ink-muted); }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 8px 14px;
+      font-size: 0.9rem;
+    }
+
+    .btn-ghost:hover { color: var(--ink); background: var(--surface-warm); }
+
+    /* Hero */
+    .hero {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 56px 24px 48px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      color: var(--ink);
+    }
+
+    .hero p {
+      font-size: 1.12rem;
+      color: var(--ink-muted);
+      margin-bottom: 26px;
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .hours-pill {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--surface-warm);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+
+    .hero-art {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    /* Section */
+    section {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 32px;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    .section-head p { color: var(--ink-muted); }
+
+    /* Reservation Card */
+    .booking-shell {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .stepper {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: var(--surface-warm);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .step-tab {
+      padding: 16px 12px;
+      text-align: center;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      border-bottom: 3px solid transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .step-tab.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+      background: var(--surface);
+    }
+
+    .step-tab.done {
+      color: var(--sage);
+    }
+
+    .step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--border);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .step-tab.active .step-num { background: var(--accent); color: #fff; }
+    .step-tab.done .step-num { background: var(--sage); color: #fff; }
+
+    .booking-body {
+      padding: 32px;
+    }
+
+    .step-panel { display: none; }
+    .step-panel.active { display: block; }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      font-size: 1.02rem;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    .field-hint {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
+    }
+
+    /* Party Size Grid */
+    .party-grid {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .choice-btn {
+      padding: 14px 8px;
+      border: 2px solid var(--border);
+      background: var(--surface);
+      border-radius: 10px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+
+    .choice-btn:hover:not(:disabled) {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .choice-btn.selected {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .choice-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+      background: var(--surface-warm);
+    }
+
+    /* Date Row */
+    .date-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .quick-chip {
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      color: var(--ink);
+    }
+
+    .quick-chip.selected {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    input[type="date"],
+    input[type="text"],
+    input[type="tel"],
+    input[type="email"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 13px 15px;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      font-size: 1rem;
+      font-family: inherit;
+      color: var(--ink);
+      background: var(--surface);
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    /* Time Grid */
+    .time-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .time-btn {
+      padding: 12px 10px;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      cursor: pointer;
+      text-align: center;
+      font-family: inherit;
+    }
+
+    .time-btn strong { display: block; font-size: 1rem; color: var(--ink); }
+    .time-btn span { font-size: 0.78rem; color: var(--sage); font-weight: 600; }
+
+    .time-btn.selected {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .time-btn.selected strong,
+    .time-btn.selected span { color: #fff; }
+
+    .time-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      background: var(--surface-warm);
+    }
+
+    .time-btn:disabled span { color: var(--ink-muted); }
+
+    /* Seating Preference Cards */
+    .pref-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .pref-card {
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      text-align: left;
+      background: var(--surface);
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+
+    .pref-card:hover:not(:disabled) {
+      border-color: var(--accent);
+    }
+
+    .pref-card.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .pref-card:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      background: var(--surface-warm);
+    }
+
+    .pref-title { font-weight: 700; font-size: 1.05rem; margin-bottom: 4px; color: var(--ink); }
+    .pref-desc { font-size: 0.88rem; color: var(--ink-muted); }
+    .pref-badge {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--sage-soft);
+      color: var(--sage);
+    }
+
+    /* Form Grid */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .summary-box {
+      background: var(--surface-warm);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .summary-item small {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    .summary-item strong { font-size: 1.05rem; }
+
+    .step-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Confirmation */
+    .confirm-box {
+      text-align: center;
+      padding: 12px 0;
+    }
+
+    .confirm-code {
+      display: inline-block;
+      font-family: monospace;
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      background: var(--sage-soft);
+      color: var(--sage);
+      padding: 10px 22px;
+      border-radius: 10px;
+      margin: 14px 0 20px;
+    }
+
+    /* Menu Highlights */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .menu-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .menu-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      margin-bottom: 6px;
+    }
+
+    .menu-price {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.98rem;
+      margin-bottom: 8px;
+    }
+
+    /* Host Stand Modal / Panel */
+    .host-panel {
+      display: none;
+      background: var(--surface);
+      border: 2px solid var(--ink);
+      border-radius: 16px;
+      padding: 28px;
+      margin: 24px auto;
+      max-width: 1140px;
+      box-shadow: var(--shadow);
+    }
+
+    .host-panel.open { display: block; }
+
+    .host-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .kpi-card {
+      background: var(--surface-warm);
+      padding: 16px;
+      border-radius: 10px;
+    }
+
+    .kpi-card small { color: var(--ink-muted); font-weight: 600; }
+    .kpi-card strong { display: block; font-size: 1.6rem; margin-top: 4px; }
+
+    .table-map {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .table-tile {
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+      font-size: 0.85rem;
+      background: var(--surface);
+    }
+
+    .table-tile.occupied { background: var(--accent-soft); border-color: var(--accent); }
+    .table-tile.available { background: var(--sage-soft); border-color: var(--sage); }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th { color: var(--ink-muted); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+    .status-pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .status-confirmed { background: var(--sage-soft); color: var(--sage); }
+    .status-seated { background: var(--accent-soft); color: var(--accent); }
+    .status-cancelled { background: #EEE; color: #666; }
+
+    footer {
+      background: var(--ink);
+      color: #EAE2D6;
+      padding: 36px 24px;
+      margin-top: 48px;
+    }
+
+    .footer-wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .alert-box {
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      display: none;
+    }
+
+    .alert-box.show { display: block; }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; }
+      .party-grid { grid-template-columns: repeat(4, 1fr); }
+      .pref-grid, .menu-grid, .kpi-row { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .table-map { grid-template-columns: repeat(2, 1fr); }
+      .stepper { grid-template-columns: repeat(2, 1fr); }
+      nav a.hide-mobile { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="brand">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="17" stroke="#8B2E24" stroke-width="2"/>
+          <path d="M12 24C12 18 18 14 18 9C18 14 24 18 24 24" stroke="#8B2E24" stroke-width="2" stroke-linecap="round"/>
+          <line x1="10" y1="25.5" x2="26" y2="25.5" stroke="#A67C2E" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <span class="brand-title">Bella Vista</span>
+          <span class="brand-sub">Downtown Italian</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#reserve" class="hide-mobile">Reservations</a>
+        <a href="#menu" class="hide-mobile">Menu</a>
+        <button type="button" class="btn btn-ghost" id="toggleHostBtn">Host Stand</button>
+        <a href="#reserve" class="btn btn-primary">Book a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Downtown • Est. 2014</span>
+        <h1>Handmade pasta, wood-fired classics, and warm hospitality.</h1>
+        <p>Join us for dinner Tuesday through Sunday. Reserve your table online in under a minute—no account or app required.</p>
+        <div class="hero-actions">
+          <a href="#reserve" class="btn btn-primary">Reserve a Table</a>
+          <a href="tel:5552345678" class="btn btn-secondary">Call (555) 234-5678</a>
+        </div>
+        <div class="hours-pill">
+          <strong>Dinner Hours:</strong> Tue–Sun, 5:00 PM – 10:00 PM (Closed Mondays)
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Bella Vista dining room illustration">
+        <svg viewBox="0 0 420 300" width="100%" height="auto" role="img" aria-label="Stylized Italian dining table with wine glasses and candlelight">
+          <rect width="420" height="300" rx="10" fill="#F3EDE2"/>
+          <!-- Window arch -->
+          <path d="M260 240 V95 A65 65 0 0 1 390 95 V240 Z" fill="#E6DDD0" stroke="#C9B9A3" stroke-width="2"/>
+          <circle cx="325" cy="95" r="22" fill="#F6D58E" opacity="0.75"/>
+          <!-- Table -->
+          <ellipse cx="185" cy="215" rx="125" ry="38" fill="#FFFFFF" stroke="#D5C8B8" stroke-width="2"/>
+          <path d="M60 215 Q185 265 310 215 L310 232 Q185 282 60 232 Z" fill="#EAE0D2"/>
+          <!-- Plates -->
+          <ellipse cx="135" cy="212" rx="34" ry="13" fill="#FAF7F2" stroke="#B8A99A" stroke-width="1.5"/>
+          <ellipse cx="235" cy="212" rx="34" ry="13" fill="#FAF7F2" stroke="#B8A99A" stroke-width="1.5"/>
+          <!-- Wine Glasses -->
+          <path d="M168 182 Q168 195 175 195 Q182 195 182 182 Z" fill="#8B2E24" opacity="0.85"/>
+          <line x1="175" y1="195" x2="175" y2="207" stroke="#5C534D" stroke-width="1.5"/>
+          <line x1="169" y1="207" x2="181" y2="207" stroke="#5C534D" stroke-width="1.5"/>
+          <!-- Candle -->
+          <rect x="181" y="186" width="8" height="20" rx="2" fill="#FFF8EC" stroke="#C9B9A3"/>
+          <path d="M185 174 Q189 180 185 185 Q181 180 185 174 Z" fill="#E08E26"/>
+          <text x="28" y="44" font-family="Georgia, serif" font-size="20" fill="#1E1916" font-weight="bold">20 Tables • 80 Seats</text>
+          <text x="28" y="66" font-family="sans-serif" font-size="13" fill="#5C534D">Window views &amp; private corners available</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Host Stand Management Panel (Hidden by default) -->
+    <section id="hostPanel" class="host-panel" aria-label="Host Stand Management">
+      <div class="host-header">
+        <div>
+          <span class="eyebrow" style="margin-bottom:4px;">Staff View</span>
+          <h2 style="font-family:var(--font-serif); font-size:1.6rem;">Host Stand &amp; Table Management</h2>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <input type="date" id="hostDateFilter" style="width:auto;" />
+          <button type="button" class="btn btn-secondary" id="closeHostBtn">Close Staff View</button>
+        </div>
+      </div>
+
+      <div class="kpi-row">
+        <div class="kpi-card"><small>Total Capacity</small><strong id="kpiCapacity">80 Seats</strong></div>
+        <div class="kpi-card"><small>Booked Guests</small><strong id="kpiGuests">0</strong></div>
+        <div class="kpi-card"><small>Active Reservations</small><strong id="kpiCount">0</strong></div>
+        <div class="kpi-card"><small>Tables Available</small><strong id="kpiTables">20 / 20</strong></div>
+      </div>
+
+      <h3 style="margin-bottom:10px; font-size:1rem;">20-Table Floor Plan (Selected Date)</h3>
+      <div class="table-map" id="hostTableMap"></div>
+
+      <h3 style="margin-bottom:10px; font-size:1rem;">Reservations List</h3>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Code</th>
+              <th>Time</th>
+              <th>Guest</th>
+              <th>Party</th>
+              <th>Table</th>
+              <th>Notes</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="hostTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reserve">
+      <div class="section-head">
+        <h2>Reserve Your Table</h2>
+        <p>Simple 3-step booking for parties of 1 to 8 guests. Need help? Call us at <strong>(555) 234-5678</strong>.</p>
+      </div>
+
+      <div class="booking-shell">
+        <div class="stepper" role="tablist">
+          <div class="step-tab active" data-step="1"><span class="step-num">1</span> Party &amp; Time</div>
+          <div class="step-tab" data-step="2"><span class="step-num">2</span> Seating</div>
+          <div class="step-tab" data-step="3"><span class="step-num">3</span> Your Details</div>
+          <div class="step-tab" data-step="4"><span class="step-num">4</span> Confirmed</div>
+        </div>
+
+        <div class="booking-body">
+          <div id="bookingAlert" class="alert-box" role="alert"></div>
+
+          <!-- STEP 1 -->
+          <div class="step-panel active" id="step1">
+            <label class="field-label">1. How many guests?</label>
+            <div class="party-grid" id="partyGrid"></div>
+
+            <label class="field-label" for="bookingDate">2. Choose a date (Tue–Sun)</label>
+            <div class="date-row">
+              <button type="button" class="quick-chip" data-offset="0">Tonight</button>
+              <button type="button" class="quick-chip" data-offset="1">Tomorrow</button>
+              <div style="min-width:210px;">
+                <input type="date" id="bookingDate" />
+              </div>
+            </div>
+
+            <label class="field-label">3. Select a dinner time (5:00 PM – 9:30 PM)</label>
+            <p class="field-hint">Live availability is shown for your party size.</p>
+            <div class="time-grid" id="timeGrid"></div>
+
+            <div class="step-actions">
+              <span class="field-hint" style="margin:0;">Parties of 9+? Please call (555) 234-5678.</span>
+              <button type="button" class="btn btn-primary" id="toStep2Btn">Continue to Seating →</button>
+            </div>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="step-panel" id="step2">
+            <label class="field-label">Choose your seating preference (Optional)</label>
+            <p class="field-hint">We'll automatically assign the best available table for your party.</p>
+
+            <div class="pref-grid" id="prefGrid">
+              <button type="button" class="pref-card selected" data-pref="any">
+                <div class="pref-title">No Preference</div>
+                <div class="pref-desc">Best available table in our main dining room.</div>
+                <span class="pref-badge" id="badgeAny">Available</span>
+              </button>
+              <button type="button" class="pref-card" data-pref="window">
+                <div class="pref-title">Window Seat</div>
+                <div class="pref-desc">Bright downtown street views along the front glass.</div>
+                <span class="pref-badge" id="badgeWindow">Available</span>
+              </button>
+              <button type="button" class="pref-card" data-pref="corner">
+                <div class="pref-title">Private Corner</div>
+                <div class="pref-desc">Quieter booth-style seating, ideal for conversation.</div>
+                <span class="pref-badge" id="badgeCorner">Available</span>
+              </button>
+            </div>
+
+            <div class="step-actions">
+              <button type="button" class="btn btn-secondary" id="backTo1Btn">← Back</button>
+              <button type="button" class="btn btn-primary" id="toStep3Btn">Continue to Details →</button>
+            </div>
+          </div>
+
+          <!-- STEP 3 -->
+          <div class="step-panel" id="step3">
+            <div class="summary-box" id="step3Summary"></div>
+
+            <div class="form-grid">
+              <div>
+                <label class="field-label" for="guestName">Full Name *</label>
+                <input type="text" id="guestName" placeholder="e.g., Maria Rossi" required />
+              </div>
+              <div>
+                <label class="field-label" for="guestPhone">Phone Number *</label>
+                <input type="tel" id="guestPhone" placeholder="(555) 123-4567" required />
+              </div>
+            </div>
+
+            <div style="margin-bottom:16px;">
+              <label class="field-label" for="guestEmail">Email Address (for confirmation)</label>
+              <input type="email" id="guestEmail" placeholder="maria@example.com" />
+            </div>
+
+            <div>
+              <label class="field-label" for="guestNotes">Special Requests (Optional)</label>
+              <textarea id="guestNotes" rows="2" placeholder="Allergies, anniversary, high chair, etc."></textarea>
+            </div>
+
+            <div class="step-actions">
+              <button type="button" class="btn btn-secondary" id="backTo2Btn">← Back</button>
+              <button type="button" class="btn btn-primary" id="confirmBookingBtn">Confirm Reservation</button>
+            </div>
+          </div>
+
+          <!-- STEP 4 -->
+          <div class="step-panel" id="step4">
+            <div class="confirm-box">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+                <circle cx="28" cy="28" r="27" fill="#E9F0EA" stroke="#3F5A45" stroke-width="2"/>
+                <path d="M18 29L25 36L39 21" stroke="#3F5A45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <h3 style="font-family:var(--font-serif); font-size:1.8rem; margin-top:12px;">We're looking forward to seeing you!</h3>
+              <p style="color:var(--ink-muted);">Your table at Bella Vista is confirmed.</p>
+              <div class="confirm-code" id="confirmCode">BV-0000</div>
+              <div class="summary-box" id="confirmSummary" style="text-align:left;"></div>
+              <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:16px;">
+                <button type="button" class="btn btn-secondary" onclick="window.print()">Print Confirmation</button>
+                <button type="button" class="btn btn-primary" id="newBookingBtn">Make Another Reservation</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Highlights -->
+    <section id="menu">
+      <div class="section-head">
+        <h2>Evening Favorites</h2>
+        <p>Prepared fresh daily with imported Italian cheeses, local produce, and house-made pasta.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <h3>Tagliatelle al Tartufo</h3>
+          <div class="menu-price">$28</div>
+          <p style="color:var(--ink-muted); font-size:0.95rem;">Hand-cut egg ribbon pasta, black truffle butter, aged Parmigiano-Reggiano.</p>
+        </div>
+        <div class="menu-card">
+          <h3>Branzino alla Griglia</h3>
+          <div class="menu-price">$36</div>
+          <p style="color:var(--ink-muted); font-size:0.95rem;">Wood-grilled Mediterranean sea bass, charred lemon, caper-herb olive oil.</p>
+        </div>
+        <div class="menu-card">
+          <h3>Osso Buco alla Milanese</h3>
+          <div class="menu-price">$42</div>
+          <p style="color:var(--ink-muted); font-size:0.95rem;">Slow-braised veal shank, saffron risotto, fresh gremolata.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <div>
+        <strong style="font-family:var(--font-serif); font-size:1.2rem;">Bella Vista</strong>
+        <p style="font-size:0.9rem; color:#C9BFB2;">142 Main Street, Downtown • Tue–Sun 5:00 PM – 10:00 PM</p>
+      </div>
+      <div style="font-size:0.9rem; color:#C9BFB2;">
+        Questions? Call <strong>(555) 234-5678</strong>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 20 tables totaling 80 seats
+      const TABLES = [
+        { id: 1, name: "Table 1", cap: 2, type: "window" },
+        { id: 2, name: "Table 2", cap: 2, type: "window" },
+        { id: 3, name: "Table 3", cap: 4, type: "window" },
+        { id: 4, name: "Table 4", cap: 4, type: "window" },
+        { id: 5, name: "Table 5", cap: 4, type: "window" },
+        { id: 6, name: "Table 6", cap: 2, type: "corner" },
+        { id: 7, name: "Table 7", cap: 4, type: "corner" },
+        { id: 8, name: "Table 8", cap: 6, type: "corner" },
+        { id: 9, name: "Table 9", cap: 6, type: "corner" },
+        { id: 10, name: "Table 10", cap: 2, type: "standard" },
+        { id: 11, name: "Table 11", cap: 2, type: "standard" },
+        { id: 12, name: "Table 12", cap: 4, type: "standard" },
+        { id: 13, name: "Table 13", cap: 4, type: "standard" },
+        { id: 14, name: "Table 14", cap: 4, type: "standard" },
+        { id: 15, name: "Table 15", cap: 4, type: "standard" },
+        { id: 16, name: "Table 16", cap: 4, type: "standard" },
+        { id: 17, name: "Table 17", cap: 4, type: "standard" },
+        { id: 18, name: "Table 18", cap: 6, type: "standard" },
+        { id: 19, name: "Table 19", cap: 6, type: "standard" },
+        { id: 20, name: "Table 20", cap: 8, type: "standard" }
+      ];
+
+      const TIME_SLOTS = [
+        "17:00", "17:30", "18:00", "18:30", "19:00",
+        "19:30", "20:00", "20:30", "21:00", "21:30"
+      ];
+
+      const STORAGE_KEY = "bella_vista_reservations_v1";
+
+      function formatTime12(t24) {
+        const [h, m] = t24.split(":").map(Number);
+        const suffix = h >= 12 ? "PM" : "AM";
+        const h12 = h % 12 || 12;
+        return `${h12}:${m.toString().padStart(2, "0")} ${suffix}`;
+      }
+
+      function todayISO(offsetDays = 0) {
+        const d = new Date();
+        d.setDate(d.getDate() + offsetDays);
+        return d.toISOString().split("T")[0];
+      }
+
+      function isMonday(dateStr) {
+        const [y, m, d] = dateStr.split("-").map(Number);
+        return new Date(y, m - 1, d).getDay() === 1;
+      }
+
+      function nextOpenDate(offsetDays = 0) {
+        let d = offsetDays;
+        while (isMonday(todayISO(d))) d++;
+        return todayISO(d);
+      }
+
+      function loadReservations() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        const tonight = nextOpenDate(0);
+        const seed = [
+          { id: "BV-4102", date: tonight, time: "18:30", party: 2, pref: "window", tableId: 1, name: "Arthur Pendelton", phone: "(555) 812-3341", email: "", notes: "Anniversary", status: "confirmed" },
+          { id: "BV-4105", date: tonight, time: "19:00", party: 4, pref: "corner", tableId: 7, name: "Elena Vance", phone: "(555) 904-1182", email: "", notes: "Gluten-free menu", status: "seated" },
+          { id: "BV-4109", date: tonight, time: "19:30", party: 6, pref: "any", tableId: 18, name: "Marcus Chen", phone: "(555) 331-7740", email: "", notes: "", status: "confirmed" }
+        ];
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(seed));
+        return seed;
+      }
+
+      function saveReservations(list) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+      }
+
+      let reservations = loadReservations();
+      const state = {
+        step: 1,
+        party: 2,
+        date: nextOpenDate(0),
+        time: "18:30",
+        pref: "any"
+      };
+
+      // DOM refs
+      const partyGrid = document.getElementById("partyGrid");
+      const bookingDate = document.getElementById("bookingDate");
+      const timeGrid = document.getElementById("timeGrid");
+      const bookingAlert = document.getElementById("bookingAlert");
+      const hostDateFilter = document.getElementById("hostDateFilter");
+
+      function showAlert(msg) {
+        if (!msg) {
+          bookingAlert.classList.remove("show");
+          bookingAlert.textContent = "";
+          return;
+        }
+        bookingAlert.textContent = msg;
+        bookingAlert.classList.add("show");
+      }
+
+      function findAvailableTables(date, time, party, pref = "any") {
+        const bookedIds = new Set(
+          reservations
+            .filter(r => r.date === date && r.time === time && r.status !== "cancelled")
+            .map(r => r.tableId)
+        );
+        return TABLES
+          .filter(t => !bookedIds.has(t.id) && t.cap >= party && (pref === "any" || t.type === pref))
+          .sort((a, b) => a.cap - b.cap);
+      }
+
+      function setStep(n) {
+        state.step = n;
+        showAlert("");
+        document.querySelectorAll(".step-panel").forEach((el, idx) => {
+          el.classList.toggle("active", idx + 1 === n);
+        });
+        document.querySelectorAll(".step-tab").forEach((el, idx) => {
+          el.classList.remove("active", "done");
+          if (idx + 1 === n) el.classList.add("active");
+          else if (idx + 1 < n) el.classList.add("done");
+        });
+      }
+
+      function renderPartyButtons() {
+        partyGrid.innerHTML = "";
+        for (let i = 1; i <= 8; i++) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "choice-btn" + (state.party === i ? " selected" : "");
+          btn.textContent = i;
+          btn.setAttribute("aria-label", `${i} ${i === 1 ? "guest" : "guests"}`);
+          btn.onclick = () => {
+            state.party = i;
+            renderPartyButtons();
+            renderTimeSlots();
+          };
+          partyGrid.appendChild(btn);
+        }
+      }
+
+      function renderTimeSlots() {
+        timeGrid.innerHTML = "";
+        if (isMonday(state.date)) {
+          showAlert("Bella Vista is closed on Mondays. Please select Tuesday–Sunday.");
+          return;
+        }
+        showAlert("");
+        let firstAvailable = null;
+        TIME_SLOTS.forEach(slot => {
+          const avail = findAvailableTables(state.date, slot, state.party, "any");
+          if (avail.length > 0 && !firstAvailable) firstAvailable = slot;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "time-btn" + (state.time === slot && avail.length > 0 ? " selected" : "");
+          btn.disabled = avail.length === 0;
+          btn.innerHTML = `<strong>${formatTime12(slot)}</strong><span>${avail.length > 0 ? avail.length + " tables" : "Full"}</span>`;
+          btn.onclick = () => {
+            state.time = slot;
+            renderTimeSlots();
+          };
+          timeGrid.appendChild(btn);
+        });
+        if (!findAvailableTables(state.date, state.time, state.party, "any").length && firstAvailable) {
+          state.time = firstAvailable;
+          renderTimeSlots();
+        }
+      }
+
+      function updatePreferenceCards() {
+        const anyAvail = findAvailableTables(state.date, state.time, state.party, "any").length;
+        const winAvail = findAvailableTables(state.date, state.time, state.party, "window").length;
+        const corAvail = findAvailableTables(state.date, state.time, state.party, "corner").length;
+
+        const cards = document.querySelectorAll(".pref-card");
+        cards.forEach(card => {
+          const p = card.dataset.pref;
+          const count = p === "any" ? anyAvail : p === "window" ? winAvail : corAvail;
+          card.disabled = count === 0;
+          card.classList.toggle("selected", state.pref === p);
+          const badge = card.querySelector(".pref-badge");
+          badge.textContent = count > 0 ? `${count} available` : "Booked";
+        });
+      }
+
+      // Initialize Date
+      bookingDate.min = todayISO(0);
+      bookingDate.value = state.date;
+      hostDateFilter.value = state.date;
+
+      bookingDate.addEventListener("change", () => {
+        state.date = bookingDate.value;
+        document.querySelectorAll(".quick-chip").forEach(c => c.classList.remove("selected"));
+        renderTimeSlots();
+      });
+
+      document.querySelectorAll(".quick-chip").forEach(chip => {
+        chip.addEventListener("click", () => {
+          const offset = Number(chip.dataset.offset);
+          const target = nextOpenDate(offset);
+          state.date = target;
+          bookingDate.value = target;
+          document.querySelectorAll(".quick-chip").forEach(c => c.classList.remove("selected"));
+          chip.classList.add("selected");
+          renderTimeSlots();
+        });
+      });
+
+      document.querySelectorAll(".pref-card").forEach(card => {
+        card.addEventListener("click", () => {
+          state.pref = card.dataset.pref;
+          updatePreferenceCards();
+        });
+      });
+
+      document.getElementById("toStep2Btn").addEventListener("click", () => {
+        if (isMonday(state.date)) {
+          showAlert("Please choose a date between Tuesday and Sunday.");
+          return;
+        }
+        if (!findAvailableTables(state.date, state.time, state.party, "any").length) {
+          showAlert("No tables available for that time. Please pick another time.");
+          return;
+        }
+        state.pref = "any";
+        updatePreferenceCards();
+        setStep(2);
+      });
+
+      document.getElementById("backTo1Btn").addEventListener("click", () => setStep(1));
+
+      document.getElementById("toStep3Btn").addEventListener("click", () => {
+        const prefLabel = state.pref === "window" ? "Window Seat" : state.pref === "corner" ? "Private Corner" : "Main Dining Room";
+        document.getElementById("step3Summary").innerHTML = `
+          <div class="summary-item"><small>Date</small><strong>${state.date}</strong></div>
+          <div class="summary-item"><small>Time</small><strong>${formatTime12(state.time)}</strong></div>
+          <div class="summary-item"><small>Party</small><strong>${state.party} ${state.party === 1 ? "Guest" : "Guests"}</strong></div>
+          <div class="summary-item"><small>Seating</small><strong>${prefLabel}</strong></div>
+        `;
+        setStep(3);
+      });
+
+      document.getElementById("backTo2Btn").addEventListener("click", () => setStep(2));
+
+      document.getElementById("confirmBookingBtn").addEventListener("click", () => {
+        const name = document.getElementById("guestName").value.trim();
+        const phone = document.getElementById("guestPhone").value.trim();
+        const email = document.getElementById("guestEmail").value.trim();
+        const notes = document.getElementById("guestNotes").value.trim();
+
+        if (!name || !phone) {
+          showAlert("Please enter your full name and phone number so we can confirm your table.");
+          return;
+        }
+
+        const candidates = findAvailableTables(state.date, state.time, state.party, state.pref);
+        if (!candidates.length) {
+          showAlert("Sorry, that table was just booked. Please select another time.");
+          return;
+        }
+
+        const assigned = candidates[0];
+        const code = "BV-" + Math.floor(1000 + Math.random() * 9000);
+        const newRes = {
+          id: code,
+          date: state.date,
+          time: state.time,
+          party: state.party,
+          pref: state.pref,
+          tableId: assigned.id,
+          name,
+          phone,
+          email,
+          notes,
+          status: "confirmed"
+        };
+
+        reservations.push(newRes);
+        saveReservations(reservations);
+
+        document.getElementById("confirmCode").textContent = code;
+        document.getElementById("confirmSummary").innerHTML = `
+          <div class="summary-item"><small>Guest</small><strong>${name}</strong></div>
+          <div class="summary-item"><small>Date &amp; Time</small><strong>${state.date} at ${formatTime12(state.time)}</strong></div>
+          <div class="summary-item"><small>Party Size</small><strong>${state.party} ${state.party === 1 ? "Guest" : "Guests"}</strong></div>
+          <div class="summary-item"><small>Assigned Table</small><strong>${assigned.name} (${assigned.type})</strong></div>
+        `;
+
+        setStep(4);
+        renderHostView();
+      });
+
+      document.getElementById("newBookingBtn").addEventListener("click", () => {
+        document.getElementById("guestName").value = "";
+        document.getElementById("guestPhone").value = "";
+        document.getElementById("guestEmail").value = "";
+        document.getElementById("guestNotes").value = "";
+        renderTimeSlots();
+        setStep(1);
+      });
+
+      // Host Stand View
+      const hostPanel = document.getElementById("hostPanel");
+      document.getElementById("toggleHostBtn").addEventListener("click", () => {
+        hostPanel.classList.toggle("open");
+        renderHostView();
+      });
+      document.getElementById("closeHostBtn").addEventListener("click", () => {
+        hostPanel.classList.remove("open");
+      });
+      hostDateFilter.addEventListener("change", renderHostView);
+
+      function renderHostView() {
+        const d = hostDateFilter.value || state.date;
+        const dayRes = reservations.filter(r => r.date === d && r.status !== "cancelled");
+        const totalGuests = dayRes.reduce((acc, r) => acc + r.party, 0);
+        const usedTables = new Set(dayRes.map(r => r.tableId));
+
+        document.getElementById("kpiGuests").textContent = totalGuests;
+        document.getElementById("kpiCount").textContent = dayRes.length;
+        document.getElementById("kpiTables").textContent = `${20 - usedTables.size} / 20`;
+
+        const map = document.getElementById("hostTableMap");
+        map.innerHTML = TABLES.map(t => {
+          const occ = usedTables.has(t.id);
+          return `<div class="table-tile ${occ ? "occupied" : "available"}">
+            <strong>${t.name}</strong> (${t.cap} seats)<br/>
+            <span style="text-transform:capitalize;">${t.type}</span> • ${occ ? "Booked" : "Open"}
+          </div>`;
+        }).join("");
+
+        const tbody = document.getElementById("hostTableBody");
+        if (!dayRes.length) {
+          tbody.innerHTML = `<tr><td colspan="8" style="text-align:center; color:var(--ink-muted);">No reservations for ${d}.</td></tr>`;
+          return;
+        }
+        tbody.innerHTML = dayRes
+          .sort((a, b) => a.time.localeCompare(b.time))
+          .map(r => `
+            <tr>
+              <td><strong>${r.id}</strong></td>
+              <td>${formatTime12(r.time)}</td>
+              <td>${r.name}<br/><small style="color:var(--ink-muted);">${r.phone}</small></td>
+              <td>${r.party}</td>
+              <td>Table ${r.tableId}</td>
+              <td>${r.notes || "—"}</td>
+              <td><span class="status-pill status-${r.status}">${r.status}</span></td>
+              <td>
+                <button type="button" class="btn btn-ghost" onclick="window.bellaAction('${r.id}','seated')">Seat</button>
+                <button type="button" class="btn btn-ghost" onclick="window.bellaAction('${r.id}','cancelled')">Cancel</button>
+              </td>
+            </tr>
+          `).join("");
+      }
+
+      window.bellaAction = function (id, status) {
+        reservations = reservations.map(r => r.id === id ? { ...r, status } : r);
+        saveReservations(reservations);
+        renderHostView();
+        renderTimeSlots();
+      };
+
+      // Initial render
+      renderPartyButtons();
+      renderTimeSlots();
+    })();
+  </script>
+</body>
+</html>

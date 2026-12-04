@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morning Brew — Neighborhood Espresso &amp; Bakery</title>
+  <style>
+    :root {
+      /* Surfaces */
+      --bg-canvas: #FAF7F2;
+      --bg-surface: #FFFFFF;
+      --bg-warm: #F2EBE1;
+      --bg-espresso: #231B15;
+
+      /* Ink */
+      --ink-primary: #1F1915;
+      --ink-secondary: #5C5047;
+      --ink-muted: #84756A;
+      --ink-on-dark: #FAF7F2;
+      --ink-on-dark-muted: #CBBFB4;
+
+      /* Accents */
+      --accent-roast: #8C4A27;
+      --accent-roast-hover: #70391C;
+      --accent-sage: #4B6352;
+      --accent-sage-soft: #E6EDE8;
+      --accent-amber: #C98A3E;
+
+      /* Borders & Shadows */
+      --border-hairline: rgba(31, 25, 21, 0.11);
+      --border-strong: rgba(31, 25, 21, 0.22);
+      --shadow-soft: 0 10px 30px -12px rgba(35, 27, 21, 0.12);
+
+      /* Typography */
+      --font-serif: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+      /* Scale */
+      --text-xs: 0.78rem;
+      --text-sm: 0.9rem;
+      --text-base: 1rem;
+      --text-lg: 1.15rem;
+      --text-xl: clamp(1.35rem, 2vw, 1.65rem);
+      --text-2xl: clamp(1.85rem, 3.2vw, 2.5rem);
+      --text-hero: clamp(2.4rem, 5vw, 3.85rem);
+
+      /* Radii & Spacing */
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-pill: 999px;
+      --container-max: 1120px;
+      --section-pad: clamp(3.5rem, 7vw, 6rem);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+    }
+
+    /* Header & Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 242, 0.9);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      display: grid;
+      place-items: center;
+      background: var(--bg-espresso);
+      color: var(--ink-on-dark);
+      border-radius: 50%;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--ink-primary);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.15rem;
+      background: var(--bg-espresso);
+      color: var(--ink-on-dark);
+      border-radius: var(--radius-pill);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      transition: background-color 160ms ease, transform 160ms ease;
+    }
+
+    .nav-cta:hover {
+      background: var(--accent-roast);
+      transform: translateY(-1px);
+    }
+
+    .mobile-toggle {
+      display: none;
+      padding: 0.4rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hairline);
+    }
+
+    @media (max-width: 760px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.25rem clamp(1.25rem, 4vw, 2.5rem);
+        background: var(--bg-canvas);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+      .nav-links.is-open {
+        display: flex;
+      }
+      .mobile-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .nav-cta-desktop {
+        display: none;
+      }
+    }
+
+    /* Hero Section */
+    .hero {
+      padding-block: clamp(3rem, 6vw, 5.5rem) clamp(3.5rem, 7vw, 6rem);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: center;
+    }
+
+    @media (max-width: 880px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: var(--text-xs);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-roast);
+      margin-bottom: 1.1rem;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: var(--radius-pill);
+      background: var(--accent-sage-soft);
+      color: var(--accent-sage);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-transform: none;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: var(--text-hero);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--accent-roast);
+      font-weight: 600;
+    }
+
+    .hero-lead {
+      font-size: var(--text-lg);
+      color: var(--ink-secondary);
+      max-width: 52ch;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.5rem;
+      background: var(--accent-roast);
+      color: var(--ink-on-dark);
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      font-size: var(--text-sm);
+      transition: background-color 160ms ease, transform 160ms ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-roast-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.5rem;
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      font-size: var(--text-sm);
+      transition: border-color 160ms ease, background-color 160ms ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-warm);
+      border-color: var(--ink-primary);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem 2.25rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-hairline);
+      font-size: var(--text-sm);
+      color: var(--ink-secondary);
+    }
+
+    .hero-meta strong {
+      display: block;
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    /* Hero Visual Card (Inline SVG Art Direction) */
+    .hero-visual {
+      position: relative;
+      background: var(--bg-warm);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+      box-shadow: var(--shadow-soft);
+      overflow: hidden;
+    }
+
+    .hero-visual svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .visual-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 1rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border-hairline);
+      font-size: var(--text-xs);
+      color: var(--ink-secondary);
+      font-family: var(--font-mono);
+    }
+
+    /* Section Shared */
+    .section {
+      padding-block: var(--section-pad);
+    }
+
+    .section-alt {
+      background: var(--bg-surface);
+      border-block: 1px solid var(--border-hairline);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-header h2 {
+      font-family: var(--font-serif);
+      font-size: var(--text-2xl);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .section-header p {
+      color: var(--ink-secondary);
+      max-width: 46ch;
+      font-size: var(--text-base);
+    }
+
+    /* Menu Section */
+    .menu-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      padding: 0.35rem;
+      background: var(--bg-warm);
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .menu-tab {
+      padding: 0.5rem 1.1rem;
+      border-radius: var(--radius-pill);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--ink-secondary);
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .menu-tab[aria-selected="true"] {
+      background: var(--bg-espresso);
+      color: var(--ink-on-dark);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem 2.5rem;
+    }
+
+    @media (max-width: 720px) {
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      padding-block: 1.1rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .menu-item-name {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+
+    .menu-item-desc {
+      font-size: var(--text-sm);
+      color: var(--ink-secondary);
+    }
+
+    .menu-item-price {
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--accent-roast);
+      white-space: nowrap;
+      padding-top: 0.15rem;
+    }
+
+    .menu-panel[hidden] {
+      display: none;
+    }
+
+    /* Cozy Atmosphere / Work & Study Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 820px) {
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .pillar-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .pillar-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--bg-warm);
+      color: var(--accent-roast);
+      display: grid;
+      place-items: center;
+    }
+
+    .pillar-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .pillar-card p {
+      font-size: var(--text-sm);
+      color: var(--ink-secondary);
+    }
+
+    /* Visit Us & Neighborhood Map */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2rem, 4vw, 3.5rem);
+      align-items: stretch;
+    }
+
+    @media (max-width: 820px) {
+      .visit-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .visit-card {
+      background: var(--bg-espresso);
+      color: var(--ink-on-dark);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.75rem, 4vw, 2.75rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .visit-card h2 {
+      font-family: var(--font-serif);
+      font-size: var(--text-2xl);
+      line-height: 1.15;
+      margin-bottom: 0.75rem;
+    }
+
+    .visit-card p {
+      color: var(--ink-on-dark-muted);
+      font-size: var(--text-base);
+    }
+
+    .hours-list {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+      font-size: var(--text-sm);
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid rgba(250, 247, 242, 0.12);
+    }
+
+    .hours-list span:last-child {
+      font-family: var(--font-mono);
+      color: var(--ink-on-dark-muted);
+    }
+
+    .map-card {
+      background: var(--bg-warm);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .map-card svg {
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius-md);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .address-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: var(--text-sm);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border-hairline);
+      padding-block: 2.25rem;
+      font-size: var(--text-sm);
+      color: var(--ink-secondary);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="Morning Brew Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+            <line x1="6" y1="2" x2="6" y2="4" />
+            <line x1="10" y1="2" x2="10" y2="4" />
+            <line x1="14" y1="2" x2="14" y2="4" />
+          </svg>
+        </span>
+        Morning Brew
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#space">The Space</a>
+        <a href="#visit">Hours &amp; Location</a>
+      </nav>
+
+      <div style="display: flex; align-items: center; gap: 0.75rem;">
+        <a href="#visit" class="nav-cta nav-cta-desktop">Visit Us Today</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span>Neighborhood Espresso &amp; Bakery</span>
+            <span class="status-pill" id="openStatus">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="openStatusText">Open Daily</span>
+            </span>
+          </div>
+          <h1>Warm espresso, <em>fresh pastries</em>, and a quiet corner to stay awhile.</h1>
+          <p class="hero-lead">
+            For three years, Morning Brew has been our neighborhood’s living room—serving small-batch espresso,
+            flaky morning bakes, and a welcoming table for your morning read or afternoon deep work.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn-primary">Explore the Menu</a>
+            <a href="#visit" class="btn-secondary">Find Us &amp; Hours</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <strong>3 Years Local</strong>
+              <span>Serving the community</span>
+            </div>
+            <div>
+              <strong>Fast Wi-Fi &amp; Outlets</strong>
+              <span>Built for work &amp; study</span>
+            </div>
+            <div>
+              <strong>Baked Every Morning</strong>
+              <span>Croissants, scones &amp; loaves</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustration of a warm espresso cup and croissant">
+          <svg viewBox="0 0 420 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Artisanal espresso cup and morning pastry">
+            <!-- Soft tabletop -->
+            <ellipse cx="210" cy="276" rx="165" ry="26" fill="#E4D7C5" />
+            <!-- Saucer -->
+            <ellipse cx="185" cy="252" rx="92" ry="20" fill="#FFFFFF" stroke="#1F1915" stroke-width="2" />
+            <ellipse cx="185" cy="250" rx="58" ry="11" fill="#F2EBE1" />
+            <!-- Espresso Cup -->
+            <path d="M122 155H248V205C248 232 220 250 185 250C150 250 122 232 122 205V155Z" fill="#FFFFFF" stroke="#1F1915" stroke-width="2.2" />
+            <!-- Cup Handle -->
+            <path d="M248 168H264C276 168 284 177 284 189C284 201 276 210 264 210H248" stroke="#1F1915" stroke-width="2.2" stroke-linecap="round" />
+            <!-- Coffee Surface -->
+            <ellipse cx="185" cy="155" rx="63" ry="14" fill="#6F3E22" stroke="#1F1915" stroke-width="2" />
+            <!-- Latte Art Heart -->
+            <path d="M185 162C185 162 171 154 171 148C171 145 174 143 177 143C180 143 183 145 185 148C187 145 190 143 193 143C196 143 199 145 199 148C199 154 185 162 185 162Z" fill="#FAF7F2" />
+            <!-- Steam Ribbons -->
+            <path d="M158 122C152 108 165 96 158 80" stroke="#8C4A27" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+            <path d="M185 116C179 98 193 86 185 68" stroke="#8C4A27" stroke-width="2.2" stroke-linecap="round" opacity="0.8" />
+            <path d="M212 124C206 110 219 98 212 82" stroke="#8C4A27" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+            <!-- Croissant -->
+            <g transform="translate(255, 215) rotate(-10)">
+              <path d="M10 38C10 20 32 8 56 8C80 8 102 20 102 38C90 44 74 46 56 46C38 46 22 44 10 38Z" fill="#D99B52" stroke="#1F1915" stroke-width="2" />
+              <path d="M35 12C39 24 39 36 35 44" stroke="#1F1915" stroke-width="1.6" stroke-linecap="round" />
+              <path d="M56 9C59 22 59 35 56 46" stroke="#1F1915" stroke-width="1.6" stroke-linecap="round" />
+              <path d="M77 12C73 24 73 36 77 44" stroke="#1F1915" stroke-width="1.6" stroke-linecap="round" />
+            </g>
+          </svg>
+          <div class="visual-caption">
+            <span>HOUSE ESPRESSO + BUTTER CROISSANT</span>
+            <span>EST. 3 YRS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section section-alt" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Daily Menu</h2>
+            <p>Crafted to order with locally roasted beans and pastries baked fresh every morning.</p>
+          </div>
+
+          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button class="menu-tab" role="tab" aria-selected="true" aria-controls="panel-coffee" id="tab-coffee">Espresso &amp; Coffee</button>
+            <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-pastries" id="tab-pastries">Fresh Pastries</button>
+            <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-seasonal" id="tab-seasonal">Tea &amp; Seasonal</button>
+          </div>
+        </div>
+
+        <!-- Coffee Panel -->
+        <div class="menu-panel" id="panel-coffee" role="tabpanel" aria-labelledby="tab-coffee">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">House Cortado</div>
+                <div class="menu-item-desc">Double ristretto balanced with equal parts velvety steamed milk.</div>
+              </div>
+              <div class="menu-item-price">$4.25</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Vanilla Bean Latte</div>
+                <div class="menu-item-desc">Espresso, house-made Madagascar vanilla syrup, micro-foam.</div>
+              </div>
+              <div class="menu-item-price">$5.50</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Single-Origin Pour Over</div>
+                <div class="menu-item-desc">Hand-brewed to order; bright, clean notes of citrus and cocoa.</div>
+              </div>
+              <div class="menu-item-price">$4.75</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Cold Brew</div>
+                <div class="menu-item-desc">Steeped 18 hours for a smooth, chocolatey finish over ice.</div>
+              </div>
+              <div class="menu-item-price">$4.50</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Classic Cappuccino</div>
+                <div class="menu-item-desc">Rich double espresso topped with thick, airy steamed milk.</div>
+              </div>
+              <div class="menu-item-price">$4.75</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Drip Coffee</div>
+                <div class="menu-item-desc">Our rotating neighborhood roast, brewed fresh every hour.</div>
+              </div>
+              <div class="menu-item-price">$3.25</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pastries Panel -->
+        <div class="menu-panel" id="panel-pastries" role="tabpanel" aria-labelledby="tab-pastries" hidden>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Butter Croissant</div>
+                <div class="menu-item-desc">Crisp, golden layers with a tender honeycomb crumb.</div>
+              </div>
+              <div class="menu-item-price">$4.25</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Cardamom Morning Bun</div>
+                <div class="menu-item-desc">Flaky pastry dough swirled with freshly ground cardamom and sugar.</div>
+              </div>
+              <div class="menu-item-price">$4.75</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Blueberry Lemon Scone</div>
+                <div class="menu-item-desc">Tender buttermilk scone finished with a light lemon glaze.</div>
+              </div>
+              <div class="menu-item-price">$4.00</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Brown Butter Banana Bread</div>
+                <div class="menu-item-desc">Toasted to order and served with a pat of salted butter.</div>
+              </div>
+              <div class="menu-item-price">$4.50</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seasonal & Tea Panel -->
+        <div class="menu-panel" id="panel-seasonal" role="tabpanel" aria-labelledby="tab-seasonal" hidden>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Ceremonial Matcha Latte</div>
+                <div class="menu-item-desc">Whisked to order with your choice of oat, almond, or whole milk.</div>
+              </div>
+              <div class="menu-item-price">$5.50</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Spiced Chai</div>
+                <div class="menu-item-desc">House-steeped black tea with ginger, cinnamon, cloves, and honey.</div>
+              </div>
+              <div class="menu-item-price">$5.00</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Honey Cinnamon Oat Latte</div>
+                <div class="menu-item-desc">Espresso, local wildflower honey, Ceylon cinnamon, steamed oat milk.</div>
+              </div>
+              <div class="menu-item-price">$5.75</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item-name">Loose-Leaf Herbal Tea</div>
+                <div class="menu-item-desc">Chamomile, peppermint, or hibiscus brewed in a glass pot.</div>
+              </div>
+              <div class="menu-item-price">$3.75</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Space -->
+    <section class="section" id="space">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Made for Mornings, Work &amp; Study</h2>
+            <p>Whether you’re grabbing a quick cortado or settling in for a few hours, the room is designed to feel calm and unhurried.</p>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+            </div>
+            <h3>Reliable Wi-Fi &amp; Outlets</h3>
+            <p>Every booth and communal table has easy access to power outlets and fast, steady Wi-Fi for remote work and study sessions.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <h3>Unhurried Atmosphere</h3>
+            <p>Warm natural light, acoustic-friendly playlists, and plenty of seating—no rush to pack up your laptop.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+              </svg>
+            </div>
+            <h3>Three Years in the Neighborhood</h3>
+            <p>We know our regulars by their usual order and love welcoming first-time visitors with a recommendation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Us -->
+    <section class="section section-alt" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-card">
+          <div>
+            <h2>Stop by for a cup.</h2>
+            <p>No reservations needed—just walk in, grab a pastry, and find your favorite seat.</p>
+          </div>
+
+          <ul class="hours-list" aria-label="Opening hours">
+            <li><span>Monday – Friday</span><span>7:00 AM – 6:00 PM</span></li>
+            <li><span>Saturday</span><span>8:00 AM – 6:00 PM</span></li>
+            <li><span>Sunday</span><span>8:00 AM – 4:00 PM</span></li>
+          </ul>
+        </div>
+
+        <div class="map-card">
+          <svg viewBox="0 0 440 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Neighborhood street map showing Morning Brew on the corner of Oak Street and 4th Avenue">
+            <!-- Streets -->
+            <path d="M0 95H440" stroke="#E4D7C5" stroke-width="18" />
+            <path d="M0 185H440" stroke="#E4D7C5" stroke-width="12" />
+            <path d="M150 0V240" stroke="#E4D7C5" stroke-width="18" />
+            <path d="M330 0V240" stroke="#E4D7C5" stroke-width="12" />
+            <!-- Park block -->
+            <rect x="175" y="115" width="130" height="50" rx="8" fill="#E6EDE8" />
+            <text x="240" y="144" text-anchor="middle" fill="#4B6352" font-size="11" font-family="sans-serif" font-weight="600">Neighborhood Park</text>
+            <!-- Street Labels -->
+            <text x="22" y="99" fill="#84756A" font-size="10" font-family="monospace">OAK STREET</text>
+            <text x="155" y="34" fill="#84756A" font-size="10" font-family="monospace">4TH AVE</text>
+            <!-- Morning Brew Pin -->
+            <circle cx="150" cy="95" r="18" fill="#8C4A27" fill-opacity="0.18" />
+            <circle cx="150" cy="95" r="8" fill="#8C4A27" stroke="#FFFFFF" stroke-width="2.5" />
+            <rect x="92" y="54" width="116" height="24" rx="12" fill="#231B15" />
+            <text x="150" y="70" text-anchor="middle" fill="#FAF7F2" font-size="11" font-family="sans-serif" font-weight="600">Morning Brew</text>
+          </svg>
+
+          <div class="address-bar">
+            <div>
+              <strong>Morning Brew Coffee</strong><br />
+              <span>Corner of Oak St &amp; 4th Ave · Bike racks &amp; street parking</span>
+            </div>
+            <a href="#menu" class="btn-secondary">View Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> Morning Brew. Serving the neighborhood for 3 years.</span>
+      <span>Espresso · Pastries · Wi-Fi</span>
+    </div>
+  </footer>
+
+  <script>
+    // Current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile navigation toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    mobileToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('is-open');
+      mobileToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('is-open');
+        mobileToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Accessible menu category tabs
+    const tabs = document.querySelectorAll('.menu-tab');
+    const panels = document.querySelectorAll('.menu-panel');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.setAttribute('aria-selected', 'false'));
+        panels.forEach(p => p.setAttribute('hidden', ''));
+
+        tab.setAttribute('aria-selected', 'true');
+        const target = document.getElementById(tab.getAttribute('aria-controls'));
+        if (target) target.removeAttribute('hidden');
+      });
+    });
+
+    // Live Open/Closed status based on local time
+    (function updateOpenStatus() {
+      const now = new Date();
+      const day = now.getDay(); // 0 = Sun, 6 = Sat
+      const hour = now.getHours() + now.getMinutes() / 60;
+      let openHour = 7;
+      let closeHour = 18;
+
+      if (day === 6) { openHour = 8; closeHour = 18; }
+      if (day === 0) { openHour = 8; closeHour = 16; }
+
+      const isOpen = hour >= openHour && hour < closeHour;
+      const pill = document.getElementById('openStatus');
+      const text = document.getElementById('openStatusText');
+
+      if (isOpen) {
+        text.textContent = 'Open Now';
+      } else {
+        text.textContent = day === 6 || day === 0 ? 'Opens at 8:00 AM' : 'Opens at 7:00 AM';
+        pill.style.background = '#F2EBE1';
+        pill.style.color = '#5C5047';
+      }
+    })();
+  </script>
+</body>
+</html>

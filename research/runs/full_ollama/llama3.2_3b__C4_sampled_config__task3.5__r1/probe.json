@@ -1,0 +1,56 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": true,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 2,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 0,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 9,
+  "styleTextSample": "\n\n        /* Global Styles */\n        :root {\n            --primary-color: #007bff;\n            --secondary-color: #6c757d;\n            font-family: 'Open Sans', sans-serif;\n        }\n\n        .hero-section {\n            background-image: linear-gradient(to bottom, var(--primary-color), #f7f7f7);\n            padding: 80px;\n            text-align: center;\n        }\n\n        .featured-projects {\n            display: flex;\n            flex-wrap: wrap;\n            justify-content: space-around;\n            margin-top: 20px;\n        }\n\n        .project-card {\n            background-color: #ffffff;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n            padding: 20px;\n            width: calc(33.33% - 20px);\n        }\n\n        .header-section {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            margin-bottom: 20px;\n        }\n\n        .nav-links {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n            gap: 10px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "llama3.2_3b__C4_sampled_config__task3.5__r1"
+}

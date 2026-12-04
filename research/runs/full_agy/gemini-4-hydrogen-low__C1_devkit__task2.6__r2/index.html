@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="radiology">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedTech Solutions — Clinical AI Diagnostic Support</title>
+  <style>
+    :root {
+      /* Typography */
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+
+      /* Fluid Type Scale */
+      --text-xs: 0.75rem;
+      --text-sm: 0.875rem;
+      --text-base: 1rem;
+      --text-lg: clamp(1.0625rem, 1vw + 0.85rem, 1.1875rem);
+      --text-xl: clamp(1.25rem, 1.5vw + 0.9rem, 1.5rem);
+      --text-2xl: clamp(1.625rem, 2.2vw + 1rem, 2.25rem);
+      --text-3xl: clamp(2rem, 3vw + 1.1rem, 2.85rem);
+
+      /* Spacing & Radii */
+      --radius-sm: 4px;
+      --radius-md: 6px;
+      --radius-lg: 10px;
+      --container-max: 1180px;
+
+      /* Default: Radiology Suite (Dim / Low-Glare for 12-hour shifts) */
+      --bg-canvas: #0f141a;
+      --bg-surface: #161d26;
+      --bg-surface-elevated: #1d2632;
+      --bg-subtle: #121820;
+
+      --text-primary: #e6edf3;
+      --text-secondary: #9fb0c3;
+      --text-muted: #738496;
+
+      --border-default: #2a3544;
+      --border-strong: #3d4d61;
+
+      --accent-primary: #2b8a88;
+      --accent-primary-hover: #35a3a0;
+      --accent-primary-text: #ffffff;
+      --accent-subtle: rgba(43, 138, 136, 0.14);
+
+      --status-high: #2e9e6b;
+      --status-high-bg: rgba(46, 158, 107, 0.14);
+      --status-mod: #d99b26;
+      --status-mod-bg: rgba(217, 155, 38, 0.14);
+      --status-low: #64748b;
+      --status-low-bg: rgba(100, 116, 139, 0.16);
+
+      --scan-bg: #090d11;
+      --scan-grid: rgba(159, 176, 195, 0.08);
+      --focus-ring: #58b8b6;
+    }
+
+    /* ER / Bright Room Mode (High-Contrast Daylight & Older LCDs) */
+    [data-theme="er"] {
+      --bg-canvas: #f4f7f9;
+      --bg-surface: #ffffff;
+      --bg-surface-elevated: #f8fafc;
+      --bg-subtle: #ebf0f4;
+
+      --text-primary: #111827;
+      --text-secondary: #374151;
+      --text-muted: #5b6676;
+
+      --border-default: #cbd5e1;
+      --border-strong: #94a3b8;
+
+      --accent-primary: #0f6260;
+      --accent-primary-hover: #0b4d4b;
+      --accent-primary-text: #ffffff;
+      --accent-subtle: rgba(15, 98, 96, 0.09);
+
+      --status-high: #157347;
+      --status-high-bg: rgba(21, 115, 71, 0.1);
+      --status-mod: #996500;
+      --status-mod-bg: rgba(153, 101, 0, 0.12);
+      --status-low: #475569;
+      --status-low-bg: rgba(71, 85, 105, 0.1);
+
+      --scan-bg: #0f172a;
+      --scan-grid: rgba(255, 255, 255, 0.08);
+      --focus-ring: #0f6260;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+      line-height: 1.55;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Top Utility & Environment Bar */
+    .utility-bar {
+      background-color: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-default);
+      font-size: var(--text-xs);
+      color: var(--text-secondary);
+      padding: 0.45rem 0;
+    }
+
+    .utility-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .compliance-tags {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      font-family: var(--font-mono);
+    }
+
+    .compliance-tags span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .dot-indicator {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--status-high);
+      display: inline-block;
+    }
+
+    .env-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-sm);
+      padding: 0.15rem;
+    }
+
+    .env-label {
+      padding: 0 0.45rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .env-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      padding: 0.25rem 0.6rem;
+      border-radius: 3px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .env-btn[aria-pressed="true"] {
+      background-color: var(--accent-primary);
+      color: var(--accent-primary-text);
+    }
+
+    /* Main Header */
+    .site-header {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-default);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: var(--radius-sm);
+      background-color: var(--accent-primary);
+      display: grid;
+      place-items: center;
+      color: #ffffff;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      padding: 0.55rem 1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-primary);
+      color: var(--accent-primary-text);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-primary-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-surface-elevated);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-subtle);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 3.5rem 0 3rem;
+      border-bottom: 1px solid var(--border-default);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+      background-color: var(--accent-subtle);
+      padding: 0.3rem 0.65rem;
+      border-radius: var(--radius-sm);
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: var(--text-3xl);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin: 0 0 1rem;
+      font-weight: 700;
+    }
+
+    .hero-lead {
+      font-size: var(--text-lg);
+      color: var(--text-secondary);
+      margin: 0 0 1.75rem;
+      max-width: 56ch;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 2rem;
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-default);
+    }
+
+    .trust-item strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: var(--text-lg);
+      color: var(--text-primary);
+    }
+
+    .trust-item span {
+      font-size: var(--text-xs);
+      color: var(--text-muted);
+    }
+
+    /* Interactive Clinical Workstation Preview */
+    .workstation-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .workstation-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.65rem 1rem;
+      background-color: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-default);
+      font-family: var(--font-mono);
+      font-size: var(--text-xs);
+    }
+
+    .case-tabs {
+      display: flex;
+      border-bottom: 1px solid var(--border-default);
+      background-color: var(--bg-surface-elevated);
+    }
+
+    .case-tab {
+      flex: 1;
+      padding: 0.6rem 0.75rem;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      border-right: 1px solid var(--border-default);
+      text-align: left;
+      transition: background-color 0.15s ease;
+    }
+
+    .case-tab:last-child {
+      border-right: none;
+    }
+
+    .case-tab[aria-selected="true"] {
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      box-shadow: inset 0 -2px 0 var(--accent-primary);
+    }
+
+    .workstation-body {
+      padding: 1rem;
+    }
+
+    .scan-viewport {
+      position: relative;
+      background-color: var(--scan-bg);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-sm);
+      height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 1rem;
+      background-image:
+        linear-gradient(to right, var(--scan-grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--scan-grid) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    .scan-meta-overlay {
+      position: absolute;
+      top: 0.5rem;
+      left: 0.65rem;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: #9fb0c3;
+      line-height: 1.35;
+      pointer-events: none;
+    }
+
+    .overlay-toggle {
+      position: absolute;
+      bottom: 0.5rem;
+      right: 0.5rem;
+      background-color: rgba(15, 20, 26, 0.85);
+      color: #e6edf3;
+      border: 1px solid #3d4d61;
+      border-radius: 3px;
+      font-size: 0.7rem;
+      font-family: var(--font-mono);
+      padding: 0.25rem 0.55rem;
+    }
+
+    /* Confidence Readout */
+    .confidence-panel {
+      background-color: var(--bg-surface-elevated);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem;
+    }
+
+    .confidence-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+      gap: 0.5rem;
+    }
+
+    .confidence-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-mono);
+      font-size: var(--text-xs);
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 3px;
+    }
+
+    .badge-high {
+      background-color: var(--status-high-bg);
+      color: var(--status-high);
+    }
+
+    .badge-mod {
+      background-color: var(--status-mod-bg);
+      color: var(--status-mod);
+    }
+
+    .badge-low {
+      background-color: var(--status-low-bg);
+      color: var(--status-low);
+    }
+
+    .confidence-bar-track {
+      height: 6px;
+      background-color: var(--bg-subtle);
+      border-radius: 3px;
+      overflow: hidden;
+      margin-bottom: 0.65rem;
+      border: 1px solid var(--border-default);
+    }
+
+    .confidence-bar-fill {
+      height: 100%;
+      transition: width 0.25s ease, background-color 0.25s ease;
+    }
+
+    .clinical-summary {
+      font-size: var(--text-sm);
+      color: var(--text-primary);
+      margin: 0 0 0.65rem;
+      font-weight: 500;
+    }
+
+    .tech-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--border-default);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+    }
+
+    .physician-signoff {
+      margin-top: 0.75rem;
+      font-size: var(--text-xs);
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* Sections */
+    .section {
+      padding: 3.5rem 0;
+      border-bottom: 1px solid var(--border-default);
+    }
+
+    .section-header {
+      max-width: 64ch;
+      margin-bottom: 2.25rem;
+    }
+
+    .section-header h2 {
+      font-size: var(--text-2xl);
+      margin: 0 0 0.65rem;
+      letter-spacing: -0.015em;
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    /* Dual-Audience Grid (Medical Boards vs IT Directors) */
+    .dual-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .panel-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+    }
+
+    .panel-kicker {
+      font-family: var(--font-mono);
+      font-size: var(--text-xs);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-primary);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .panel-card h3 {
+      font-size: var(--text-xl);
+      margin: 0 0 1rem;
+    }
+
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .check-list li {
+      display: grid;
+      grid-template-columns: 20px 1fr;
+      gap: 0.65rem;
+      align-items: start;
+      font-size: var(--text-sm);
+      color: var(--text-secondary);
+    }
+
+    .check-list strong {
+      color: var(--text-primary);
+    }
+
+    /* 3-Column Workflow Principles */
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .principle-item {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 1.4rem;
+    }
+
+    .principle-item h3 {
+      font-size: var(--text-lg);
+      margin: 0.65rem 0 0.45rem;
+    }
+
+    .principle-item p {
+      font-size: var(--text-sm);
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    /* CTA / Pilot Request */
+    .cta-box {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 2.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .cta-box h2 {
+      font-size: var(--text-2xl);
+      margin: 0 0 0.4rem;
+    }
+
+    .cta-box p {
+      color: var(--text-secondary);
+      margin: 0;
+      max-width: 52ch;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 2rem 0;
+      font-size: var(--text-xs);
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 920px) {
+      .hero-grid,
+      .dual-grid,
+      .principles-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Utility Bar: Compliance + Environment Lighting Switcher -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="compliance-tags">
+        <span><i class="dot-indicator" aria-hidden="true"></i> FDA 510(k) Cleared</span>
+        <span>HIPAA &amp; SOC 2 Type II</span>
+        <span>DICOM / HL7 FHIR</span>
+      </div>
+      <div class="env-switcher" role="group" aria-label="Display environment mode">
+        <span class="env-label">Room</span>
+        <button type="button" class="env-btn" id="btn-radiology" aria-pressed="true" onclick="setTheme('radiology')">
+          Radiology (Dim)
+        </button>
+        <button type="button" class="env-btn" id="btn-er" aria-pressed="false" onclick="setTheme('er')">
+          ER / Bright
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 4v16M4 12h16" />
+          </svg>
+        </span>
+        <span>MedTech Solutions</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#workstation">Confidence Model</a>
+        <a href="#governance">Clinical &amp; IT</a>
+        <a href="#ergonomics">Shift Ergonomics</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#pilot" class="btn btn-primary">Request Clinical Pilot</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + Interactive Confidence Workstation -->
+    <section class="hero" id="workstation">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Physician-in-the-Loop Oncology Triage</div>
+          <h1>AI second-reading that respects clinical judgment.</h1>
+          <p class="hero-lead">
+            MedTech Solutions flags subtle early-stage lesions in chest CT and mammography within seconds—presenting transparent confidence intervals rather than black-box verdicts, so attending physicians always hold final authority.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#pilot" class="btn btn-primary">Schedule Board &amp; IT Briefing</a>
+            <a href="#governance" class="btn btn-secondary">Review Validation Data</a>
+          </div>
+
+          <div class="trust-strip">
+            <div class="trust-item">
+              <strong>&lt; 1.8s</strong>
+              <span>PACS inline inference</span>
+            </div>
+            <div class="trust-item">
+              <strong>0%</strong>
+              <span>Autonomous sign-off</span>
+            </div>
+            <div class="trust-item">
+              <strong>24/7</strong>
+              <span>ER &amp; Radiology ready</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Diagnostic Confidence Preview -->
+        <div class="workstation-card" aria-label="Interactive AI Confidence Demonstration">
+          <div class="workstation-header">
+            <span>WORKSTATION PREVIEW // SERIES 04</span>
+            <span id="case-id-label">CASE-2026-084</span>
+          </div>
+
+          <div class="case-tabs" role="tablist" aria-label="Sample clinical cases">
+            <button type="button" class="case-tab" role="tab" aria-selected="true" onclick="selectCase(0)">
+              01. Thoracic Nodule
+            </button>
+            <button type="button" class="case-tab" role="tab" aria-selected="false" onclick="selectCase(1)">
+              02. Subtle Effusion
+            </button>
+            <button type="button" class="case-tab" role="tab" aria-selected="false" onclick="selectCase(2)">
+              03. Clear Baseline
+            </button>
+          </div>
+
+          <div class="workstation-body">
+            <div class="scan-viewport">
+              <div class="scan-meta-overlay" id="scan-meta">
+                MODALITY: CT CHEST<br />
+                SLICE: 114 / 240<br />
+                WL: -600 / WW: 1500
+              </div>
+
+              <!-- Inline SVG Thoracic Schematic (Self-contained, zero external images) -->
+              <svg width="220" height="170" viewBox="0 0 220 170" aria-label="Schematic thoracic scan">
+                <!-- Ribcage / Lung outline -->
+                <ellipse cx="75" cy="88" rx="38" ry="58" fill="none" stroke="#475569" stroke-width="2" />
+                <ellipse cx="145" cy="88" rx="38" ry="58" fill="none" stroke="#475569" stroke-width="2" />
+                <line x1="110" y1="22" x2="110" y2="150" stroke="#334155" stroke-width="3" />
+                <!-- Target Region -->
+                <circle id="svg-lesion" cx="152" cy="72" r="9" fill="rgba(46, 158, 107, 0.35)" stroke="#2e9e6b" stroke-width="1.5" />
+                <!-- AI Bounding Reticle -->
+                <g id="svg-reticle" stroke="#35a3a0" stroke-width="1.5" fill="none">
+                  <path d="M137 57 h7 M137 57 v7 M167 57 h-7 M167 57 v7 M137 87 h7 M137 87 v-7 M167 87 h-7 M167 87 v-7" />
+                </g>
+              </svg>
+
+              <button type="button" class="overlay-toggle" id="toggle-overlay-btn" onclick="toggleOverlay()">
+                AI Overlay: ON
+              </button>
+            </div>
+
+            <div class="confidence-panel">
+              <div class="confidence-header">
+                <span class="confidence-badge badge-high" id="conf-badge">HIGH AGREEMENT: 94%</span>
+                <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-muted);" id="conf-ci">
+                  95% CI [91.2% – 96.4%]
+                </span>
+              </div>
+
+              <div class="confidence-bar-track" aria-hidden="true">
+                <div class="confidence-bar-fill" id="conf-bar" style="width: 94%; background-color: var(--status-high);"></div>
+              </div>
+
+              <p class="clinical-summary" id="clinical-summary">
+                8.4mm solitary pulmonary nodule in RUL. Matched against 3 prior-year studies; recommends attending review.
+              </p>
+
+              <div class="tech-metrics" id="tech-metrics">
+                <span>SENS: 96.2%</span>
+                <span>SPEC: 91.8%</span>
+                <span>LATENCY: 1.4s</span>
+              </div>
+            </div>
+
+            <div class="physician-signoff">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+              <span>Advisory output only. Final diagnostic sign-off requires attending radiologist.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual-Audience Governance Section -->
+    <section class="section" id="governance">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for both medical boards and hospital IT.</h2>
+          <p>
+            Adopting diagnostic AI requires consensus across clinical leadership and technical infrastructure teams. We address both sides without compromise.
+          </p>
+        </div>
+
+        <div class="dual-grid">
+          <div class="panel-card">
+            <div class="panel-kicker">For Medical Boards &amp; Senior Physicians</div>
+            <h3>Clinical Gravitas &amp; Auditability</h3>
+            <ul class="check-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <div><strong>Zero autonomous diagnoses:</strong> The system never auto-closes a study or overrides a physician’s impression.</div>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <div><strong>Plain-language uncertainty:</strong> Low-confidence findings are explicitly flagged as indeterminate, never forced into a binary alert.</div>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <div><strong>Full medicolegal audit trail:</strong> Every bounding box, confidence score, and physician override is logged with immutable timestamps.</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-kicker">For IT Directors &amp; Innovation Leads</div>
+            <h3>Modern Architecture, Legacy-Safe</h3>
+            <ul class="check-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <div><strong>Native PACS &amp; DICOMweb:</strong> Integrates directly into existing reading workflows without requiring new workstations.</div>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <div><strong>On-premise or isolated VPC:</strong> Patient imaging never leaves your hospital’s security perimeter.</div>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <div><strong>Zero-dependency frontend:</strong> Lightweight, high-contrast UI renders cleanly on older hospital TN/LCD displays.</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shift Ergonomics & Environment Adaptation -->
+    <section class="section" id="ergonomics">
+      <div class="container">
+        <div class="section-header">
+          <h2>Engineered for 12-hour shifts and varied lighting.</h2>
+          <p>
+            From sunlit emergency bays to darkened reading rooms, visual clarity directly impacts diagnostic accuracy and clinician fatigue.
+          </p>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle-item">
+            <div class="panel-kicker">01 / Dark-Room Safe</div>
+            <h3>Low-Glare Radiology Mode</h3>
+            <p>
+              Uses calibrated charcoal-slate surfaces instead of pure black or harsh white, preventing pupil strain and screen halation during night shifts.
+            </p>
+          </div>
+          <div class="principle-item">
+            <div class="panel-kicker">02 / Daylight Legible</div>
+            <h3>High-Contrast ER Mode</h3>
+            <p>
+              One-click switch to crisp daylight surfaces with 1px structural borders, maintaining legibility under overhead ER fluorescents and on aging monitors.
+            </p>
+          </div>
+          <div class="principle-item">
+            <div class="panel-kicker">03 / Dual-Layer Data</div>
+            <h3>Instant Triage Comprehension</h3>
+            <p>
+              Pairs a single-glance clinical summary for rapid ER decisions with expandable sensitivity, specificity, and CI metrics for residents.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pilot CTA -->
+    <section class="section" id="pilot" style="border-bottom: none;">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2>Evaluate MedTech Solutions in your reading room.</h2>
+            <p>
+              We provide a 30-day sandboxed pilot with your own anonymized DICOM studies—complete with a joint clinical and IT security review.
+            </p>
+          </div>
+          <div class="header-actions">
+            <button type="button" class="btn btn-primary" onclick="alert('Pilot request form would open here in production.')">
+              Request 30-Day Pilot
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 MedTech Solutions Inc. Clinical Decision Support Software.</span>
+      <span>For investigational &amp; hospital evaluation use.</span>
+    </div>
+  </footer>
+
+  <script>
+    const cases = [
+      {
+        id: "CASE-2026-084",
+        meta: "MODALITY: CT CHEST<br>SLICE: 114 / 240<br>WL: -600 / WW: 1500",
+        badgeText: "HIGH AGREEMENT: 94%",
+        badgeClass: "confidence-badge badge-high",
+        ci: "95% CI [91.2% – 96.4%]",
+        barWidth: "94%",
+        barColor: "var(--status-high)",
+        summary: "8.4mm solitary pulmonary nodule in RUL. Matched against 3 prior-year studies; recommends attending review.",
+        metrics: ["SENS: 96.2%", "SPEC: 91.8%", "LATENCY: 1.4s"],
+        lesion: { cx: 152, cy: 72, r: 9, fill: "rgba(46, 158, 107, 0.35)", stroke: "#2e9e6b" },
+        showReticle: true
+      },
+      {
+        id: "CASE-2026-119",
+        meta: "MODALITY: CT CHEST<br>SLICE: 188 / 240<br>WL: -500 / WW: 1400",
+        badgeText: "MODERATE / REVIEW: 68%",
+        badgeClass: "confidence-badge badge-mod",
+        ci: "95% CI [61.0% – 74.5%]",
+        barWidth: "68%",
+        barColor: "var(--status-mod)",
+        summary: "Possible trace left pleural effusion vs. dependent atelectasis. Clinical correlation advised.",
+        metrics: ["SENS: 88.4%", "SPEC: 79.1%", "LATENCY: 1.6s"],
+        lesion: { cx: 72, cy: 122, r: 12, fill: "rgba(217, 155, 38, 0.32)", stroke: "#d99b26" },
+        showReticle: true
+      },
+      {
+        id: "CASE-2026-203",
+        meta: "MODALITY: CT CHEST<br>SLICE: 096 / 240<br>WL: -600 / WW: 1500",
+        badgeText: "LOW SUSPICION: 8%",
+        badgeClass: "confidence-badge badge-low",
+        ci: "95% CI [4.1% – 12.0%]",
+        barWidth: "8%",
+        barColor: "var(--status-low)",
+        summary: "No focal pulmonary nodules or acute airspace consolidation detected. Baseline study.",
+        metrics: ["SENS: 96.2%", "SPEC: 94.0%", "LATENCY: 1.2s"],
+        lesion: { cx: 152, cy: 72, r: 0, fill: "transparent", stroke: "transparent" },
+        showReticle: false
+      }
+    ];
+
+    let overlayVisible = true;
+    let activeCaseIndex = 0;
+
+    function setTheme(mode) {
+      document.documentElement.setAttribute("data-theme", mode);
+      document.getElementById("btn-radiology").setAttribute("aria-pressed", mode === "radiology");
+      document.getElementById("btn-er").setAttribute("aria-pressed", mode === "er");
+    }
+
+    function selectCase(index) {
+      activeCaseIndex = index;
+      const c = cases[index];
+
+      document.querySelectorAll(".case-tab").forEach((tab, i) => {
+        tab.setAttribute("aria-selected", i === index);
+      });
+
+      document.getElementById("case-id-label").textContent = c.id;
+      document.getElementById("scan-meta").innerHTML = c.meta;
+
+      const badge = document.getElementById("conf-badge");
+      badge.textContent = c.badgeText;
+      badge.className = c.badgeClass;
+
+      document.getElementById("conf-ci").textContent = c.ci;
+      const bar = document.getElementById("conf-bar");
+      bar.style.width = c.barWidth;
+      bar.style.backgroundColor = c.barColor;
+
+      document.getElementById("clinical-summary").textContent = c.summary;
+
+      const metricsEl = document.getElementById("tech-metrics");
+      metricsEl.innerHTML = c.metrics.map(m => `<span>${m}</span>`).join("");
+
+      const lesion = document.getElementById("svg-lesion");
+      lesion.setAttribute("cx", c.lesion.cx);
+      lesion.setAttribute("cy", c.lesion.cy);
+      lesion.setAttribute("r", c.lesion.r);
+      lesion.setAttribute("fill", c.lesion.fill);
+      lesion.setAttribute("stroke", c.lesion.stroke);
+
+      updateOverlayVisibility();
+    }
+
+    function toggleOverlay() {
+      overlayVisible = !overlayVisible;
+      document.getElementById("toggle-overlay-btn").textContent = `AI Overlay: ${overlayVisible ? "ON" : "OFF"}`;
+      updateOverlayVisibility();
+    }
+
+    function updateOverlayVisibility() {
+      const c = cases[activeCaseIndex];
+      const reticle = document.getElementById("svg-reticle");
+      const lesion = document.getElementById("svg-lesion");
+      const show = overlayVisible && c.showReticle;
+      reticle.style.display = show ? "block" : "none";
+      lesion.style.display = show ? "block" : "none";
+    }
+  </script>
+</body>
+</html>

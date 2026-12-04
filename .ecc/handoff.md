@@ -1,13 +1,15 @@
-# Handoff Note
+# Session Handoff
 
-- **Date**: 2026-12-03
-- **Completed**:
-  - Initialized git + `/research/` (`papers/`, `notes/`, `outputs/`, `raw/`, `scripts/`) and logged prompts/models/searches in `research/outputs/run_log.md` and `research/outputs/search_log.md`.
-  - Audited 34 papers (6 `full text` from local `.txt` files including `2610.21185` Appendix A; 28 `abstract only` via `search_web` under Option B due to TLS block `SEC_E_UNTRUSTED_ROOT` / `net::ERR_CERT_AUTHORITY_INVALID`).
-  - Added `verified` (`full text` / `abstract only`) column to `research/outputs/comparison.csv` and all 34 `research/notes/*.md` files, and replaced `SUPPORTS` with `direct evidence` / `motivates` / `context`.
-  - Tagged every abstract-only claim `[UNVERIFIED]` in `research/outputs/related_work_draft.md` (~500 words) and `research/outputs/verdict.md`.
-- **Open Issues**:
-  - User manual tasks pending: fetch Priority-1 PDFs (`2609.15078`, `2611.17713`, `2603.15401`, `2510.01171`, `2610.11539`) as text (`2610.21185` including Appendix A is already in `Preprint.txt`), run manual 2026 Google Scholar "Cited by" check, and decide when/how to launch the 20-page pilot.
-  - Confirm whether `OpenSkillEval`'s report-generation `devkit` (`2605.23657`, Fig. 2b) is unrelated to the author's web-design `devkit` skill.
-- **Next Step**:
-  - Update `notes/<id>.md`, `comparison.csv`, and `related_work_draft.md` once user uploads extracted text for the 5 priority PDFs + Scholar forward-citation check; scaffold and run the 20-page pilot once `devkit`, prompt set, rules, and target models are provided.
+## Completed
+- Executed the full `180`-run (`3 models x 5 conditions x 6 stratified Design Theater tasks x 2 replicates`) study; `176/180` valid HTML pages (`60/60` Gemini, `60/60` Llama 3.2 3B, `56/60` Qwen 2.5 Coder 3B).
+- Ran headless Edge rendering, centered 432-D Vendi/DHI visual + CIELCh EMD + Zhang-Shasha tree edit distance scoring, `lint-design.mjs` compliance checks, and unified cross-model blinded evaluation (`176/176` screenshots scored in shuffled batches of 5).
+- Verified key empirical outcomes (`H1`: `C3` caused 12/12 dark-obsidian displacement on Gemini, Vendi `4.32 -> 2.69`; `H2`: `C4` collapsed 12/12 on Gemini `H = 0.000` with `0.994` hygiene while reaching peak Vendi `7.40` on Qwen; `H3`: `C2` compressed pooled `DHI-Color` `p = .029` and drove plain-white length compression in Llama 3.2 3B).
+- Generated `manuscript_spec.json`, `manuscript.docx`, and Word-exported 26-page `manuscript.pdf` in APA 7th IMRaD format; visually verified tables, `300 dpi` figures, and references.
+
+## Key Deliverables
+- `research/outputs/manuscript.docx` and `research/outputs/manuscript.pdf`
+- `research/runs/full_combined/scored/analysis_stats.json`, `summary_metrics.json`, `fig1`–`fig3`
+- `research/runs/full_combined/blind/blind_scores.csv`, `research/outputs/verified_stats_summary.txt`
+
+## Remaining / Next
+- Study and manuscript complete; optionally archive or inspect raw screenshots in `research/runs/full_agy` and `research/runs/full_ollama`.

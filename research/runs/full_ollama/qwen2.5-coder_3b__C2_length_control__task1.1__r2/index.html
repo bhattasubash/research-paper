@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morning Brew - Neighborhood Coffee Shop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+        }
+        header, footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: space-around;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .hero {
+            background-image: url('morning-brew-hero.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 36px;
+        }
+        .about-us {
+            background-color: #e9ecef;
+            padding: 50px 0;
+        }
+        .menu {
+            background-color: #f4f4f9;
+            padding: 20px 0;
+        }
+        .contact {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Morning Brew</h1>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about-us">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <h1>Welcome to Morning Brew!</h1>
+        <p>Discover the perfect blend of artisanal espresso, fresh pastries, and a cozy atmosphere. Join us today.</p>
+    </section>
+
+    <section id="about-us" class="about-us">
+        <h2>About Us</h2>
+        <p>We've been serving the community for 3 years, offering high-quality coffee drinks and delicious pastries in a warm, inviting setting. Our commitment to quality ensures each visit is memorable.</p>
+    </section>
+
+    <section id="menu" class="menu">
+        <h2>Menu</h2>
+        <!-- Menu items will be inserted here -->
+        <div class="menu-item">
+            <img src="espresso.jpg" alt="Espresso Drink">
+            <h3>Flat White</h3>
+            <p>A classic espresso drink with steamed milk.</p>
+            <span>$4.50</span>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Contact us at (555) 123-4567 or visit us at 123 Main St, Anytown, USA.</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; Morning Brew | All rights reserved</p>
+</footer>
+
+<script>
+    // Example JavaScript for dynamic menu items
+    const menuItems = [
+        { name: "Flat White", price: 4.50, image: "espresso.jpg" },
+        { name: "Cappuccino", price: 3.75, image: "cappuccino.jpg" },
+        // Add more menu items as needed
+    ];
+
+    const menuSection = document.getElementById('menu');
+    menuItems.forEach(item => {
+        const div = document.createElement('div');
+        div.className = 'menu-item';
+        const img = document.createElement('img');
+        img.src = item.image;
+        img.alt = `${item.name} Drink`;
+        div.appendChild(img);
+        const h3 = document.createElement('h3');
+        h3.textContent = item.name;
+        div.appendChild(h3);
+        const p = document.createElement('p');
+        p.textContent = `A classic espresso drink with steamed milk.`;
+        div.appendChild(p);
+        const span = document.createElement('span');
+        span.textContent = `$${item.price}`;
+        div.appendChild(span);
+        menuSection.appendChild(div);
+    });
+</script>
+
+</body>
+</html>

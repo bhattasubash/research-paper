@@ -1,0 +1,64 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f2f2f2",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 1,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 32,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f2f2f2;\n        }\n        \n        .container {\n            max-width: 1200px;\n            margin: 40px auto;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n        \n        .nav-menu {\n            width: 300px;\n            background-color: #333;\n            color: #fff;\n            padding: 20px;\n            border-right: 1px solid #444;\n        }\n        \n        .nav-menu ul {\n            list-style: none;\n            margin: 0;\n            padding: 0;\n        }\n        \n        .nav-menu li {\n            display: block;\n            margin-bottom: 10px;\n        }\n        \n        .nav-menu a {\n            color: #fff;\n            text-decoration: none;\n        }\n        \n        /* Card Components */\n        .card {\n            background-color: #fff;\n            border: 1px solid #ddd;\n            padding: 20px;\n            margin-bottom: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        .card-header {\n            background-color: #333;\n            color: #fff;\n            padding: 10px;\n            border-bottom: 1px solid #444;\n        }\n        \n        .card-content {\n            padding: 20px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "card:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "card:M",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "llama3.2_3b__C3_one_line_ban__task3.5__r1"
+}

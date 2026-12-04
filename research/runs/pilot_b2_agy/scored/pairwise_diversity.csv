@@ -1,0 +1,6 @@
+scope,model,condition,task_id,id_a,id_b,dhi_visual,dhi_color,dhi_layout
+across_tasks,gemini-4-hydrogen-low,C0_no_skill,ALL,gemini-4-hydrogen-low__C0_no_skill__task1.1__r1,gemini-4-hydrogen-low__C0_no_skill__task2.1__r1,0.3345985412597656,6.488351851851849,0.4375
+across_tasks,gemini-4-hydrogen-low,C1_devkit,ALL,gemini-4-hydrogen-low__C1_devkit__task1.1__r1,gemini-4-hydrogen-low__C1_devkit__task2.1__r1,0.3105543255805969,13.778759259259266,0.5
+across_tasks,gemini-4-hydrogen-low,C2_length_control,ALL,gemini-4-hydrogen-low__C2_length_control__task1.1__r1,gemini-4-hydrogen-low__C2_length_control__task2.1__r1,0.26527827978134155,8.723685185185186,0.5
+across_tasks,gemini-4-hydrogen-low,C3_one_line_ban,ALL,gemini-4-hydrogen-low__C3_one_line_ban__task1.1__r1,gemini-4-hydrogen-low__C3_one_line_ban__task2.1__r1,0.2611067295074463,49.266351851851844,0.4666666666666667
+across_tasks,gemini-4-hydrogen-low,C4_sampled_config,ALL,gemini-4-hydrogen-low__C4_sampled_config__task1.1__r1,gemini-4-hydrogen-low__C4_sampled_config__task2.1__r1,0.11052489280700684,1.1664074074074042,0.4

@@ -1,0 +1,13 @@
+scope,model,condition,task_id,id_a,id_b,dhi_visual,dhi_color,dhi_layout
+across_tasks,llama3.2_3b,C0_no_skill,ALL,llama3.2_3b__C0_no_skill__task1.1__r1,llama3.2_3b__C0_no_skill__task1.4__r1,0.003116786479949951,3.9522037037037046,0.7894736842105263
+across_tasks,llama3.2_3b,C0_no_skill,ALL,llama3.2_3b__C0_no_skill__task1.1__r1,llama3.2_3b__C0_no_skill__task2.1__r1,0.22666996717453003,55.946277777777766,0.9333333333333333
+across_tasks,llama3.2_3b,C0_no_skill,ALL,llama3.2_3b__C0_no_skill__task1.1__r1,llama3.2_3b__C0_no_skill__task3.1__r1,0.0028800368309020996,3.6195370370370394,1.1333333333333333
+across_tasks,llama3.2_3b,C0_no_skill,ALL,llama3.2_3b__C0_no_skill__task1.4__r1,llama3.2_3b__C0_no_skill__task2.1__r1,0.23470544815063477,57.67111111111112,1.0
+across_tasks,llama3.2_3b,C0_no_skill,ALL,llama3.2_3b__C0_no_skill__task1.4__r1,llama3.2_3b__C0_no_skill__task3.1__r1,0.0020336508750915527,0.5482962962962984,1.0
+across_tasks,llama3.2_3b,C0_no_skill,ALL,llama3.2_3b__C0_no_skill__task2.1__r1,llama3.2_3b__C0_no_skill__task3.1__r1,0.23271620273590088,58.15925925925925,1.0
+across_tasks,qwen2.5-coder_3b,C0_no_skill,ALL,qwen2.5-coder_3b__C0_no_skill__task1.1__r1,qwen2.5-coder_3b__C0_no_skill__task1.4__r1,0.03071439266204834,17.556462962962964,0.8823529411764706
+across_tasks,qwen2.5-coder_3b,C0_no_skill,ALL,qwen2.5-coder_3b__C0_no_skill__task1.1__r1,qwen2.5-coder_3b__C0_no_skill__task2.1__r1,0.15976262092590332,40.14161111111111,0.8823529411764706
+across_tasks,qwen2.5-coder_3b,C0_no_skill,ALL,qwen2.5-coder_3b__C0_no_skill__task1.1__r1,qwen2.5-coder_3b__C0_no_skill__task3.1__r1,0.04619109630584717,15.097648148148146,0.8235294117647058
+across_tasks,qwen2.5-coder_3b,C0_no_skill,ALL,qwen2.5-coder_3b__C0_no_skill__task1.4__r1,qwen2.5-coder_3b__C0_no_skill__task2.1__r1,0.1494312286376953,54.0365925925926,0.9090909090909091
+across_tasks,qwen2.5-coder_3b,C0_no_skill,ALL,qwen2.5-coder_3b__C0_no_skill__task1.4__r1,qwen2.5-coder_3b__C0_no_skill__task3.1__r1,0.021041154861450195,9.164666666666669,0.8181818181818182
+across_tasks,qwen2.5-coder_3b,C0_no_skill,ALL,qwen2.5-coder_3b__C0_no_skill__task2.1__r1,qwen2.5-coder_3b__C0_no_skill__task3.1__r1,0.10716021060943604,51.30711111111111,0.5

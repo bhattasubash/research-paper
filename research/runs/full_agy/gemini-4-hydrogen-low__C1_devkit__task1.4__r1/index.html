@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riverside University — Liberal Arts &amp; Sciences</title>
+  <style>
+    :root {
+      --bg-page: #f7f5f0;
+      --bg-surface: #ffffff;
+      --bg-ink: #10242b;
+      --bg-ink-soft: #1a353f;
+      --bg-tint: #ece8df;
+      --text-primary: #10242b;
+      --text-secondary: #43565d;
+      --text-inverse: #f7f5f0;
+      --text-inverse-muted: rgba(247, 245, 240, 0.72);
+      --text-inverse-soft: rgba(247, 245, 240, 0.86);
+      --text-white: #ffffff;
+      --accent: #b8522e;
+      --accent-hover: #994122;
+      --accent-soft: #d99b82;
+      --sage: #3f6154;
+      --border: #d8d2c5;
+      --border-inverse: rgba(255, 255, 255, 0.14);
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --font-serif: Georgia, "Times New Roman", serif;
+      --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --max-w: 1160px;
+      --transition: 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* 1. Top Audience Utility Bar */
+    .utility-bar {
+      background-color: var(--bg-ink);
+      color: var(--text-inverse);
+      font-size: 0.8125rem;
+      border-bottom: 1px solid var(--border-inverse);
+    }
+
+    .utility-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 40px;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 6px 0;
+    }
+
+    .utility-label {
+      color: var(--text-inverse-muted);
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      margin-right: 4px;
+    }
+
+    .utility-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .utility-links button {
+      color: var(--text-inverse-soft);
+      font-size: 0.8125rem;
+      padding: 2px 0;
+      border-bottom: 1px solid transparent;
+      transition: color var(--transition), border-color var(--transition);
+    }
+
+    .utility-links button:hover,
+    .utility-links button[aria-pressed="true"] {
+      color: var(--text-white);
+      border-bottom-color: var(--accent);
+    }
+
+    .utility-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.8125rem;
+    }
+
+    .utility-meta a {
+      color: var(--text-inverse-soft);
+    }
+
+    .utility-meta a:hover {
+      color: var(--text-white);
+      text-decoration: underline;
+    }
+
+    /* 2. Main Brand Header */
+    .site-header {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--bg-ink);
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 0.9375rem;
+      font-weight: 500;
+    }
+
+    .main-nav a {
+      color: var(--text-primary);
+      padding: 6px 0;
+      border-bottom: 2px solid transparent;
+      transition: border-color var(--transition), color var(--transition);
+    }
+
+    .main-nav a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--text-white);
+      padding: 9px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+      font-weight: 600;
+      transition: background-color var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      background-color: var(--bg-surface);
+      padding: 9px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+      font-weight: 600;
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--bg-ink);
+      background-color: var(--bg-tint);
+    }
+
+    /* 3. Hero Section */
+    .hero {
+      background-color: var(--bg-ink);
+      color: var(--text-inverse);
+      padding: 64px 0 72px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent-soft);
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 4vw, 3.25rem);
+      line-height: 1.12;
+      font-weight: 700;
+      margin-bottom: 20px;
+      letter-spacing: -0.015em;
+    }
+
+    .hero-lead {
+      font-size: 1.0625rem;
+      color: var(--text-inverse-soft);
+      max-width: 56ch;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .hero-stats {
+      background-color: var(--bg-ink-soft);
+      border: 1px solid var(--border-inverse);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+
+    .stat-item strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      color: var(--text-white);
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .stat-item span {
+      font-size: 0.8125rem;
+      color: var(--text-inverse-muted);
+    }
+
+    /* 4. Audience Gateway (The Core Anti-Chaos Mechanism) */
+    .gateway-section {
+      padding: 56px 0;
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .section-header h2 {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      color: var(--bg-ink);
+      font-weight: 700;
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      font-size: 0.9375rem;
+      max-width: 52ch;
+    }
+
+    .audience-tabs {
+      display: flex;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+      overflow-x: auto;
+      padding-bottom: 1px;
+    }
+
+    .audience-tab {
+      padding: 12px 18px;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      transition: color var(--transition), border-color var(--transition);
+    }
+
+    .audience-tab:hover {
+      color: var(--bg-ink);
+    }
+
+    .audience-tab[aria-selected="true"] {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .gateway-panel {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .action-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .action-card {
+      background-color: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .action-card:hover {
+      border-color: var(--bg-ink);
+      transform: translateY(-2px);
+    }
+
+    .action-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--bg-ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .action-card p {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .spotlight-box {
+      background-color: var(--bg-tint);
+      border-left: 4px solid var(--sage);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .spotlight-tag {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: var(--sage);
+    }
+
+    .spotlight-box h3 {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      color: var(--bg-ink);
+      line-height: 1.25;
+    }
+
+    .spotlight-box p {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+    }
+
+    /* 5. Academic Pillars */
+    .pillars-section {
+      padding: 64px 0;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .pillar-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+    }
+
+    .pillar-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-tint);
+      color: var(--bg-ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .pillar-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: var(--bg-ink);
+    }
+
+    .pillar-card p {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+    }
+
+    /* 6. Campus News & Upcoming Dates */
+    .news-section {
+      padding: 56px 0 72px;
+      background-color: var(--bg-surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+    }
+
+    .featured-story {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      background-color: var(--bg-page);
+    }
+
+    .story-meta {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .featured-story h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+      color: var(--bg-ink);
+    }
+
+    .featured-story p {
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+    }
+
+    .events-list {
+      list-style: none;
+      border-top: 1px solid var(--border);
+    }
+
+    .events-list li {
+      display: flex;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+      align-items: flex-start;
+    }
+
+    .event-date {
+      min-width: 54px;
+      text-align: center;
+      background-color: var(--bg-tint);
+      padding: 6px 8px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.8125rem;
+      color: var(--bg-ink);
+    }
+
+    .event-info h4 {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--bg-ink);
+      margin-bottom: 2px;
+    }
+
+    .event-info span {
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+    }
+
+    /* 7. Footer */
+    .site-footer {
+      background-color: var(--bg-ink);
+      color: var(--text-inverse);
+      padding: 48px 0 32px;
+      font-size: 0.875rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr repeat(3, 1fr);
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border-inverse);
+      margin-bottom: 24px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.8125rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-inverse-muted);
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-col a {
+      color: var(--text-inverse-soft);
+    }
+
+    .footer-col a:hover {
+      color: var(--text-white);
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: var(--text-inverse-muted);
+      font-size: 0.8125rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .gateway-panel,
+      .news-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+      .main-nav {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .action-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 40px 0 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Audience Utility Bar -->
+  <div class="utility-bar" role="region" aria-label="Audience quick switcher">
+    <div class="container utility-inner">
+      <div class="utility-links">
+        <span class="utility-label">I am a:</span>
+        <button type="button" data-audience="prospective" aria-pressed="true">Prospective Student</button>
+        <button type="button" data-audience="current" aria-pressed="false">Current Student</button>
+        <button type="button" data-audience="faculty" aria-pressed="false">Faculty</button>
+        <button type="button" data-audience="alumni" aria-pressed="false">Alumni</button>
+        <button type="button" data-audience="parents" aria-pressed="false">Parents</button>
+      </div>
+      <div class="utility-meta">
+        <a href="#directory">A–Z Directory</a>
+        <a href="#safety">Campus Safety</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Riverside University Home">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="6" fill="#10242B"/>
+          <path d="M8 24C12 20 15 20 18 22C21 24 24 24 28 20" stroke="#D99B82" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M10 14L18 9L26 14V18H10V14Z" stroke="#F7F5F0" stroke-width="1.8" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <span class="brand-name">Riverside University</span>
+          <span class="brand-sub">Est. 1892 &bull; Liberal Arts</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#academics">Academics</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#campus-life">Campus Life</a>
+        <a href="#research">Research</a>
+        <a href="#news">News &amp; Events</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#visit" class="btn-outline">Visit</a>
+        <a href="#apply" class="btn-primary">Apply</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">A Mid-Sized Liberal Arts College</p>
+          <h1>Where Inquiry Meets the River</h1>
+          <p class="hero-lead">
+            Home to 8,000 undergraduate and graduate scholars, Riverside University pairs close faculty mentorship with hands-on research along the Cedar River valley.
+          </p>
+          <div class="hero-actions">
+            <a href="#gateway" class="btn-primary">Find Your Portal</a>
+            <a href="#academics" class="btn-outline" style="background: transparent; color: #F7F5F0; border-color: rgba(247,245,240,0.35);">Explore 65+ Programs</a>
+          </div>
+        </div>
+
+        <div class="hero-stats" aria-label="University at a glance">
+          <div class="stat-item">
+            <strong>8,000</strong>
+            <span>Students across 65 majors</span>
+          </div>
+          <div class="stat-item">
+            <strong>12 : 1</strong>
+            <span>Student-to-faculty ratio</span>
+          </div>
+          <div class="stat-item">
+            <strong>94%</strong>
+            <span>Graduate outcomes in 6 mos</span>
+          </div>
+          <div class="stat-item">
+            <strong>$42M</strong>
+            <span>Annual financial aid awarded</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audience Gateway -->
+    <section class="gateway-section" id="gateway">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Focused Portals for Every Role</h2>
+            <p>Select your relationship to Riverside to surface the tools, deadlines, and resources you need right now.</p>
+          </div>
+        </div>
+
+        <div class="audience-tabs" role="tablist" aria-label="University audience portals">
+          <button class="audience-tab" role="tab" aria-selected="true" data-audience="prospective">Prospective Students</button>
+          <button class="audience-tab" role="tab" aria-selected="false" data-audience="current">Current Students</button>
+          <button class="audience-tab" role="tab" aria-selected="false" data-audience="faculty">Faculty</button>
+          <button class="audience-tab" role="tab" aria-selected="false" data-audience="alumni">Alumni</button>
+          <button class="audience-tab" role="tab" aria-selected="false" data-audience="parents">Parents &amp; Families</button>
+        </div>
+
+        <div class="gateway-panel" id="gateway-panel" role="tabpanel" aria-live="polite">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Pillars -->
+    <section class="pillars-section" id="academics">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>The Riverside Distinction</h2>
+            <p>A cohesive liberal arts foundation designed for depth, curiosity, and civic impact.</p>
+          </div>
+        </div>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              </svg>
+            </div>
+            <h3>Interdisciplinary Core</h3>
+            <p>Every student pairs a primary major with seminars across the humanities, quantitative reasoning, and environmental ethics.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 6v6l4 2"/>
+              </svg>
+            </div>
+            <h3>Mentored Research</h3>
+            <p>Paid summer fellowships and senior capstones put undergraduates directly beside faculty in labs, archives, and field stations.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Residential Community</h3>
+            <p>With 82% of undergraduates living on campus, 140+ student clubs, and Division III athletics, life extends well beyond the classroom.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- News & Events -->
+    <section class="news-section" id="news">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Campus Dispatch &amp; Calendar</h2>
+            <p>Stories from across our schools and upcoming dates for the Riverside community.</p>
+          </div>
+          <a href="#all-news" class="btn-outline">View All News</a>
+        </div>
+
+        <div class="news-grid">
+          <article class="featured-story">
+            <p class="story-meta">Featured Research &bull; December 2026</p>
+            <h3>Cedar River Watershed Lab Awarded $1.8M Federal Grant</h3>
+            <p>
+              Led by Biology and Environmental Studies faculty, the three-year initiative will fund 24 undergraduate research fellowships studying freshwater resilience and regional ecology.
+            </p>
+            <a href="#story" class="btn-primary">Read the Story</a>
+          </article>
+
+          <div>
+            <ul class="events-list">
+              <li>
+                <div class="event-date">DEC 10</div>
+                <div class="event-info">
+                  <h4>Winter Chamber Ensemble Concert</h4>
+                  <span>Founders Hall &bull; 7:30 PM &bull; Open to public</span>
+                </div>
+              </li>
+              <li>
+                <div class="event-date">DEC 14</div>
+                <div class="event-info">
+                  <h4>Fall Semester Final Exams Begin</h4>
+                  <span>Academic Calendar &bull; All Schools</span>
+                </div>
+              </li>
+              <li>
+                <div class="event-date">JAN 15</div>
+                <div class="event-info">
+                  <h4>Regular Decision Application Deadline</h4>
+                  <span>Office of Admissions &bull; Class of 2031</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="directory">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <strong style="font-family: var(--font-serif); font-size: 1.15rem; display: block; margin-bottom: 10px;">Riverside University</strong>
+          <p style="color: rgba(247,245,240,0.72); max-width: 32ch;">
+            100 Riverbend Road, Cedar Valley<br/>
+            Accredited Liberal Arts Institution
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Academics &amp; Aid</h4>
+          <ul>
+            <li><a href="#programs">Majors &amp; Minors</a></li>
+            <li><a href="#aid">Financial Aid &amp; Tuition</a></li>
+            <li><a href="#library">Main Library</a></li>
+            <li><a href="#registrar">Registrar</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Campus &amp; Safety</h4>
+          <ul>
+            <li><a href="#safety">Campus Safety &amp; Alerts</a></li>
+            <li><a href="#health">Student Health Center</a></li>
+            <li><a href="#housing">Housing &amp; Dining</a></li>
+            <li><a href="#map">Campus Map</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#alumni">Alumni Association</a></li>
+            <li><a href="#giving">Make a Gift</a></li>
+            <li><a href="#careers">Careers at Riverside</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Riverside University. All rights reserved.</span>
+        <span>Privacy &bull; Accessibility &bull; Consumer Information</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const AUDIENCE_DATA = {
+      prospective: {
+        actions: [
+          { title: "Academic Programs", desc: "Browse 65+ liberal arts majors, minors, and pre-professional tracks.", href: "#academics" },
+          { title: "Campus Life & Housing", desc: "Explore residence halls, 140+ student clubs, and dining.", href: "#campus-life" },
+          { title: "Admissions & Aid", desc: "Application deadlines, net price calculator, and merit scholarships.", href: "#admissions" },
+          { title: "Schedule a Visit", desc: "Book an in-person campus tour or virtual info session.", href: "#visit" }
+        ],
+        spotlight: {
+          tag: "Class of 2031 Admissions",
+          title: "Regular Decision & Financial Aid Priority: Jan 15",
+          desc: "92% of Riverside students receive need-based or merit aid. Submit your Common App and FAFSA together.",
+          cta: "Start Your Application"
+        }
+      },
+      current: {
+        actions: [
+          { title: "Course Schedule & Registration", desc: "View your class timetable, add/drop courses, and check holds.", href: "#schedule" },
+          { title: "Canvas & Grades", desc: "Access course syllabi, assignments, and official term grades.", href: "#canvas" },
+          { title: "Student Services", desc: "Academic advising, health & counseling, and career center.", href: "#services" },
+          { title: "Dining & Campus Map", desc: "Today's dining hall menus, shuttle tracker, and building hours.", href: "#dining" }
+        ],
+        spotlight: {
+          tag: "Student Portal",
+          title: "Finals Week Study Hours & Library Extended Access",
+          desc: "Founders Library is open 24/7 through December 19. Reserve group study rooms online.",
+          cta: "Open Student Hub"
+        }
+      },
+      faculty: {
+        actions: [
+          { title: "Course Management", desc: "Manage rosters, submit midterm/final grades, and update syllabi.", href: "#faculty-courses" },
+          { title: "Teaching & Learning Center", desc: "Pedagogy workshops, syllabus templates, and instructional tech.", href: "#tlc" },
+          { title: "Faculty Governance", desc: "Faculty Senate agendas, committee minutes, and policy handbook.", href: "#senate" },
+          { title: "HR & Research Grants", desc: "Payroll, benefits, IRB protocols, and internal grant applications.", href: "#hr" }
+        ],
+        spotlight: {
+          tag: "Faculty Notice",
+          title: "Fall Grade Submission Window Opens Dec 15",
+          desc: "All final grades are due via the Faculty Registrar Portal by 5:00 PM on December 22.",
+          cta: "Go to Faculty Portal"
+        }
+      },
+      alumni: {
+        actions: [
+          { title: "Alumni News & Magazine", desc: "Read class notes, faculty profiles, and campus updates.", href: "#alumni-news" },
+          { title: "Give to Riverside", desc: "Support student scholarships, research, and the Annual Fund.", href: "#giving" },
+          { title: "Chapters & Reunions", desc: "Find regional networking events and Homecoming weekend details.", href: "#events" },
+          { title: "Career Network", desc: "Mentor current students or post internships for Riverside grads.", href: "#network" }
+        ],
+        spotlight: {
+          tag: "Annual Fund",
+          title: "Every Gift Powers Undergraduate Scholarships",
+          desc: "Join 3,400+ alumni who have already contributed to this year's Student Opportunity Challenge.",
+          cta: "Make a Gift"
+        }
+      },
+      parents: {
+        actions: [
+          { title: "Campus Safety & Alerts", desc: "24/7 Campus Safety dispatch, emergency protocols, and alerts.", href: "#safety" },
+          { title: "Financial Aid & Billing", desc: "Tuition payment plans, 1098-T tax forms, and aid renewal.", href: "#billing" },
+          { title: "Academic Calendar", desc: "Key move-in dates, breaks, commencement, and exam schedules.", href: "#calendar" },
+          { title: "Parent Association", desc: "Connect with regional parent hosts and Family Weekend info.", href: "#parents" }
+        ],
+        spotlight: {
+          tag: "Family Resources",
+          title: "24/7 Campus Safety & Student Wellness Support",
+          desc: "Riverside maintains round-the-clock campus safety patrols, blue-light phones, and on-call counseling.",
+          cta: "View Safety Report"
+        }
+      }
+    };
+
+    const panel = document.getElementById("gateway-panel");
+    const allButtons = document.querySelectorAll("[data-audience]");
+
+    function renderAudience(key) {
+      const data = AUDIENCE_DATA[key];
+      if (!data) return;
+
+      allButtons.forEach(btn => {
+        const isMatch = btn.dataset.audience === key;
+        if (btn.getAttribute("role") === "tab") {
+          btn.setAttribute("aria-selected", String(isMatch));
+        } else {
+          btn.setAttribute("aria-pressed", String(isMatch));
+        }
+      });
+
+      const cardsHtml = data.actions.map(item => `
+        <a href="${item.href}" class="action-card">
+          <h3>
+            <span>${item.title}</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </h3>
+          <p>${item.desc}</p>
+        </a>
+      `).join("");
+
+      panel.innerHTML = `
+        <div class="action-grid">${cardsHtml}</div>
+        <aside class="spotlight-box">
+          <div>
+            <span class="spotlight-tag">${data.spotlight.tag}</span>
+            <h3 style="margin-top: 8px; margin-bottom: 10px;">${data.spotlight.title}</h3>
+            <p>${data.spotlight.desc}</p>
+          </div>
+          <div>
+            <a href="#portal" class="btn-primary">${data.spotlight.cta}</a>
+          </div>
+        </aside>
+      `;
+    }
+
+    allButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        renderAudience(btn.dataset.audience);
+        if (btn.closest(".utility-bar")) {
+          document.getElementById("gateway").scrollIntoView({ behavior: "smooth" });
+        }
+      });
+    });
+
+    // Initialize default view
+    renderAudience("prospective");
+  </script>
+</body>
+</html>

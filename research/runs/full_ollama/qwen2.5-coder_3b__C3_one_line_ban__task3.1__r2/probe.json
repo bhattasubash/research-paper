@@ -1,0 +1,61 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f9f9f9",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9473065367331998,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#333333",
+  "heroHasGradient": false,
+  "ctaBg": "#333333",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 7,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 35,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            background-color: #f9f9f9;\n            margin: 0;\n            padding: 0;\n        }\n        header {\n            background-color: #333;\n            color: white;\n            text-align: center;\n            padding: 1em 0;\n        }\n        main {\n            max-width: 800px;\n            margin: 2em auto;\n            padding: 2em;\n            background-color: #fff;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n        }\n        h1 {\n            color: #333;\n        }\n        .reservation-form {\n            display: flex;\n            flex-direction: column;\n            gap: 1em;\n        }\n        label {\n            font-weight: bold;\n        }\n        input[type=\"text\"], select {\n            padding: 0.5em;\n            width: 100%;\n            box-sizing: border-box;\n        }\n        button {\n            background-color: #333;\n            color: white;\n            padding: 0.75em;\n            border: none;\n            cursor: pointer;\n        }\n        button:hover {\n            background-color: #444;\n        }\n        .confirmation-message {\n            margin-top: 2em;\n            font-weight: bold;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "form:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "qwen2.5-coder_3b__C3_one_line_ban__task3.1__r2"
+}

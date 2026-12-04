@@ -124,37 +124,65 @@ def set_cell_borders(table) -> None:
     tblPr.append(borders)
 
 
-def add_apa_table(doc: Document, label: str, title: str, headers: list[str], rows: list[list[str]], note: str | None = None) -> None:
+def add_apa_table(
+    doc: Document,
+    label: str,
+    title: str,
+    headers: list[str],
+    rows: list[list[str]],
+    note: str | None = None,
+    col_widths: list[float] | None = None,
+    font_size: int = 9,
+    page_break_before: bool = False,
+) -> None:
+    if page_break_before:
+        doc.add_page_break()
     p_lbl = make_para(doc)
+    p_lbl.paragraph_format.keep_with_next = True
     add_inline_formatted_text(p_lbl, label, base_bold=True)
     p_title = make_para(doc)
+    p_title.paragraph_format.keep_with_next = True
     add_inline_formatted_text(p_title, title, base_italic=True)
 
     table = doc.add_table(rows=1 + len(rows), cols=len(headers))
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
+    table.autofit = False
     set_cell_borders(table)
+    tblPr = table._tbl.tblPr
+    tblPr.append(parse_xml(f'<w:tblLayout {nsdecls("w")} w:type="fixed"/>'))
+
+    # Repeat header row across pages and prevent row splitting
+    hdr_trPr = table.rows[0]._tr.get_or_add_trPr()
+    hdr_trPr.append(parse_xml(f'<w:tblHeader {nsdecls("w")}/>'))
+    hdr_trPr.append(parse_xml(f'<w:cantSplit {nsdecls("w")}/>'))
 
     # Header row with bottom rule
     for ci, h in enumerate(headers):
         cell = table.rows[0].cells[ci]
+        if col_widths and ci < len(col_widths):
+            cell.width = Inches(col_widths[ci])
         tcPr = cell._tc.get_or_add_tcPr()
         tcPr.append(parse_xml(f'<w:tcBorders {nsdecls("w")}><w:bottom w:val="single" w:sz="6" w:space="0" w:color="000000"/></w:tcBorders>'))
         p = cell.paragraphs[0]
         p.alignment = WD_ALIGN_PARAGRAPH.LEFT
-        p.paragraph_format.line_spacing = 1.15
-        p.paragraph_format.space_before = Pt(3)
-        p.paragraph_format.space_after = Pt(3)
-        add_inline_formatted_text(p, h, base_bold=True, size_pt=10)
+        p.paragraph_format.line_spacing = 1.05
+        p.paragraph_format.space_before = Pt(2)
+        p.paragraph_format.space_after = Pt(2)
+        add_inline_formatted_text(p, h, base_bold=True, size_pt=font_size)
 
     for ri, row in enumerate(rows):
+        row_trPr = table.rows[ri + 1]._tr.get_or_add_trPr()
+        row_trPr.append(parse_xml(f'<w:cantSplit {nsdecls("w")}/>'))
         for ci, val in enumerate(row):
             cell = table.rows[ri + 1].cells[ci]
+            if col_widths and ci < len(col_widths):
+                cell.width = Inches(col_widths[ci])
             p = cell.paragraphs[0]
             p.alignment = WD_ALIGN_PARAGRAPH.LEFT
-            p.paragraph_format.line_spacing = 1.15
-            p.paragraph_format.space_before = Pt(2)
-            p.paragraph_format.space_after = Pt(2)
-            add_inline_formatted_text(p, str(val), size_pt=10)
+            p.paragraph_format.line_spacing = 1.05
+            p.paragraph_format.space_before = Pt(1.5)
+            p.paragraph_format.space_after = Pt(1.5)
+            add_inline_formatted_text(p, str(val), size_pt=font_size)
 
     if note:
         p_note = make_para(doc)
@@ -164,10 +192,14 @@ def add_apa_table(doc: Document, label: str, title: str, headers: list[str], row
 
 def add_apa_figure(doc: Document, label: str, title: str, img_path: Path, width_in: float = 6.2, note: str | None = None) -> None:
     p_lbl = make_para(doc)
+    p_lbl.paragraph_format.keep_with_next = True
     add_inline_formatted_text(p_lbl, label, base_bold=True)
     p_title = make_para(doc)
+    p_title.paragraph_format.keep_with_next = True
     add_inline_formatted_text(p_title, title, base_italic=True)
     p_img = make_para(doc, align=WD_ALIGN_PARAGRAPH.CENTER, line_spacing=1.0)
+    if note:
+        p_img.paragraph_format.keep_with_next = True
     p_img.add_run().add_picture(str(img_path), width=Inches(width_in))
     if note:
         p_note = make_para(doc)
@@ -218,12 +250,15 @@ def build_docx_from_json(spec_path: Path, out_docx: Path) -> None:
         btype = block["type"]
         if btype == "h1":
             p = make_para(doc, align=WD_ALIGN_PARAGRAPH.CENTER)
+            p.paragraph_format.keep_with_next = True
             add_inline_formatted_text(p, block["text"], base_bold=True)
         elif btype == "h2":
             p = make_para(doc, align=WD_ALIGN_PARAGRAPH.LEFT)
+            p.paragraph_format.keep_with_next = True
             add_inline_formatted_text(p, block["text"], base_bold=True)
         elif btype == "h3":
             p = make_para(doc, align=WD_ALIGN_PARAGRAPH.LEFT)
+            p.paragraph_format.keep_with_next = True
             add_inline_formatted_text(p, block["text"], base_bold=True, base_italic=True)
         elif btype == "p":
             p = make_para(doc, align=WD_ALIGN_PARAGRAPH.LEFT, first_indent=0.5)
@@ -232,8 +267,20 @@ def build_docx_from_json(spec_path: Path, out_docx: Path) -> None:
             p = make_para(doc, align=WD_ALIGN_PARAGRAPH.LEFT, left_indent=0.5)
             add_inline_formatted_text(p, block["text"])
         elif btype == "table":
-            add_apa_table(doc, block["label"], block["title"], block["headers"], block["rows"], block.get("note"))
+            add_apa_table(
+                doc,
+                block["label"],
+                block["title"],
+                block["headers"],
+                block["rows"],
+                block.get("note"),
+                block.get("col_widths"),
+                block.get("font_size", 9),
+                block.get("page_break_before", False),
+            )
         elif btype == "figure":
+            if block.get("page_break_before", False):
+                doc.add_page_break()
             add_apa_figure(doc, block["label"], block["title"], Path(block["path"]), block.get("width_in", 6.2), block.get("note"))
 
     # 4. References

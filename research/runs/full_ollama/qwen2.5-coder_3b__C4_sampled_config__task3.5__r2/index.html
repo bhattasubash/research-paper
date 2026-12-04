@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectMaster Enterprise Homepage</title>
+    <style>
+        :root {
+            --background-color: #334765;
+            --surface-tint: #f8f9fa;
+            --primary-text-ink: #ffffff;
+            --accent-green: #00d1b2;
+            --accent-blue: #1e87f5;
+            --font-family-display: 'Open Sans', sans-serif;
+            --font-family-body: 'Roboto Mono', monospace;
+        }
+        
+        body {
+            background-color: var(--background-color);
+            color: var(--primary-text-ink);
+            font-family: var(--font-family-display);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: calc(100vh - 64px);
+            background-color: var(--surface-tint);
+            overflow: hidden;
+        }
+        
+        .hero-header {
+            width: 50%;
+            padding: 2rem;
+            text-align: left;
+        }
+        
+        .hero-footer {
+            width: 50%;
+            padding: 2rem;
+            text-align: right;
+        }
+        
+        h1 {
+            font-size: 3rem;
+        }
+        
+        p {
+            font-size: 1.5rem;
+        }
+        
+        .sidebar {
+            background-color: var(--surface-tint);
+            width: 30%;
+            padding: 2rem;
+        }
+        
+        .content-canvas {
+            width: 70%;
+            padding: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+            }
+            
+            .sidebar, .content-canvas {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-header">
+            <h1>Welcome to ProjectMaster Enterprise</h1>
+            <p>Streamline your project management with our comprehensive solution.</p>
+        </div>
+        <div class="hero-footer">
+            <button style="background-color: var(--accent-green); color: var(--primary-text-ink); font-size: 1.5rem; padding: 0.75rem 2rem;">Get Started</button>
+        </div>
+    </div>
+    
+    <div class="sidebar">
+        <h2>Project Management Tools</h2>
+        <ul>
+            <li><a href="#">Task Tracking</a></li>
+            <li><a href="#">Resource Allocation</a></li>
+            <li><a href="#">Budgeting</a></li>
+            <li><a href="#">Risk Management</a></li>
+            <li><a href="#">Stakeholder Communication</a></li>
+            <li><a href="#">Document Version Control</a></li>
+            <li><a href="#">Vendor Coordination</a></li>
+            <li><a href="#">Regulatory Compliance Tracking</a></li>
+            <li><a href="#">Real-time Executive Dashboards</a></li>
+        </ul>
+    </div>
+    
+    <div class="content-canvas">
+        <h2>Key Features</h2>
+        <ul>
+            <li>Role-Based Permissions</li>
+            <li>Automated Reporting Framework</li>
+            <li>Integration with Enterprise Tools</li>
+            <li>Audit Trails</li>
+        </ul>
+    </div>
+
+    <script>
+        // Simulate role-based access control
+        const userRoles = ['Project Manager', 'Team Lead', 'Executive'];
+        
+        function checkRole(role) {
+            return userRoles.includes(role);
+        }
+
+        console.log(checkRole('Project Manager')); // true
+        console.log(checkRole('User')); // false
+    </script>
+</body>
+</html>

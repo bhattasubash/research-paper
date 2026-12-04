@@ -1,0 +1,78 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1761,
+  "overflowDesktop": false,
+  "bodyBg": "#faf7f2",
+  "bodyColor": "#231f1d",
+  "bodyLum": 0.9325632699219792,
+  "bodyFont": "Georgia, \"Times New Roman\", serif",
+  "bodyFontSize": 17,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 54.4,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": true,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 15,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 15,
+  "lowContrastCount": 3,
+  "brokenImages": 0,
+  "interactiveCount": 27,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 249,
+  "styleTextSample": "\n\n    :root {\n      --bg: #faf7f2;\n      --surface: #ffffff;\n      --surface-alt: #f3ede2;\n      --ink: #231f1d;\n      --ink-muted: #5c534c;\n      --accent: #8b261d;\n      --accent-hover: #701c15;\n      --gold: #b88b4a;\n      --border: #dfd6c7;\n      --success: #245e3c;\n      --success-bg: #eaf4ee;\n      --warn: #8a5a14;\n      --warn-bg: #fdf5e6;\n      --radius: 10px;\n      --shadow: 0 8px 24px rgba(35, 31, 29, 0.08);\n    }\n\n    * {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    body {\n      font-family: Georgia, \"Times New Roman\", serif;\n      background: var(--bg);\n      color: var(--ink);\n      line-height: 1.6;\n      font-size: 17px;\n    }\n\n    button, input, select, textarea {\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n      font-size: 16px;\n    }\n\n    /* Header & Nav */\n    header {\n      background: var(--surface);\n      border-bottom: 1px solid var(--border);\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n\n    .nav-inner {\n      max-width: 1100px;\n      margin: 0 auto;\n      padding: 14px 20px;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 16px;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      text-decoration: none;\n      color: var(--ink);\n    }\n\n    .brand-title {\n      font-size: 1.5rem;\n      font-weight: 700;\n      letter-spacing: 0.04em;\n      color: var(--accent);\n    }\n\n    .brand-sub {\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n      font-size: 0.78rem;\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      color: var(--ink-muted);\n      display: block;\n    }\n\n    nav {\n      display: flex;\n      align-items: center;\n      gap: 18px;\n      flex-wrap: wrap;\n    }\n\n    nav a {\n      text-decoration: none;\n      color: var(--ink);\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n      font-size: 0.95rem;\n      font-weight: 500;\n    }\n\n    nav a:hover {\n      color: var(--accent);\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 8px;\n      padding: 12px 22px;\n      border-radius: var(--radius);\n      border: 2px solid transparent;\n      cursor: pointer;\n      font-weight: 600;\n      text-decoration: none;\n      transition: background 0.15s ease, transform 0.1s ease, border-color 0.15s ease;\n    }\n\n    .btn:active {\n      transform: translateY(1px);\n    }\n\n    .btn-primary {\n      background: var(--accent);\n      color: #fff;\n    }\n\n    .btn-primary:hover {\n      background: var(--accent-hover);\n    }\n\n    .btn-secondary {\n      background: var(--surface);\n      color: var(--ink);\n      border-color: var(--border);\n    }\n\n    .btn-secondary:hover {\n      border-color: var(--ink-muted);\n    }\n\n    .btn-sm {\n      padding: 8px 14px;\n      font-size: 0.9rem;\n    }\n\n    /* Hero */\n    .hero {\n      background: linear-gradient(135deg, #2b1d19 0%, #4a231d 60%, #231f1d 100%);\n      color: #fff;\n      padding: 64px 20px;\n      text-align: center;\n      position: relative;\n      overflow: hidden;\n    }\n\n    .hero-inner {\n      max-width: 760px;\n      margin: 0 auto;\n      position: relative;\n      z-index: 1;\n    }\n\n    .hero-badge {\n      display: inline-block;\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n      font-size: 0.82rem;\n      text-transform: uppercase;\n      letter-spacing: 0.14em;\n      color: #f3d5a5;\n      border: 1px solid rgba(243, 213, 165, 0.4);\n      padding: 6px 14px;\n      border-radius: 999px;\n      margin-bottom: 18px;\n    }\n\n    .hero h1 {\n      font-size: clamp(2.2rem, 5vw, 3.4rem);\n      line-height: 1.15;\n      margin-bottom: 16px;\n      font-weight: 700;\n    }\n\n    .hero p {\n      font-size: 1.15rem;\n      color: #e9e0d6;\n      margin-bottom: 28px;\n    }\n\n    .hero-actions {\n      display: flex;\n      gap: 14px;\n      justify-content: center;\n      flex-wrap: wrap;\n    }\n\n    .hero-hours {\n      margin-top: 24px;\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n      font-size: 0.95rem;\n      color: #d7cabd;\n    }\n\n    /* Main Container */\n    .container {\n      max-width: 1100px;\n      margin: 0 auto;\n      padding: 48px 20px;\n    }\n\n    .section-title {\n      font-size: 2rem;\n      margin-bottom: 8px;\n      color: var(--ink);\n    }\n\n    .section-subtitle {\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n      color: var(--ink-muted);\n      margin-bottom: 28px;\n      font-size: 1rem;\n    }\n\n    /* Reservation Card */\n    .booking-grid {\n      display: grid;\n      grid-template-columns: 1.25fr 0.75fr;\n      gap: 28px;\n      align-items: start;\n    }\n\n    @media (max-width: 860px) {\n      .booking-grid {\n        grid-template-columns: 1fr;\n      }\n    }\n\n    .card {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 28px;\n      box-shadow: var(--shadow);\n    }\n\n    .step-indicator {\n      display: flex;\n      gap: 8px;\n      margin-bottom: 24px;\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n      font-size: 0.9rem;\n    }\n\n    .step-pill {\n      flex: 1;\n      text-align: center;\n      padding: 10px 8px;\n      border-radius: 8px;\n      background: var(--surface-alt);\n      color: var(--ink-muted);\n      font-weight: 600;\n      border: 1px solid transparent;\n    }\n\n    .step-pill.active {\n      background: #fdf2f0;\n      color: var(--accent);\n      border-color: var(--accent);\n    }\n\n    .step-pill.done {\n      background: var(--success-bg);\n      color: var(--success);\n    }\n\n    .form-group {\n      margin-bottom: 20px;\n    }\n\n    .form-group label {\n      display: block;\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n      font-weight: 6",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "gemini-4-hydrogen-low__C2_length_control__task3.1__r2"
+}

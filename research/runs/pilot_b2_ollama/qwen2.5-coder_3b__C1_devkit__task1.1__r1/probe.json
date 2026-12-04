@@ -1,0 +1,138 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2166,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f5f7",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9143269331086399,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#e6eec9",
+  "heroHasGradient": false,
+  "ctaBg": "#e6eec9",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 1,
+  "interactiveCount": 5,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 100,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Arial', sans-serif;\n            margin: 0;\n            padding: 0;\n            line-height: 1.6;\n            background-color: #F5F5F7;\n            color: #333;\n        }\n        .header {\n            background-color: #E6EEC9;\n            text-align: center;\n            padding: 20px 0;\n        }\n        .logo {\n            max-width: 150px;\n            height: auto;\n        }\n        nav ul {\n            list-style-type: none;\n            display: flex;\n            justify-content: space-around;\n        }\n        nav a {\n            text-decoration: none;\n            color: #333;\n            font-weight: bold;\n        }\n        .hero {\n            background-image: url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 540\"><rect width=\"1440\" height=\"540\" fill=\"#E6EEC9\"/><circle cx=\"720\" cy=\"270\" r=\"270\" fill=\"#FBD383\"/></svg>');\n            background-size: cover;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            height: 40vh;\n        }\n        .hero h1 {\n            color: #FFF;\n            font-size: 3em;\n            margin: 0;\n        }\n        .about-us {\n            background-color: #F5F5F7;\n            padding: 50px 20px;\n        }\n        .about-us h2 {\n            margin-top: 0;\n        }\n        .menu {\n            background-color: #E6EEC9;\n            padding: 50px 20px;\n        }\n        .locations {\n            background-color: #F5F5F7;\n            padding: 50px 20px;\n        }\n        .contact-us {\n            background-color: #E6EEC9;\n            padding: 50px 20px;\n        }\n        .footer {\n            background-color: #333;\n            text-align: center;\n            color: #FFF;\n            padding: 10px 0;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "iframe:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "form:M",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "qwen2.5-coder_3b__C1_devkit__task1.1__r1"
+}

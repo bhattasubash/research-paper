@@ -1,0 +1,114 @@
+{
+  "llama3.2_3b__C0_no_skill": {
+    "n_pages": 4,
+    "vendi_visual_all": 1.3471797851493466,
+    "vendi_visual_within_prompt_mean": 1.0,
+    "within_dhi_visual": null,
+    "within_dhi_color": null,
+    "within_dhi_layout": null,
+    "across_dhi_visual": 0.11702034870783488,
+    "across_dhi_color": 29.982780864197533,
+    "across_dhi_layout": 0.9760233918128655,
+    "hygiene_mean": 0.6696428571428571,
+    "interactive_mean": 3.75,
+    "three_card_rate": 0.25,
+    "indigo_purple_rate": 0.0,
+    "warm_beige_rate": 0.25,
+    "style_dist": {
+      "n": 4,
+      "unique_clusters": 4,
+      "top1_label": "warm_cream_beige|default_system_or_inter|simple_single_column",
+      "top1_share": 0.25,
+      "top2_share": 0.5,
+      "entropy": 1.3862943611198906,
+      "effective_styles": 4.0,
+      "hhi": 0.25
+    },
+    "palette_dist": {
+      "n": 4,
+      "unique_clusters": 2,
+      "top1_label": "neutral_light_other",
+      "top1_share": 0.75,
+      "top2_share": 1.0,
+      "entropy": 0.5623351446188083,
+      "effective_styles": 1.7547653506033232,
+      "hhi": 0.625
+    },
+    "font_dist": {
+      "n": 4,
+      "unique_clusters": 1,
+      "top1_label": "default_system_or_inter",
+      "top1_share": 1.0,
+      "top2_share": 1.0,
+      "entropy": -0.0,
+      "effective_styles": 1.0,
+      "hhi": 1.0
+    },
+    "layout_dist": {
+      "n": 4,
+      "unique_clusters": 4,
+      "top1_label": "simple_single_column",
+      "top1_share": 0.25,
+      "top2_share": 0.5,
+      "entropy": 1.3862943611198906,
+      "effective_styles": 4.0,
+      "hhi": 0.25
+    }
+  },
+  "qwen2.5-coder_3b__C0_no_skill": {
+    "n_pages": 4,
+    "vendi_visual_all": 1.3220835357436136,
+    "vendi_visual_within_prompt_mean": 1.0,
+    "within_dhi_visual": null,
+    "within_dhi_color": null,
+    "within_dhi_layout": null,
+    "across_dhi_visual": 0.08571678400039673,
+    "across_dhi_color": 31.217348765432103,
+    "across_dhi_layout": 0.8025846702317291,
+    "hygiene_mean": 0.7857142857142857,
+    "interactive_mean": 2.0,
+    "three_card_rate": 0.0,
+    "indigo_purple_rate": 0.0,
+    "warm_beige_rate": 0.0,
+    "style_dist": {
+      "n": 4,
+      "unique_clusters": 4,
+      "top1_label": "light_blue_accent|default_system_or_inter|simple_single_column",
+      "top1_share": 0.25,
+      "top2_share": 0.5,
+      "entropy": 1.3862943611198906,
+      "effective_styles": 4.0,
+      "hhi": 0.25
+    },
+    "palette_dist": {
+      "n": 4,
+      "unique_clusters": 3,
+      "top1_label": "light_blue_accent",
+      "top1_share": 0.5,
+      "top2_share": 0.75,
+      "entropy": 1.0397207708399179,
+      "effective_styles": 2.82842712474619,
+      "hhi": 0.375
+    },
+    "font_dist": {
+      "n": 4,
+      "unique_clusters": 2,
+      "top1_label": "default_system_or_inter",
+      "top1_share": 0.75,
+      "top2_share": 1.0,
+      "entropy": 0.5623351446188083,
+      "effective_styles": 1.7547653506033232,
+      "hhi": 0.625
+    },
+    "layout_dist": {
+      "n": 4,
+      "unique_clusters": 3,
+      "top1_label": "simple_single_column",
+      "top1_share": 0.5,
+      "top2_share": 0.75,
+      "entropy": 1.0397207708399179,
+      "effective_styles": 2.82842712474619,
+      "hhi": 0.375
+    }
+  }
+}

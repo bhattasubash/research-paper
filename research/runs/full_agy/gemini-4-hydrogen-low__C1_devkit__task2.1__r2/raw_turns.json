@@ -1,0 +1,19 @@
+[
+  {
+    "conversation_id": "22afe5f3-4ed6-4049-a754-4d4ef3b36417",
+    "status": "ERROR",
+    "response": "Using: `anti-slop-design`\n\nI have created the self-contained single-file homepage at [index.html](file:///c:/Users/SUBASH/Desktop/re",
+    "error": "print timeout after 4m0s with the turn still in progress; the response is partial",
+    "duration_seconds": 235.7173264,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 28110,
+      "output_tokens": 12930,
+      "thinking_tokens": 657,
+      "cache_read_tokens": 43556,
+      "total_tokens": 41040
+    },
+    "finished_reason": "print_timeout",
+    "_attempts": 1
+  }
+]

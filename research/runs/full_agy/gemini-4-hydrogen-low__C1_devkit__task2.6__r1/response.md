@@ -1,0 +1,1 @@
+Using: `anti-slop-design` (following [healthcare-wellness.md](file:///c:/Users/SUBASH/Desktop/research%

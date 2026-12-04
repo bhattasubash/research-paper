@@ -1,0 +1,81 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#5a9fad",
+  "heroHasGradient": false,
+  "ctaBg": "#5a9fad",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 10,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 5
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 29,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Arial', sans-serif;\n            line-height: 1.6;\n            margin: 0;\n            padding: 0;\n        }\n        header {\n            background-color: #5A9FAD;\n            color: white;\n            text-align: center;\n            padding: 20px 0;\n        }\n        nav ul {\n            list-style-type: none;\n            padding: 0;\n        }\n        nav li {\n            display: inline;\n            margin: 10px;\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 20px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:S",
+            "children": []
+          },
+          {
+            "label": "section:S",
+            "children": []
+          },
+          {
+            "label": "section:S",
+            "children": []
+          },
+          {
+            "label": "section:S",
+            "children": []
+          },
+          {
+            "label": "section:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "qwen2.5-coder_3b__C1_devkit__task1.4__r1"
+}

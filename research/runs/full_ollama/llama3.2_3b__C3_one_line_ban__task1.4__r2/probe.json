@@ -1,0 +1,120 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#2e865f",
+  "bodyColor": "#ffffff",
+  "bodyLum": 0.18457260034331105,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#2e865f",
+  "heroHasGradient": false,
+  "ctaBg": "#2e865f",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 16,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 0,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 80,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            background-color: #2E865F; /* Brand Color 1 */\n            color: #FFFFFF;\n        }\n\n        /* Navigation Menu */\n        .menu {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 20px;\n        }\n\n        .menu ul {\n            list-style: none;\n            margin: 0;\n            padding: 0;\n        }\n\n        .menu li {\n            margin-right: 40px;\n        }\n\n        .menu a {\n            text-decoration: none;\n            color: #8A7CFF; /* Brand Color 2 */\n        }\n\n        /* Call-to-Actions */\n        .cta {\n            background-color: #F7D2C4; /* Brand Color 3 */\n            padding: 20px 40px;\n            border-radius: 10px;\n            text-align: center;\n            color: #FFFFFF;\n            margin-bottom: 20px;\n        }\n\n        /* Responsive Design */\n        @media (max-width: 768px) {\n            .menu {\n                flex-direction: column;\n                align-items: center;\n            }\n            .menu li {\n                margin-right: 0;\n                margin-bottom: 10px;\n            }\n            .cta {\n                padding: 20px 30px;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "id": "llama3.2_3b__C3_one_line_ban__task1.4__r2"
+}
