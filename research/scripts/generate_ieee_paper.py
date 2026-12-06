@@ -333,8 +333,19 @@ def build_ieee_sources() -> tuple[str, str, dict]:
 \usepackage{{amsmath,amssymb}}
 \usepackage{{booktabs}}
 \usepackage{{graphicx}}
+\PassOptionsToPackage{{hyphens}}{{url}}
 \usepackage{{url}}
 \usepackage[hidelinks]{{hyperref}}
+
+\newsavebox{{\tblfitbox}}
+\newcommand{{\fitwidthtable}}[1]{{%
+  \sbox{{\tblfitbox}}{{#1}}%
+  \ifdim\wd\tblfitbox>\textwidth
+    \resizebox{{\textwidth}}{{!}}{{\usebox{{\tblfitbox}}}}%
+  \else
+    \usebox{{\tblfitbox}}%
+  \fi
+}}
 
 \begin{{document}}
 
@@ -346,7 +357,7 @@ def build_ieee_sources() -> tuple[str, str, dict]:
 \maketitle
 
 \begin{{abstract}}
-Language models produce functioning single-file webpages yet converge onto narrow default aesthetics. Whether markdown agent skills broaden output distributions or shunt generations onto fallback defaults remains untested. We present an empirical case study comparing a commercial coding agent harness (Gemini-4-Hydrogen-Low via the Antigravity CLI) against two small open-weight models (Qwen2.5-Coder-3B and Llama-3.2-3B via bare Ollama API) across seven inline skill arms, 12 Design Theater tasks, and three replicates (876 scheduled runs including a 120-run Gemini skill-tree ablation, yielding 860 valid pages), supplemented by 38 bare-API GPT-OSS-120B reference runs and blinded multi-provider evaluation by three frontier vision-language judges (Sonnet 5.5, Gemini Neon, and ChatGPT 6 across 156 screens, 60 visual pairs, and 60 classifier audits; $\text{{ICC}}(2,1) = 0.77\text{{--}}0.91$). Banning warm cream on Gemini (C3a) cut cream from 66.7\% to 0\% but displaced 61.1\% of renders into pale gray without increasing within-prompt OpenCLIP diversity ($p_{{\text{{Holm}}}} = 1.00$). Broadening the ban to neutral off-whites (C3b) shifted 61.1\% into dark obsidian and 33.3\% into tokenized white ($H = 0.83$; validated at 83.3\% palette agreement, $\kappa = 0.778$). Self-estimated Verbalized Sampling (C4a) collapsed all 36 inline and 24 ablation Gemini runs onto warm cream ($H = 0.00$). Only externally seeded sampling from 19,825 WCAG-filtered configurations (C4b) lifted Gemini OpenCLIP diversity ($+0.187$ over C1, Vendi $+0.464$, $p_{{\text{{Holm}}}} = .005$) and pooled Vendi diversity ($+0.189$, $p_{{\text{{Holm}}}} = .025$) while preserving VLM-judged visual craft and task fulfillment equivalence ($\pm 0.5$, $p_{{\text{{TOST}}}} \le .014$; unchanged under leave-one-judge-out checks). Code and data: \url{{https://github.com/bhattasubash/research-paper}}.
+Language models produce functioning single-file webpages yet converge onto narrow default aesthetics. Whether markdown agent skills broaden output distributions or shunt generations onto fallback defaults remains untested. We present an empirical case study comparing a commercial coding agent harness (Gemini-4-Hydrogen-Low via the Antigravity CLI) against two small open-weight models (Qwen2.5-Coder-3B and Llama-3.2-3B via bare Ollama API) across seven inline skill arms, 12 Design Theater tasks, and three replicates (876 scheduled runs including a 120-run Gemini skill-tree ablation, yielding 860 valid pages), supplemented by 38 bare-API GPT-OSS-120B reference runs and blinded multi-provider evaluation by three frontier vision-language judges (Sonnet 5.5, Gemini Neon, and ChatGPT 6 across 156 screens, 60 visual pairs, and 60 classifier audits; $\text{{ICC}}(2,1) = 0.77\text{{--}}0.91$). Banning warm cream on Gemini (C3a) cut cream from 66.7\% to 0\% but displaced 61.1\% of renders into pale gray without increasing within-prompt OpenCLIP diversity ($p_{{\text{{Holm}}}} = 1.00$). Broadening the ban to neutral off-whites (C3b) shifted 61.1\% into dark obsidian and 33.3\% into tokenized white ($H = 0.83$; validated at 83.3\% palette agreement, $\kappa = 0.778$). Self-estimated Verbalized Sampling (C4a) collapsed all 36 inline and 24 ablation Gemini runs onto warm cream ($H = 0.00$). Only externally seeded sampling from 19,825 WCAG-filtered configurations (C4b) lifted Gemini OpenCLIP diversity ($+0.187$ over C1, Vendi $+0.464$, $p_{{\text{{Holm}}}} = .005$) and pooled Vendi diversity ($+0.189$, $p_{{\text{{Holm}}}} = .025$) while preserving VLM-judged visual craft and task fulfillment equivalence ($\pm 0.5$, $p_{{\text{{TOST}}}} \le .014$; unchanged under leave-one-judge-out checks).
 \end{{abstract}}
 
 \begin{{IEEEkeywords}}
@@ -412,14 +423,14 @@ Of 876 scheduled Track B runs, 860 yielded valid webpages (98.2\%): 252/252 inli
   \caption{{Operational summary, completion rates, token overhead, CSS tokenization, and ITT functional scores. Primary confirmatory sample spans 876 scheduled runs (860 valid). Func ITT assigns 0.0 to no-HTML/error runs; GPT-OSS-120B (Sup.) reports unbalanced Groq API runs.}}
   \label{{tab:ops}}
   \scriptsize
-  \setlength{{\tabcolsep}}{{5pt}}
-  \begin{{tabular}}{{@{{}}lllrrcrrr@{{}}}}
+  \setlength{{\tabcolsep}}{{4pt}}
+  \fitwidthtable{{\begin{{tabular}}{{@{{}}lllrrcrrr@{{}}}}
     \toprule
     Model & Deliv & Condition & Valid & Gate & In / Out Tok & Bytes & Vars & Func ITT \\
     \midrule
     {chr(10).join("    " + r for r in t1_rows)}
     \bottomrule
-  \end{{tabular}}
+  \end{{tabular}}}}
 \end{{table*}}
 
 \subsection{{H1: Narrow Versus Broad Bans Drive Model-Specific Default Displacement}}
@@ -432,26 +443,26 @@ The bare-API open-weight models exhibited a different baseline prior: C0 runs on
   \caption{{Within-prompt diversity ($\text{{Vendi}}_{{\text{{CLIP}}}}$, $\text{{DHI}}_{{\text{{CLIP}}}}$, $\text{{DHI}}_{{432}}$, Color EMD), hygiene (per-protocol / ITT), and functional craft. Primary inline CIs use 2,000 task-cluster bootstrap resamples.}}
   \label{{tab:div}}
   \scriptsize
-  \setlength{{\tabcolsep}}{{4.5pt}}
-  \begin{{tabular}}{{@{{}}lllcccccc@{{}}}}
+  \setlength{{\tabcolsep}}{{3.5pt}}
+  \fitwidthtable{{\begin{{tabular}}{{@{{}}lllcccccc@{{}}}}
     \toprule
     Model & Deliv & Condition & Vendi & $\text{{DHI}}_{{\text{{CLIP}}}}$ [95\% CI] & $\text{{DHI}}_{{432}}$ [95\% CI] & Color & Hygiene (ITT) & Func \\
     \midrule
     {chr(10).join("    " + r for r in t2_rows)}
     \bottomrule
-  \end{{tabular}}
+  \end{{tabular}}}}
 \end{{table*}}
 
 \begin{{figure*}}[t]
   \centering
-  \includegraphics[width=0.92\textwidth]{{figures/fig2_diversity_by_condition.png}}
+  \includegraphics[width=0.66\textwidth]{{figures/fig2_diversity_by_condition.png}}
   \caption{{Within-prompt OpenCLIP cosine distance, 432-D perceptual distance, and CIELCh color distance across conditions. Bars show task-clustered inline means across 12 Design Theater prompts with 95\% bootstrap confidence intervals.}}
   \label{{fig:div}}
 \end{{figure*}}
 
 \begin{{figure*}}[t]
   \centering
-  \includegraphics[width=0.92\textwidth]{{figures/fig3_default_displacement.png}}
+  \includegraphics[width=0.66\textwidth]{{figures/fig3_default_displacement.png}}
   \caption{{Rendered canvas palette family proportions expose condition-driven default displacement across models. Gemini shifts Warm Cream (C0) $\rightarrow$ Pale Gray (C3a) $\rightarrow$ Dark Obsidian/White (C3b) and 100\% Warm Cream (C4a); C4b restores multi-palette variety. Llama C2 compresses into stripped plain white (hatched).}}
   \label{{fig:pal}}
 \end{{figure*}}
@@ -463,7 +474,7 @@ Both 3B local models struggled to satisfy all six C4b constraints simultaneously
 
 \begin{{figure*}}[t]
   \centering
-  \includegraphics[width=0.92\textwidth]{{figures/fig4_craft_and_functional.png}}
+  \includegraphics[width=0.88\textwidth]{{figures/fig4_craft_and_functional.png}}
   \caption{{Empirical diversity--hygiene and diversity--functional frontiers across model families and skill arms. Only Gemini + C4b occupies the high-diversity, high-hygiene ($\ge 0.96$), and near-ceiling functional ($\ge 0.99$) Pareto frontier.}}
   \label{{fig:pareto}}
 \end{{figure*}}
@@ -476,14 +487,14 @@ Appending 6,064 bytes of irrelevant PostgreSQL documentation (C2) left Gemini vi
   \caption{{Aesthetic concentration, default mode shifts, entropy ($H$), HHI, and external sampler adherence. Style signatures combine palette, heading font, and layout structure; C4b Adh measures compliance with assigned 6-axis configurations.}}
   \label{{tab:conc}}
   \scriptsize
-  \setlength{{\tabcolsep}}{{4pt}}
-  \begin{{tabular}}{{@{{}}llrrllrrr@{{}}}}
+  \setlength{{\tabcolsep}}{{3.5pt}}
+  \fitwidthtable{{\begin{{tabular}}{{@{{}}llrrllrrr@{{}}}}
     \toprule
     Model & Condition & $n$ & $k$ & Top-1 Palette (Share) & Top-1 Style Signature (Share) & $H$ & HHI & Adh \\
     \midrule
     {chr(10).join("    " + r for r in t3_rows)}
     \bottomrule
-  \end{{tabular}}
+  \end{{tabular}}}}
 \end{{table*}}
 
 \begin{{table*}}[t]
@@ -491,8 +502,8 @@ Appending 6,064 bytes of irrelevant PostgreSQL documentation (C2) left Gemini vi
   \caption{{Pre-specified paired Wilcoxon signed-rank contrasts (raw $p$ / Holm $p$) and TOST equivalence checks ($\pm 0.05$). Panel A pools $n = 36$ task-model clusters (12 tasks $\times$ 3 inline models); Panel B isolates Gemini-4-Hydrogen-Low ($n = 12$ tasks). Eq = TOST 90\% CI inside $[-0.05, +0.05]$ ($p_{{\text{{TOST}}}} < .05$); NE = equivalence not established.}}
   \label{{tab:contrasts}}
   \scriptsize
-  \setlength{{\tabcolsep}}{{4.5pt}}
-  \begin{{tabular}}{{@{{}}llllll@{{}}}}
+  \setlength{{\tabcolsep}}{{3.5pt}}
+  \fitwidthtable{{\begin{{tabular}}{{@{{}}llllll@{{}}}}
     \toprule
     Contrast & $\text{{DHI}}_{{\text{{CLIP}}}}$ ($p$ / Holm) & $\text{{Vendi}}_{{\text{{CLIP}}}}$ ($p$ / Holm) & $\text{{DHI}}_{{432}}$ ($p$ / Holm) & Hygiene TOST & Func TOST \\
     \midrule
@@ -504,7 +515,7 @@ Appending 6,064 bytes of irrelevant PostgreSQL documentation (C2) left Gemini vi
     \midrule
     {chr(10).join("    " + r for r in t4_gem)}
     \bottomrule
-  \end{{tabular}}
+  \end{{tabular}}}}
 \end{{table*}}
 
 \subsection{{Blinded Multi-Provider VLM Evaluation, Same-Family Bias Check, and Classifier Audit}}
@@ -519,13 +530,13 @@ To rule out potential Google-judging-Google self-preference between Gemini Neon 
   \caption{{Blinded three-provider VLM judge means across model, delivery, and condition ($n = 156$ screens, 1--5 scale). Visual Craft averages Visual Hierarchy, Typography/Contrast, and Domain Fit across Sonnet 5.5, Gemini Neon, and ChatGPT 6.}}
   \label{{tab:vlm}}
   \footnotesize
-  \begin{{tabular}}{{@{{}}lllrccc@{{}}}}
+  \fitwidthtable{{\begin{{tabular}}{{@{{}}lllrccc@{{}}}}
     \toprule
     Model & Deliv & Condition & $n$ & Visual Craft & Task Fulfill. & Originality \\
     \midrule
     {chr(10).join("    " + r for r in t5_rows)}
     \bottomrule
-  \end{{tabular}}
+  \end{{tabular}}}}
 \end{{table*}}
 
 \begin{{table*}}[t]
@@ -533,13 +544,13 @@ To rule out potential Google-judging-Google self-preference between Gemini Neon 
   \caption{{VLM judge reliability (ICC), automated metric convergent validity, classifier audit, and quality TOST ($\pm 0.5$) across matched task-model blocks.}}
   \label{{tab:valid}}
   \footnotesize
-  \begin{{tabular}}{{@{{}}llrll@{{}}}}
+  \fitwidthtable{{\begin{{tabular}}{{@{{}}llrll@{{}}}}
     \toprule
     Validation Domain & Metric / Contrast & $n$ & Primary Result & Secondary / Test \\
     \midrule
     {chr(10).join("    " + r for r in t6_rows)}
     \bottomrule
-  \end{{tabular}}
+  \end{{tabular}}}}
 \end{{table*}}
 
 \section{{Discussion}}
@@ -782,6 +793,10 @@ def lint_ieee(main_tex: str, supp_tex: str, ieee_dir: Path) -> None:
     assert r"\usepackage{pdflscape}" not in main_tex
     assert r"\section*{Acknowledgments}" in main_tex
     assert r"\section*{Conflicts of Interest}" in main_tex
+    assert r"\fitwidthtable{" in main_tex and main_tex.count(r"\fitwidthtable{") == 6
+    abs_m = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", main_tex, re.S)
+    assert abs_m is not None
+    assert r"\url{" not in abs_m.group(1) and "http" not in abs_m.group(1), "URL must not appear in IEEE abstract"
 
     bib = (ieee_dir / "references.bib").read_text(encoding="utf-8")
     bib_keys = set(re.findall(r"@\w+\{([^,]+),", bib))
@@ -819,6 +834,11 @@ def organize_venues() -> None:
         encoding="utf-8",
     )
     lint_ieee(main_ieee_tex, supp_tex, IEEE_DIR)
+    with zipfile.ZipFile(IEEE_DIR / "ieee_submission.zip", "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        zf.write(IEEE_DIR / "main_ieee.tex", arcname="main_ieee.tex")
+        zf.write(IEEE_DIR / "references.bib", arcname="references.bib")
+        for fig in sorted((IEEE_DIR / "figures").glob("*.png")):
+            zf.write(fig, arcname=f"figures/{fig.name}")
 
     # 2. arXiv bundle
     shutil.copy2(LATEX_SRC / "main.tex", ARXIV_DIR / "main.tex")
