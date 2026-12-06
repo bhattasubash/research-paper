@@ -2,7 +2,7 @@
   "layout_mode": "arxiv_single",
   "title": "Default Displacement and Sampling Control Under Agent Design Skills: A Case Study Comparing a Commercial Agent Harness With Small Open-Weight Models",
   "title_page_lines": [
-    "Subash \u2014 Independent Researcher",
+    "Subash Bhatta \u2014 Independent Researcher",
     "Target Venues: arXiv Preprint (cs.HC / cs.SE) & Peer-Reviewed Workshops (CHI / ICLR / ASE) | December 6, 2026",
     "Disclosures & Artifacts: The author created the evaluated C1 anti-slop skill prior to this study (unrelated to OpenSkillEval's report skill). Blinded evaluations were performed by three independent frontier VLM judges (Sonnet 5.5, Gemini Neon, ChatGPT 6) with zero human subjects. Code and data: https://github.com/bhattasubash/research-paper."
   ],

@@ -875,7 +875,7 @@ def build_spec() -> dict:
         "layout_mode": "arxiv_single",
         "title": title_text,
         "title_page_lines": [
-            "Subash — Independent Researcher",
+            "Subash Bhatta — Independent Researcher",
             "Target Venues: arXiv Preprint (cs.HC / cs.SE) & Peer-Reviewed Workshops (CHI / ICLR / ASE) | December 6, 2026",
             (
                 "Disclosures & Artifacts: The author created the evaluated C1 anti-slop skill prior to this study (unrelated to OpenSkillEval's report skill). "
