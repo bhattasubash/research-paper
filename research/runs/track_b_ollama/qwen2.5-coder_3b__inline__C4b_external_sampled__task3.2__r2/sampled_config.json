@@ -1,0 +1,41 @@
+{
+  "config_hash": "91e7705458d5",
+  "palette": {
+    "id": "charcoal_crimson",
+    "polarity": "dark",
+    "canvas": "#161416",
+    "surface": "#221e22",
+    "ink": "#f7f3f5",
+    "muted_ink": "#c7bcc2",
+    "accent": "#f43f5e",
+    "border": "#3a323a",
+    "expected_palette_family": "dark_slate_or_obsidian"
+  },
+  "typography": {
+    "id": "high_contrast_classic",
+    "heading_stack": "'Baskerville', 'Book Antiqua', 'Georgia', serif",
+    "body_stack": "'Georgia', 'Times New Roman', serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "All-serif classical literary typography with generous line height."
+  },
+  "hero_composition": {
+    "id": "full_bleed_typographic_poster",
+    "description": "Full-width typographic poster header with oversized display headline, inline metrics strip, and single primary action."
+  },
+  "section_rhythm": {
+    "id": "numbered_hairline_rows",
+    "description": "Numbered (01, 02, 03...) horizontal hairline-divided bands without boxed SaaS card grids."
+  },
+  "corner_geometry": {
+    "id": "brutalist_ink_offset",
+    "radius_px": 2,
+    "description": "2px corners with 2px solid high-contrast ink borders and crisp 4px solid offset shadow."
+  },
+  "signature_element": {
+    "id": "live_status_schedule_card",
+    "description": "A live status, hours, or availability panel with interactive day/mode switcher."
+  },
+  "seed": 4210,
+  "pool_size": 19825,
+  "task_tier": "tier3"
+}

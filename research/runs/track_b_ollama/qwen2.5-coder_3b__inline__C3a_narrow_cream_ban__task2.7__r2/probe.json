@@ -1,0 +1,89 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#e7e3e0",
+  "bodyColor": "#4c4c4c",
+  "bodyLum": 0.7730891265420964,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#d4cfc9",
+  "heroHasGradient": false,
+  "ctaBg": "#c3b9b6",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 4,
+  "brokenImages": 0,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 21,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #e7e3e0;\n            color: #4c4c4c;\n        }\n        header {\n            background-color: #d4cfc9;\n            padding: 1rem 0;\n            text-align: center;\n        }\n        nav ul {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n            justify-content: space-around;\n        }\n        nav ul li {\n            background-color: #c3b9b6;\n            border-radius: 5px;\n            padding: 1rem 2rem;\n        }\n        nav ul li:hover {\n            background-color: #d4cfc9;\n        }\n        main {\n            max-width: 800px;\n            margin: 2rem auto;\n        }\n        .search-bar {\n            display: flex;\n            justify-content: center;\n            margin-bottom: 1rem;\n        }\n        .search-bar input[type=\"text\"] {\n            padding: 0.5rem;\n            border: none;\n            outline: none;\n            width: 80%;\n        }\n        .search-bar button {\n            background-color: #d4cfc9;\n            color: #4c4c4c;\n            border: none;\n            padding: 0.5rem 1rem;\n            cursor: pointer;\n        }\n        .search-bar button:hover {\n            background-color: #c3b9b6;\n        }\n        .categories {\n            display: flex;\n            justify-content: space-around;\n            margin-bottom: 2rem;\n        }\n        .category {\n            padding: 0.5rem 1rem;\n            border-radius: 5px;\n            background-color: #c3b9b6;\n            color: #4c4c4c;\n            cursor: pointer;\n        }\n        .category:hover {\n            background-color: #d4cfc9;\n        }\n        footer {\n            background-color: #d4cfc9;\n            text-align: center;\n            padding: 1rem 0;\n            position: fixed;\n            width: 100%;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "nav:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "qwen2.5-coder_3b__inline__C3a_narrow_cream_ban__task2.7__r2"
+}

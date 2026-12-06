@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1753,
+  "overflowDesktop": false,
+  "bodyBg": "#0d0f12",
+  "bodyColor": "#eef0f4",
+  "bodyLum": 0.004708857711774749,
+  "bodyFont": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 46.4,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#0d0f12",
+  "heroHasGradient": true,
+  "ctaBg": "#0d0f12",
+  "cssVarCount": 18,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 19,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 23,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 3
+  },
+  "svgCount": 9,
+  "imgCount": 0,
+  "wordCount": 325,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #0d0f12;\n      --bg-surface: #161920;\n      --bg-card: #1d212b;\n      --bg-card-hover: #252a37;\n      --border-subtle: rgba(255, 255, 255, 0.08);\n      --border-strong: rgba(212, 168, 83, 0.45);\n      --text-primary: #eef0f4;\n      --text-secondary: #9aa3b2;\n      --text-muted: #6e7787;\n      --accent-gold: #d4a853;\n      --accent-gold-hover: #e3ba68;\n      --accent-teal: #4ea8a1;\n      --font-serif: Georgia, \"Times New Roman\", serif;\n      --font-sans: system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif;\n      --radius-sm: 6px;\n      --radius-md: 12px;\n      --radius-lg: 18px;\n      --transition: 0.2s ease;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    body {\n      background-color: var(--bg-canvas);\n      color: var(--text-primary);\n      font-family: var(--font-sans);\n      line-height: 1.55;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    button, input {\n      font-family: inherit;\n      color: inherit;\n    }\n\n    :focus-visible {\n      outline: 2px solid var(--accent-gold);\n      outline-offset: 3px;\n    }\n\n    /* Header */\n    .site-header {\n      position: sticky;\n      top: 0;\n      z-index: 50;\n      background: rgba(13, 15, 18, 0.88);\n      backdrop-filter: blur(14px);\n      border-bottom: 1px solid var(--border-subtle);\n    }\n\n    .header-inner {\n      max-width: 1320px;\n      margin: 0 auto;\n      padding: 0.9rem 1.5rem;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 1.25rem;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 0.65rem;\n      font-family: var(--font-serif);\n      font-size: 1.35rem;\n      letter-spacing: 0.02em;\n      font-weight: 700;\n    }\n\n    .brand-mark {\n      width: 30px;\n      height: 30px;\n      border-radius: 7px;\n      background: linear-gradient(135deg, var(--accent-gold), #8f6b24);\n      display: grid;\n      place-items: center;\n      color: #0d0f12;\n      font-weight: 800;\n      font-size: 0.95rem;\n    }\n\n    .main-nav {\n      display: flex;\n      align-items: center;\n      gap: 1.5rem;\n    }\n\n    .nav-link {\n      font-size: 0.92rem;\n      color: var(--text-secondary);\n      transition: color var(--transition);\n      cursor: pointer;\n      background: none;\n      border: none;\n      padding: 0.25rem 0;\n    }\n\n    .nav-link:hover, .nav-link.active {\n      color: var(--text-primary);\n    }\n\n    .nav-link.active {\n      border-bottom: 2px solid var(--accent-gold);\n    }\n\n    .header-actions {\n      display: flex;\n      align-items: center;\n      gap: 0.85rem;\n    }\n\n    .search-box {\n      position: relative;\n    }\n\n    .search-input {\n      background: var(--bg-surface);\n      border: 1px solid var(--border-subtle);\n      border-radius: 999px;\n      padding: 0.48rem 1rem 0.48rem 2.3rem;\n      font-size: 0.88rem;\n      width: 210px;\n      transition: width var(--transition), border-color var(--transition);\n    }\n\n    .search-input:focus {\n      width: 260px;\n      border-color: var(--accent-gold);\n      outline: none;\n    }\n\n    .search-icon {\n      position: absolute;\n      left: 0.8rem;\n      top: 50%;\n      transform: translateY(-50%);\n      color: var(--text-muted);\n      pointer-events: none;\n    }\n\n    .watchlist-pill {\n      background: var(--bg-surface);\n      border: 1px solid var(--border-subtle);\n      border-radius: 999px;\n      padding: 0.45rem 0.95rem;\n      font-size: 0.85rem;\n      cursor: pointer;\n      display: flex;\n      align-items: center;\n      gap: 0.45rem;\n      transition: border-color var(--transition), background var(--transition);\n    }\n\n    .watchlist-pill:hover {\n      border-color: var(--accent-gold);\n      background: var(--bg-card);\n    }\n\n    .count-badge {\n      background: var(--accent-gold);\n      color: #0d0f12;\n      font-weight: 700;\n      font-size: 0.75rem;\n      padding: 0.05rem 0.45rem;\n      border-radius: 999px;\n    }\n\n    /* Main Container */\n    .container {\n      max-width: 1320px;\n      margin: 0 auto;\n      padding: 1.75rem 1.5rem 4rem;\n    }\n\n    /* Hero Screening */\n    .hero {\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: 2.25rem;\n      background: linear-gradient(145deg, #161920 0%, #111318 100%);\n      border: 1px solid var(--border-subtle);\n      border-radius: var(--radius-lg);\n      padding: 2.25rem;\n      margin-bottom: 2.5rem;\n      align-items: center;\n    }\n\n    .hero-eyebrow {\n      display: inline-flex;\n      align-items: center;\n      gap: 0.5rem;\n      font-size: 0.78rem;\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      color: var(--accent-gold);\n      margin-bottom: 0.85rem;\n      font-weight: 600;\n    }\n\n    .hero-title {\n      font-family: var(--font-serif);\n      font-size: clamp(1.9rem, 3.4vw, 2.9rem);\n      line-height: 1.15;\n      margin-bottom: 0.85rem;\n    }\n\n    .hero-meta {\n      display: flex;\n      flex-wrap: wrap;\n      align-items: center;\n      gap: 0.65rem;\n      font-size: 0.85rem;\n      color: var(--text-secondary);\n      margin-bottom: 1.1rem;\n    }\n\n    .badge {\n      display: inline-flex;\n      align-items: center;\n      gap: 0.3rem;\n      padding: 0.18rem 0.55rem;\n      border-radius: 4px;\n      font-size: 0.75rem;\n      font-weight: 600;\n      background: rgba(255, 255, 255, 0.06);\n      color: var(--text-primary);\n      border: 1px solid var(--border-subtle);\n    }\n\n    .badge-a11y {\n      color: var(--accent-teal);\n      border-color: rgba(78, 168, 161, 0.35);\n      background: rgba(78, 168, 161, 0.1);\n    }\n\n    .hero-hook {\n      color: var(--text-secondary);\n      font-size: 1.02rem;\n      max-width: 56ch;\n      margin-bottom: 1.5rem;\n    }\n\n    .hero-actions {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 0.85rem;\n    }\n\n    .btn-primary {\n      background: var(--accent-gold);\n      color: #0d0f12;",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 3,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C3a_narrow_cream_ban__task2.7__r2"
+}

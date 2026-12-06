@@ -1,0 +1,41 @@
+{
+  "config_hash": "c323c43527c8",
+  "palette": {
+    "id": "charcoal_crimson",
+    "polarity": "dark",
+    "canvas": "#161416",
+    "surface": "#221e22",
+    "ink": "#f7f3f5",
+    "muted_ink": "#c7bcc2",
+    "accent": "#f43f5e",
+    "border": "#3a323a",
+    "expected_palette_family": "dark_slate_or_obsidian"
+  },
+  "typography": {
+    "id": "geometric_display",
+    "heading_stack": "'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif",
+    "body_stack": "'Segoe UI', system-ui, sans-serif",
+    "expected_font_group": "default_system_or_inter",
+    "notes": "Tight-tracked geometric sans headings with neutral readable body copy."
+  },
+  "hero_composition": {
+    "id": "asymmetric_7_5_split",
+    "description": "Asymmetric 7:5 two-column split with dominant headline/story left and interactive/status summary module right."
+  },
+  "section_rhythm": {
+    "id": "numbered_hairline_rows",
+    "description": "Numbered (01, 02, 03...) horizontal hairline-divided bands without boxed SaaS card grids."
+  },
+  "corner_geometry": {
+    "id": "crisp_hairline_1px",
+    "radius_px": 4,
+    "description": "Subtle 4px corners with 1px structural hairlines and zero drop shadows."
+  },
+  "signature_element": {
+    "id": "split_comparison_matrix",
+    "description": "An interactive side-by-side comparison or audience-role switcher updating visible recommendations."
+  },
+  "seed": 6895,
+  "pool_size": 19825,
+  "task_tier": "tier3"
+}

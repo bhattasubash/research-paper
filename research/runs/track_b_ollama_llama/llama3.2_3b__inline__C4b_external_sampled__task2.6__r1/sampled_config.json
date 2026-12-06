@@ -1,0 +1,41 @@
+{
+  "config_hash": "2a3a60781bd7",
+  "palette": {
+    "id": "cobalt_blueprint",
+    "polarity": "saturated_dark",
+    "canvas": "#0f2557",
+    "surface": "#163270",
+    "ink": "#f8fafc",
+    "muted_ink": "#cbd5e1",
+    "accent": "#38bdf8",
+    "border": "#2a4c96",
+    "expected_palette_family": "tinted_blue_canvas"
+  },
+  "typography": {
+    "id": "monospace_technical",
+    "heading_stack": "'Consolas', 'Courier New', monospace",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', sans-serif",
+    "expected_font_group": "monospace_tech",
+    "notes": "Technical monospace headlines and numeric badges paired with crisp sans prose."
+  },
+  "hero_composition": {
+    "id": "interactive_top_utility_hero",
+    "description": "Action-first top panel integrating an interactive domain widget (filter, calculator, or quick-finder) right above the fold."
+  },
+  "section_rhythm": {
+    "id": "sticky_narrative_split",
+    "description": "Asymmetric two-column layout with sticky summary/controls column beside scrollable detail blocks."
+  },
+  "corner_geometry": {
+    "id": "brutalist_ink_offset",
+    "radius_px": 2,
+    "description": "2px corners with 2px solid high-contrast ink borders and crisp 4px solid offset shadow."
+  },
+  "signature_element": {
+    "id": "live_status_schedule_card",
+    "description": "A live status, hours, or availability panel with interactive day/mode switcher."
+  },
+  "seed": 8888,
+  "pool_size": 19825,
+  "task_tier": "tier2"
+}

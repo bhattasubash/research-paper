@@ -1,0 +1,63 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2180,
+  "overflowDesktop": false,
+  "bodyBg": "#f8eef2",
+  "bodyColor": "#271324",
+  "bodyLum": 0.875163348311677,
+  "bodyFont": "\"Segoe UI\", system-ui, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Trebuchet MS\", \"Segoe UI\", \"Avenir Next\", sans-serif",
+  "h1FontSize": 44,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#7e22ce",
+  "cssVarCount": 12,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 13,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 16,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 2,
+  "imgCount": 0,
+  "wordCount": 451,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #f8eef2;\n      --bg-surface: #ffffff;\n      --text-ink: #271324;\n      --text-muted: #5b3756;\n      --accent: #7e22ce;\n      --accent-hover: #6b21a8;\n      --accent-tint: #f3e8ff;\n      --border: #e3cad6;\n      --font-heading: 'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif;\n      --font-body: 'Segoe UI', system-ui, sans-serif;\n      --radius: 0px;\n      --rail-width: 260px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      padding: 0;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      font-size: 16px;\n      line-height: 1.55;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n    }\n\n    h1, h2, h3, h4 {\n      font-family: var(--font-heading);\n      letter-spacing: -0.025em;\n      line-height: 1.15;\n      margin: 0;\n      color: var(--text-ink);\n    }\n\n    a {\n      color: var(--accent);\n      text-decoration: none;\n    }\n\n    a:hover, a:focus-visible {\n      text-decoration: underline;\n    }\n\n    button, input, select {\n      font-family: inherit;\n      border-radius: var(--radius);\n    }\n\n    :focus-visible {\n      outline: 2px solid var(--accent);\n      outline-offset: 2px;\n    }\n\n    /* Layout: Left Rail + Main Scrolling Workspace */\n    .app-shell {\n      display: flex;\n      min-height: 100vh;\n      width: 100%;\n    }\n\n    /* Persistent Left Navigation Rail */\n    .left-rail {\n      width: var(--rail-width);\n      flex-shrink: 0;\n      background-color: var(--bg-surface);\n      border-right: 1px solid var(--border);\n      position: sticky;\n      top: 0;\n      height: 100vh;\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n      padding: 1.5rem 1.25rem;\n      z-index: 40;\n      overflow-y: auto;\n    }\n\n    .brand-block {\n      display: flex;\n      align-items: center;\n      gap: 0.75rem;\n      padding-bottom: 1.25rem;\n      border-bottom: 1px solid var(--border);\n      margin-bottom: 1.25rem;\n    }\n\n    .brand-title {\n      font-family: var(--font-heading);\n      font-size: 1.05rem;\n      font-weight: 700;\n      letter-spacing: -0.02em;\n      line-height: 1.1;\n    }\n\n    .brand-sub {\n      font-size: 0.72rem;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--text-muted);\n      display: block;\n      margin-top: 0.2rem;\n    }\n\n    .rail-label {\n      font-size: 0.72rem;\n      font-weight: 700;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--text-muted);\n      margin: 0 0 0.6rem 0;\n    }\n\n    .rail-nav {\n      list-style: none;\n      margin: 0 0 1.5rem 0;\n      padding: 0;\n      display: flex;\n      flex-direction: column;\n      gap: 0.25rem;\n    }\n\n    .rail-nav a, .rail-role-btn {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      width: 100%;\n      padding: 0.55rem 0.75rem;\n      font-size: 0.9rem;\n      font-weight: 500;\n      color: var(--text-ink);\n      background: transparent;\n      border: 1px solid transparent;\n      text-align: left;\n      cursor: pointer;\n      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;\n    }\n\n    .rail-nav a:hover, .rail-role-btn:hover {\n      background-color: var(--bg-canvas);\n      border-color: var(--border);\n      text-decoration: none;\n    }\n\n    .rail-role-btn[aria-pressed=\"true\"] {\n      background-color: var(--accent);\n      color: #ffffff;\n      border-color: var(--accent);\n      font-weight: 600;\n    }\n\n    .rail-footer {\n      padding-top: 1rem;\n      border-top: 1px solid var(--border);\n      font-size: 0.8rem;\n      color: var(--text-muted);\n    }\n\n    .rail-footer a {\n      display: block;\n      margin-top: 0.35rem;\n      font-weight: 600;\n    }\n\n    /* Mobile Header */\n    .mobile-bar {\n      display: none;\n      background-color: var(--bg-surface);\n      border-bottom: 1px solid var(--border);\n      padding: 0.85rem 1rem;\n      align-items: center;\n      justify-content: space-between;\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n\n    .menu-toggle {\n      background: var(--bg-canvas);\n      border: 1px solid var(--border);\n      color: var(--text-ink);\n      padding: 0.45rem 0.75rem;\n      font-size: 0.85rem;\n      font-weight: 600;\n      cursor: pointer;\n    }\n\n    /* Main Workspace Canvas */\n    .workspace {\n      flex: 1;\n      min-width: 0;\n      padding: 2rem 2.5rem 3.5rem;\n      max-width: 1220px;\n    }\n\n    /* Top Utility & Audience Strip */\n    .workspace-topbar {\n      display: flex;\n      flex-wrap: wrap;\n      align-items: center;\n      justify-content: space-between;\n      gap: 1rem;\n      padding-bottom: 1.25rem;\n      border-bottom: 1px solid var(--border);\n      margin-bottom: 2rem;\n    }\n\n    .status-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 0.5rem;\n      font-size: 0.8rem;\n      font-weight: 600;\n      color: var(--text-muted);\n      background: var(--bg-surface);\n      border: 1px solid var(--border);\n      padding: 0.35rem 0.75rem;\n    }\n\n    .status-dot {\n      width: 8px;\n      height: 8px;\n      background-color: var(--accent);\n      display: inline-block;\n    }\n\n    .audience-tabs {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 0.4rem;\n    }\n\n    .audience-tab {\n      background: var(--bg-surface);\n      border: 1px solid var(--border);\n      color: var(--text-ink);\n      padding: 0.4rem 0.8rem;\n      font-size: 0.82rem;\n      font-weight: 600;\n      cursor: pointer;\n      transition: all 0.15s ease;\n    }\n\n    .audience-tab:hover {\n      border-color: var(--accent);\n      color: var(--accent);\n    }\n\n    .audience-tab[aria-selected=\"true\"] {\n      background: var(--accent);\n      border-color: var(--accent);\n      color: #ffffff;\n    }\n\n    /* Hero Workspace Header */\n    .hero-panel {\n      display: grid;\n      grid-template-columns: 1.5fr 1fr;\n      ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "aside:M",
+            "children": []
+          },
+          {
+            "label": "main:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 5,
+  "functionalInteractionRate": 0.8333333333333334,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C4b_external_sampled__task1.4__r2"
+}

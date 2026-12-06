@@ -1,0 +1,89 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#111318",
+  "bodyLum": 1,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 96,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#111318",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 6,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 3,
+  "brokenImages": 0,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 65,
+  "styleTextSample": "\n\n        :root {\n            --primary-color: #111318;\n            --secondary-color: #d9381e;\n            --background-light: #ffffff;\n            --background-dark: #f8f9fa;\n            --text-light: #ffffff;\n            --text-dark: #111318;\n        }\n\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--background-light);\n            color: var(--text-dark);\n            line-height: 1.6;\n            overflow-x: hidden; /* Prevent horizontal overflow */\n        }\n\n        header {\n            background-color: var(--primary-color);\n            color: var(--background-light);\n            padding: 20px 0;\n            text-align: center;\n            font-size: 3em;\n            letter-spacing: -1px;\n        }\n\n        .hero-container {\n            display: flex;\n            justify-content: space-between;\n            margin-bottom: 40px;\n        }\n\n        .left-column {\n            background-color: var(--background-light);\n            padding: 20px;\n        }\n\n        .right-column {\n            background-color: var(--secondary-color);\n            color: var(--text-light);\n            padding: 20px;\n            text-align: center;\n        }\n\n        .content-sections {\n            display: grid;\n            grid-template-columns: repeat(2, 1fr);\n            gap: 20px;\n        }\n\n        .content-section {\n            background-color: var(--background-dark);\n            color: var(--text-light);\n            padding: 20px;\n            border-radius: 4px;\n        }\n\n        .footer {\n            background-color: var(--primary-color);\n            color: var(--background-light);\n            text-align: center;\n            padding: 15px 0;\n            font-size: 1.2em;\n            letter-spacing: -0.5px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          },
+          {
+            "label": "card:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:S",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task2.1__r2"
+}

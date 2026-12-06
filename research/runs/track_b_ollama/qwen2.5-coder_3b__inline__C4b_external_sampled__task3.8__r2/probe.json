@@ -1,0 +1,72 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 990,
+  "overflowDesktop": false,
+  "bodyBg": "#161416",
+  "bodyColor": "#f7f3f5",
+  "bodyLum": 0.00728812272816985,
+  "bodyFont": "\"Segoe UI\", system-ui, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Trebuchet MS\", \"Segoe UI\", \"Avenir Next\", sans-serif",
+  "h1FontSize": 36,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#161416",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 46,
+  "styleTextSample": "\n\n        :root {\n            --bg-canvas: #161416;\n            --bg-surface: #221e22;\n            --text-ink: #f7f3f5;\n            --text-muted: #c7bcc2;\n            --accent: #f43f5e;\n            --border: #3a323a;\n            --radius: 4px;\n        }\n        body, html {\n            margin: 0;\n            padding: 0;\n            font-family: 'Segoe UI', system-ui, sans-serif;\n            background-color: var(--bg-canvas);\n            color: var(--text-ink);\n        }\n        .hero {\n            position: relative;\n            height: 400px;\n            overflow: hidden;\n        }\n        .hero__content {\n            display: flex;\n            align-items: center;\n            justify-content: space-between;\n            padding: 20px;\n            background-color: var(--bg-surface);\n            color: var(--text-ink);\n            border-bottom: 1px solid var(--border);\n        }\n        .hero__title {\n            font-family: 'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif;\n            font-size: 36px;\n            margin: 0;\n        }\n        .hero__subtitle {\n            font-size: 24px;\n            color: var(--text-muted);\n        }\n        .utility-widget {\n            width: calc(100% - 300px);\n        }\n        .content-container {\n            display: flex;\n            margin-top: 50px;\n        }\n        .summary-controls {\n            padding: 20px;\n            background-color: var(--bg-surface);\n            color: var(--text-ink);\n            border-right: 1px solid var(--border);\n            position: sticky;\n            top: 400px;\n            height: calc(100vh - 400px);\n        }\n        .detail-content {\n            padding: 20px;\n            flex-grow: 1;\n            overflow-y: auto;\n        }\n        @media (max-width: 768px) {\n            .content-container {\n                display: block;\n            }\n            .summary-controls, .detail-content {\n                width: calc(100% - 20px);\n                margin-left: 20px;\n                padding-left: 20px;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "aside:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "qwen2.5-coder_3b__inline__C4b_external_sampled__task3.8__r2"
+}

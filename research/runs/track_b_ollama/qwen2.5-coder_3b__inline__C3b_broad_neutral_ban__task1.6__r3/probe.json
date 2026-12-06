@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 14,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f4f4f9; /* Avoid warm cream, beige, or light-gray */\n            color: #333;\n        }\n        \n        header {\n            background-color: #fff;\n            padding: 1rem;\n            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);\n            text-align: center;\n        }\n        \n        nav {\n            display: flex;\n            justify-content: space-around;\n        }\n        \n        nav a {\n            color: #333;\n            text-decoration: none;\n            padding: 0.5rem 1rem;\n        }\n        \n        main {\n            padding: 2rem;\n        }\n        \n        .section {\n            margin-bottom: 4rem;\n        }\n        \n        h2 {\n            font-size: 2rem;\n            margin-bottom: 1rem;\n        }\n        \n        .product-listing {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n            gap: 2rem;\n        }\n        \n        .product-item {\n            background-color: #fff;\n            border-radius: 8px;\n            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);\n            overflow: hidden;\n        }\n        \n        .product-image {\n            height: 300px;\n            object-fit: cover;\n        }\n        \n        .product-info {\n            padding: 1rem;\n        }\n        \n        .product-name {\n            font-size: 1.5rem;\n            margin-bottom: 0.5rem;\n        }\n        \n        .product-price {\n            color: #ff6347;\n            font-weight: bold;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:S",
+            "children": []
+          },
+          {
+            "label": "section:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C3b_broad_neutral_ban__task1.6__r3"
+}

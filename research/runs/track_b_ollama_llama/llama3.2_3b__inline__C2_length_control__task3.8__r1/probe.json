@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f2f2f2",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 68,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            background-color: #f2f2f2;\n        }\n        \n        .header {\n            background-color: #337ab7;\n            color: white;\n            padding: 20px;\n            text-align: center;\n        }\n        \n        .features {\n            display: flex;\n            flex-wrap: wrap;\n            justify-content: space-between;\n            margin-top: 40px;\n        }\n        \n        .feature-card {\n            background-color: #e9e9e9;\n            padding: 20px;\n            width: calc(33.33% - 20px);\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        .feature-card h2 {\n            margin-top: 0;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C2_length_control__task3.8__r1"
+}

@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2542,
+  "overflowDesktop": false,
+  "bodyBg": "#161416",
+  "bodyColor": "#f7f3f5",
+  "bodyLum": 0.00728812272816985,
+  "bodyFont": "Georgia, \"Times New Roman\", serif",
+  "bodyFontSize": 16.8,
+  "h1Font": "Baskerville, \"Book Antiqua\", Georgia, serif",
+  "h1FontSize": 83.2,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#161416",
+  "heroHasGradient": true,
+  "ctaBg": "#161416",
+  "cssVarCount": 9,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 7,
+  "lowContrastCount": 2,
+  "brokenImages": 0,
+  "interactiveCount": 7,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 395,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #161416;\n      --bg-surface: #221e22;\n      --text-ink: #f7f3f5;\n      --text-muted: #c7bcc2;\n      --accent: #f43f5e;\n      --border: #3a323a;\n      --font-heading: 'Baskerville', 'Book Antiqua', 'Georgia', serif;\n      --font-body: 'Georgia', 'Times New Roman', serif;\n      --radius: 0px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n      border-radius: var(--radius);\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      font-size: 1.05rem;\n      line-height: 1.65;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    :focus-visible {\n      outline: 2px solid var(--accent);\n      outline-offset: 2px;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1280px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Top Navigation */\n    .site-header {\n      border-bottom: 1px solid var(--border);\n      background-color: var(--bg-canvas);\n    }\n\n    .nav-bar {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      padding: 18px 0;\n      gap: 16px;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      font-family: var(--font-heading);\n      font-size: 1.35rem;\n      letter-spacing: 0.04em;\n      font-weight: 700;\n      display: inline-flex;\n      align-items: center;\n      gap: 10px;\n    }\n\n    .brand-mark {\n      width: 12px;\n      height: 12px;\n      background-color: var(--accent);\n      display: inline-block;\n    }\n\n    .nav-links {\n      display: flex;\n      gap: 24px;\n      font-size: 0.95rem;\n      color: var(--text-muted);\n      flex-wrap: wrap;\n    }\n\n    .nav-links a:hover {\n      color: var(--text-ink);\n    }\n\n    /* Full-Bleed Typographic Poster Hero */\n    .hero {\n      border-bottom: 1px solid var(--border);\n      padding: 72px 0 64px;\n      background:\n        linear-gradient(180deg, rgba(244, 63, 94, 0.06) 0%, rgba(22, 20, 22, 0) 65%),\n        var(--bg-canvas);\n    }\n\n    .hero-eyebrow {\n      font-size: 0.85rem;\n      letter-spacing: 0.14em;\n      text-transform: uppercase;\n      color: var(--accent);\n      margin: 0 0 18px;\n      font-weight: 700;\n    }\n\n    .hero-title {\n      font-family: var(--font-heading);\n      font-size: clamp(2.6rem, 6vw, 5.2rem);\n      line-height: 1.05;\n      font-weight: 400;\n      margin: 0 0 24px;\n      max-width: 18ch;\n      letter-spacing: -0.01em;\n    }\n\n    .hero-subtitle {\n      font-size: 1.2rem;\n      color: var(--text-muted);\n      max-width: 62ch;\n      margin: 0 0 36px;\n    }\n\n    .hero-metrics {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      border-top: 1px solid var(--border);\n      border-bottom: 1px solid var(--border);\n      margin-bottom: 36px;\n    }\n\n    .metric-item {\n      padding: 20px 18px 20px 0;\n      border-right: 1px solid var(--border);\n    }\n\n    .metric-item:last-child {\n      border-right: none;\n      padding-left: 18px;\n      padding-right: 0;\n    }\n\n    .metric-item:nth-child(2) {\n      padding-left: 18px;\n    }\n\n    .metric-value {\n      font-family: var(--font-heading);\n      font-size: 1.85rem;\n      color: var(--text-ink);\n      display: block;\n      line-height: 1.2;\n    }\n\n    .metric-label {\n      font-size: 0.9rem;\n      color: var(--text-muted);\n    }\n\n    .btn-primary {\n      display: inline-block;\n      background-color: var(--accent);\n      color: #ffffff;\n      border: 1px solid var(--accent);\n      padding: 14px 28px;\n      font-family: var(--font-body);\n      font-size: 1rem;\n      font-weight: 700;\n      letter-spacing: 0.03em;\n      cursor: pointer;\n      transition: background-color 0.15s ease, color 0.15s ease;\n    }\n\n    .btn-primary:hover {\n      background-color: #e11d48;\n      border-color: #e11d48;\n    }\n\n    /* Section Headers */\n    .section {\n      padding: 64px 0;\n      border-bottom: 1px solid var(--border);\n    }\n\n    .section-header {\n      display: flex;\n      justify-content: space-between;\n      align-items: flex-end;\n      gap: 24px;\n      margin-bottom: 36px;\n      flex-wrap: wrap;\n    }\n\n    .section-title {\n      font-family: var(--font-heading);\n      font-size: clamp(1.8rem, 3.2vw, 2.6rem);\n      font-weight: 400;\n      margin: 0;\n      line-height: 1.15;\n    }\n\n    .section-kicker {\n      color: var(--text-muted);\n      max-width: 44ch;\n      margin: 0;\n      font-size: 0.98rem;\n    }\n\n    /* Editorial Bento Grid */\n    .bento-grid {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 20px;\n    }\n\n    .bento-tile {\n      background-color: var(--bg-surface);\n      border: 1px solid var(--border);\n      padding: 28px;\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n      gap: 16px;\n    }\n\n    .span-2 {\n      grid-column: span 2;\n    }\n\n    .span-1 {\n      grid-column: span 1;\n    }\n\n    .tile-tag {\n      font-size: 0.78rem;\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      color: var(--accent);\n      font-weight: 700;\n    }\n\n    .tile-title {\n      font-family: var(--font-heading);\n      font-size: 1.5rem;\n      font-weight: 400;\n      margin: 8px 0 10px;\n      line-height: 1.25;\n    }\n\n    .tile-body {\n      color: var(--text-muted);\n      margin: 0;\n      font-size: 0.98rem;\n    }\n\n    .tile-list {\n      margin: 12px 0 0;\n      padding-left: 18px;\n      color: var(--text-muted);\n      font-size: 0.94rem;\n    }\n\n    .tile-list li {\n      margin-bottom: 6px;\n    }\n\n    /* Interactive Calculator / Estimator */\n    .estimator-wrap {\n      display: grid;\n      grid-template-columns: 1.2fr 0.8fr;\n      border: 1px solid var(--border);\n      background-color: var(--bg-surface);\n    }\n\n    .estimator-controls {\n      padding: 32px;\n      border-right: 1px solid var(--border);\n      display: grid;\n      gap: 24px;\n    }\n\n ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 3,
+  "interactiveChangedDom": 2,
+  "functionalInteractionRate": 0.6666666666666666,
+  "jsErrorsAfterClick": 1,
+  "functionalScore": 0.6666666666666666,
+  "id": "gemini-4-hydrogen-low__inline__C4b_external_sampled__task3.8__r3"
+}

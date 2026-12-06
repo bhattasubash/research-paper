@@ -1,0 +1,71 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 956,
+  "overflowDesktop": false,
+  "bodyBg": "#f3f3f3",
+  "bodyColor": "#2c3e50",
+  "bodyLum": 0.8962693533742663,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#45a049",
+  "heroHasGradient": false,
+  "ctaBg": "#45a049",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 5,
+  "borderedBoxes": 0,
+  "lowContrastCount": 6,
+  "brokenImages": 1,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 97,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f3f3f3;\n            color: #2c3e50;\n        }\n        .container {\n            max-width: 1200px;\n            margin: auto;\n            padding: 20px;\n        }\n        .header {\n            background-color: #45a049;\n            color: white;\n            text-align: center;\n            padding: 20px;\n        }\n        .nav-bar {\n            display: flex;\n            justify-content: space-around;\n        }\n        .nav-link {\n            color: white;\n            text-decoration: none;\n        }\n        .hero-section {\n            background-color: #dfe6fa;\n            text-align: center;\n            padding: 50px;\n        }\n        .testimonial {\n            margin-bottom: 20px;\n        }\n        .tutor-profile {\n            display: grid;\n            gap: 20px;\n            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n        }\n        .tutor-card {\n            background-color: white;\n            border-radius: 8px;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n            padding: 20px;\n        }\n        .booking-flow {\n            display: grid;\n            gap: 20px;\n            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n        }\n        .step {\n            background-color: #f5f5dc;\n            border-radius: 8px;\n            padding: 20px;\n            text-align: center;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "header:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C3b_broad_neutral_ban__task3.2__r2"
+}

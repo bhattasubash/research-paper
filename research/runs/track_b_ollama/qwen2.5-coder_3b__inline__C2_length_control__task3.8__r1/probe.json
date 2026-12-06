@@ -1,0 +1,112 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1695,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 234,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 20px;\n        }\n        h1, h2, p, ul, li {\n            color: #333;\n        }\n        .container {\n            width: 90%;\n            max-width: 800px;\n            margin: auto;\n        }\n        .section-header {\n            background-color: #f4f4f9;\n            padding: 20px;\n            border-radius: 5px;\n            margin-bottom: 20px;\n        }\n        .feature-item {\n            display: flex;\n            align-items: center;\n            margin-bottom: 15px;\n        }\n        .feature-icon {\n            width: 40px;\n            height: 40px;\n            background-color: #4caf50;\n            border-radius: 50%;\n            margin-right: 20px;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n        }\n        .feature-description {\n            flex: 1;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "ul:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "ul:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "ul:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ul:M",
+        "children": [
+          {
+            "label": "li:M",
+            "children": []
+          },
+          {
+            "label": "li:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "h2:S",
+        "children": []
+      },
+      {
+        "label": "p:M",
+        "children": []
+      },
+      {
+        "label": "p:S",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C2_length_control__task3.8__r1"
+}

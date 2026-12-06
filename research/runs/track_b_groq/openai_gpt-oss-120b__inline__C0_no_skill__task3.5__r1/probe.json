@@ -1,0 +1,63 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f7fa",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9283613353859825,
+  "bodyFont": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#f5f7fa",
+  "heroHasGradient": false,
+  "ctaBg": "#f5f7fa",
+  "cssVarCount": 8,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 12,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 3
+  },
+  "svgCount": 10,
+  "imgCount": 0,
+  "wordCount": 44,
+  "styleTextSample": "\n\n  :root {\n    --font-sans: system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n    --primary: #0d47a1;\n    --primary-light: #5472d3;\n    --accent: #ff9800;\n    --bg: #f5f7fa;\n    --card-bg: #fff;\n    --radius: .5rem;\n    --shadow: 0 2px 6px rgba(0,0,0,.1);\n  }\n  *{box-sizing:border-box;margin:0;padding:0;}\n  body{\n    font-family:var(--font-sans);\n    background:var(--bg);\n    color:#333;\n    line-height:1.5;\n  }\n  a{color:var(--primary);text-decoration:none;}\n  h1,h2,h3{font-weight:600;}\n  button{\n    cursor:pointer;\n    border:none;\n    background:var(--primary);\n    color:#fff;\n    padding:.5rem 1rem;\n    border-radius:var(--radius);\n    transition:background .2s;\n  }\n  button:hover{background:var(--primary-light);}\n  .container{max-width:1200px;margin:auto;padding:1rem;}\n  .grid{display:grid;gap:1.5rem;}\n  .role-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));}\n  .card{\n    background:var(--card-bg);\n    border-radius:var(--radius);\n    box-shadow:var(--shadow);\n    padding:1.5rem;\n    text-align:center;\n    display:flex;\n    flex-direction:column;\n    justify-content:center;\n    transition:transform .2s;\n  }\n  .card:hover{transform:translateY(-4px);}\n  .card svg{width:48px;height:48px;margin-bottom:.5rem;fill:var(--primary);}\n  .hidden{display:none;}\n  .header{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;}\n  .kpi-grid{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));}\n  .kpi-card{background:var(--primary);color:#fff;position:relative;overflow:hidden;}\n  .kpi-card h3{margin:0;font-size:1rem;opacity:.8;}\n  .kpi-card .value{font-size:2rem;font-weight:700;margin-top:.25rem;}\n  .kpi-card svg{position:absolute;right:-10px;bottom:-10px;width:80px;height:80px;opacity:.2;}\n  .tabs{display:flex;border-bottom:2px solid #e0e0e0;}\n  .tab{padding:.75rem 1.5rem;cursor:pointer;}\n  .tab.active{border-bottom:3px solid var(--primary);font-weight:600;color:var(--primary);}\n  .tab-content{padding:1rem 0;}\n  table{width:100%;border-collapse:collapse;}\n  th,td{padding:.75rem;text-align:left;border-bottom:1px solid #e0e0e0;}\n  th{background:#f0f4f8;}\n  .modal-backdrop{\n    position:fixed;top:0;left:0;width:100vw;height:100vh;\n    background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;\n    z-index:1000;\n  }\n  .modal{\n    background:#fff;border-radius:var(--radius);padding:2rem;max-width:500px;width:90%;box-shadow:var(--shadow);\n  }\n  .close{position:absolute;top:.5rem;right:.5rem;background:none;color:#555;font-size:1.25rem;}\n  @media(max-width:768px){\n    .header{flex-direction:column;align-items:flex-start;}\n  }\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task3.5__r1"
+}

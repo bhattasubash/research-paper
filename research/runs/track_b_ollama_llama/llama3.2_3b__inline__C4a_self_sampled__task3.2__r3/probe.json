@@ -1,0 +1,89 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "\"Times New Roman\"",
+  "bodyFontSize": 16,
+  "h1Font": "\"Times New Roman\"",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#f0f0f0",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 6,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 19,
+  "styleTextSample": "",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "form:S",
+        "children": [
+          {
+            "label": "input:S",
+            "children": []
+          },
+          {
+            "label": "select:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "button:S",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 5,
+  "interactiveChangedDom": 2,
+  "functionalInteractionRate": 0.4,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C4a_self_sampled__task3.2__r3"
+}

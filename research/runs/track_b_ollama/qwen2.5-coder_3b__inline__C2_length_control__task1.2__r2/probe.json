@@ -1,0 +1,84 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1536,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#28a745",
+  "heroHasGradient": false,
+  "ctaBg": "#28a745",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 3,
+  "lowContrastCount": 11,
+  "brokenImages": 5,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 5,
+  "wordCount": 128,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            line-height: 1.6;\n            color: #333;\n            background-color: #f4f4f9;\n        }\n        header {\n            background-color: #28a745;\n            color: white;\n            text-align: center;\n            padding: 1rem 0;\n        }\n        nav ul {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n            justify-content: space-around;\n        }\n        nav li a {\n            color: white;\n            text-decoration: none;\n        }\n        main {\n            max-width: 800px;\n            margin: 2rem auto;\n            padding: 1rem;\n            background-color: #fff;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n        .hero {\n            text-align: center;\n            padding-bottom: 2rem;\n        }\n        .hero h1 {\n            font-size: 3rem;\n            color: #28a745;\n        }\n        .info {\n            display: flex;\n            justify-content: space-between;\n            margin-bottom: 2rem;\n        }\n        .info div {\n            flex-basis: calc(50% - 10px);\n            padding: 1rem;\n            border-right: 1px solid #ddd;\n        }\n        .services {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n            gap: 1rem;\n            margin-bottom: 2rem;\n        }\n        .service {\n            padding: 1rem;\n            border: 1px solid #ddd;\n            background-color: #f9f9f9;\n        }\n        .services h3 {\n            font-size: 1.5rem;\n        }\n        .testimonials {\n            text-align: center;\n            margin-bottom: 2rem;\n        }\n        .testimonials img {\n            width: 100px;\n            height: 100px;\n            border-radius: 50%;\n            object-fit: cover;\n            margin-bottom: 1rem;\n        }\n        .testimonials h4 {\n            font-size: 1.2rem;\n        }\n        .cta {\n            text-align: center;\n            padding: 1rem 0;\n        }\n        .cta button {\n            background-color: #28a745;\n            color: white;\n            border: none;\n            padding: 1rem 2rem;\n            font-size: 1.2rem;\n            cursor: pointer;\n            transition: background-color 0.3s ease;\n        }\n        .cta button:hover {\n            background-color: #218838;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 5,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C2_length_control__task1.2__r2"
+}

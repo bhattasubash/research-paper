@@ -1,0 +1,71 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#fcfaf5",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9565923336420767,
+  "bodyFont": "\"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#1b4332",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 5,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 0,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 5,
+  "wordCount": 31,
+  "styleTextSample": "\n\n        :root {\n            --bg-canvas: #f5f1e8;\n            --bg-surface: #fcfaf5;\n            --text-ink: #1b241d;\n            --text-muted: #49544b;\n            --accent: #1b4332;\n            --border: #d6cfc0;\n            --radius: 20px;\n        }\n\n        body {\n            font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--bg-surface);\n        }\n\n        .container {\n            max-width: 1440px;\n            margin: 40px auto;\n            padding: 20px;\n            background-color: #fff;\n            border-radius: var(--radius);\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n\n        .header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 20px;\n            background-color: var(--accent);\n        }\n\n        .logo {\n            width: 120px;\n            height: auto;\n        }\n\n        .nav {\n            display: flex;\n            flex-wrap: wrap;\n            gap: 10px;\n            justify-content: space-between;\n            padding: 10px;\n            background-color: #fff;\n        }\n\n        .nav-item {\n            text-decoration: none;\n            color: var(--text-ink);\n        }\n\n        .hero-image {\n            max-width: 100%;\n            height: auto;\n            object-fit: cover;\n            border-radius: var(--radius);\n        }\n\n        .section-titles {\n            display: grid;\n            grid-template-columns: repeat(2, 1fr);\n            gap: 20px;\n            padding: 20px;\n        }\n\n        .session-cards {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 10px;\n            padding: 20px;\n        }\n\n        .speaker-card {\n            background-color: #fff;\n            border-radius: var(--radius);\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n            padding: 20px;\n        }\n\n        .networking-section {\n            display: flex;\n            flex-wrap: wrap;\n            gap: 10px;\n            justify-content: space-between;\n            padding: 20px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "header:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "llama3.2_3b__inline__C4b_external_sampled__task3.8__r2"
+}

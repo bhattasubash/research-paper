@@ -1,0 +1,93 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2470,
+  "overflowDesktop": false,
+  "bodyBg": "#fafaf7",
+  "bodyColor": "#141413",
+  "bodyLum": 0.9541060811193933,
+  "bodyFont": "\"Segoe UI\", system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 49.6,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#fafaf7",
+  "heroHasGradient": false,
+  "ctaBg": "#fafaf7",
+  "cssVarCount": 17,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 30,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 24,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 7,
+  "imgCount": 0,
+  "wordCount": 371,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #fafaf7;\n      --bg-surface: #f1efe9;\n      --bg-card: #ffffff;\n      --ink-primary: #141413;\n      --ink-secondary: #4a4843;\n      --accent-primary: #b84a27;\n      --accent-primary-hover: #963a1d;\n      --accent-trust: #2f5241;\n      --accent-trust-bg: #e7efe9;\n      --border-hairline: #d6d2c8;\n      --border-strong: #141413;\n      --focus-ring: #b84a27;\n\n      --font-display: 'Georgia', 'Times New Roman', serif;\n      --font-sans: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;\n      --font-mono: 'Consolas', 'Courier New', monospace;\n\n      --radius: 2px;\n      --max-w: 1200px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      background-color: var(--bg-canvas);\n      color: var(--ink-primary);\n      font-family: var(--font-sans);\n      font-size: 16px;\n      line-height: 1.55;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    a {\n      color: inherit;\n    }\n\n    button, input, select {\n      font-family: inherit;\n      font-size: inherit;\n    }\n\n    :focus-visible {\n      outline: 3px solid var(--focus-ring);\n      outline-offset: 2px;\n    }\n\n    .skip-link {\n      position: absolute;\n      left: -9999px;\n      top: 0;\n      background: var(--ink-primary);\n      color: #ffffff;\n      padding: 0.75rem 1.25rem;\n      z-index: 1000;\n      font-weight: 600;\n      text-decoration: none;\n    }\n    .skip-link:focus {\n      left: 1rem;\n      top: 1rem;\n    }\n\n    .container {\n      max-width: var(--max-w);\n      margin: 0 auto;\n      padding: 0 1.25rem;\n    }\n\n    /* Header */\n    .site-header {\n      border-bottom: 1.5px solid var(--border-strong);\n      background: var(--bg-canvas);\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 1rem;\n      padding: 0.9rem 0;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 0.65rem;\n      text-decoration: none;\n    }\n\n    .brand-mark {\n      width: 34px;\n      height: 34px;\n      border: 1.5px solid var(--border-strong);\n      background: var(--accent-primary);\n      color: #ffffff;\n      display: grid;\n      place-items: center;\n      border-radius: var(--radius);\n      flex-shrink: 0;\n    }\n\n    .brand-name {\n      font-family: var(--font-display);\n      font-size: 1.35rem;\n      font-weight: 700;\n      letter-spacing: -0.01em;\n    }\n\n    .brand-tag {\n      font-family: var(--font-mono);\n      font-size: 0.75rem;\n      color: var(--ink-secondary);\n      border-left: 1px solid var(--border-hairline);\n      padding-left: 0.65rem;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 1.25rem;\n      flex-wrap: wrap;\n    }\n\n    .nav-links a {\n      text-decoration: none;\n      font-size: 0.92rem;\n      font-weight: 600;\n      color: var(--ink-secondary);\n      padding: 0.25rem 0;\n      border-bottom: 2px solid transparent;\n    }\n\n    .nav-links a:hover {\n      color: var(--ink-primary);\n      border-bottom-color: var(--accent-primary);\n    }\n\n    .basket-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 0.45rem;\n      background: var(--ink-primary);\n      color: #ffffff;\n      border: 1.5px solid var(--ink-primary);\n      padding: 0.45rem 0.85rem;\n      border-radius: var(--radius);\n      font-weight: 600;\n      font-size: 0.88rem;\n      cursor: pointer;\n    }\n\n    /* Hero 7:5 Asymmetric Split */\n    .hero {\n      padding: 3rem 0 2.5rem;\n      border-bottom: 1px solid var(--border-hairline);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 7fr 5fr;\n      gap: 2.5rem;\n      align-items: start;\n    }\n\n    .eyebrow {\n      font-family: var(--font-mono);\n      font-size: 0.78rem;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--accent-primary);\n      font-weight: 700;\n      margin: 0 0 0.75rem;\n    }\n\n    h1 {\n      font-family: var(--font-display);\n      font-size: clamp(2rem, 3.8vw, 3.1rem);\n      line-height: 1.12;\n      margin: 0 0 1rem;\n      letter-spacing: -0.02em;\n    }\n\n    .hero-lead {\n      font-size: 1.1rem;\n      color: var(--ink-secondary);\n      margin: 0 0 1.5rem;\n      max-width: 58ch;\n    }\n\n    .hero-stats {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      gap: 1rem;\n      border-top: 1px solid var(--border-hairline);\n      border-bottom: 1px solid var(--border-hairline);\n      padding: 1rem 0;\n      margin-bottom: 1.5rem;\n    }\n\n    .stat-val {\n      font-family: var(--font-display);\n      font-size: 1.5rem;\n      font-weight: 700;\n      display: block;\n    }\n\n    .stat-label {\n      font-size: 0.82rem;\n      color: var(--ink-secondary);\n    }\n\n    .role-jump {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 0.65rem;\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 0.45rem;\n      padding: 0.68rem 1.15rem;\n      border-radius: var(--radius);\n      font-weight: 600;\n      font-size: 0.95rem;\n      cursor: pointer;\n      border: 1.5px solid var(--border-strong);\n      text-decoration: none;\n      min-height: 44px;\n      transition: background-color 0.15s ease, color 0.15s ease;\n    }\n\n    .btn-primary {\n      background: var(--accent-primary);\n      border-color: var(--accent-primary);\n      color: #ffffff;\n    }\n\n    .btn-primary:hover {\n      background: var(--accent-primary-hover);\n      border-color: var(--accent-primary-hover);\n    }\n\n    .btn-secondary {\n      background: var(--bg-card);\n      color: var(--ink-primary);\n    }\n\n    .btn-secondary:hover {\n      background: var(--bg-surface);\n    }\n\n    /* Hero Right: Interactive Role-Context Card */\n    .hero-panel {\n      background: var(--bg-card);\n      border: 1.5px solid var(--border-strong);\n      border-radius: var(--radius);\n      padding",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "a:S",
+        "children": []
+      },
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 2,
+  "functionalInteractionRate": 0.3333333333333333,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C4a_self_sampled__task1.6__r1"
+}

@@ -1,0 +1,80 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#007bff",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 2,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 52,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f4f4f9;\n        }\n        \n        .header {\n            background-color: #333;\n            color: white;\n            text-align: center;\n            padding: 1rem 0;\n            position: sticky;\n            top: 0;\n            z-index: 1000;\n        }\n        \n        .content {\n            display: grid;\n            gap: 2rem;\n            padding: 2rem;\n        }\n        \n        .section {\n            background-color: white;\n            border-radius: 8px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n            overflow: hidden;\n        }\n        \n        h1, h2, h3 {\n            color: #333;\n        }\n        \n        .cta-button {\n            background-color: #007BFF;\n            color: white;\n            padding: 1rem 2rem;\n            border: none;\n            border-radius: 8px;\n            cursor: pointer;\n            text-decoration: none;\n        }\n        \n        .cta-button:hover {\n            background-color: #0056b3;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C0_no_skill__task1.2__r2"
+}

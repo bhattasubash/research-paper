@@ -1,0 +1,75 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 963,
+  "overflowDesktop": false,
+  "bodyBg": "#f9f9f9",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9473065367331998,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 2,
+  "interactiveCount": 6,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 2,
+  "wordCount": 36,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: Arial, sans-serif;\n            background-color: #f9f9f9;\n        }\n        \n        .container {\n            max-width: 800px;\n            margin: 40px auto;\n            padding: 20px;\n            background-color: #fff;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        /* Header */\n        .header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            margin-bottom: 20px;\n        }\n        \n        .logo {\n            font-size: 24px;\n            font-weight: bold;\n            color: #4567b7;\n        }\n        \n        /* Search Bar */\n        .search-bar {\n            width: 100%;\n            padding: 10px;\n            border: none;\n            border-radius: 5px;\n            background-color: #f9f9f9;\n            font-size: 16px;\n        }\n        \n        /* Tutor Profiles */\n        .tutor-profiles {\n            display: flex;\n            flex-wrap: wrap;\n            justify-content: space-between;\n            margin-top: 20px;\n        }\n        \n        .profile-card {\n            width: calc(25% - 20px);\n            padding: 10px;\n            border-radius: 5px;\n            background-color: #f9f9f9;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        .profile-card img {\n            width: 100%;\n            height: 150px;\n            object-fit: cover;\n            border-radius: 5px 5px 0 0;\n        }\n        \n        /* Availability Check */\n        .availability-check {\n            margin-top: 20px;\n            padding: 10px;\n            background-color: #f9f9f9;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        /* Session Type Selection */\n        .session-type-selection {\n            margin-top: 20px;\n            padding: 10px;\n            background-color: #f9f9f9;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        /* Booking Confirmation */\n        .booking-confirmation {\n            margin-top: 20px;\n            padding: 10px;\n            background-color: #f9f9f9;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "header:S",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.16666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C0_no_skill__task3.2__r2"
+}

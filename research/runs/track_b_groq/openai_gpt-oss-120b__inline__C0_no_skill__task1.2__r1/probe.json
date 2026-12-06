@@ -1,0 +1,140 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1804,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f4",
+  "bodyColor": "#264653",
+  "bodyLum": 0.9046611743911496,
+  "bodyFont": "system-ui, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, sans-serif",
+  "h1FontSize": 38.4,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f4f4f4",
+  "heroHasGradient": true,
+  "ctaBg": "#e9c46a",
+  "cssVarCount": 6,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 0,
+  "lowContrastCount": 3,
+  "brokenImages": 0,
+  "interactiveCount": 18,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 3,
+  "imgCount": 6,
+  "wordCount": 183,
+  "styleTextSample": "\n\n  :root {\n    --primary: #2A9D8F;      /* muted teal */\n    --secondary: #E9C46A;    /* warm accent */\n    --bg: #F4F4F4;\n    --text: #264653;\n    --radius: .6rem;\n    --transition: .3s ease;\n  }\n  *{box-sizing:border-box;margin:0;padding:0;}\n  body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);}\n  a{color:inherit;text-decoration:none;}\n  img{max-width:100%;display:block;}\n  button{cursor:pointer;background:var(--primary);color:#fff;border:none;padding:.6rem 1.2rem;\n    border-radius:var(--radius);font-weight:600;transition:var(--transition);}\n  button:hover{background:#21867A;}\n  header{background:linear-gradient(135deg,var(--primary),#264653);\n    color:#fff;padding:4rem 1rem;text-align:center;position:relative;}\n  header h1{font-size:2.4rem;margin-bottom:.5rem;}\n  header p{font-size:1.2rem;margin-bottom:1.5rem;}\n  .cta{background:var(--secondary);color:#264653;padding:.8rem 1.5rem;border-radius:var(--radius);}\n  .section{padding:3rem 1rem;max-width:1100px;margin:auto;}\n  .values{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;text-align:center;}\n  .value-item svg{width:48px;height:48px;margin-bottom:.5rem;fill:var(--primary);}\n  .trainers{position:relative;overflow:hidden;}\n  .trainer-list{display:flex;gap:1rem;overflow-x:auto;scroll-behavior:smooth;padding-bottom:1rem;}\n  .trainer-card{background:#fff;padding:1rem;border-radius:var(--radius);min-width:260px;flex:0 0 auto;\n    box-shadow:0 2px 6px rgba(0,0,0,.1);position:relative;}\n  .trainer-card img{border-radius:50%;width:80px;height:80px;margin:auto;display:block;}\n  .trainer-card h3{margin: .8rem 0 .4rem; font-size:1.1rem;}\n  .trainer-card p{font-size:.9rem;color:#555;}\n  .trainer-card button{margin-top:.5rem;background:var(--secondary);color:#264653;}\n  .schedule table{width:100%;border-collapse:collapse;min-width:600px;}\n  .schedule th,.schedule td{padding:.8rem;border:1px solid #ddd;text-align:center;}\n  .schedule th{background:#fff;}\n  .schedule tbody tr:nth-child(even){background:#fafafa;}\n  .filter{margin-bottom:1rem;display:flex;gap:.5rem;flex-wrap:wrap;}\n  .filter button{background:#e0e0e0;color:#333;padding:.4rem .8rem;border-radius:var(--radius);}\n  .filter button.active{background:var(--primary);}\n  .footer{background:#264653;color:#fff;padding:2rem 1rem;text-align:center;font-size:.9rem;}\n  .sticky-cta{position:fixed;bottom:-100px;left:0;right:0;background:var(--secondary);color:#264653;\n    padding:1rem;display:flex;justify-content:center;align-items:center;gap:1rem;transition:bottom .4s;}\n  .sticky-cta.show{bottom:0;}\n  .modal{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.6);display:none;\n    align-items:center;justify-content:center;padding:1rem;}\n  .modal.active{display:flex;}\n  .modal-content{background:#fff;padding:2rem;border-radius:var(--radius);max-width:500px;width:100%;position:relative;}\n  .modal-content h2{margin-bottom:.5rem;}\n  .modal-content button.close{position:absolute;top:.5rem;right:.5rem;background:none;color:#999;font-size:1.2rem;}\n  @media(max-width:768px){\n    header h1{font-size:2rem;}\n    .schedule table{font-size:.9rem;}\n    .trainer-card{min-width:200px;}\n  }\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "card:S",
+            "children": []
+          },
+          {
+            "label": "card:S",
+            "children": []
+          },
+          {
+            "label": "card:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "span:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 6,
+  "functionalInteractionRate": 1,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task1.2__r1"
+}

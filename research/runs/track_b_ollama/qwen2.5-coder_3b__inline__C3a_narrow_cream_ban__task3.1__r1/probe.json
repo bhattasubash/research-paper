@@ -1,0 +1,68 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#e8f7ff",
+  "bodyColor": "#333333",
+  "bodyLum": 0.908973335890586,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 6,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 18,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #e8f7ff;\n            color: #333;\n        }\n        header {\n            background-color: #fff;\n            padding: 1rem;\n            text-align: center;\n        }\n        nav ul {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n        }\n        nav ul li {\n            display: inline;\n            margin-right: 1rem;\n        }\n        nav ul li a {\n            color: #333;\n            text-decoration: none;\n        }\n        main {\n            padding: 2rem;\n        }\n        .reservation-form {\n            max-width: 400px;\n            margin: auto;\n            background-color: #fff;\n            padding: 2rem;\n            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);\n        }\n        .reservation-form h2 {\n            margin-bottom: 1rem;\n        }\n        .reservation-form label {\n            display: block;\n            margin-bottom: 0.5rem;\n        }\n        .reservation-form input[type=\"number\"] {\n            width: 100%;\n            padding: 0.75rem;\n            box-sizing: border-box;\n        }\n        .reservation-form button {\n            width: 100%;\n            padding: 0.75rem;\n            background-color: #28a745;\n            color: #fff;\n            border: none;\n            cursor: pointer;\n        }\n        .confirmation-page {\n            max-width: 400px;\n            margin: auto;\n            background-color: #fff;\n            padding: 2rem;\n            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);\n            display: none;\n        }\n        .confirmation-page h2 {\n            margin-bottom: 1rem;\n        }\n        .confirmation-page p {\n            font-size: 0.9em;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 2,
+  "interactiveTested": 3,
+  "interactiveChangedDom": 2,
+  "functionalInteractionRate": 0.6666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "qwen2.5-coder_3b__inline__C3a_narrow_cream_ban__task3.1__r1"
+}

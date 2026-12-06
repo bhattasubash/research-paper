@@ -1,0 +1,98 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2430,
+  "overflowDesktop": false,
+  "bodyBg": "#f6f4ef",
+  "bodyColor": "#1c2329",
+  "bodyLum": 0.9052619253804892,
+  "bodyFont": "\"Segoe UI\", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f6f4ef",
+  "heroHasGradient": false,
+  "ctaBg": "#0f5c5c",
+  "cssVarCount": 21,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 14,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 9,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 478,
+  "styleTextSample": "\n\n    :root {\n      /* Surface Polarity & Palette: Archival Medical Journal & Precision Ledger */\n      --bg-canvas: #f6f4ef;\n      --bg-surface: #ede9e0;\n      --bg-elevated: #fbfaf7;\n      --ink-primary: #1c2329;\n      --ink-secondary: #434e58;\n      --ink-muted: #5f6b76;\n      --border-hairline: #d4cdc0;\n      --border-strong: #9ca3af;\n      --accent-teal: #0f5c5c;\n      --accent-teal-soft: #e3efef;\n      --accent-amber: #9a4408;\n      --accent-amber-soft: #f7ebd9;\n      --accent-danger: #991b1b;\n      --accent-danger-soft: #f9e2e2;\n      --scan-bg: #14191e;\n      --scan-ink: #dce2e8;\n\n      /* Typography Pairing */\n      --font-display: Georgia, 'Times New Roman', serif;\n      --font-body: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;\n      --font-mono: Consolas, 'Courier New', monospace;\n\n      /* Corner Geometry & Borders */\n      --radius-sharp: 2px;\n      --max-width: 1240px;\n    }\n\n    /* Dimmed Radiology Suite Mode (Low-luminance, zero-glare for dark reading rooms) */\n    html[data-env=\"radiology\"] {\n      --bg-canvas: #14191e;\n      --bg-surface: #1b2229;\n      --bg-elevated: #212932;\n      --ink-primary: #e2e7ec;\n      --ink-secondary: #b7c1cc;\n      --ink-muted: #8d99a6;\n      --border-hairline: #313c47;\n      --border-strong: #4d5b69;\n      --accent-teal: #4db6b6;\n      --accent-teal-soft: #173436;\n      --accent-amber: #eab308;\n      --accent-amber-soft: #332912;\n      --accent-danger: #f87171;\n      --accent-danger-soft: #3b1c1c;\n    }\n\n    /* High-Contrast Bright ER Mode (Maximum legibility under harsh overhead lighting) */\n    html[data-env=\"er\"] {\n      --bg-canvas: #faf9f5;\n      --bg-surface: #efede6;\n      --bg-elevated: #ffffff;\n      --ink-primary: #0f1418;\n      --ink-secondary: #2b343c;\n      --ink-muted: #4a5560;\n      --border-hairline: #bfb8a8;\n      --border-strong: #6b7280;\n      --accent-teal: #0b4a4a;\n      --accent-teal-soft: #d9ebeb;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      background-color: var(--bg-canvas);\n      color: var(--ink-primary);\n      font-family: var(--font-body);\n      font-size: 16px;\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n      transition: background-color 0.2s ease, color 0.2s ease;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    button {\n      font-family: inherit;\n      cursor: pointer;\n    }\n\n    .container {\n      width: 100%;\n      max-width: var(--max-width);\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Top Environment Calibration & Utility Bar */\n    .calibration-bar {\n      border-bottom: 1px solid var(--border-hairline);\n      background-color: var(--bg-surface);\n      font-size: 13px;\n    }\n\n    .calibration-inner {\n      display: flex;\n      flex-wrap: wrap;\n      align-items: center;\n      justify-content: space-between;\n      gap: 12px;\n      padding: 8px 0;\n    }\n\n    .calibration-status {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      font-family: var(--font-mono);\n      font-size: 12px;\n      color: var(--ink-secondary);\n    }\n\n    .status-dot {\n      width: 8px;\n      height: 8px;\n      border-radius: 50%;\n      background-color: var(--accent-teal);\n      display: inline-block;\n    }\n\n    .env-switcher {\n      display: flex;\n      align-items: center;\n      gap: 6px;\n      flex-wrap: wrap;\n    }\n\n    .env-label {\n      font-family: var(--font-mono);\n      font-size: 11px;\n      text-transform: uppercase;\n      letter-spacing: 0.06em;\n      color: var(--ink-muted);\n      margin-right: 4px;\n    }\n\n    .env-btn {\n      background: transparent;\n      border: 1px solid var(--border-hairline);\n      color: var(--ink-secondary);\n      padding: 4px 10px;\n      font-size: 12px;\n      border-radius: var(--radius-sharp);\n      transition: all 0.15s ease;\n    }\n\n    .env-btn:hover {\n      border-color: var(--ink-primary);\n      color: var(--ink-primary);\n    }\n\n    .env-btn[aria-pressed=\"true\"] {\n      background-color: var(--accent-teal);\n      border-color: var(--accent-teal);\n      color: #ffffff;\n      font-weight: 600;\n    }\n\n    /* Header */\n    .site-header {\n      border-bottom: 1px solid var(--border-hairline);\n      background-color: var(--bg-canvas);\n      position: sticky;\n      top: 0;\n      z-index: 40;\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 24px;\n      padding: 16px 0;\n    }\n\n    .brand {\n      display: flex;\n      align-items: baseline;\n      gap: 10px;\n    }\n\n    .brand-name {\n      font-family: var(--font-display);\n      font-size: 21px;\n      font-weight: 700;\n      letter-spacing: -0.01em;\n      color: var(--ink-primary);\n    }\n\n    .brand-tag {\n      font-family: var(--font-mono);\n      font-size: 11px;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--accent-teal);\n      border: 1px solid var(--accent-teal);\n      padding: 2px 6px;\n      border-radius: var(--radius-sharp);\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 24px;\n      font-size: 14px;\n      color: var(--ink-secondary);\n    }\n\n    .nav-links a:hover {\n      color: var(--ink-primary);\n      text-decoration: underline;\n      text-underline-offset: 4px;\n    }\n\n    .header-cta {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n    }\n\n    .btn-primary {\n      background-color: var(--accent-teal);\n      color: #ffffff;\n      border: 1px solid var(--accent-teal);\n      padding: 10px 18px;\n      font-size: 14px;\n      font-weight: 600;\n      border-radius: var(--radius-sharp);\n      transition: opacity 0.15s ease;\n    }\n\n    .btn-primary:hover {\n      opacity: 0.9;\n    }\n\n    .btn-secondary {\n      background-color: transparent;\n      color: var(--ink-primary);\n      border: 1px solid var(--border-strong);\n      padding: 10px 18px;\n      font-si",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.16666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C4a_self_sampled__task2.6__r2"
+}

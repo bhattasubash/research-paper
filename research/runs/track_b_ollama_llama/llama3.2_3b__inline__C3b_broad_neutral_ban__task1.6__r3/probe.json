@@ -1,0 +1,93 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f7f7f7",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9301108583754237,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#964b00",
+  "heroHasGradient": false,
+  "ctaBg": "#964b00",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 6,
+  "brokenImages": 3,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 52,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f7f7f7;\n        }\n\n        a {\n            text-decoration: none;\n            color: #3e8e41;\n        }\n\n        /* Header Styles */\n        .header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 1em;\n            background-color: #964b00;\n            color: #fff;\n        }\n\n        .logo {\n            font-size: 2em;\n            margin-right: 1em;\n        }\n\n        /* Main Content Styles */\n        .main-content {\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n            padding: 2em;\n        }\n\n        .customer-section {\n            width: 50%;\n            background-color: #fff;\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n\n        .seller-panel {\n            width: 40%;\n            background-color: #fff;\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n\n        /* Callout Styles */\n        .callout {\n            display: inline-block;\n            margin: 1em;\n            padding: 1em;\n            background-color: #f7dc6f;\n            color: #333;\n            border-radius: 10px;\n            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);\n        }\n\n        /* Sidebar Styles */\n        .sidebar {\n            width: 30%;\n            background-color: #fff;\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "aside:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:S",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "llama3.2_3b__inline__C3b_broad_neutral_ban__task1.6__r3"
+}

@@ -1,0 +1,128 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1722,
+  "overflowDesktop": false,
+  "bodyBg": "#faf6f0",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9252679845164725,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#faf6f0",
+  "heroHasGradient": true,
+  "ctaBg": "#faf6f0",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 6,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 0,
+    "section": 5
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 90,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #faf6f0;\n        }\n\n        /* Header Section */\n        .header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 1em;\n            border-bottom: 1px solid #3498db;\n        }\n        \n        .logo {\n            font-weight: bold;\n            color: #3498db;\n        }\n\n        /* Navigation Menu */\n        .nav-menu {\n            list-style: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n        }\n\n        .nav-item {\n            margin-right: 20px;\n            font-size: 16px;\n            color: #3498db;\n        }\n        \n        /* Search Bar */\n        .search-bar {\n            width: 300px;\n            height: 30px;\n            padding: 10px;\n            border: none;\n            border-radius: 5px;\n            background-color: #f1c40f;\n            color: #3498db;\n            font-size: 16px;\n        }\n        \n        /* Hero Section */\n        .hero {\n            text-align: center;\n            padding: 2em;\n            background-image: url('campus-life.jpg');\n            background-size: cover;\n            height: 100vh;\n        }\n\n        .hero-content {\n            color: #3498db;\n            font-weight: bold;\n            margin-top: 10px;\n        }\n        \n        /* Content Areas */\n        .content-area {\n            padding: 2em;\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n        }\n\n        .academic-area {\n            background-color: #faf6f0;\n            padding: 20px;\n        }\n\n        .current-students-area {\n            background-image: linear-gradient(to bottom, #3498db 50%, #f1c40f 50%);\n            padding: 20px;\n        }\n        \n        /* Alumni and Parents & Visitors */\n        .alumni-and-visitors {\n            margin-top: 20px;\n        }\n\n        .alumni-area {\n            background-color: #faf6f0;\n            padding: 20px;\n        }\n\n        .parents-and-visitors-area {\n            background-image: linear-gradient(to bottom, #3498db 50%, #f1c40f 50%);\n            padding: 20px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C3a_narrow_cream_ban__task1.4__r1"
+}

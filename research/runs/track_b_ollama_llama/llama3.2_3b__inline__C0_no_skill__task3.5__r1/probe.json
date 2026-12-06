@@ -1,0 +1,107 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#333333",
+  "heroHasGradient": true,
+  "ctaBg": "#333333",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 5,
+  "brokenImages": 0,
+  "interactiveCount": 5,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 35,
+  "styleTextSample": "\n\n        /* Global Styles */\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 20px;\n            padding: 0;\n            background-color: #f2f2f2;\n        }\n\n        header {\n            background-color: #333;\n            color: white;\n            padding: 10px;\n            text-align: center;\n        }\n\n        .hero-section {\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            height: 300px;\n            background-image: linear-gradient(to bottom, #337ab7, #23527c);\n            color: white;\n        }\n\n        .resource-grid {\n            margin-top: 20px;\n            width: 100%;\n            display: flex;\n            flex-wrap: wrap;\n            justify-content: center;\n        }\n\n        .grid-item {\n            margin: 10px;\n            padding: 10px;\n            border-radius: 5px;\n            background-color: #fff;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n\n        .search-bar {\n            display: block;\n            width: 300px;\n            height: 30px;\n            padding: 10px;\n            margin: 20px auto;\n            border-radius: 5px;\n            background-color: #337ab7;\n            color: white;\n            font-size: 18px;\n        }\n\n        .call-to-action {\n            display: block;\n            width: 200px;\n            height: 40px;\n            padding: 10px;\n            margin: 20px auto;\n            border-radius: 5px;\n            background-color: #337ab7;\n            color: white;\n            font-size: 18px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "form:S",
+        "children": [
+          {
+            "label": "input:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:S",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 4,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.25,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C0_no_skill__task3.5__r1"
+}

@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1770,
+  "overflowDesktop": false,
+  "bodyBg": "#f9fafb",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9547598590513481,
+  "bodyFont": "system-ui, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#4a90e2",
+  "heroHasGradient": false,
+  "ctaBg": "#4a90e2",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 10,
+  "borderedBoxes": 0,
+  "lowContrastCount": 11,
+  "brokenImages": 0,
+  "interactiveCount": 24,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 0,
+    "section": 1
+  },
+  "svgCount": 4,
+  "imgCount": 0,
+  "wordCount": 140,
+  "styleTextSample": "\n\n/* ----- Reset & Base ----- */\n*{margin:0;padding:0;box-sizing:border-box;}\nbody{font-family:system-ui,Arial,sans-serif;background:#f9fafb;color:#333;line-height:1.5;}\na{color:inherit;text-decoration:none;}\nbutton{cursor:pointer;border:none;background:none;}\n/* ----- Layout ----- */\nheader{background:#4a90e2;color:#fff;padding:2rem 1rem;text-align:center;}\nheader h1{font-size:2rem;margin-bottom:.5rem;}\n.search-bar{margin-top:1rem;display:flex;justify-content:center;}\n.search-bar input{width:80%;max-width:500px;padding:.6rem 1rem;border-radius:4px;border:none;font-size:1rem;}\nsection{padding:2rem 1rem;}\n.container{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr;gap:2rem;}\n@media(min-width:900px){\n  .container{grid-template-columns:250px 1fr;}\n}\n/* ----- Hero ----- */\n.hero{background:#4a90e2;color:#fff;padding:4rem 1rem;text-align:center;}\n.hero h2{font-size:2.2rem;margin-bottom:.5rem;}\n.hero p{font-size:1.1rem;margin-bottom:1rem;}\n/* ----- How It Works ----- */\n.steps{display:flex;flex-direction:column;gap:1.5rem;max-width:800px;margin:auto;}\n@media(min-width:600px){.steps{flex-direction:row;}}\n.step{flex:1;background:#fff;padding:1.5rem;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.07);text-align:center;}\n.step svg{width:48px;height:48px;margin-bottom:.5rem;}\n/* ----- Filters ----- */\n.filters{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.07);}\n.filter-group{margin-bottom:1rem;}\n.filter-group label{display:block;margin-bottom:.3rem;font-weight:600;}\n.filter-group input[type=\"range\"]{width:100%;}\n/* ----- Tutor Cards ----- */\n.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.5rem;}\n.card{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.07);display:flex;flex-direction:column;transition:transform .2s;}\n.card:hover{transform:translateY(-4px);}\n.avatar{width:64px;height:64px;border-radius:50%;background:#e0e0e0;margin-bottom:.5rem;align-self:center;}\n.card h3{font-size:1.1rem;margin:0.3rem 0;}\n.subjects{font-size:.9rem;color:#555;margin-bottom:.5rem;}\n.rating{color:#f5a623;display:flex;gap:.2rem;margin-bottom:.5rem;}\n.price{margin-top:auto;background:#4a90e2;color:#fff;padding:.3rem .6rem;border-radius:4px;font-weight:600;align-self:flex-start;}\n.btn{margin-top:.8rem;background:#4a90e2;color:#fff;padding:.5rem 1rem;border-radius:4px;text-align:center;transition:background .2s;}\n.btn:hover{background:#357ab8;}\n/* ----- Modal ----- */\n.modal{position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:1000;}\n.modal.active{display:flex;}\n.modal-content{background:#fff;width:90%;max-width:500px;border-radius:8px;overflow:hidden;}\n.modal-header{background:#4a90e2;color:#fff;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:center;}\n.modal-body{padding:1rem;max-height:70vh;overflow-y:auto;}\n.close{font-size:1.4rem;cursor:pointer;}\n.step-nav{display:flex;justify-content:space-between;margin-top:1rem;}\n.step-nav button{background:#4a90e2;color:#fff;padding:.5rem 1rem;border-radius:4px;}\n.step-nav button[disabled]{background:#bbb;cursor:not-allowed;}\n/* ----- Calendar ----- */\n.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:.3rem;}\n.calendar .day{padding:.5rem;background:#e9ecef;border-radius:4px;text-align:center;cursor:pointer;}\n.calendar .day.disabled{background:#f1f3f5;color:#aaa;cursor:not-allowed;}\n.calendar .day.selected{background:#4a90e2;color:#fff;}\n/* ----- Success ----- */\n.success{text-align:center;padding:2rem;}\n.success svg{width:64px;height:64px;margin-bottom:1rem;color:#4caf50;}\n/* ----- Misc ----- */\n.hidden{display:none;}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 3,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task3.2__r1"
+}

@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f5f5",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9130986517934191,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#333333",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 49,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Arial', sans-serif;\n            margin: 0;\n            padding: 0;\n            color: #333;\n            background-color: #f5f5f5;\n        }\n        header {\n            background-color: #333;\n            color: #fff;\n            text-align: center;\n            padding: 20px 0;\n        }\n        .header-image {\n            width: 100%;\n            height: auto;\n        }\n        main {\n            display: flex;\n            justify-content: space-around;\n            margin: 50px 0;\n        }\n        .card {\n            background-color: #fff;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n            padding: 30px;\n            text-align: center;\n        }\n        @media (max-width: 768px) {\n            main {\n                flex-direction: column;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:M",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C3b_broad_neutral_ban__task2.6__r3"
+}

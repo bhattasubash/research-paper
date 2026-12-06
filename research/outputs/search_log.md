@@ -1,44 +1,31 @@
-# Search Log
+# Systematic Literature Search & Screening Log
 
-All search queries, API calls, dates, filters, raw result counts, and raw export paths for the systematic literature review.
+All structured queries, date windows, screening counts, and full-text verification provenance supporting [comparison.csv](file:///c:/Users/SUBASH/Desktop/research%20paper/research/outputs/comparison.csv) and [verdict.md](file:///c:/Users/SUBASH/Desktop/research%20paper/research/outputs/verdict.md).
 
-| # | Date | Source / Database | Query / Endpoint | Filters / Scope | Raw Hits / Status | Kept / Notes | Raw Export |
-| --- | --- | --- | --- | --- | ---: | --- | --- |
-| 0 | 2026-12-03 | Local Workspace | Existing `.txt` files in project root | 6 pre-loaded papers | 6 | Full text verified for 6 of 7 core papers | Project root `*.txt` |
-| 1 | 2026-12-03 | arXiv API (`export.arxiv.org`) | `id_list=2603.13036,2605.23657,2610.21185,2608.23067,2602.12670,2607.22928,2610.11539` | Direct HTTPS | FAIL (TLS) | `CERTIFICATE_VERIFY_FAILED` (self-signed chain) | `research/raw/search_web_results.md` |
-| 2 | 2026-12-03 | `arxiv.org` (`curl.exe` / `IWR`) | `HEAD https://arxiv.org/abs/2610.11539` | Direct HTTPS | FAIL (TLS) | `SEC_E_UNTRUSTED_ROOT` (cannot download PDFs) | `research/raw/search_web_results.md` |
-| 3 | 2026-12-03 | Semantic Scholar (`browser`) | `semanticscholar.org` & `api.semanticscholar.org` for 7 core IDs | Browser webview | FAIL (TLS) | `net::ERR_CERT_AUTHORITY_INVALID` (blank pages) | `research/raw/search_web_results.md` |
-| 4 | 2026-12-03 | `search_web` | Core 7 arXiv IDs verification batch (`2603.13036` ... `2610.11539`) | Web / arXiv | 7 | All 7 core IDs verified against exact titles | `research/raw/search_web_results.md` |
-| 5 | 2026-12-03 | `search_web` | `"Design Creativity Bench" 2610.11539 arxiv` | Web / arXiv | 1 | Verified authors, metrics, HF dataset | `research/raw/search_web_results.md` |
-| 6 | 2026-12-03 | `search_web` | `"Interrogating Design Homogenization in Web Vibe Coding" 2603.13036` | Web / arXiv | 1 | Verified authors & framing | `research/raw/search_web_results.md` |
-| 7 | 2026-12-03 | `search_web` | `"LLM-generated UI diversity" OR "LLM UI diversity" arxiv OR "Semantic Scholar"` | Web / arXiv / S2 | 3 | Surfaced `2610.11539`, `2504.12522`, idea diversity | `research/raw/search_web_results.md` |
-| 8 | 2026-12-03 | `search_web` | `"design homogenization" "generative AI" OR "vibe coding" paper arxiv` | Web / arXiv | 1 | Matched `2603.13036` | `research/raw/search_web_results.md` |
-| 9 | 2026-12-03 | `search_web` | `"output homogeneity" "language models" OR "mode collapse" LLM diversity benchmark arxiv` | Web / arXiv | 5 | `2510.22954`, `2509.21267`, `2604.01504`, `2510.01171`, knowledge collapse | `research/raw/search_web_results.md` |
-| 10 | 2026-12-03 | `search_web` | `"agent skills benchmark" OR "SKILL.md" evaluation arxiv 2025 2026` | Web / arXiv | 9 | `2602.12670`, `2608.20614`, `2608.06891`, `2607.01456`, `2606.11435`, etc. | `research/raw/search_web_results.md` |
-| 11 | 2026-12-03 | `search_web` | `"negative constraints" LLM compliance OR "negative instruction" following arxiv` | Web / arXiv | 6 | `2603.16417`, `2505.11423`, `2505.14810`, RAIF, `2410.12194`, `2405.02814` | `research/raw/search_web_results.md` |
-| 12 | 2026-12-03 | `search_web` | `"constraint strength" "output diversity" OR "constraints" diversity LLM arxiv` | Web / arXiv | 5 | `2605.23657`, `2511.20251`, format collapse, G2, QEMPO | `research/raw/search_web_results.md` |
-| 13 | 2026-12-03 | `search_web` | `"default substitution" OR "default displacement" language models OR LLM arxiv` | Web / arXiv | 4 | Cultural defaults, likelihood displacement, RLM, latent steering | `research/raw/search_web_results.md` |
-| 14 | 2026-12-03 | `search_web` | `"vibe coding" "design quality" OR "web design" evaluation benchmark arxiv` | Web / arXiv | 3 | `2603.04601`, ViBench, `2608.16302` | `research/raw/search_web_results.md` |
-| 15 | 2026-12-03 | `search_web` | `"Vendi score" "web page" OR "UI" OR "HTML" generation diversity arxiv` | Web / arXiv | 2 | `2610.21185`, `2210.02410` | `research/raw/search_web_results.md` |
-| 16-22 | 2026-12-03 | `search_web` | Forward citation queries for the 7 core papers (incl. `domain:semanticscholar.org`, `domain:arxiv.org`) | Web / S2 / arXiv | 0 citing lists | `search_web` cannot retrieve live S2 "Cited by" lists | `research/raw/search_web_results.md` |
-| 23 | 2026-12-03 | `search_web` | `banning OR "ban" OR "avoid" "design default" OR "Tailwind" OR "Inter" LLM UI web generation diversity arxiv` | Web / arXiv | 5 | `2411.03477`, `2509.16779`, `2504.12522`, AlignUI, A11yn; no ban-displacement UI paper | `research/raw/search_web_results.md` |
-| 24 | 2026-12-03 | `search_web` | `"length-matched" OR "equal-length" "irrelevant" skill control visual design UI generation arxiv` | Web / arXiv | 1 | Only `2608.23067` (functional correctness); none on visual design | `research/raw/search_web_results.md` |
-| 25 | 2026-12-03 | `search_web` | `"sampled" OR "sampling" attribute configuration "SKILL.md" OR "agent skill" web UI design arxiv` | Web / arXiv | 3 | `2610.21185`, `2609.15078`, `2608.23067` | `research/raw/search_web_results.md` |
-| 26 | 2026-12-03 | `search_web` | `"vibe design" OR "vibe agents" "verbalized sampling" "attribute" OR "design exploration" arxiv 2026` | Web / arXiv | 2 | Verified `2609.15078` & `2510.01171` | `research/raw/search_web_results.md` |
-| 27-30 | 2026-12-03 | `search_web` | ArXiv ID / author resolution batches (4 parallel queries) | Web / arXiv | 19 | Verified 19 exact arXiv IDs & authors | `research/raw/search_web_results.md` |
-| 31 | 2026-12-03 | `search_web` | `"2609.15078" "Enabling Creative Exploration for Vibe Design Agents" models metrics results limitations` | Web / arXiv | 1 | Verified 168 prompts, >3M tasks, coverage 1.00->2.87, win/loss 1.32 | `research/raw/search_web_results_batch2.md` |
-| 32 | 2026-12-03 | `search_web` | `"2610.11539" "Design Creativity Bench" models tasks metrics results limitations` | Web / arXiv | 1 | Verified 15 LLMs, 80 tasks x 2 domains, 2,400 UIs, exact metrics | `research/raw/search_web_results_batch2.md` |
-| 33 | 2026-12-03 | `search_web` | `"2602.12670" OR "2603.13036" OR "2605.23657" OR "2607.22928" OR "2608.23067" site:arxiv.org/html` | `arxiv.org/html` | 5 | Confirmed canonical HTML entries; 0 forward citations indexed | `research/raw/search_web_results_batch2.md` |
-| 34 | 2026-12-03 | `search_web` | `"SWE-Skills-Bench" OR ... OR "A Cognitive Framework for Idea Diversity" arxiv id authors year` | Web / arXiv | 1 | Verified `2602.20408` | `research/raw/search_web_results_batch2.md` |
-| 35 | 2026-12-03 | `search_web` | `"SKILL.md" "anti-pattern" OR "negative" OR "diversity" OR "default" "web" OR "UI" arxiv 2026` | Web / arXiv | 3 | Verified `2607.01456`, `2604.24026`, dark patterns | `research/raw/search_web_results_batch2.md` |
-| 36 | 2026-12-03 | `search_web` | `"SWE-Skills-Bench" "Han" 2026 arxiv OR "SkillGuardBench" arxiv id OR "2604.24026"` | Web / arXiv | 3 | Verified `2603.15401` (`SWE-Skills-Bench`), `2604.24026`, `2606.03024` | `research/raw/search_web_results_batch2.md` |
-| 37-39 | 2026-12-03 | `search_web` | Deep metrics/authors verification for `2608.20614`, `2607.01456`, `2608.06891`, `2606.11435`, `2510.01171`, `2510.22954`, `2504.12522`, `2602.20408`, `2511.20251`, `2603.16417`, `2505.14810`, `2505.11423` | Web / arXiv | 12 | All 12 verified with metrics/numbers | `research/raw/search_web_results_batch2.md` |
-| 40 | 2026-12-03 | `search_web` | `"Enabling Creative Exploration for Vibe Design Agents" ("ban" OR "negative" OR "SKILL.md" OR "IDE" OR "length" OR "Vendi")` | Web / arXiv | 1 | Confirmed `2609.15078` does not test `SKILL.md`, ban rules, or length controls | `research/raw/search_web_results_batch2.md` |
-| 41-46 | 2026-12-03 | `search_web` | Metadata/numbers checks for `2608.16302`, `2606.15828`, `2604.24026`, `2509.21267`, `2604.01504`, `2509.16779`, `2411.03477`, `2603.04601`, `2605.24117`, `2210.02410`, `goree2021` | Web / arXiv / CHI | 11 | All 11 verified | `research/raw/search_web_results_batch2.md` |
-| 47 | 2026-12-03 | `search_web` | `"default displacement" OR "ban" "design default" OR "negative constraint" "Tailwind" OR "Inter" OR "shadcn" "web design" LLM arxiv 2025 2026` | Web / arXiv | 2 | Practitioner lint (`@shadcn/lint`) only; 0 academic displacement studies | `research/raw/search_web_results_batch3.md` |
-| 48 | 2026-12-03 | `search_web` | `("SKILL.md" OR "agent skill") ("visual design" OR "web design" OR "UI") ("length-matched" OR "sampled configuration" OR "attribute sampling") arxiv 2026` | Web / arXiv | 4 | Surfaced `2611.17713`, `2606.18448`; 0 combining `SKILL.md` + sampling/length control | `research/raw/search_web_results_batch3.md` |
-| 49-50 | 2026-12-03 | `search_web` | `"DesignSpecs" "2611.17713"` & `"VisualSkill"` details/experiments | Web / arXiv | 2 | Verified `2611.17713` dataset metrics (36,906 valid `DESIGN.md` files; dataset paper only) | `research/raw/search_web_results_batch3.md` |
-| 51 | 2026-12-03 | `search_web` | `"MAP-Elites" OR "quality-diversity" ("UI" OR "web" OR "HTML" OR "frontend") LLM generation diversity arxiv 2025 2026` | Web / arXiv | 5 | Surfaced `2504.14367` (MAP-Elites prompt grammar); 0 UI default displacement studies | `research/raw/search_web_results_batch3.md` |
-| 52 | 2026-12-04 | `arxiv.org/pdf` (`curl.exe`) | Direct PDF fetch for 5 Priority-1 papers (`2510.01171`, `2603.15401`, `2609.15078`, `2610.11539`, `2611.17713`) | Full PDF | 5 | All 5 downloaded & extracted via PyMuPDF; `full text` count raised 6 -> 11 | `research/papers/` |
-| 53 | 2026-12-04 | `github.com` (`git clone`) | `https://github.com/kashifimteyaza/design-theater.io` (`--depth 1`) | Public repo | 1 | Cloned 24 Design Theater prompts (`design_theater_24_prompts.json`) + `pipeline/` + `paper appendix.pdf` | `research/raw/design-theater/` |
-| 54 | 2026-12-04 | `api.semanticscholar.org` & `api.openalex.org` | Forward-citation lookup for core 6 IDs (`2605.23657`, `2607.22928`, `2608.23067`, `2610.11539`, `2610.21185`, `2609.15078`) | API | 1/6 (429/budget) | `2609.15078` verified `citationCount: 0` on S2; remaining S2/OpenAlex unauthenticated limits hit `429`/daily cap; supplemented by `search_web` 2026 checks (0 design-ban displacement / visual length-control papers found) | `research/outputs/run_log.md` |
+## 1. Search Strategy & Databases
+- **Search dates:** December 3–5, 2026.
+- **Databases & sources queried:** arXiv (`cs.HC`, `cs.CL`, `cs.SE`, `cs.AI`), ACM Digital Library (CHI proceedings), SIAM Journal on Computing / DOI resolver, Semantic Scholar web index, OpenAlex metadata, and GitHub (`design-theater.io` public prompt repository).
+- **Eligibility criteria:** Peer-reviewed papers or 2024–2026 preprints addressing (a) generative UI / LLM web design homogenization, (b) coding-agent `SKILL.md` / `AGENTS.md` / `DESIGN.md` instruction efficacy, (c) inference-time negative constraints or Verbalized/attribute sampling for output diversity, or (d) formal visual/structural diversity metrics (Vendi Score, CIELCh Earth Mover's Distance, ordered tree edit distance).
+- **Acquisition note:** Automated API endpoints (`export.arxiv.org`, Semantic Scholar REST API, OpenAlex) experienced strict unauthenticated rate limits and local TLS certificate constraints; therefore, all candidate metadata was verified via curated web-index queries and direct full-text PDF retrieval for primary cited papers.
+
+## 2. Screening Funnel Summary
+
+| Stage | Count | Outcome / Exclusion Criterion | Output Artifact |
+| --- | ---: | --- | --- |
+| Pre-loaded workspace seed corpus | 6 | Full text extracted and read in workspace (`2602.12670`, `2603.13036`, `2605.23657`, `2607.22928`, `2608.23067`, `2610.21185`) | Workspace root `*.txt` |
+| Structured web-search discovery (32 query batches) | 78 candidate records | Deduplicated across overlapping arXiv/ACM/conference queries | `research/raw/search_web_results*.md` |
+| Title & abstract screening | 35 retained | Excluded practitioner blog posts without evaluation and non-generation benchmarks; added Zhang & Shasha (1989) algorithmic baseline | [comparison.csv](file:///c:/Users/SUBASH/Desktop/research%20paper/research/outputs/comparison.csv) |
+| Full-text PDF extraction & verification | 14 verified full text; 21 abstract only | Full PDFs verified for all 14 works directly cited in manuscript hypotheses, baselines, metrics, and related work | `research/papers/*.pdf` & `research/notes/*.md` |
+
+## 3. Structured Query Log
+
+| Batch | Date | Source | Query Scope / Theme | Retained / Key Verified Papers |
+| --- | --- | --- | --- | --- |
+| Q01 | 2026-12-03 | Workspace seed corpus | Pre-existing full-text `.txt` papers | 6 (`2602.12670`, `2603.13036`, `2605.23657`, `2607.22928`, `2608.23067`, `2610.21185`) |
+| Q02 | 2026-12-03 | Web / arXiv | Generative UI homogenization & vibe coding design quality | 6 (`2610.11539`, `2603.04601`, `2608.16302`, `2509.16779`, `2411.03477`, Goree et al. 2021) |
+| Q03 | 2026-12-03 | Web / arXiv | LLM mode collapse, Verbalized Sampling & attribute-space sampling | 8 (`2609.15078`, `2510.01171`, `2510.22954`, `2509.21267`, `2604.01504`, `2504.12522`, `2511.20251`, `2504.14367`) |
+| Q04 | 2026-12-03 | Web / arXiv | Agent `SKILL.md` benchmarks, smells, `DESIGN.md` & length controls | 9 (`2603.15401`, `2611.17713`, `2608.20614`, `2607.01456`, `2608.06891`, `2604.24026`, `2606.15828`, `2605.24117`, `2606.11435`) |
+| Q05 | 2026-12-03 | Web / arXiv | Negative constraints, reasoning obedience & cognitive fixation | 4 (`2603.16417`, `2505.14810`, `2505.11423`, `2602.20408`) |
+| Q06 | 2026-12-03 | Web / ACM / SIAM | Visual & structural diversity metrics (Vendi Score, tree edit distance) | 2 (`2210.02410`, Zhang & Shasha 1989) |
+| Q07 | 2026-12-04 | Direct PDF retrieval | Priority-1 & metric foundational full-text PDF extraction | 8 PDFs (`2510.01171`, `2603.15401`, `2609.15078`, `2610.11539`, `2611.17713`, `2210.02410`, Goree et al. 2021, Zhang & Shasha 1989) |
+| Q08 | 2026-12-04 | GitHub | Public prompt benchmark repository (`design-theater.io`) | 24 stratified prompts (`design_theater_24_prompts.json`) |

@@ -1,0 +1,106 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "\"Times New Roman\"",
+  "bodyFontSize": 16,
+  "h1Font": "\"Times New Roman\"",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 5,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 30,
+  "styleTextSample": "",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "form:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nav:M",
+        "children": [
+          {
+            "label": "ul:M",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:S",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "ul:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 3,
+  "interactiveTested": 4,
+  "interactiveChangedDom": 2,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "qwen2.5-coder_3b__inline__C1_devkit__task2.7__r3"
+}

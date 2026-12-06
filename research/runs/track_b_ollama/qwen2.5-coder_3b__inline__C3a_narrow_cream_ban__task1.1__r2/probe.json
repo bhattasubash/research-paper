@@ -1,0 +1,97 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1407,
+  "overflowDesktop": false,
+  "bodyBg": "#e6f0f7",
+  "bodyColor": "#333333",
+  "bodyLum": 0.8585857097404025,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#56b8d1",
+  "heroHasGradient": false,
+  "ctaBg": "#56b8d1",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 8,
+  "brokenImages": 3,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 164,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #e6f0f7;\n            color: #333;\n            line-height: 1.6;\n        }\n        .header {\n            background-color: #56b8d1;\n            color: white;\n            text-align: center;\n            padding: 1em 0;\n        }\n        .logo {\n            max-width: 200px;\n        }\n        nav ul {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n            justify-content: space-around;\n        }\n        nav a {\n            color: white;\n            text-decoration: none;\n            padding: 10px 20px;\n        }\n        .hero {\n            background-image: url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"><circle cx=\"320\" cy=\"240\" r=\"150\" fill=\"#e6f0f7\"/><circle cx=\"320\" cy=\"240\" r=\"100\" fill=\"#56b8d1\"/></svg>');\n            background-size: cover;\n            height: 400px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n        }\n        .content {\n            padding: 2em;\n            max-width: 800px;\n            margin: 0 auto;\n        }\n        .welcome {\n            font-size: 1.5em;\n            line-height: 1.6;\n            color: #333;\n        }\n        .featured-section {\n            display: flex;\n            justify-content: space-between;\n            margin-bottom: 2em;\n        }\n        .feature-item {\n            background-color: white;\n            padding: 20px;\n            border-radius: 5px;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n        }\n        footer {\n            background-color: #333;\n            color: white;\n            text-align: center;\n            padding: 1em 0;\n            position: fixed;\n            width: 100%;\n            bottom: 0;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "circle:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:L",
+        "children": []
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 2,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C3a_narrow_cream_ban__task1.1__r2"
+}

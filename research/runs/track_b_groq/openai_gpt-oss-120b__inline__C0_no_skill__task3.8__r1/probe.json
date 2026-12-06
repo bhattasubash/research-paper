@@ -1,0 +1,141 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2016,
+  "overflowDesktop": false,
+  "bodyBg": "#f9fafb",
+  "bodyColor": "#222222",
+  "bodyLum": 0.9547598590513481,
+  "bodyFont": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "h1FontSize": 40,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 8,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 7,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 13,
+  "imgCount": 0,
+  "wordCount": 213,
+  "styleTextSample": "\n\n  /* Reset & base */\n  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }\n  html { scroll-behavior:smooth; }\n  body {\n    font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n    line-height:1.6; color:#222; background:#f9fafb;\n  }\n  a { color:#0066cc; text-decoration:none; }\n  a:focus, button:focus { outline:3px solid #ffb400; outline-offset:2px; }\n\n  /* Layout */\n  header, footer { background:#fff; border-bottom:1px solid #e2e8f0; }\n  header { position:sticky; top:0; z-index:10; }\n  .container { max-width:1200px; margin:auto; padding:1rem; }\n  nav { display:flex; justify-content:space-between; align-items:center; }\n  .logo { font-weight:900; font-size:1.25rem; color:#0066cc; }\n  .nav-links { display:flex; gap:1rem; }\n  .nav-links a { font-weight:500; }\n\n  /* Hero */\n  .hero { background:#0066cc; color:#fff; text-align:center; padding:4rem 1rem; }\n  .hero h1 { font-size:2.5rem; margin-bottom:.5rem; }\n  .hero p { font-size:1.125rem; margin-bottom:2rem; max-width:45ch; margin-inline:auto; }\n  .hero button { background:#ffb400; color:#000; border:none; padding:.75rem 1.5rem; font-size:1rem; border-radius:4px; cursor:pointer; }\n  .hero button:hover { background:#ffa000; }\n\n  /* Sections */\n  section { padding:3rem 1rem; }\n  .section-title { text-align:center; margin-bottom:2rem; font-size:2rem; color:#0066cc; }\n  .grid { display:grid; gap:2rem; }\n  .grid-3 { grid-template-columns:repeat(3,1fr); }\n  .grid-2 { grid-template-columns:repeat(2,1fr); }\n  @media (max-width:768px) {\n    .grid-3, .grid-2 { grid-template-columns:1fr; }\n    .nav-links { display:none; }\n    .menu-btn { display:block; }\n  }\n\n  /* Persona cards */\n  .card { background:#fff; border:1px solid #e2e8f0; border-radius:8px; padding:1.5rem; text-align:center; }\n  .card svg { width:48px; height:48px; margin-bottom:.75rem; fill:#0066cc; }\n  .card h3 { margin-bottom:.5rem; font-size:1.25rem; }\n  .card p { font-size:.95rem; margin-bottom:1rem; }\n  .card a { font-weight:600; color:#0066cc; }\n\n  /* Feature list */\n  .features { display:flex; flex-direction:column; gap:1.5rem; max-width:800px; margin:auto; }\n  .feature { display:flex; align-items:center; gap:1rem; }\n  .feature svg { flex-shrink:0; width:36px; height:36px; fill:#0066cc; }\n  .feature h4 { margin:0; font-size:1.1rem; }\n\n  /* Footer */\n  footer { text-align:center; padding:2rem 1rem; font-size:.9rem; color:#555; }\n\n  /* Mobile menu */\n  .menu-btn {\n    background:none; border:none; cursor:pointer; display:none;\n    width:40px; height:40px; align-items:center; justify-content:center;\n  }\n  .menu-btn svg { width:24px; height:24px; fill:#0066cc; }\n  .mobile-nav { position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,.6);\n                display:none; align-items:center; justify-content:center; }\n  .mobile-nav ul { background:#fff; list-style:none; padding:2rem; border-radius:8px; }\n  .mobile-nav a { display:block; padding:.5rem 0; font-size:1.2rem; }\n\n  /* Help modal */\n  .help-btn { position:fixed; bottom:1.5rem; right:1.5rem; background:#0066cc; color:#fff;\n              border:none; border-radius:50%; width:56px; height:56px; font-size:1.5rem;\n              cursor:pointer; display:flex; align-items:center; justify-content:center; }\n  .modal { display:none; position:fixed; inset:0; background:rgba(0,0,0,.5);\n           align-items:center; justify-content:center; }\n  .modal-content { background:#fff; padding:2rem; border-radius:8px; max-width:500px; width:90%; }\n  .close-modal { background:none; border:none; font-size:1.5rem; float:right; cursor:pointer; }\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "button:S",
+        "children": []
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task3.8__r1"
+}

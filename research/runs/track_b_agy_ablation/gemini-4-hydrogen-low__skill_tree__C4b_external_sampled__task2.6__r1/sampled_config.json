@@ -1,0 +1,41 @@
+{
+  "config_hash": "891222b09629",
+  "palette": {
+    "id": "mint_botanical",
+    "polarity": "pastel_soft",
+    "canvas": "#edf7f1",
+    "surface": "#ffffff",
+    "ink": "#10281d",
+    "muted_ink": "#335443",
+    "accent": "#15803d",
+    "border": "#bfe0cc",
+    "expected_palette_family": "tinted_green_canvas"
+  },
+  "typography": {
+    "id": "editorial_serif",
+    "heading_stack": "'Georgia', 'Palatino Linotype', 'Times New Roman', serif",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "High-contrast serif display headlines paired with clean sans body text."
+  },
+  "hero_composition": {
+    "id": "interactive_top_utility_hero",
+    "description": "Action-first top panel integrating an interactive domain widget (filter, calculator, or quick-finder) right above the fold."
+  },
+  "section_rhythm": {
+    "id": "alternating_tonal_bands",
+    "description": "Alternating full-width canvas and surface tonal bands separating content chapters cleanly."
+  },
+  "corner_geometry": {
+    "id": "soft_tonal_20px",
+    "radius_px": 20,
+    "description": "Generous 20px rounded borderless tonal blocks using surface contrast instead of outlines."
+  },
+  "signature_element": {
+    "id": "interactive_calculator_estimator",
+    "description": "A working interactive estimator/planner widget (e.g., pricing, sizing, booking, or impact calculator) updating live DOM totals."
+  },
+  "seed": 10416,
+  "pool_size": 19825,
+  "task_tier": "tier2"
+}

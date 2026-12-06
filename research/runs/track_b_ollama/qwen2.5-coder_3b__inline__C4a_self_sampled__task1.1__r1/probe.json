@@ -1,0 +1,88 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1162,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f4",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9046611743911496,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#e6b079",
+  "heroHasGradient": false,
+  "ctaBg": "#e6b079",
+  "cssVarCount": 6,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 2,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 5,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 74,
+  "styleTextSample": "\n\n        :root {\n            --primary-color: #333;\n            --surface-tint: #e6b079;\n            --background-color: #f4f4f4;\n            --accent-color: #8bc34a;\n            --font-heading: 'Montserrat', sans-serif;\n            --font-body: 'Open Sans', sans-serif;\n        }\n\n        body {\n            font-family: var(--font-body);\n            margin: 0;\n            padding: 0;\n            background-color: var(--background-color);\n        }\n\n        header {\n            background-color: var(--surface-tint);\n            color: var(--primary-color);\n            text-align: center;\n            padding: 20px;\n            position: fixed;\n            top: 0;\n            width: 100%;\n        }\n\n        .hero-image {\n            height: 400px;\n            object-fit: cover;\n            display: block;\n            margin-bottom: 50px;\n        }\n\n        main {\n            padding: 50px;\n            max-width: 1200px;\n            margin: auto;\n        }\n\n        .section {\n            border-top: 2px solid var(--primary-color);\n            padding-top: 30px;\n        }\n\n        h2 {\n            font-size: 24px;\n            color: var(--primary-color);\n            margin-bottom: 10px;\n        }\n\n        p {\n            line-height: 1.6;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "nav:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "img:L",
+        "children": []
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "footer:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task1.1__r1"
+}

@@ -1,0 +1,63 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "\"Times New Roman\"",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#f0f0f0",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 4,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 15,
+  "styleTextSample": "",
+  "layoutTree": {
+    "label": "body:M",
+    "children": [
+      {
+        "label": "main:M",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 3,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.3333333333333333,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C4b_external_sampled__task3.1__r3"
+}

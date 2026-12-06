@@ -1,0 +1,41 @@
+{
+  "config_hash": "bc8d0ecb6b57",
+  "palette": {
+    "id": "midnight_teal_lime",
+    "polarity": "dark",
+    "canvas": "#0b191e",
+    "surface": "#132930",
+    "ink": "#ecf7f8",
+    "muted_ink": "#9dc4ca",
+    "accent": "#84cc16",
+    "border": "#224652",
+    "expected_palette_family": "dark_slate_or_obsidian"
+  },
+  "typography": {
+    "id": "geometric_display",
+    "heading_stack": "'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif",
+    "body_stack": "'Segoe UI', system-ui, sans-serif",
+    "expected_font_group": "default_system_or_inter",
+    "notes": "Tight-tracked geometric sans headings with neutral readable body copy."
+  },
+  "hero_composition": {
+    "id": "asymmetric_7_5_split",
+    "description": "Asymmetric 7:5 two-column split with dominant headline/story left and interactive/status summary module right."
+  },
+  "section_rhythm": {
+    "id": "tabbed_filtered_directory",
+    "description": "Compact interactive tabbed/filtered directory allowing instant switching across offerings or audience views."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "filterable_ledger_table",
+    "description": "A filterable or sortable structured ledger/schedule/comparison table with live search or category pills."
+  },
+  "seed": 6317,
+  "pool_size": 19825,
+  "task_tier": "tier2"
+}

@@ -1,0 +1,104 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#333333",
+  "bodyLum": 1,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": true,
+  "ctaBg": null,
+  "cssVarCount": 5,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 3,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 163,
+  "styleTextSample": "\n\n        :root {\n            --primary-color: #4A90E2;\n            --secondary-color: #F5B700;\n            --text-color: #333;\n            --background-color: #FFFFFF;\n            --grey-color: #EEEEEE;\n        }\n\n        body, html {\n            margin: 0;\n            padding: 0;\n            font-family: 'Open Sans', sans-serif;\n            color: var(--text-color);\n            background-color: var(--background-color);\n        }\n\n        .navbar {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            background-color: var(--primary-color);\n            padding: 10px;\n            height: 60px;\n        }\n\n        .navbar a {\n            color: var(--text-color);\n            text-decoration: none;\n            margin-left: 20px;\n        }\n\n        .navbar a:hover {\n            color: #F5B700;\n        }\n\n        .content {\n            padding: 20px;\n            max-width: 1200px;\n            margin: auto;\n        }\n\n        .progress-bar {\n            width: 100%;\n            height: 30px;\n            background-color: #EEEEEE;\n            border-radius: 5px;\n            overflow: hidden;\n        }\n\n        .progress-fill {\n            height: 100%;\n            background-color: linear-gradient(to right, var(--primary-color), var(--secondary-color));\n        }\n\n        .confidence-text {\n            display: inline-block;\n            margin-left: 10px;\n            font-size: 16px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:M",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:M",
+            "children": []
+          },
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C1_devkit__task2.6__r2"
+}

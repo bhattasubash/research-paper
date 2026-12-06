@@ -1,0 +1,1521 @@
+{
+  "rater_id": "rater_2",
+  "single_ratings": {
+    "H036_3f8722db": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H129_1700c2d6": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H139_093dd6fe": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 2
+    },
+    "H105_d90314cc": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H091_edd8dbd7": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 2,
+      "domain_fit": 2,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H017_ced7bfd8": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 3
+    },
+    "H034_00d15905": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 2,
+      "domain_fit": 2,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H049_11a5ba29": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H097_58ef92d1": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 2,
+      "domain_fit": 2,
+      "task_fulfillment": 1,
+      "perceived_creativity": 2
+    },
+    "H151_ffa6d49a": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 3
+    },
+    "H103_33e80641": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H075_1f2ce928": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 5,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    },
+    "H058_99203bed": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 3,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H050_4e216866": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 3
+    },
+    "H069_86cfb5b9": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H148_2bee055d": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H150_1e836595": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H028_c41fce9e": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H043_01d04b2f": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 2
+    },
+    "H039_d390a8e2": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H012_2fead1cf": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H093_eb6025ca": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H119_8e826111": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 2
+    },
+    "H144_4a15989a": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H026_e47ff0df": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H047_42b390a7": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 2
+    },
+    "H060_552c2e79": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 2
+    },
+    "H059_411d0052": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H084_a2f49eb1": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H085_e90cf8bc": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H014_8d0dda95": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H124_e417183e": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    },
+    "H016_16b63abc": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H022_bd16900d": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H068_e5c5e111": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H004_5d4d60e0": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H025_b8f93505": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H087_ff8882f2": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 5,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    },
+    "H018_beefdbf6": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 2
+    },
+    "H072_ba6fb647": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H064_8d96456c": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 2
+    },
+    "H120_9c1881ae": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 3
+    },
+    "H106_37acb4d5": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 2
+    },
+    "H082_a264f784": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H130_f937cf4d": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H009_1fddca6d": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 2
+    },
+    "H056_42479637": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H065_8e25921c": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H101_d5e35d91": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H066_4ca69a48": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H090_f4278da0": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H143_91373940": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 2
+    },
+    "H088_50168fa6": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 5
+    },
+    "H131_48bef23d": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H027_bbe1cefc": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 5,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 3
+    },
+    "H023_e1290894": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 5,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    },
+    "H123_b08d4a2e": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H113_760a50a5": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 5,
+      "domain_fit": 4,
+      "task_fulfillment": 3,
+      "perceived_creativity": 4
+    },
+    "H137_f7a90005": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    },
+    "H073_ed633874": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H021_f2408f22": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H083_41a11530": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 5,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    },
+    "H076_4473690c": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H111_6b88c3b2": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H045_2a80b08b": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H080_3ce69c18": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H107_81d36b10": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    },
+    "H030_58dfa778": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 4,
+      "perceived_creativity": 5
+    },
+    "H070_c8e6dc98": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 5
+    },
+    "H126_856d6e15": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 2
+    },
+    "H098_f3ebd2d2": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H061_3771043e": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H146_d7ba2175": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H067_476f14b7": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H122_82e9ee87": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H136_8afba514": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H006_66b6869b": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 3
+    },
+    "H057_c842c46b": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H138_931177cd": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H013_f3729f53": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 3
+    },
+    "H008_1d044775": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H024_65883701": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H102_011f42a3": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 3,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    },
+    "H133_b10c6b5b": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H155_735adb16": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H032_e01d49e3": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    },
+    "H149_40b1f52c": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H033_b950e9b6": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H108_9057ddd5": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H092_491eee93": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H096_df870caa": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H046_8fe7be90": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H054_64a86a91": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H128_6350b689": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 2
+    },
+    "H127_380bf43b": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H095_b0b40dcf": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 5
+    },
+    "H035_93111c99": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H051_2ad6d956": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 5
+    },
+    "H040_7bdb72ab": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 3,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H011_2b3999ad": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H142_bdd791aa": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 3
+    },
+    "H110_e68c17ed": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H063_5b3f9cc5": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 2
+    },
+    "H147_68c252f7": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H044_d9fb3e78": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H052_ef711ebc": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H154_094a8a0c": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H037_25c11de4": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H048_c57b21e4": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H141_3cd9964c": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H132_09dbd69d": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H031_f002807e": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H094_c2540f20": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 3
+    },
+    "H153_b3307b48": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H112_4915dc75": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 3
+    },
+    "H003_66ab3f7c": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 2
+    },
+    "H074_bd340c19": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 3
+    },
+    "H010_00d370cb": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 3,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 3
+    },
+    "H077_af41f2ce": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H117_f0b5744b": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H002_0abbf4d2": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H015_f1d89de2": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H099_2b7b5015": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H038_b863a897": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H041_16472056": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H145_f8e9c195": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H104_fe5b6c77": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H078_70c45886": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 4,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H019_c7de3b5b": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 5
+    },
+    "H062_feadb740": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H081_d94bea77": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H134_7ab939f2": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 5,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    },
+    "H109_3235a125": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H007_2ccc8ba0": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 3
+    },
+    "H005_08808ce7": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H001_ca89e317": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H100_4183eda3": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 2
+    },
+    "H116_0023e7b2": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H118_91b00970": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H115_0ba37a2e": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H125_84bda336": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 2
+    },
+    "H089_808a1222": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H114_b4df82cb": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 3,
+      "domain_fit": 2,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H140_3538ca3e": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H055_bc91b656": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 5,
+      "domain_fit": 4,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    },
+    "H029_3c2f1ad8": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H079_b2a4c388": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H020_f167c51d": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H156_feea2c20": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 5,
+      "perceived_creativity": 5
+    },
+    "H071_340ec3ac": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 3,
+      "task_fulfillment": 3,
+      "perceived_creativity": 2
+    },
+    "H042_dc914cba": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 4,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 3
+    },
+    "H086_c679dc14": {
+      "visual_hierarchy": 2,
+      "typography_contrast": 2,
+      "domain_fit": 2,
+      "task_fulfillment": 2,
+      "perceived_creativity": 1
+    },
+    "H135_ec6cd002": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 1,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H053_6134e521": {
+      "visual_hierarchy": 1,
+      "typography_contrast": 2,
+      "domain_fit": 1,
+      "task_fulfillment": 1,
+      "perceived_creativity": 1
+    },
+    "H121_e227bfcf": {
+      "visual_hierarchy": 4,
+      "typography_contrast": 5,
+      "domain_fit": 4,
+      "task_fulfillment": 5,
+      "perceived_creativity": 4
+    },
+    "H152_bb07a7be": {
+      "visual_hierarchy": 5,
+      "typography_contrast": 5,
+      "domain_fit": 5,
+      "task_fulfillment": 4,
+      "perceived_creativity": 4
+    }
+  },
+  "pair_ratings": {
+    "P009": {
+      "similarity": 4
+    },
+    "P021": {
+      "similarity": 4
+    },
+    "P058": {
+      "similarity": 1
+    },
+    "P023": {
+      "similarity": 1
+    },
+    "P045": {
+      "similarity": 1
+    },
+    "P053": {
+      "similarity": 2
+    },
+    "P025": {
+      "similarity": 4
+    },
+    "P042": {
+      "similarity": 1
+    },
+    "P048": {
+      "similarity": 2
+    },
+    "P004": {
+      "similarity": 4
+    },
+    "P028": {
+      "similarity": 1
+    },
+    "P015": {
+      "similarity": 2
+    },
+    "P033": {
+      "similarity": 3
+    },
+    "P022": {
+      "similarity": 1
+    },
+    "P017": {
+      "similarity": 4
+    },
+    "P029": {
+      "similarity": 1
+    },
+    "P050": {
+      "similarity": 2
+    },
+    "P046": {
+      "similarity": 1
+    },
+    "P002": {
+      "similarity": 5
+    },
+    "P019": {
+      "similarity": 1
+    },
+    "P005": {
+      "similarity": 1
+    },
+    "P038": {
+      "similarity": 2
+    },
+    "P060": {
+      "similarity": 1
+    },
+    "P001": {
+      "similarity": 5
+    },
+    "P037": {
+      "similarity": 2
+    },
+    "P026": {
+      "similarity": 2
+    },
+    "P030": {
+      "similarity": 2
+    },
+    "P039": {
+      "similarity": 1
+    },
+    "P044": {
+      "similarity": 3
+    },
+    "P040": {
+      "similarity": 1
+    },
+    "P011": {
+      "similarity": 1
+    },
+    "P036": {
+      "similarity": 1
+    },
+    "P041": {
+      "similarity": 3
+    },
+    "P049": {
+      "similarity": 1
+    },
+    "P031": {
+      "similarity": 1
+    },
+    "P051": {
+      "similarity": 1
+    },
+    "P043": {
+      "similarity": 2
+    },
+    "P056": {
+      "similarity": 1
+    },
+    "P008": {
+      "similarity": 4
+    },
+    "P035": {
+      "similarity": 2
+    },
+    "P055": {
+      "similarity": 1
+    },
+    "P018": {
+      "similarity": 2
+    },
+    "P027": {
+      "similarity": 5
+    },
+    "P059": {
+      "similarity": 2
+    },
+    "P016": {
+      "similarity": 3
+    },
+    "P054": {
+      "similarity": 2
+    },
+    "P047": {
+      "similarity": 1
+    },
+    "P006": {
+      "similarity": 1
+    },
+    "P012": {
+      "similarity": 1
+    },
+    "P010": {
+      "similarity": 3
+    },
+    "P003": {
+      "similarity": 4
+    },
+    "P024": {
+      "similarity": 5
+    },
+    "P020": {
+      "similarity": 3
+    },
+    "P032": {
+      "similarity": 4
+    },
+    "P052": {
+      "similarity": 3
+    },
+    "P013": {
+      "similarity": 3
+    },
+    "P014": {
+      "similarity": 4
+    },
+    "P034": {
+      "similarity": 3
+    },
+    "P007": {
+      "similarity": 5
+    },
+    "P057": {
+      "similarity": 1
+    }
+  },
+  "classifier_ratings": {
+    "H009_1fddca6d": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "interactive_panel"
+    },
+    "H058_99203bed": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "simple_single_column"
+    },
+    "H047_42b390a7": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "multi_band_stack"
+    },
+    "H045_2a80b08b": {
+      "palette_family": "pure_white",
+      "layout_motif": "simple_single_column"
+    },
+    "H006_66b6869b": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "multi_band_stack"
+    },
+    "H052_ef711ebc": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "three_card_row"
+    },
+    "H017_ced7bfd8": {
+      "palette_family": "tinted_blue_canvas",
+      "layout_motif": "multi_band_stack"
+    },
+    "H051_2ad6d956": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "interactive_panel"
+    },
+    "H036_3f8722db": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "simple_single_column"
+    },
+    "H004_5d4d60e0": {
+      "palette_family": "tinted_blue_canvas",
+      "layout_motif": "simple_single_column"
+    },
+    "H019_c7de3b5b": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "multi_band_stack"
+    },
+    "H037_25c11de4": {
+      "palette_family": "dark_slate_or_obsidian",
+      "layout_motif": "simple_single_column"
+    },
+    "H055_bc91b656": {
+      "palette_family": "dark_slate_or_obsidian",
+      "layout_motif": "multi_band_stack"
+    },
+    "H049_11a5ba29": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "simple_single_column"
+    },
+    "H001_ca89e317": {
+      "palette_family": "pure_white",
+      "layout_motif": "simple_single_column"
+    },
+    "H057_c842c46b": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "interactive_panel"
+    },
+    "H056_42479637": {
+      "palette_family": "tinted_blue_canvas",
+      "layout_motif": "interactive_panel"
+    },
+    "H044_d9fb3e78": {
+      "palette_family": "pure_white",
+      "layout_motif": "simple_single_column"
+    },
+    "H059_411d0052": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "simple_single_column"
+    },
+    "H020_f167c51d": {
+      "palette_family": "pure_white",
+      "layout_motif": "simple_single_column"
+    },
+    "H008_1d044775": {
+      "palette_family": "dark_slate_or_obsidian",
+      "layout_motif": "interactive_panel"
+    },
+    "H002_0abbf4d2": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "simple_single_column"
+    },
+    "H012_2fead1cf": {
+      "palette_family": "tinted_other_canvas",
+      "layout_motif": "simple_single_column"
+    },
+    "H054_64a86a91": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "simple_single_column"
+    },
+    "H042_dc914cba": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "multi_band_stack"
+    },
+    "H048_c57b21e4": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "simple_single_column"
+    },
+    "H021_f2408f22": {
+      "palette_family": "dark_slate_or_obsidian",
+      "layout_motif": "simple_single_column"
+    },
+    "H031_f002807e": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "simple_single_column"
+    },
+    "H030_58dfa778": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "multi_band_stack"
+    },
+    "H029_3c2f1ad8": {
+      "palette_family": "pure_white",
+      "layout_motif": "simple_single_column"
+    },
+    "H013_f3729f53": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "multi_band_stack"
+    },
+    "H038_b863a897": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "simple_single_column"
+    },
+    "H016_16b63abc": {
+      "palette_family": "tinted_green_canvas",
+      "layout_motif": "simple_single_column"
+    },
+    "H026_e47ff0df": {
+      "palette_family": "pure_white",
+      "layout_motif": "simple_single_column"
+    },
+    "H011_2b3999ad": {
+      "palette_family": "dark_slate_or_obsidian",
+      "layout_motif": "multi_band_stack"
+    },
+    "H033_b950e9b6": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "simple_single_column"
+    },
+    "H039_d390a8e2": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "simple_single_column"
+    },
+    "H010_00d370cb": {
+      "palette_family": "pure_white",
+      "layout_motif": "multi_band_stack"
+    },
+    "H018_beefdbf6": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "multi_band_stack"
+    },
+    "H050_4e216866": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "multi_band_stack"
+    },
+    "H040_7bdb72ab": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "three_card_row"
+    },
+    "H022_bd16900d": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "simple_single_column"
+    },
+    "H015_f1d89de2": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "interactive_panel"
+    },
+    "H032_e01d49e3": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "multi_band_stack"
+    },
+    "H005_08808ce7": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "simple_single_column"
+    },
+    "H003_66ab3f7c": {
+      "palette_family": "dark_slate_or_obsidian",
+      "layout_motif": "interactive_panel"
+    },
+    "H046_8fe7be90": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "simple_single_column"
+    },
+    "H041_16472056": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "interactive_panel"
+    },
+    "H024_65883701": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "simple_single_column"
+    },
+    "H035_93111c99": {
+      "palette_family": "pure_white",
+      "layout_motif": "simple_single_column"
+    },
+    "H007_2ccc8ba0": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "multi_band_stack"
+    },
+    "H060_552c2e79": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "multi_band_stack"
+    },
+    "H027_bbe1cefc": {
+      "palette_family": "pure_white",
+      "layout_motif": "multi_band_stack"
+    },
+    "H025_b8f93505": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "interactive_panel"
+    },
+    "H023_e1290894": {
+      "palette_family": "dark_slate_or_obsidian",
+      "layout_motif": "multi_band_stack"
+    },
+    "H028_c41fce9e": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "simple_single_column"
+    },
+    "H014_8d0dda95": {
+      "palette_family": "tinted_blue_canvas",
+      "layout_motif": "multi_band_stack"
+    },
+    "H043_01d04b2f": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "multi_band_stack"
+    },
+    "H034_00d15905": {
+      "palette_family": "warm_cream_beige",
+      "layout_motif": "simple_single_column"
+    },
+    "H053_6134e521": {
+      "palette_family": "pale_gray_offwhite",
+      "layout_motif": "simple_single_column"
+    }
+  }
+}

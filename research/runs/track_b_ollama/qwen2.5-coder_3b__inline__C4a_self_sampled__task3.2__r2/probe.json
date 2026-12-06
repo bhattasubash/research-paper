@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1003,
+  "overflowDesktop": false,
+  "bodyBg": "#003b74",
+  "bodyColor": "#ffffff",
+  "bodyLum": 0.04388883546852066,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#003b74",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 1,
+  "interactiveCount": 5,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 23,
+  "styleTextSample": "\n\n        :root {\n            --surface: #003B74;\n            --surface-light: #F5F8FA;\n            --text: #ffffff;\n            --accent: #FFA066;\n            --secondary-text: #6C757D;\n            --font-heading: 'Roboto Slab', serif;\n            --font-body: 'Open Sans', sans-serif;\n        }\n        body {\n            margin: 0;\n            font-family: var(--font-body);\n            color: var(--text);\n            background-color: var(--surface);\n        }\n        .hero {\n            position: relative;\n            height: 35vh;\n            overflow: hidden;\n        }\n        .carousel-container {\n            width: 100%;\n            height: 100%;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n        }\n        .carousel-item {\n            text-align: center;\n        }\n        .card {\n            background-color: var(--surface-light);\n            border-radius: 8px;\n            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);\n            margin: 20px;\n            padding: 15px;\n            width: 30%;\n        }\n        .card h3 {\n            font-family: var(--font-heading);\n            color: var(--accent);\n        }\n        .trial-session-form {\n            text-align: center;\n        }\n        .trial-session-form button {\n            background-color: var(--accent);\n            color: var(--text);\n            border: none;\n            padding: 10px 20px;\n            border-radius: 5px;\n            cursor: pointer;\n        }\n        .video-chat-container {\n            height: calc(70vh - 80px); /* Subtracting hero and trial session form height */\n        }\n        .session-management {\n            text-align: center;\n        }\n        .session-management button {\n            background-color: var(--secondary-text);\n            color: var(--text);\n            border: none;\n            padding: 10px 20px;\n            border-radius: 5px;\n            cursor: pointer;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "div:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:S",
+        "children": [
+          {
+            "label": "form:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:L",
+        "children": []
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 4,
+  "interactiveChangedDom": 2,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task3.2__r2"
+}

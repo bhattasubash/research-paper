@@ -1,0 +1,71 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f4f4f9",
+  "heroHasGradient": false,
+  "ctaBg": "#f4f4f9",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 5,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 5,
+  "imgCount": 0,
+  "wordCount": 71,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f4f4f9;\n        }\n        \n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 20px;\n        }\n        \n        h1, h2, h3, p {\n            color: #333;\n        }\n        \n        .features {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            gap: 40px;\n            margin-top: 50px;\n        }\n        \n        .feature-item {\n            text-align: center;\n        }\n        \n        .feature-icon {\n            width: 100px;\n            height: 100px;\n            background-color: #fff;\n            border-radius: 50%;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            margin-bottom: 20px;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n        }\n        \n        .feature-icon img {\n            width: 50%;\n        }\n        \n        @media (max-width: 768px) {\n            .features {\n                flex-direction: column;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C0_no_skill__task3.5__r2"
+}

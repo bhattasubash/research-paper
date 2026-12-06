@@ -1,0 +1,119 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1680,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f5f5",
+  "bodyColor": "#222222",
+  "bodyLum": 0.9130986517934191,
+  "bodyFont": "Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Impact, sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#111111",
+  "heroHasGradient": false,
+  "ctaBg": "#111111",
+  "cssVarCount": 5,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 3,
+  "lowContrastCount": 4,
+  "brokenImages": 0,
+  "interactiveCount": 5,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 4,
+  "imgCount": 3,
+  "wordCount": 98,
+  "styleTextSample": "\n\n/* ---- Base ---- */\n:root {\n  --black: #111;\n  --white: #fff;\n  --teal: #00d1b2;\n  --orange: #ff5e00;\n  --gray: #444;\n}\n*{margin:0;padding:0;box-sizing:border-box;}\nbody{font-family:Helvetica,Arial,sans-serif;background:#f5f5f5;color:#222;line-height:1.6;}\nh1,h2,h3{font-family:'Impact',sans-serif;letter-spacing:1px;}\na{color:inherit;text-decoration:none;position:relative;}\na::after{content:'';position:absolute;left:0;bottom:-2px;width:100%;height:2px;background:var(--teal);transform:scaleX(0);transition:transform .3s;}\na:hover::after{transform:scaleX(1);}\nbutton{cursor:pointer;border:none;background:none;font:inherit;}\n/* ---- Layout ---- */\nheader{background:var(--black);color:var(--white);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;}\n.logo{font-size:1.8rem;font-weight:bold;letter-spacing:2px;}\nnav ul{display:flex;gap:1.5rem;list-style:none;}\nnav a{color:var(--white);font-weight:600;}\nnav a:hover{color:var(--teal);}\n.hero{\n  position:relative;\n  min-height:80vh;\n  background:#111 url('data:image/svg+xml,%3Csvg width%3D%2280%22 height%3D%2280%22 viewBox%3D%220 0 80 80%22 xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath d%3D%22M40 0 L45 30 L80 30 L50 45 L60 80 L40 55 L20 80 L30 45 L0 30 L35 30 Z%22 fill%3D%22%23666%22 fill-opacity%3D%220.15%22/%3E%3C/svg%3E') center/cover;\n  color:var(--white);\n  display:flex;\n  flex-direction:column;\n  justify-content:center;\n  align-items:center;\n  text-align:center;\n  padding:2rem;\n}\n.hero::before{\n  content:'';\n  position:absolute; inset:0;\n  background:rgba(0,0,0,0.45);\n}\n.hero h1{font-size:3rem;z-index:1;max-width:800px;}\n.hero p{font-size:1.2rem;margin:1rem 0;z-index:1;}\n.cta-primary{\n  background:var(--orange);\n  color:#fff;\n  padding:.8rem 1.8rem;\n  font-size:1.1rem;\n  border-radius:4px;\n  margin-top:.5rem;\n  transition:transform .2s;\n}\n.cta-primary:hover{transform:scale(1.05);}\n.cta-secondary{\n  background:transparent;\n  color:var(--teal);\n  border:2px solid var(--teal);\n  padding:.8rem 1.8rem;\n  font-size:1.1rem;\n  border-radius:4px;\n  margin-top:.5rem;\n  margin-left:.8rem;\n}\n.cta-group{display:flex;gap:.5rem;z-index:1;}\n/* ---- Product showcase ---- */\n.products{padding:3rem 2rem;background:var(--white);}\n.products h2{text-align:center;margin-bottom:2rem;color:var(--black);}\n.grid{\n  display:grid;\n  gap:1.5rem;\n  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));\n}\n.card{\n  background:#fafafa;\n  border:2px solid var(--gray);\n  border-radius:8px;\n  overflow:hidden;\n  transition:transform .3s, box-shadow .3s;\n}\n.card:hover{transform:translateY(-5px);box-shadow:0 8px 20px rgba(0,0,0,.2);}\n.card img{\n  width:100%;height:180px;object-fit:cover;\n}\n.card .info{padding:1rem;}\n.card .info h3{margin:0 0 .5rem;font-size:1.3rem;color:var(--black);}\n.card .info p{font-size:.95rem;color:var(--gray);margin-bottom:1rem;}\n.card .info button{\n  background:var(--orange);\n  color:#fff;\n  padding:.5rem 1rem;\n  border-radius:4px;\n  transition:background .2s;\n}\n.card .info button:hover{background:#e04a00;}\n/* ---- Retail credibility ---- */\n.retail{\n  background:#111;\n  color:var(--white);\n  padding:3rem 2rem;\n}\n.retail h2{text-align:center;margin-bottom:2rem;}\n.icon-grid{\n  display:grid;\n  gap:2rem;\n  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));\n  text-align:center;\n}\n.icon{\n  width:60px;height:60px;margin:0 auto 1rem;\n}\n.icon path{stroke:var(--teal);stroke-width:4;fill:none;}\n.icon-text{font-size:.9rem;}\n/* ---- Footer ---- */\nfooter{\n  background:var(--black);\n  color:#bbb;\n  text-align:center;\n  padding:1.5rem;\n  font-size:.9rem;\n}\nfooter a{color:#bbb;}\nfooter a:hover{color:var(--teal);}\n\n/* ---- Responsive tweaks ---- */\n@media(max-width:600px){\n  .hero h1{font-size:2.2rem;}\n  nav ul{flex-direction:column;gap:.5rem;}\n}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 2,
+  "interactiveTested": 5,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task2.3__r3"
+}

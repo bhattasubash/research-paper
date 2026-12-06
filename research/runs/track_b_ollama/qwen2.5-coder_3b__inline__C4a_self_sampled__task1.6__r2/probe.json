@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 96,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 6,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 28,
+  "styleTextSample": "\n\n        :root {\n            --background-color: #f5f1e8;\n            --primary-text-ink: #1b4332;\n            --accent-color: #b29e5a;\n            --font-family-heading: 'Georgia', 'Times New Roman', serif;\n            --font-family-body: 'Open Sans', sans-serif;\n            --font-family-monospace: 'Consolas', 'Courier New', monospace;\n        }\n\n        body {\n            font-family: var(--font-family-body);\n            margin: 0;\n            padding: 0;\n            overflow-x: hidden;\n        }\n        \n        .hero-header {\n            background-color: var(--background-color);\n            color: var(--primary-text-ink);\n            text-align: center;\n            padding: 50px 0;\n            font-family: var(--font-family-heading);\n            font-size: 48px;\n            line-height: 1.2;\n        }\n\n        .content-section {\n            background-color: #ffffff;\n            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.05);\n            padding: 30px;\n        }\n\n        .two-column-section {\n            display: flex;\n            justify-content: space-between;\n        }\n\n        .two-column-section > div {\n            width: calc(48% - 20px);\n            margin-right: 20px;\n        }\n\n        @media (max-width: 768px) {\n            .two-column-section > div {\n                width: 100%;\n                margin-bottom: 30px;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:L",
+            "children": []
+          },
+          {
+            "label": "p:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task1.6__r2"
+}

@@ -1,0 +1,80 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1866,
+  "overflowDesktop": false,
+  "bodyBg": "#0f1215",
+  "bodyColor": "#f3f4f6",
+  "bodyLum": 0.005883135801463781,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 54.4,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#0f1215",
+  "heroHasGradient": false,
+  "ctaBg": "#0f1215",
+  "cssVarCount": 13,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 30,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 31,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 2,
+  "imgCount": 0,
+  "wordCount": 192,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #0f1215;\n      --bg-surface: #171b20;\n      --bg-elevated: #1f252c;\n      --border-subtle: #2b333d;\n      --text-primary: #f3f4f6;\n      --text-secondary: #a7b0bc;\n      --accent-gold: #c9a96e;\n      --accent-gold-hover: #d8bc87;\n      --accent-green: #4ade80;\n      --accent-red: #f87171;\n      --radius: 10px;\n      --font-sans: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n      --font-serif: Georgia, \"Times New Roman\", serif;\n    }\n\n    * {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    body {\n      background-color: var(--bg-canvas);\n      color: var(--text-primary);\n      font-family: var(--font-sans);\n      font-size: 16px;\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    /* Header */\n    header {\n      position: sticky;\n      top: 0;\n      z-index: 50;\n      background: rgba(15, 18, 21, 0.92);\n      backdrop-filter: blur(10px);\n      border-bottom: 1px solid var(--border-subtle);\n    }\n\n    .nav-container {\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 1rem 1.5rem;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 1rem;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 0.75rem;\n      font-family: var(--font-serif);\n      font-size: 1.5rem;\n      letter-spacing: 0.04em;\n      color: var(--accent-gold);\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 1.5rem;\n    }\n\n    .nav-links a {\n      color: var(--text-secondary);\n      font-size: 0.95rem;\n      font-weight: 500;\n      transition: color 0.2s;\n    }\n\n    .nav-links a:hover {\n      color: var(--text-primary);\n    }\n\n    .btn-host {\n      background: transparent;\n      border: 1px solid var(--border-subtle);\n      color: var(--text-secondary);\n      padding: 0.5rem 0.9rem;\n      border-radius: 6px;\n      font-size: 0.85rem;\n      cursor: pointer;\n      transition: all 0.2s;\n    }\n\n    .btn-host:hover, .btn-host.active {\n      border-color: var(--accent-gold);\n      color: var(--accent-gold);\n    }\n\n    /* Hero */\n    .hero {\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 4.5rem 1.5rem 3.5rem;\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: 3rem;\n      align-items: center;\n    }\n\n    .hero-badge {\n      display: inline-block;\n      font-size: 0.8rem;\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      color: var(--accent-gold);\n      border: 1px solid rgba(201, 169, 110, 0.35);\n      padding: 0.35rem 0.8rem;\n      border-radius: 999px;\n      margin-bottom: 1.25rem;\n    }\n\n    .hero h1 {\n      font-family: var(--font-serif);\n      font-size: clamp(2.2rem, 4vw, 3.4rem);\n      line-height: 1.15;\n      font-weight: 400;\n      margin-bottom: 1.25rem;\n    }\n\n    .hero p {\n      color: var(--text-secondary);\n      font-size: 1.1rem;\n      max-width: 540px;\n      margin-bottom: 2rem;\n    }\n\n    .hero-actions {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 1rem;\n      align-items: center;\n    }\n\n    .btn-primary {\n      background-color: var(--accent-gold);\n      color: #0f1215;\n      font-weight: 600;\n      font-size: 1rem;\n      padding: 0.9rem 1.75rem;\n      border: none;\n      border-radius: var(--radius);\n      cursor: pointer;\n      transition: background-color 0.2s, transform 0.1s;\n    }\n\n    .btn-primary:hover {\n      background-color: var(--accent-gold-hover);\n    }\n\n    .btn-primary:active {\n      transform: scale(0.98);\n    }\n\n    .btn-secondary {\n      background-color: var(--bg-surface);\n      color: var(--text-primary);\n      border: 1px solid var(--border-subtle);\n      font-weight: 500;\n      font-size: 1rem;\n      padding: 0.9rem 1.5rem;\n      border-radius: var(--radius);\n      cursor: pointer;\n      transition: border-color 0.2s;\n    }\n\n    .btn-secondary:hover {\n      border-color: var(--text-secondary);\n    }\n\n    .hero-card {\n      background: var(--bg-surface);\n      border: 1px solid var(--border-subtle);\n      border-radius: 14px;\n      padding: 2rem;\n      display: flex;\n      flex-direction: column;\n      gap: 1.25rem;\n    }\n\n    .hero-card-row {\n      display: flex;\n      justify-content: space-between;\n      border-bottom: 1px solid var(--border-subtle);\n      padding-bottom: 0.85rem;\n    }\n\n    .hero-card-row:last-child {\n      border-bottom: none;\n      padding-bottom: 0;\n    }\n\n    .hero-card-label {\n      color: var(--text-secondary);\n      font-size: 0.9rem;\n    }\n\n    .hero-card-val {\n      font-weight: 600;\n      text-align: right;\n    }\n\n    /* Sections */\n    section {\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 3.5rem 1.5rem;\n    }\n\n    .section-header {\n      margin-bottom: 2rem;\n    }\n\n    .section-header h2 {\n      font-family: var(--font-serif);\n      font-size: 2rem;\n      font-weight: 400;\n      margin-bottom: 0.4rem;\n    }\n\n    .section-header p {\n      color: var(--text-secondary);\n    }\n\n    /* Menu Highlights */\n    .menu-grid {\n      display: grid;\n      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));\n      gap: 1.5rem;\n    }\n\n    .menu-item {\n      background: var(--bg-surface);\n      border: 1px solid var(--border-subtle);\n      border-radius: var(--radius);\n      padding: 1.5rem;\n    }\n\n    .menu-item-top {\n      display: flex;\n      justify-content: space-between;\n      align-items: baseline;\n      margin-bottom: 0.5rem;\n    }\n\n    .menu-item h3 {\n      font-family: var(--font-serif);\n      font-size: 1.15rem;\n      font-weight: 400;\n    }\n\n    .menu-price {\n      color: var(--accent-gold);\n      font-weight: 600;\n    }\n\n    .menu-item p {\n      color: var(--text-secondary);\n      font-size: 0.92rem;\n    }\n\n    /* Reservation Widget */\n    .booking-wrapper {\n      background: var(--bg-surface);\n      border: 1px solid var(--border-subtle);\n      border-radius: 16px;\n      p",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.16666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C3a_narrow_cream_ban__task3.1__r3"
+}

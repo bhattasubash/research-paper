@@ -1,0 +1,41 @@
+{
+  "config_hash": "1542c77f0f08",
+  "palette": {
+    "id": "cobalt_blueprint",
+    "polarity": "saturated_dark",
+    "canvas": "#0f2557",
+    "surface": "#163270",
+    "ink": "#f8fafc",
+    "muted_ink": "#cbd5e1",
+    "accent": "#38bdf8",
+    "border": "#2a4c96",
+    "expected_palette_family": "tinted_blue_canvas"
+  },
+  "typography": {
+    "id": "high_contrast_classic",
+    "heading_stack": "'Baskerville', 'Book Antiqua', 'Georgia', serif",
+    "body_stack": "'Georgia', 'Times New Roman', serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "All-serif classical literary typography with generous line height."
+  },
+  "hero_composition": {
+    "id": "interactive_top_utility_hero",
+    "description": "Action-first top panel integrating an interactive domain widget (filter, calculator, or quick-finder) right above the fold."
+  },
+  "section_rhythm": {
+    "id": "numbered_hairline_rows",
+    "description": "Numbered (01, 02, 03...) horizontal hairline-divided bands without boxed SaaS card grids."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "live_status_schedule_card",
+    "description": "A live status, hours, or availability panel with interactive day/mode switcher."
+  },
+  "seed": 2350,
+  "pool_size": 19825,
+  "task_tier": "tier2"
+}

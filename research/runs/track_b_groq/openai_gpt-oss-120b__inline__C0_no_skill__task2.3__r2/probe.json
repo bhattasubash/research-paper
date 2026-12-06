@@ -1,0 +1,127 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2092,
+  "overflowDesktop": false,
+  "bodyBg": "#111111",
+  "bodyColor": "#eeeeee",
+  "bodyLum": 0.005605391624202723,
+  "bodyFont": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Impact, sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#111111",
+  "heroHasGradient": true,
+  "ctaBg": "#111111",
+  "cssVarCount": 5,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 3,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 3,
+  "imgCount": 3,
+  "wordCount": 135,
+  "styleTextSample": "\n\n/* ==== Reset & Base ==== */\n*{margin:0;padding:0;box-sizing:border-box;}\nhtml{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;scroll-behavior:smooth;}\nbody{background:#111;color:#eee;line-height:1.6;}\na{color:inherit;text-decoration:none;}\n\n/* ==== Color Palette ==== */\n:root{\n  --primary:#0ff;      /* neon cyan */\n  --accent:#ff4081;    /* hot pink */\n  --danger:#ff5722;    /* electric orange */\n  --dark:#111;\n  --light:#fafafa;\n}\n\n/* ==== Typography ==== */\nh1,h2{font-family:'Impact',sans-serif;letter-spacing:1px;}\nh1{font-size:3rem;line-height:1.2;}\nh2{font-size:2rem;margin-top:2rem;}\np{margin:0.8rem 0;}\nbutton{cursor:pointer;border:none;padding:0.8rem 1.5rem;border-radius:4px;font-weight:bold;transition:transform .2s;}\nbutton:hover{transform:scale(1.05);}\n\n/* ==== Layout ==== */\nheader{\n  position:relative;\n  height:100vh;\n  background:linear-gradient(135deg,#000,var(--primary));\n  overflow:hidden;\n}\nheader::before{\n  content:\"\";\n  position:absolute;\n  inset:0;\n  background:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><polygon points=%220,0 100,0 100,100%22 fill=%22rgba(255,255,255,0.02)%22/></svg>') repeat;\n}\nnav{\n  position:absolute;\n  top:0; left:0; right:0;\n  padding:1rem 2rem;\n  display:flex; justify-content:space-between; align-items:center;\n  z-index:10;\n}\n.logo{\n  font-size:1.5rem;\n  font-weight:bold;\n  color:var(--accent);\n  text-shadow:0 0 5px var(--accent);\n}\nnav ul{\n  list-style:none;\n  display:flex; gap:1.5rem;\n}\nnav a{\n  color:#fff;\n  font-weight:600;\n  position:relative;\n}\nnav a::after{\n  content:\"\";\n  position:absolute;\n  left:0; bottom:-3px;\n  width:0; height:2px;\n  background:var(--accent);\n  transition:width .3s;\n}\nnav a:hover::after{width:100%;}\n\n/* ==== Hero ==== */\n.hero{\n  position:absolute;\n  inset:0;\n  display:flex;\n  flex-direction:column;\n  justify-content:center;\n  align-items:center;\n  text-align:center;\n  padding:2rem;\n  z-index:5;\n}\n.hero h1{\n  color:var(--primary);\n  text-shadow:0 0 10px var(--primary);\n}\n.hero p{\n  max-width:600px;\n  color:#ddd;\n}\n.hero button{\n  background:var(--danger);\n  color:#111;\n  margin-top:1.5rem;\n}\n\n/* ==== Section Divider ==== */\n.diagonal{\n  position:relative;\n  background:var(--dark);\n  overflow:hidden;\n}\n.diagonal::before{\n  content:\"\";\n  position:absolute;\n  top:-50%;\n  left:0;\n  width:200%;\n  height:200%;\n  background:linear-gradient(135deg,var(--primary),var(--danger));\n  transform:rotate(3deg);\n  z-index:-1;\n}\n\n/* ==== Manifesto ==== */\n.manifesto{\n  padding:4rem 2rem;\n  max-width:900px;\n  margin:auto;\n  text-align:center;\n}\n.manifesto h2{color:var(--accent);}\n.manifesto p{\n  font-size:1.2rem;\n  line-height:1.8;\n}\n\n/* ==== Product Grid ==== */\n.products{\n  padding:2rem;\n  display:grid;\n  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));\n  gap:1.5rem;\n}\n.product-card{\n  background:#222;\n  border-radius:8px;\n  overflow:hidden;\n  position:relative;\n  transition:transform .3s, box-shadow .3s;\n}\n.product-card:hover{\n  transform:translateY(-5px);\n  box-shadow:0 8px 20px rgba(0,0,0,.5);\n}\n.product-card img{\n  width:100%; height:180px; object-fit:cover;\n}\n.product-card .info{\n  padding:1rem;\n}\n.product-card .info h3{\n  color:var(--primary);\n  margin-bottom:0.5rem;\n}\n.product-card .info p{\n  font-size:0.9rem;\n  color:#ccc;\n}\n.product-card .badge{\n  position:absolute;\n  top:10px; right:-30px;\n  background:var(--accent);\n  color:#111;\n  padding:0.3rem 1rem;\n  transform:rotate(45deg);\n  font-weight:bold;\n}\n\n/* ==== Trust Badges ==== */\n.trust{\n  background:#111;\n  padding:2rem;\n  text-align:center;\n}\n.trust img{\n  width:80px; margin:0 1rem;\n}\n\n/* ==== Footer ==== */\nfooter{\n  background:#000;\n  color:#777;\n  padding:2rem;\n  text-align:center;\n  font-size:0.9rem;\n}\nfooter a{color:#aaa;}\nfooter a:hover{color:#fff;}\n\n/* ==== Email Capture Modal ==== */\n#modal{\n  display:none;\n  position:fixed; inset:0;\n  background:rgba(0,0,0,.8);\n  justify-content:center; align-items:center;\n  z-index:100;\n}\n#modal .modal-content{\n  background:#222;\n  padding:2rem;\n  border-radius:8px;\n  max-width:400px;\n  text-align:center;\n}\n#modal input{\n  width:100%; padding:0.8rem; margin:0.5rem 0;\n  border:none; border-radius:4px;\n}\n#modal button{\n  width:100%; background:var(--primary); color:#111;\n}\n\n/* ==== Animations ==== */\n@keyframes pulse{\n  0%{box-shadow:0 0 0 0 rgba(255,64,129,.5);}\n  70%{box-shadow:0 0 0 15px rgba(255,64,129,0);}\n  100%{box-shadow:0 0 0 0 rgba(255,64,129,0);}\n}\nbutton.pulse{animation:pulse 2s infinite;}\n\n/* ==== Responsive ==== */\n@media(max-width:600px){\n  h1{font-size:2.2rem;}\n  nav ul{gap:0.8rem;}\n}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "nav:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "card:M",
+            "children": []
+          },
+          {
+            "label": "card:M",
+            "children": []
+          },
+          {
+            "label": "card:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:M",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task2.3__r2"
+}

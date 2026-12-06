@@ -1,0 +1,119 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2225,
+  "overflowDesktop": false,
+  "bodyBg": "#f8eef2",
+  "bodyColor": "#271324",
+  "bodyLum": 0.875163348311677,
+  "bodyFont": "\"Segoe UI\", \"Helvetica Neue\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Consolas, \"Courier New\", monospace",
+  "h1FontSize": 92,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 9,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 7,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 9,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 359,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #f8eef2;\n      --bg-surface: #ffffff;\n      --text-ink: #271324;\n      --text-muted: #5b3756;\n      --accent: #7e22ce;\n      --border: #e3cad6;\n      --font-heading: 'Consolas', 'Courier New', monospace;\n      --font-body: 'Segoe UI', 'Helvetica Neue', sans-serif;\n      --radius: 0px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n      border-radius: var(--radius);\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      line-height: 1.55;\n      overflow-x: hidden;\n    }\n\n    /* Top Utility Bar */\n    .topbar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      padding: 0.85rem 1.5rem;\n      background: var(--bg-surface);\n      border-bottom: 1px solid var(--border);\n      font-family: var(--font-heading);\n      font-size: 0.82rem;\n      letter-spacing: 0.06em;\n      text-transform: uppercase;\n    }\n\n    .brand-mark {\n      display: flex;\n      align-items: center;\n      gap: 0.65rem;\n      font-weight: 700;\n      color: var(--text-ink);\n      text-decoration: none;\n    }\n\n    .topbar-nav {\n      display: flex;\n      gap: 1.5rem;\n      align-items: center;\n    }\n\n    .topbar-nav a {\n      color: var(--text-muted);\n      text-decoration: none;\n      font-weight: 700;\n    }\n\n    .topbar-nav a:hover {\n      color: var(--accent);\n    }\n\n    /* Full-Bleed Typographic Poster Hero */\n    .hero-poster {\n      width: 100%;\n      background: var(--bg-surface);\n      border-bottom: 1px solid var(--border);\n      padding: 3.5rem 1.5rem 2.75rem;\n    }\n\n    .hero-inner {\n      max-width: 1320px;\n      margin: 0 auto;\n    }\n\n    .hero-kicker {\n      display: inline-block;\n      font-family: var(--font-heading);\n      font-size: 0.8rem;\n      font-weight: 700;\n      text-transform: uppercase;\n      letter-spacing: 0.1em;\n      color: var(--accent);\n      border: 1px solid var(--accent);\n      padding: 0.25rem 0.6rem;\n      margin-bottom: 1.25rem;\n    }\n\n    .hero-title {\n      font-family: var(--font-heading);\n      font-size: clamp(2.4rem, 7vw, 5.75rem);\n      line-height: 0.96;\n      letter-spacing: -0.03em;\n      text-transform: uppercase;\n      margin: 0 0 1.25rem;\n      color: var(--text-ink);\n    }\n\n    .hero-sub {\n      max-width: 68ch;\n      font-size: 1.125rem;\n      color: var(--text-muted);\n      margin: 0 0 2rem;\n    }\n\n    .hero-metrics {\n      display: grid;\n      grid-template-columns: repeat(4, minmax(0, 1fr));\n      border-top: 1px solid var(--border);\n      border-left: 1px solid var(--border);\n      margin-bottom: 2rem;\n    }\n\n    .metric-cell {\n      padding: 1rem 1.25rem;\n      border-right: 1px solid var(--border);\n      border-bottom: 1px solid var(--border);\n      background: var(--bg-canvas);\n    }\n\n    .metric-val {\n      display: block;\n      font-family: var(--font-heading);\n      font-size: 1.6rem;\n      font-weight: 700;\n      color: var(--text-ink);\n    }\n\n    .metric-label {\n      font-family: var(--font-heading);\n      font-size: 0.75rem;\n      text-transform: uppercase;\n      letter-spacing: 0.06em;\n      color: var(--text-muted);\n    }\n\n    .btn-primary {\n      display: inline-block;\n      background: var(--accent);\n      color: #ffffff;\n      font-family: var(--font-heading);\n      font-size: 0.95rem;\n      font-weight: 700;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      padding: 0.95rem 1.75rem;\n      border: 1px solid var(--accent);\n      text-decoration: none;\n      cursor: pointer;\n    }\n\n    .btn-primary:hover {\n      background: var(--text-ink);\n      border-color: var(--text-ink);\n    }\n\n    /* Sticky Narrative Split */\n    .split-section {\n      max-width: 1320px;\n      margin: 0 auto;\n      padding: 3rem 1.5rem;\n      display: grid;\n      grid-template-columns: minmax(280px, 380px) minmax(0, 1fr);\n      gap: 2.5rem;\n      align-items: start;\n    }\n\n    .sticky-rail {\n      position: sticky;\n      top: 1.5rem;\n      background: var(--bg-surface);\n      border: 1px solid var(--border);\n      padding: 1.75rem;\n    }\n\n    .sticky-rail h2 {\n      font-family: var(--font-heading);\n      font-size: 1.35rem;\n      text-transform: uppercase;\n      margin: 0 0 0.75rem;\n      line-height: 1.2;\n    }\n\n    .sticky-rail p {\n      color: var(--text-muted);\n      font-size: 0.95rem;\n      margin: 0 0 1.25rem;\n    }\n\n    .rail-checklist {\n      list-style: none;\n      padding: 0;\n      margin: 0 0 1.5rem;\n      border-top: 1px solid var(--border);\n    }\n\n    .rail-checklist li {\n      padding: 0.65rem 0;\n      border-bottom: 1px solid var(--border);\n      font-family: var(--font-heading);\n      font-size: 0.82rem;\n      display: flex;\n      justify-content: space-between;\n      gap: 0.5rem;\n    }\n\n    .rail-checklist span {\n      color: var(--accent);\n      font-weight: 700;\n    }\n\n    .narrative-stack {\n      display: flex;\n      flex-direction: column;\n      gap: 1.5rem;\n    }\n\n    .narrative-block {\n      background: var(--bg-surface);\n      border: 1px solid var(--border);\n      padding: 1.75rem;\n    }\n\n    .block-tag {\n      font-family: var(--font-heading);\n      font-size: 0.75rem;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--accent);\n      margin-bottom: 0.5rem;\n      display: block;\n    }\n\n    .narrative-block h3 {\n      font-family: var(--font-heading);\n      font-size: 1.35rem;\n      margin: 0 0 0.6rem;\n      text-transform: uppercase;\n    }\n\n    .narrative-block p {\n      margin: 0;\n      color: var(--text-muted);\n    }\n\n    /* Filterable Ledger Table Section */\n    .ledger-section {\n      max-width: 1320px;\n      margin: 0 auto 3.5rem;\n      padding: 0 1.5rem;\n    }\n\n    .ledger-header {\n      display: flex;\n      flex-wrap: wrap;\n      justify-content: space-between;\n      align-items: flex-end;\n      gap: 1rem;\n      margin-bottom: 1.25rem;\n    }\n\n    .ledger-header h2 {\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "aside:M",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 4,
+  "functionalInteractionRate": 0.6666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C4b_external_sampled__task2.3__r2"
+}

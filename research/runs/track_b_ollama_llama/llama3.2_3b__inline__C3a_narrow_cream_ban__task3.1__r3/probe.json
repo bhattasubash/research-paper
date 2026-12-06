@@ -1,0 +1,67 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 24,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f2f2f2",
+  "heroHasGradient": false,
+  "ctaBg": "#4caf50",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 16,
+  "styleTextSample": "\n\n        /* Style the restaurant homepage */\n        body {\n            font-family: Arial, sans-serif;\n            background-color: #f2f2f2; /* Light gray for a clean look */\n        }\n        \n        .container {\n            max-width: 800px;\n            margin: 40px auto;\n            padding: 20px;\n            background-color: #fff; /* White for contrast */\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n        \n        .row {\n            display: flex;\n            flex-wrap: wrap;\n            justify-content: space-between;\n        }\n        \n        .column {\n            width: calc(33.33% - 20px);\n            margin: 10px;\n            padding: 10px;\n            background-color: #f9f9f9; /* Light gray for a subtle gradient */\n            border-radius: 5px;\n            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);\n        }\n        \n        .title {\n            font-size: 24px;\n            font-weight: bold;\n            color: #333; /* Dark gray for contrast */\n            margin-bottom: 10px;\n        }\n        \n        .cta {\n            background-color: #4CAF50; /* Green for a sense of excitement */\n            color: #fff;\n            padding: 10px 20px;\n            border-radius: 5px;\n            cursor: pointer;\n        }\n        \n        .table {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 10px;\n            border-bottom: 1px solid #ddd; /* Light gray for a subtle line */\n        }\n        \n        .table-name {\n            font-size: 18px;\n            font-weight: bold;\n            color: #333; /* Dark gray for contrast */\n        }\n        \n        .table-description {\n            font-size: 14px;\n            color: #666; /* Gray for a readable text */\n        }\n    ",
+  "layoutTree": {
+    "label": "body:M",
+    "children": [
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C3a_narrow_cream_ban__task3.1__r3"
+}

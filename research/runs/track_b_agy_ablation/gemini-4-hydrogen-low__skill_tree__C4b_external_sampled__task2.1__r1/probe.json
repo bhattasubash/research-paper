@@ -1,0 +1,89 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2839,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#0f172a",
+  "bodyLum": 1,
+  "bodyFont": "\"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Palatino Linotype\", \"Times New Roman\", serif",
+  "h1FontSize": 76,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 9,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 21,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 17,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 6,
+  "imgCount": 0,
+  "wordCount": 339,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #ffffff;\n      --bg-surface: #f8fafc;\n      --text-ink: #0f172a;\n      --text-muted: #475569;\n      --accent: #d9381e;\n      --border: #cbd5e1;\n      --font-heading: 'Georgia', 'Palatino Linotype', 'Times New Roman', serif;\n      --font-body: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;\n      --radius: 4px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      font-size: 16px;\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    button, input, select {\n      font-family: inherit;\n      font-size: inherit;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Header */\n    .site-header {\n      border-bottom: 1px solid var(--border);\n      background: var(--bg-canvas);\n      position: sticky;\n      top: 0;\n      z-index: 20;\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 68px;\n      gap: 16px;\n    }\n\n    .brand-mark {\n      font-family: var(--font-heading);\n      font-size: 1.25rem;\n      letter-spacing: 0.08em;\n      text-transform: uppercase;\n      font-weight: 400;\n      display: inline-flex;\n      align-items: center;\n      gap: 10px;\n    }\n\n    .brand-dot {\n      width: 8px;\n      height: 8px;\n      background-color: var(--accent);\n      border-radius: 50%;\n      display: inline-block;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 28px;\n      font-size: 0.875rem;\n      color: var(--text-muted);\n    }\n\n    .nav-links a:hover,\n    .nav-links a:focus-visible {\n      color: var(--text-ink);\n      outline: none;\n    }\n\n    .nav-cta {\n      border: 1px solid var(--border);\n      padding: 8px 16px;\n      border-radius: var(--radius);\n      font-size: 0.875rem;\n      color: var(--text-ink);\n      background: var(--bg-surface);\n      transition: border-color 0.15s ease;\n    }\n\n    .nav-cta:hover {\n      border-color: var(--text-ink);\n    }\n\n    /* Hero: Full-Bleed Typographic Poster */\n    .hero-poster {\n      border-bottom: 1px solid var(--border);\n      background-color: var(--bg-canvas);\n      padding: 72px 0 56px;\n    }\n\n    .hero-eyebrow {\n      font-size: 0.75rem;\n      text-transform: uppercase;\n      letter-spacing: 0.14em;\n      color: var(--accent);\n      font-weight: 600;\n      margin-bottom: 20px;\n    }\n\n    .hero-title {\n      font-family: var(--font-heading);\n      font-size: clamp(2.5rem, 6.2vw, 4.75rem);\n      line-height: 1.06;\n      letter-spacing: -0.02em;\n      font-weight: 400;\n      max-width: 16ch;\n      margin-bottom: 28px;\n      color: var(--text-ink);\n    }\n\n    .hero-subrow {\n      display: flex;\n      flex-wrap: wrap;\n      align-items: flex-end;\n      justify-content: space-between;\n      gap: 32px;\n      padding-bottom: 40px;\n      border-bottom: 1px solid var(--border);\n    }\n\n    .hero-lead {\n      max-width: 52ch;\n      color: var(--text-muted);\n      font-size: 1.0625rem;\n    }\n\n    .btn-primary {\n      display: inline-flex;\n      align-items: center;\n      gap: 10px;\n      background-color: var(--accent);\n      color: #ffffff;\n      border: 1px solid var(--accent);\n      border-radius: var(--radius);\n      padding: 14px 26px;\n      font-size: 0.9375rem;\n      font-weight: 600;\n      cursor: pointer;\n      transition: background-color 0.15s ease, color 0.15s ease;\n    }\n\n    .btn-primary:hover,\n    .btn-primary:focus-visible {\n      background-color: var(--text-ink);\n      border-color: var(--text-ink);\n      outline: none;\n    }\n\n    .metrics-strip {\n      display: grid;\n      grid-template-columns: repeat(4, minmax(0, 1fr));\n      gap: 24px;\n      padding-top: 28px;\n    }\n\n    .metric-item {\n      border-left: 1px solid var(--border);\n      padding-left: 16px;\n    }\n\n    .metric-item:first-child {\n      border-left: none;\n      padding-left: 0;\n    }\n\n    .metric-value {\n      font-family: var(--font-heading);\n      font-size: 1.5rem;\n      color: var(--text-ink);\n      line-height: 1.2;\n    }\n\n    .metric-label {\n      font-size: 0.8125rem;\n      color: var(--text-muted);\n      margin-top: 4px;\n    }\n\n    /* Section Shared */\n    .section {\n      padding: 64px 0;\n      border-bottom: 1px solid var(--border);\n    }\n\n    .section-surface {\n      background-color: var(--bg-surface);\n    }\n\n    .section-header {\n      display: flex;\n      flex-wrap: wrap;\n      align-items: flex-end;\n      justify-content: space-between;\n      gap: 20px;\n      margin-bottom: 32px;\n    }\n\n    .section-kicker {\n      font-size: 0.75rem;\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      color: var(--text-muted);\n      margin-bottom: 8px;\n    }\n\n    .section-title {\n      font-family: var(--font-heading);\n      font-size: clamp(1.75rem, 3vw, 2.35rem);\n      font-weight: 400;\n      line-height: 1.2;\n      color: var(--text-ink);\n    }\n\n    /* Tabbed Filtered Directory */\n    .filter-bar {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 28px;\n    }\n\n    .tab-btn {\n      background: var(--bg-canvas);\n      color: var(--text-muted);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 8px 16px;\n      font-size: 0.875rem;\n      cursor: pointer;\n      transition: all 0.15s ease;\n    }\n\n    .tab-btn:hover {\n      border-color: var(--text-ink);\n      color: var(--text-ink);\n    }\n\n    .tab-btn[aria-selected=\"true\"] {\n      background: var(--text-ink);\n      color: #ffffff;\n      border-color: var(--text-ink);\n    }\n\n    .directory-grid {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 20px;\n    }\n\n   ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 4,
+  "functionalInteractionRate": 0.6666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C4b_external_sampled__task2.1__r1"
+}

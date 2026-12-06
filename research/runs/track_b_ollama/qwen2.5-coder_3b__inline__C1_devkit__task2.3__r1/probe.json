@@ -1,0 +1,80 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1528,
+  "overflowDesktop": false,
+  "bodyBg": "#f6f4ef",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9052619253804892,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f6f4ef",
+  "heroHasGradient": false,
+  "ctaBg": "#f0f0f0",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 6,
+  "brokenImages": 3,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 57,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #F6F4EF;\n        }\n        .hero {\n            height: 100vh;\n            background-image: url('data:image/svg+xml;utf8,<svg viewBox=\"0 0 1920 768\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"100%\" height=\"100%\" fill=\"#FF7A2C\"></rect><text x=\"50%\" y=\"50%\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"64px\" fill=\"#FFFFFF\">RebelRoots</text></svg>');\n            background-position: center;\n            background-repeat: no-repeat;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n        }\n        .hero h1 {\n            color: #FFFFFF;\n            font-weight: bold;\n            font-size: 2em;\n        }\n        .main-content {\n            padding: 40px;\n        }\n        .product-card {\n            background-color: #F5F5F7;\n            border-radius: 8px;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n            margin-bottom: 20px;\n            overflow: hidden;\n        }\n        .product-card img {\n            width: 100%;\n            height: auto;\n        }\n        .product-card h3 {\n            font-size: 1.5em;\n            color: #FF7A2C;\n            text-align: center;\n        }\n        .product-card p {\n            margin: 0;\n            padding: 10px;\n            line-height: 1.6;\n            color: #333333;\n            text-align: center;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C1_devkit__task2.3__r1"
+}

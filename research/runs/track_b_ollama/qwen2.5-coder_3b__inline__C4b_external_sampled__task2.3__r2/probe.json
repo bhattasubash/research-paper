@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 989,
+  "overflowDesktop": false,
+  "bodyBg": "#eaebed",
+  "bodyColor": "#32c970",
+  "bodyLum": 0.8302351145688945,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Futura, bold, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f5a627",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 1,
+  "lowContrastCount": 7,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 60,
+  "styleTextSample": "\n\n        :root {\n            --bg-canvas: #eaebed;\n            --bg-surface: #ffffff;\n            --text-ink: #32c970;\n            --text-muted: #666666;\n            --accent: #f5a627;\n            --border: #d6cfc0;\n            --radius: 0px;\n        }\n\n        body {\n            margin: 0;\n            font-family: 'Arial', sans-serif;\n            background-color: var(--bg-canvas);\n            color: var(--text-ink);\n            line-height: 1.6;\n        }\n\n        .hero {\n            height: 400px;\n            background-color: var(--accent);\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            overflow: hidden;\n        }\n\n        .hero h1 {\n            font-family: 'Futura', bold, sans-serif;\n            color: #ffffff;\n            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);\n            margin: 0;\n        }\n\n        .content {\n            padding: 40px;\n            max-width: 1200px;\n            margin: auto;\n        }\n\n        .section {\n            margin-bottom: 80px;\n        }\n\n        .section h2 {\n            font-size: 24px;\n            font-weight: bold;\n            color: var(--text-ink);\n            margin-bottom: 20px;\n        }\n\n        .section ul {\n            list-style-type: decimal;\n            padding-left: 15px;\n        }\n\n        .section li {\n            margin-bottom: 10px;\n        }\n\n        /* Accordion/drawer directory */\n        .accordion {\n            width: 300px;\n            margin-top: 80px;\n        }\n\n        .accordion-item {\n            border: 2px solid var(--border);\n            border-radius: var(--radius);\n            margin-bottom: 15px;\n            overflow: hidden;\n        }\n\n        .accordion-header {\n            padding: 10px;\n            background-color: var(--bg-surface);\n            cursor: pointer;\n        }\n\n        .accordion-content {\n            display: none;\n            padding: 10px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C4b_external_sampled__task2.3__r2"
+}

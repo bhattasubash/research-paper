@@ -1,0 +1,71 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f9fa",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9388658768517413,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#f4f9fa",
+  "heroHasGradient": false,
+  "ctaBg": "#007bff",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 7,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 13,
+  "styleTextSample": "\n\nbody { font-family: Arial, sans-serif; background-color: #f4f9fa; color: #333; }\n.container { max-width: 800px; margin: 0 auto; padding: 20px; }\n.header { text-align: center; background-color: #fff; border-bottom: 1px solid #ddd; padding: 20px 0; }\n.search-form { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }\n.filter-container { display: flex; gap: 10px; }\n.cta-button { background-color: #007bff; color: #fff; padding: 10px 20px; border: none; cursor: pointer; }\n/* Add more styles for better responsiveness and aesthetics */\n",
+  "layoutTree": {
+    "label": "body:M",
+    "children": [
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "form:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 5,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.2,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C0_no_skill__task3.2__r2"
+}

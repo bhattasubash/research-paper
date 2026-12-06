@@ -1,0 +1,41 @@
+{
+  "config_hash": "1862345717c6",
+  "palette": {
+    "id": "sunlit_ochre_terracotta",
+    "polarity": "warm_light",
+    "canvas": "#fbf3e4",
+    "surface": "#fffaf0",
+    "ink": "#2a1810",
+    "muted_ink": "#5e4337",
+    "accent": "#c2410c",
+    "border": "#e6d2b5",
+    "expected_palette_family": "warm_cream_beige"
+  },
+  "typography": {
+    "id": "editorial_serif",
+    "heading_stack": "'Georgia', 'Palatino Linotype', 'Times New Roman', serif",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "High-contrast serif display headlines paired with clean sans body text."
+  },
+  "hero_composition": {
+    "id": "left_rail_nav_workspace",
+    "description": "Persistent compact left navigation rail (desktop) paired with main scrolling content canvas on the right."
+  },
+  "section_rhythm": {
+    "id": "tabbed_filtered_directory",
+    "description": "Compact interactive tabbed/filtered directory allowing instant switching across offerings or audience views."
+  },
+  "corner_geometry": {
+    "id": "brutalist_ink_offset",
+    "radius_px": 2,
+    "description": "2px corners with 2px solid high-contrast ink borders and crisp 4px solid offset shadow."
+  },
+  "signature_element": {
+    "id": "interactive_calculator_estimator",
+    "description": "A working interactive estimator/planner widget (e.g., pricing, sizing, booking, or impact calculator) updating live DOM totals."
+  },
+  "seed": 7059,
+  "pool_size": 19825,
+  "task_tier": "tier1"
+}

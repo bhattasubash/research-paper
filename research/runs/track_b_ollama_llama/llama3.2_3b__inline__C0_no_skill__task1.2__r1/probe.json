@@ -1,0 +1,115 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f7f7f7",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9301108583754237,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f7f7f7",
+  "heroHasGradient": false,
+  "ctaBg": "#4caf50",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 4,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 4,
+  "wordCount": 101,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f7f7f7;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            height: 100vh;\n            width: 100vw;\n        }\n\n        .hero {\n            position: relative;\n            width: 300px;\n            height: 300px;\n            margin-bottom: 20px;\n        }\n\n        .hero img, .hero video {\n            position: absolute;\n            top: 0;\n            left: 0;\n            width: 100%;\n            height: 100%;\n            object-fit: cover;\n        }\n\n        .container {\n            max-width: 800px;\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n        }\n\n        .trainer-grid {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 10px;\n            margin-bottom: 20px;\n        }\n\n        .trainer {\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n            padding: 20px;\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n\n        .class-schedule {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 10px;\n            margin-bottom: 20px;\n        }\n\n        .workshop {\n            background-color: #ff9800;\n            color: #fff;\n            padding: 10px 20px;\n            border-radius: 5px;\n        }\n\n        .philosophy {\n            font-size: 18px;\n            margin-bottom: 10px;\n        }\n\n        .cta {\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            padding: 20px;\n            background-color: #4CAF50;\n            color: #fff;\n            border-radius: 5px;\n            cursor: pointer;\n        }\n\n        .cta:hover {\n            background-color: #3e8e41;\n        }\n\n        @media (max-width: 768px) {\n            body {\n                padding: 0;\n            }\n            .hero {\n                width: 200px;\n                height: 200px;\n            }\n            .trainer-grid {\n                grid-template-columns: repeat(2, 1fr);\n            }\n            .class-schedule {\n                grid-template-columns: repeat(2, 1fr);\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "card:S",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:S",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "table:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "card:S",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C0_no_skill__task1.2__r1"
+}

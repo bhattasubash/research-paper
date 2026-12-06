@@ -1,0 +1,114 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1146,
+  "overflowDesktop": false,
+  "bodyBg": "#964b00",
+  "bodyColor": "#000000",
+  "bodyLum": 0.1151618434134632,
+  "bodyFont": "Lato, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Lato, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#964b00",
+  "heroHasGradient": true,
+  "ctaBg": null,
+  "cssVarCount": 3,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 5,
+  "brokenImages": 0,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 4,
+  "wordCount": 47,
+  "styleTextSample": "\n\n    :root {\n      --primary-color: #964B00; /* Warm brown */\n      --secondary-color: #F7D2C4; /* Light beige */\n      --font-family: 'Lato', sans-serif;\n    }\n\n    body {\n      font-family: var(--font-family);\n      background-color: var(--primary-color);\n      margin: 0;\n      padding: 0;\n    }\n\n    header {\n      background-image: linear-gradient(to bottom, var(--primary-color), var(--secondary-color));\n      padding: 20px;\n      text-align: center;\n    }\n\n    .offerings {\n      display: flex;\n      flex-wrap: wrap;\n      justify-content: space-between;\n      padding: 20px;\n    }\n\n    .drink-grid {\n      max-width: 300px;\n      margin: 10px;\n    }\n\n    img {\n      width: 100%;\n      height: 150px;\n      object-fit: cover;\n      border-radius: 10px;\n    }\n\n    footer {\n      background-color: var(--primary-color);\n      padding: 10px;\n      text-align: center;\n    }\n  ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "img:M",
+            "children": []
+          },
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "img:M",
+            "children": []
+          },
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:L",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "img:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C4a_self_sampled__task1.1__r2"
+}

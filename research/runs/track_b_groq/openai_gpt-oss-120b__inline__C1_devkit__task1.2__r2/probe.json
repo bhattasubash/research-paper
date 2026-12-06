@@ -1,0 +1,92 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1440,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f0eb",
+  "bodyColor": "#2e3a2b",
+  "bodyLum": 0.8773081221253907,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "h1FontSize": 40,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#2e3a2b",
+  "heroHasGradient": false,
+  "ctaBg": "#2e3a2b",
+  "cssVarCount": 22,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 4,
+  "imgCount": 3,
+  "wordCount": 168,
+  "styleTextSample": "\n\n:root{\n  /* Color tokens */\n  --c-bg: #F5F0EB;\n  --c-primary: #2E3A2B;\n  --c-accent: #A3B18A;\n  --c-text: #2E3A2B;\n  --c-muted: #7A7A7A;\n  --c-cta-bg: #2E3A2B;\n  --c-cta-hover:#3F4F3E;\n  /* Spacing tokens */\n  --s-4: .25rem;\n  --s-8: .5rem;\n  --s-12: .75rem;\n  --s-16: 1rem;\n  --s-24: 1.5rem;\n  --s-32: 2rem;\n  /* Typography */\n  --fs-base: 1rem;\n  --fs-lg: 1.25rem;\n  --fs-xl: 1.75rem;\n  --fs-hero: 2.5rem;\n  --fw-regular: 400;\n  --fw-medium: 500;\n  --fw-bold: 700;\n  /* Radii */\n  --r-sm: .4rem;\n  --r-md: .8rem;\n}\n*{\n  box-sizing:border-box;\n  margin:0;\n  padding:0;\n}\nhtml{\n  scroll-behavior:smooth;\n}\nbody{\n  font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n  line-height:1.6;\n  color:var(--c-text);\n  background:var(--c-bg);\n}\nimg,svg{\n  display:block;\n  max-width:100%;\n}\na{\n  color:inherit;\n  text-decoration:none;\n}\nbutton{\n  font:inherit;\n  cursor:pointer;\n}\n.container{\n  width:90%;\n  max-width:1200px;\n  margin:auto;\n  padding:var(--s-24) var(--s-8);\n}\nsection{\n  padding:var(--s-32) 0;\n}\nh1,h2,h3{\n  font-weight:var(--fw-bold);\n  line-height:1.2;\n}\nh1{\n  font-size:var(--fs-hero);\n}\nh2{\n  font-size:var(--fs-xl);\n}\nh3{\n  font-size:var(--fs-lg);\n}\np{\n  margin-top:var(--s-12);\n}\n.btn{\n  display:inline-block;\n  padding:var(--s-12) var(--s-24);\n  background:var(--c-cta-bg);\n  color:#fff;\n  border-radius:var(--r-sm);\n  font-weight:var(--fw-medium);\n  transition:background .3s;\n}\n.btn:hover{\n  background:var(--c-cta-hover);\n}\n.hero{\n  background:var(--c-primary);\n  color:#fff;\n  text-align:center;\n  padding:var(--s-32) var(--s-8);\n}\n.hero .btn{\n  background:#fff;\n  color:var(--c-primary);\n}\n.hero .btn:hover{\n  background:#eaeaea;\n}\n.value-props{\n  display:grid;\n  gap:var(--s-24);\n}\n@media(min-width:600px){\n  .value-props{\n    grid-template-columns:repeat(2,1fr);\n  }\n}\n@media(min-width:900px){\n  .value-props{\n    grid-template-columns:repeat(3,1fr);\n  }\n}\n.prop{\n  background:#fff;\n  border-radius:var(--r-md);\n  padding:var(--s-16);\n  text-align:center;\n  box-shadow:0 2px 6px rgba(0,0,0,.07);\n}\n.prop svg{\n  width:48px;\n  height:48px;\n  margin-bottom:var(--s-12);\n  fill:var(--c-accent);\n}\n.schedule{\n  background:#fff;\n  border-radius:var(--r-md);\n  padding:var(--s-16);\n  box-shadow:0 2px 6px rgba(0,0,0,.07);\n}\n.trainer-grid{\n  display:grid;\n  gap:var(--s-24);\n}\n@media(min-width:600px){\n  .trainer-grid{\n    grid-template-columns:repeat(2,1fr);\n  }\n}\n@media(min-width:900px){\n  .trainer-grid{\n    grid-template-columns:repeat(3,1fr);\n  }\n}\n.trainer-card{\n  background:#fff;\n  border-radius:var(--r-md);\n  padding:var(--s-16);\n  text-align:center;\n  box-shadow:0 2px 6px rgba(0,0,0,.07);\n}\n.trainer-card img{\n  width:96px;\n  height:96px;\n  border-radius:50%;\n  margin:auto;\n  object-fit:cover;\n  margin-bottom:var(--s-12);\n}\n.philosophy{\n  background:#fff;\n  border-radius:var(--r-md);\n  padding:var(--s-24);\n  box-shadow:0 2px 6px rgba(0,0,0,.07);\n  display:flex;\n  align-items:center;\n  gap:var(--s-24);\n}\n.philosophy svg{\n  width:64px;\n  height:64px;\n  flex-shrink:0;\n  fill:var(--c-primary);\n}\nfooter{\n  text-align:center;\n  padding:var(--s-24) var(--s-8);\n  font-size:.9rem;\n  color:var(--c-muted);\n}\n.sticky-cta{\n  position:fixed;\n  bottom:var(--s-16);\n  right:var(--s-16);\n  background:var(--c-cta-bg);\n  color:#fff;\n  padding:var(--s-12) var(--s-20);\n  border-radius:var(--r-sm);\n  box-shadow:0 4px 12px rgba(0,0,0,.15);\n  font-weight:var(--fw-medium);\n  z-index:1000;\n  transition:opacity .3s;\n}\n.sticky-cta.hidden{opacity:0;pointer-events:none;}\n/* Simple fade‑in on scroll */\n[data-fade]{\n  opacity:0;\n  transform:translateY:20px;\n  transition:opacity .6s ease-out, transform .6s ease-out;\n}\n[data-fade].visible{\n  opacity:1;\n  transform:translateY(0);\n}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "a:S",
+        "children": []
+      },
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "openai_gpt-oss-120b__inline__C1_devkit__task1.2__r2"
+}

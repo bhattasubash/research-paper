@@ -1,0 +1,41 @@
+{
+  "config_hash": "d107a88b7ed3",
+  "palette": {
+    "id": "midnight_teal_lime",
+    "polarity": "dark",
+    "canvas": "#0b191e",
+    "surface": "#132930",
+    "ink": "#ecf7f8",
+    "muted_ink": "#9dc4ca",
+    "accent": "#84cc16",
+    "border": "#224652",
+    "expected_palette_family": "dark_slate_or_obsidian"
+  },
+  "typography": {
+    "id": "monospace_technical",
+    "heading_stack": "'Consolas', 'Courier New', monospace",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', sans-serif",
+    "expected_font_group": "monospace_tech",
+    "notes": "Technical monospace headlines and numeric badges paired with crisp sans prose."
+  },
+  "hero_composition": {
+    "id": "left_rail_nav_workspace",
+    "description": "Persistent compact left navigation rail (desktop) paired with main scrolling content canvas on the right."
+  },
+  "section_rhythm": {
+    "id": "numbered_hairline_rows",
+    "description": "Numbered (01, 02, 03...) horizontal hairline-divided bands without boxed SaaS card grids."
+  },
+  "corner_geometry": {
+    "id": "brutalist_ink_offset",
+    "radius_px": 2,
+    "description": "2px corners with 2px solid high-contrast ink borders and crisp 4px solid offset shadow."
+  },
+  "signature_element": {
+    "id": "split_comparison_matrix",
+    "description": "An interactive side-by-side comparison or audience-role switcher updating visible recommendations."
+  },
+  "seed": 4054,
+  "pool_size": 19825,
+  "task_tier": "tier1"
+}

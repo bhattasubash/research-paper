@@ -1,0 +1,41 @@
+{
+  "config_hash": "a840f1e4fda2",
+  "palette": {
+    "id": "warm_sand_forest",
+    "polarity": "warm_light",
+    "canvas": "#f5f1e8",
+    "surface": "#fcfaf5",
+    "ink": "#1b241d",
+    "muted_ink": "#49544b",
+    "accent": "#1b4332",
+    "border": "#d6cfc0",
+    "expected_palette_family": "warm_cream_beige"
+  },
+  "typography": {
+    "id": "editorial_serif",
+    "heading_stack": "'Georgia', 'Palatino Linotype', 'Times New Roman', serif",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "High-contrast serif display headlines paired with clean sans body text."
+  },
+  "hero_composition": {
+    "id": "full_bleed_typographic_poster",
+    "description": "Full-width typographic poster header with oversized display headline, inline metrics strip, and single primary action."
+  },
+  "section_rhythm": {
+    "id": "alternating_tonal_bands",
+    "description": "Alternating full-width canvas and surface tonal bands separating content chapters cleanly."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "live_status_schedule_card",
+    "description": "A live status, hours, or availability panel with interactive day/mode switcher."
+  },
+  "seed": 11177,
+  "pool_size": 19825,
+  "task_tier": "tier1"
+}

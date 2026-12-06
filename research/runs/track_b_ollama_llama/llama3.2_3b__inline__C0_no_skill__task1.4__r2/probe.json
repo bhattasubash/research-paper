@@ -1,0 +1,75 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1550,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 36,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f2f2f2",
+  "heroHasGradient": true,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 5,
+  "brokenImages": 0,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 61,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f2f2f2;\n        }\n\n        .container {\n            max-width: 1200px;\n            margin: 40px auto;\n            display: flex;\n            flex-direction: column;\n        }\n\n        /* Hero Section */\n        .hero {\n            height: 600px;\n            background-image: linear-gradient(to bottom, #3498db, #2ecc71);\n            color: #ffffff;\n            padding: 80px;\n            text-align: center;\n        }\n        .hero h1 {\n            font-size: 36px;\n            margin-bottom: 20px;\n        }\n        .hero p {\n            font-size: 18px;\n            margin-bottom: 40px;\n        }\n\n        /* Quick Links Panel */\n        .quick-links {\n            background-color: #ffffff;\n            padding: 20px;\n            border-bottom: 1px solid #ddd;\n        }\n        .quick-links ul {\n            list-style: none;\n            margin: 0;\n            padding: 0;\n        }\n        .quick-links li {\n            display: inline-block;\n            margin-right: 20px;\n        }\n        .quick-links a {\n            text-decoration: none;\n            color: #3498db;\n        }\n\n        /* Programs & Resources Section */\n        .programs-resources {\n            background-color: #ffffff;\n            padding: 40px;\n            border-bottom: 1px solid #ddd;\n        }\n        .programs-resources h2 {\n            font-size: 24px;\n            margin-bottom: 20px;\n        }\n        .programs-resources p {\n            font-size: 18px;\n            margin-bottom: 40px;\n        }\n\n        /* Alumni & Giving Section */\n        .alumni-giving {\n            background-color: #ffffff;\n            padding: 40px;\n            border-bottom: 1px solid #ddd;\n        }\n        .alumni-giving h2 {\n            font-size: 24px;\n            margin-bottom: 20px;\n        }\n        .alumni-giving p {\n            font-size: 18px;\n            margin-bottom: 40px;\n        }\n\n        /* Parent Resource Center */\n        .parent-resource-center {\n            background-color: #ffffff;\n            padding: 40px;\n            border-bottom: 1px solid #ddd;\n        }\n        .parent-resource-center h2 {\n            font-size: 24px;\n            margin-bottom: 20px;\n        }\n        .parent-resource-center p {\n            font-size: 18px;\n            margin-bottom: 40px;\n        }\n\n        /* JavaScript */\n        <script>\n            // Quick Links Panel\n            const quickLinks = document.querySelectorAll('.quick-links li');\n\n            quickLinks.forEach((link) => {\n                link.addEventListener('click', () => {\n                    console.log(`Clicked on ${link.textContent}`);\n                });\n            });\n\n            // Hero Section Scroll Event\n            const heroSection = document.querySelector('.hero');\n            window.addEventListener('scroll', () => {\n                if (window.scrollY > 300) {\n                    heroSection.classList.add('active');\n                } else {\n                    heroSection.classList.remove('active');\n                }\n            });\n        </script>\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C0_no_skill__task1.4__r2"
+}

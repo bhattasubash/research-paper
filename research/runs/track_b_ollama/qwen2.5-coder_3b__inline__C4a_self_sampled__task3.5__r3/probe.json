@@ -1,0 +1,63 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#0c2c54",
+  "bodyColor": "#ffffff",
+  "bodyLum": 0.02519620079241433,
+  "bodyFont": "Arial, \"Helvetica Neue\", Arial, Helvetica, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#0c2c54",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 5,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 2,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 21,
+  "styleTextSample": "\n\n        :root {\n            --primary-color: #0c2c54;\n            --secondary-color: #f8f9fa;\n            --accent-color: #d9381e;\n            --header-font: 'Georgia', 'Times New Roman', serif;\n            --body-font: Arial, 'Helvetica Neue', Arial, Helvetica, sans-serif;\n        }\n        body {\n            margin: 0;\n            font-family: var(--body-font);\n            background-color: var(--primary-color);\n            color: #ffffff;\n        }\n        .hero-section {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            height: 50vh;\n            padding: 2rem;\n        }\n        .left-column {\n            width: 45%;\n        }\n        .right-column {\n            width: 45%;\n        }\n        h1 {\n            font-family: var(--header-font);\n            font-size: 3rem;\n            margin-bottom: 1rem;\n        }\n        p {\n            font-size: 1.2rem;\n            line-height: 1.6;\n        }\n        .dashboard-widget {\n            height: 300px;\n            background-color: #ffffff;\n            border-radius: 8px;\n            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);\n            padding: 2rem;\n        }\n        @media (max-width: 768px) {\n            .hero-section {\n                flex-direction: column-reverse;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task3.5__r3"
+}

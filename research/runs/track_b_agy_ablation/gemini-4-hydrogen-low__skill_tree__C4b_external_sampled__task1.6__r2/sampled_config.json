@@ -1,0 +1,41 @@
+{
+  "config_hash": "d7f9525a1c9b",
+  "palette": {
+    "id": "sunlit_ochre_terracotta",
+    "polarity": "warm_light",
+    "canvas": "#fbf3e4",
+    "surface": "#fffaf0",
+    "ink": "#2a1810",
+    "muted_ink": "#5e4337",
+    "accent": "#c2410c",
+    "border": "#e6d2b5",
+    "expected_palette_family": "warm_cream_beige"
+  },
+  "typography": {
+    "id": "high_contrast_classic",
+    "heading_stack": "'Baskerville', 'Book Antiqua', 'Georgia', serif",
+    "body_stack": "'Georgia', 'Times New Roman', serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "All-serif classical literary typography with generous line height."
+  },
+  "hero_composition": {
+    "id": "full_bleed_typographic_poster",
+    "description": "Full-width typographic poster header with oversized display headline, inline metrics strip, and single primary action."
+  },
+  "section_rhythm": {
+    "id": "tabbed_filtered_directory",
+    "description": "Compact interactive tabbed/filtered directory allowing instant switching across offerings or audience views."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "split_comparison_matrix",
+    "description": "An interactive side-by-side comparison or audience-role switcher updating visible recommendations."
+  },
+  "seed": 1915,
+  "pool_size": 19825,
+  "task_tier": "tier1"
+}

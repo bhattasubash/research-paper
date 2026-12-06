@@ -1,0 +1,90 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1162,
+  "overflowDesktop": false,
+  "bodyBg": "#f8fafc",
+  "bodyColor": "#0f172a",
+  "bodyLum": 0.9535594780808019,
+  "bodyFont": "system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "h1FontSize": 36,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 22,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 24,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 35,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 7,
+  "imgCount": 0,
+  "wordCount": 188,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #f8fafc;\n      --bg-surface: #ffffff;\n      --bg-subtle: #f1f5f9;\n      --text-primary: #0f172a;\n      --text-secondary: #334155;\n      --text-muted: #475569;\n      --brand-primary: #14332a;\n      --brand-primary-hover: #0d241d;\n      --brand-accent: #b45309;\n      --brand-accent-bg: #fffbeb;\n      --border-color: #cbd5e1;\n      --success: #15803d;\n      --success-bg: #dcfce7;\n      --warning: #b45309;\n      --warning-bg: #fef3c7;\n      --danger: #b91c1c;\n      --danger-bg: #fee2e2;\n      --focus-ring: #2563eb;\n      --radius-md: 10px;\n      --radius-lg: 14px;\n      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);\n      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.1);\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    body {\n      margin: 0;\n      font-family: system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n      background-color: var(--bg-canvas);\n      color: var(--text-primary);\n      line-height: 1.5;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    /* Accessibility: Skip Link & Focus */\n    .skip-link {\n      position: absolute;\n      top: -100px;\n      left: 16px;\n      background: var(--brand-primary);\n      color: #ffffff;\n      padding: 12px 18px;\n      border-radius: var(--radius-md);\n      font-weight: 700;\n      z-index: 1000;\n      text-decoration: none;\n    }\n    .skip-link:focus {\n      top: 16px;\n    }\n\n    :focus-visible {\n      outline: 3px solid var(--focus-ring);\n      outline-offset: 2px;\n    }\n\n    @media (prefers-reduced-motion: reduce) {\n      *, *::before, *::after {\n        animation-duration: 0.01ms !important;\n        transition-duration: 0.01ms !important;\n      }\n    }\n\n    /* Layout Helpers */\n    .container {\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0 16px;\n    }\n\n    /* Header */\n    .site-header {\n      background: var(--bg-surface);\n      border-bottom: 1px solid var(--border-color);\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n\n    .header-inner {\n      display: flex;\n      flex-wrap: wrap;\n      align-items: center;\n      justify-content: space-between;\n      gap: 12px;\n      padding: 12px 0;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      text-decoration: none;\n      color: var(--brand-primary);\n      font-weight: 800;\n      font-size: 1.35rem;\n      letter-spacing: -0.02em;\n    }\n\n    .brand-badge {\n      font-size: 0.75rem;\n      font-weight: 700;\n      background: var(--bg-subtle);\n      color: var(--text-secondary);\n      padding: 3px 8px;\n      border-radius: 999px;\n      border: 1px solid var(--border-color);\n    }\n\n    /* Role Switcher */\n    .role-switcher {\n      display: flex;\n      background: var(--bg-subtle);\n      padding: 4px;\n      border-radius: var(--radius-md);\n      border: 1px solid var(--border-color);\n      gap: 4px;\n    }\n\n    .role-btn {\n      min-height: 44px;\n      padding: 8px 14px;\n      border: none;\n      background: transparent;\n      color: var(--text-secondary);\n      font-weight: 600;\n      font-size: 0.92rem;\n      border-radius: 7px;\n      cursor: pointer;\n      transition: background 0.15s ease, color 0.15s ease;\n    }\n\n    .role-btn[aria-selected=\"true\"] {\n      background: var(--brand-primary);\n      color: #ffffff;\n    }\n\n    .header-actions {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n    }\n\n    .btn {\n      min-height: 44px;\n      padding: 10px 16px;\n      border-radius: var(--radius-md);\n      font-weight: 600;\n      font-size: 0.95rem;\n      cursor: pointer;\n      border: 1px solid transparent;\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 8px;\n      text-decoration: none;\n    }\n\n    .btn-primary {\n      background: var(--brand-primary);\n      color: #ffffff;\n    }\n    .btn-primary:hover {\n      background: var(--brand-primary-hover);\n    }\n\n    .btn-secondary {\n      background: var(--bg-surface);\n      color: var(--text-primary);\n      border-color: var(--border-color);\n    }\n    .btn-secondary:hover {\n      background: var(--bg-subtle);\n    }\n\n    .btn-accent {\n      background: var(--brand-accent);\n      color: #ffffff;\n    }\n\n    .btn-sm {\n      min-height: 44px;\n      padding: 8px 12px;\n      font-size: 0.88rem;\n    }\n\n    /* Hero Banner */\n    .hero {\n      background: var(--brand-primary);\n      color: #ffffff;\n      padding: 32px 0;\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1fr;\n      gap: 20px;\n      align-items: center;\n    }\n\n    @media (min-width: 768px) {\n      .hero-grid {\n        grid-template-columns: 1.5fr 1fr;\n      }\n    }\n\n    .hero h1 {\n      margin: 0 0 10px;\n      font-size: clamp(1.6rem, 3vw, 2.25rem);\n      line-height: 1.2;\n    }\n\n    .hero p {\n      margin: 0;\n      color: #e2e8f0;\n      font-size: 1.05rem;\n      max-width: 60ch;\n    }\n\n    .trust-strip {\n      display: grid;\n      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));\n      gap: 10px;\n      background: rgba(255, 255, 255, 0.1);\n      padding: 14px;\n      border-radius: var(--radius-lg);\n      border: 1px solid rgba(255, 255, 255, 0.2);\n    }\n\n    .trust-item strong {\n      display: block;\n      font-size: 1.15rem;\n      color: #ffffff;\n    }\n\n    .trust-item span {\n      font-size: 0.85rem;\n      color: #cbd5e1;\n    }\n\n    /* Main Workspace */\n    main {\n      padding: 28px 0 64px;\n    }\n\n    .panel[hidden] {\n      display: none;\n    }\n\n    .section-header {\n      display: flex;\n      flex-wrap: wrap;\n      justify-content: space-between;\n      align-items: center;\n      gap: 12px;\n      margin-bottom: 20px;\n    }\n\n    .section-header h2 {\n      margin: 0;\n      font-size: 1.45rem;\n    }\n\n    /* Customer Controls */\n    .search-filter-bar {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n      margin-bottom: 24px;\n      background: var(--bg-surface);\n      padding: 14px;\n      border-radius: var(--radius-lg);\n      border:",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "a:S",
+        "children": []
+      },
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 2,
+  "functionalInteractionRate": 0.3333333333333333,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C3a_narrow_cream_ban__task1.6__r3"
+}

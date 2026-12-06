@@ -1,0 +1,84 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1021,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f4",
+  "bodyColor": "#2a2d37",
+  "bodyLum": 0.9046611743911496,
+  "bodyFont": "Georgia, \"Times New Roman\", serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f4f4f4",
+  "heroHasGradient": false,
+  "ctaBg": "#6ec19c",
+  "cssVarCount": 5,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 5,
+  "brokenImages": 3,
+  "interactiveCount": 3,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 148,
+  "styleTextSample": "\n\n        :root {\n            --primary-color: #20354c;\n            --secondary-color: #6ec19c;\n            --accent-color: #3498db;\n            --text-color: #2a2d37;\n            --background-color: #f4f4f4;\n        }\n        \n        body {\n            font-family: 'Georgia', 'Times New Roman', serif;\n            background-color: var(--background-color);\n            color: var(--text-color);\n            margin: 0;\n            padding: 0;\n        }\n\n        header {\n            background-image: url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 90\"><path d=\"M1440,90H0V0L1440,90Z\" fill=\"#20354c\"/></svg>');\n            background-size: cover;\n            color: white;\n            text-align: center;\n            padding: 30px 0;\n        }\n\n        nav {\n            display: flex;\n            justify-content: space-around;\n            background-color: #6ec19c;\n            padding: 10px 0;\n        }\n\n        main {\n            margin: 20px auto;\n            max-width: 1440px;\n        }\n\n        section {\n            border-bottom: 1.5px solid var(--accent-color);\n            padding: 20px 0;\n        }\n\n        h1, h2 {\n            font-family: 'Georgia', 'Times New Roman', serif;\n        }\n\n        p {\n            font-family: sans-serif;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 3,
+  "interactiveChangedDom": 3,
+  "functionalInteractionRate": 1,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task3.8__r3"
+}

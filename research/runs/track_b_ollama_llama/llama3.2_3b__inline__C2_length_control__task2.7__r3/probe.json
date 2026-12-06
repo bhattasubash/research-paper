@@ -1,0 +1,86 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "\"Times New Roman\"",
+  "bodyFontSize": 16,
+  "h1Font": "\"Times New Roman\"",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 2,
+    "main": 0,
+    "footer": 0,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 13,
+  "styleTextSample": "",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:S",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nav:M",
+        "children": [
+          {
+            "label": "ul:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:S",
+        "children": [
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C2_length_control__task2.7__r3"
+}

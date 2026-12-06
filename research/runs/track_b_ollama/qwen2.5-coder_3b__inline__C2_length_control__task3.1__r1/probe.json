@@ -1,0 +1,67 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f4f4f9",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 5,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 38,
+  "styleTextSample": "\n\n        body { font-family: Arial, sans-serif; background-color: #f4f4f9; margin: 0; padding: 0; }\n        .container { max-width: 1200px; margin: auto; padding: 20px; }\n        h1, h2, p { color: #333; text-align: center; }\n        input[type=\"date\"], input[type=\"time\"] { width: 100%; padding: 10px; margin-bottom: 15px; box-sizing: border-box; }\n        button { background-color: #28a745; color: white; padding: 10px 20px; cursor: pointer; }\n        table, th, td { border-collapse: collapse; width: 100%; margin-bottom: 20px; text-align: left; }\n        th, td { padding: 8px; background-color: #f2f2f2; }\n        .success { color: green; }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "form:M",
+            "children": []
+          },
+          {
+            "label": "table:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "qwen2.5-coder_3b__inline__C2_length_control__task3.1__r1"
+}

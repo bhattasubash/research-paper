@@ -1,0 +1,89 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2821,
+  "overflowDesktop": false,
+  "bodyBg": "#edf7f1",
+  "bodyColor": "#10281d",
+  "bodyLum": 0.9087692719844004,
+  "bodyFont": "\"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Palatino Linotype\", \"Times New Roman\", serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#edf7f1",
+  "heroHasGradient": false,
+  "ctaBg": "#edf7f1",
+  "cssVarCount": 10,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 5,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 436,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #edf7f1;\n      --bg-surface: #ffffff;\n      --text-ink: #10281d;\n      --text-muted: #335443;\n      --accent: #15803d;\n      --accent-hover: #116631;\n      --border: #bfe0cc;\n      --font-heading: 'Georgia', 'Palatino Linotype', 'Times New Roman', serif;\n      --font-body: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;\n      --radius: 20px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      padding: 0;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      font-size: 16px;\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n    }\n\n    h1, h2, h3, h4 {\n      font-family: var(--font-heading);\n      color: var(--text-ink);\n      margin-top: 0;\n      line-height: 1.2;\n      font-weight: 700;\n    }\n\n    p {\n      margin-top: 0;\n      color: var(--text-muted);\n    }\n\n    a {\n      color: var(--accent);\n      text-decoration: none;\n    }\n\n    a:hover, a:focus-visible {\n      text-decoration: underline;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Alternating Tonal Bands */\n    .band-canvas {\n      background-color: var(--bg-canvas);\n      padding: 64px 0;\n    }\n\n    .band-surface {\n      background-color: var(--bg-surface);\n      padding: 64px 0;\n    }\n\n    /* Header */\n    .site-header {\n      background-color: var(--bg-canvas);\n      padding: 20px 0;\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 20px;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      font-family: var(--font-heading);\n      font-size: 1.25rem;\n      font-weight: 700;\n      color: var(--text-ink);\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 24px;\n      flex-wrap: wrap;\n    }\n\n    .nav-links a {\n      color: var(--text-ink);\n      font-weight: 600;\n      font-size: 0.95rem;\n    }\n\n    .btn-primary {\n      display: inline-block;\n      background-color: var(--accent);\n      color: #ffffff;\n      font-family: var(--font-body);\n      font-weight: 600;\n      font-size: 0.95rem;\n      padding: 12px 22px;\n      border-radius: var(--radius);\n      border: none;\n      cursor: pointer;\n      transition: background-color 0.15s ease;\n    }\n\n    .btn-primary:hover, .btn-primary:focus-visible {\n      background-color: var(--accent-hover);\n      text-decoration: none;\n    }\n\n    .btn-secondary {\n      display: inline-block;\n      background-color: var(--bg-surface);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      font-weight: 600;\n      font-size: 0.95rem;\n      padding: 12px 22px;\n      border-radius: var(--radius);\n      border: none;\n      cursor: pointer;\n    }\n\n    .btn-secondary:hover, .btn-secondary:focus-visible {\n      background-color: #dff0e6;\n      text-decoration: none;\n    }\n\n    /* Interactive Top Utility Hero */\n    .hero-band {\n      padding: 32px 0 64px;\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.05fr 0.95fr;\n      gap: 40px;\n      align-items: start;\n    }\n\n    .eyebrow {\n      display: inline-block;\n      font-size: 0.85rem;\n      font-weight: 700;\n      text-transform: uppercase;\n      letter-spacing: 0.06em;\n      color: var(--accent);\n      margin-bottom: 14px;\n    }\n\n    .hero-title {\n      font-size: clamp(2rem, 3.6vw, 3rem);\n      margin-bottom: 18px;\n    }\n\n    .hero-lead {\n      font-size: 1.1rem;\n      margin-bottom: 24px;\n      max-width: 56ch;\n    }\n\n    .trust-strip {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n      margin-bottom: 28px;\n    }\n\n    .trust-pill {\n      background-color: var(--bg-surface);\n      color: var(--text-ink);\n      padding: 8px 14px;\n      border-radius: var(--radius);\n      font-size: 0.85rem;\n      font-weight: 600;\n    }\n\n    .hero-actions {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n      align-items: center;\n    }\n\n    /* Interactive Estimator Widget */\n    .estimator-card {\n      background-color: var(--bg-surface);\n      border-radius: var(--radius);\n      padding: 28px;\n    }\n\n    .estimator-header {\n      margin-bottom: 20px;\n    }\n\n    .estimator-header h2 {\n      font-size: 1.4rem;\n      margin-bottom: 6px;\n    }\n\n    .estimator-header p {\n      font-size: 0.92rem;\n      margin-bottom: 0;\n    }\n\n    .control-group {\n      margin-bottom: 18px;\n    }\n\n    .control-label-row {\n      display: flex;\n      justify-content: space-between;\n      align-items: baseline;\n      margin-bottom: 6px;\n      font-weight: 600;\n      font-size: 0.92rem;\n      color: var(--text-ink);\n    }\n\n    .control-value {\n      color: var(--accent);\n      font-weight: 700;\n    }\n\n    input[type=\"range\"] {\n      width: 100%;\n      accent-color: var(--accent);\n      cursor: pointer;\n    }\n\n    select {\n      width: 100%;\n      padding: 10px 14px;\n      border-radius: 12px;\n      border: 1px solid var(--border);\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      font-size: 0.95rem;\n      font-weight: 600;\n    }\n\n    .mode-toggle {\n      display: grid;\n      grid-template-columns: 1fr 1fr;\n      gap: 8px;\n      background-color: var(--bg-canvas);\n      padding: 6px;\n      border-radius: 14px;\n    }\n\n    .mode-btn {\n      border: none;\n      background: transparent;\n      color: var(--text-muted);\n      font-family: var(--font-body);\n      font-weight: 600;\n      font-size: 0.85rem;\n      padding: 8px 10px;\n      border-radius: 10px;\n      cursor: pointer;\n      transition: background-color 0.15s ease, color 0.15s ease;\n    }\n\n    .mode-btn.active {\n      background-color: var(--bg-surface);\n      color: var(--text-ink);\n    }\n\n    .estimator-results {\n      backg",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 5,
+  "interactiveChangedDom": 4,
+  "functionalInteractionRate": 0.8,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C4b_external_sampled__task2.6__r1"
+}

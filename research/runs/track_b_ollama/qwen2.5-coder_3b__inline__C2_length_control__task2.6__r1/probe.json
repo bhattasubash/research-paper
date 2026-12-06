@@ -1,0 +1,119 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 927,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#3c78b2",
+  "heroHasGradient": false,
+  "ctaBg": "#3c78b2",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 4,
+  "brokenImages": 0,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 75,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            line-height: 1.6;\n            background-color: #f4f4f9;\n        }\n        header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            background-color: #3c78b2;\n            color: white;\n            padding: 10px 20px;\n        }\n        nav ul {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n        }\n        nav ul li {\n            margin-left: 20px;\n        }\n        nav ul li a {\n            color: white;\n            text-decoration: none;\n        }\n        .hero {\n            background-image: url('https://via.placeholder.com/1920x480?text=AI%20Cancer%20Detection');\n            background-size: cover;\n            height: 400px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            color: white;\n        }\n        .hero h1 {\n            font-size: 3rem;\n        }\n        .hero p {\n            max-width: 600px;\n            text-align: center;\n            margin-bottom: 50px;\n        }\n        .main-content {\n            padding: 40px;\n        }\n        .testimonials {\n            background-color: #fff;\n            padding: 30px;\n            border-radius: 8px;\n        }\n        .testimonial {\n            margin-bottom: 20px;\n        }\n        .testimonial p {\n            margin-bottom: 5px;\n        }\n        footer {\n            background-color: #3c78b2;\n            color: white;\n            text-align: center;\n            padding: 10px 20px;\n            position: fixed;\n            width: 100%;\n            bottom: 0;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 5,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "qwen2.5-coder_3b__inline__C2_length_control__task2.6__r1"
+}

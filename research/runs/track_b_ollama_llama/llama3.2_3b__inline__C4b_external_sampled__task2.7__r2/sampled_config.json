@@ -1,0 +1,41 @@
+{
+  "config_hash": "0f060c6d7980",
+  "palette": {
+    "id": "crisp_white_vermilion",
+    "polarity": "crisp_light",
+    "canvas": "#ffffff",
+    "surface": "#f8fafc",
+    "ink": "#0f172a",
+    "muted_ink": "#475569",
+    "accent": "#d9381e",
+    "border": "#cbd5e1",
+    "expected_palette_family": "pure_white_tokenized"
+  },
+  "typography": {
+    "id": "monospace_technical",
+    "heading_stack": "'Consolas', 'Courier New', monospace",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', sans-serif",
+    "expected_font_group": "monospace_tech",
+    "notes": "Technical monospace headlines and numeric badges paired with crisp sans prose."
+  },
+  "hero_composition": {
+    "id": "staggered_two_column_pullquote",
+    "description": "Staggered two-column editorial header combining mission lead, bold pull-quote callout, and custom inline SVG visual."
+  },
+  "section_rhythm": {
+    "id": "sticky_narrative_split",
+    "description": "Asymmetric two-column layout with sticky summary/controls column beside scrollable detail blocks."
+  },
+  "corner_geometry": {
+    "id": "brutalist_ink_offset",
+    "radius_px": 2,
+    "description": "2px corners with 2px solid high-contrast ink borders and crisp 4px solid offset shadow."
+  },
+  "signature_element": {
+    "id": "live_status_schedule_card",
+    "description": "A live status, hours, or availability panel with interactive day/mode switcher."
+  },
+  "seed": 5000,
+  "pool_size": 19825,
+  "task_tier": "tier2"
+}

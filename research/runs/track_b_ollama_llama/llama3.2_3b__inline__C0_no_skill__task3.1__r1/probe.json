@@ -1,0 +1,71 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f2f2f2",
+  "heroHasGradient": false,
+  "ctaBg": "#4caf50",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 3,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 8,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: Arial, sans-serif;\n            background-color: #f2f2f2;\n            padding: 20px;\n        }\n\n        /* Table Thumbnails */\n        .table-thumnail {\n            width: 150px;\n            height: 100px;\n            margin: 10px;\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n\n        /* Search Bar */\n        .search-bar {\n            width: 300px;\n            height: 40px;\n            margin: 20px;\n            padding: 10px;\n            border: none;\n            border-radius: 5px;\n            background-color: #ccc;\n            color: #333;\n        }\n\n        /* Call-to-Action Button */\n        .cta-button {\n            width: 150px;\n            height: 40px;\n            margin: 20px;\n            padding: 10px;\n            border: none;\n            border-radius: 5px;\n            background-color: #4CAF50;\n            color: #fff;\n            cursor: pointer;\n        }\n\n        /* Table Details */\n        .table-details {\n            font-size: 18px;\n            margin-bottom: 20px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "h1:S",
+        "children": []
+      },
+      {
+        "label": "p:S",
+        "children": []
+      },
+      {
+        "label": "form:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C0_no_skill__task3.1__r1"
+}

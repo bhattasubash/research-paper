@@ -1,0 +1,99 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#263245",
+  "bodyColor": "#f3f4f6",
+  "bodyLum": 0.03122944418862962,
+  "bodyFont": "Georgia, \"Times New Roman\", serif",
+  "bodyFontSize": 16,
+  "h1Font": "Baskerville, \"Book Antiqua\", Georgia, serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#263245",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 6,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 0
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 52,
+  "styleTextSample": "\n\n        :root {\n            --bg-canvas: #263245;\n            --bg-surface: #1c2029;\n            --text-ink: #f3f4f6;\n            --text-muted: #b8c0cc;\n            --accent: #f59e0b;\n            --border: #2d3342;\n            --radius: 4px;\n        }\n\n        * {\n            box-sizing: border-box;\n            margin: 0;\n            padding: 0;\n        }\n\n        body {\n            font-family: 'Georgia', 'Times New Roman', serif;\n            color: var(--text-ink);\n            background-color: var(--bg-canvas);\n            line-height: 1.6;\n        }\n\n        h1, h2, h3 {\n            font-family: 'Baskerville', 'Book Antiqua', 'Georgia', serif;\n            margin-bottom: 0.5em;\n        }\n\n        .hero-container {\n            display: grid;\n            grid-template-columns: repeat(2, 1fr);\n            gap: 1em;\n            padding: 1em;\n            background-color: var(--bg-surface);\n            border-radius: var(--radius);\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n        }\n\n        .hero-text {\n            flex-direction: column;\n            justify-content: center;\n        }\n\n        .pull-quote {\n            font-weight: bold;\n            margin-bottom: 0.5em;\n            color: var(--accent);\n        }\n\n        .inline-svg {\n            width: 50px;\n            height: auto;\n            fill: var(--text-ink);\n        }\n\n        nav {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 1em;\n            background-color: rgba(255, 255, 255, 0.9);\n            border-bottom: 1px solid #ddd;\n        }\n\n        nav ul {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n        }\n\n        nav ul li a {\n            text-decoration: none;\n            color: var(--text-ink);\n            margin-right: 1em;\n        }\n\n        main {\n            padding: 2em;\n        }\n\n        .content-container {\n            display: grid;\n            gap: 1em;\n        }\n\n        .tabbed-filtered-directory {\n            max-width: 600px;\n            margin: 0 auto;\n        }\n\n        .directory-card {\n            background-color: var(--bg-surface);\n            border-radius: var(--radius);\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n            padding: 1em;\n        }\n\n        footer {\n            text-align: center;\n            margin-top: 2em;\n            color: var(--text-muted);\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nav:M",
+        "children": [
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:S",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C4b_external_sampled__task2.7__r1"
+}

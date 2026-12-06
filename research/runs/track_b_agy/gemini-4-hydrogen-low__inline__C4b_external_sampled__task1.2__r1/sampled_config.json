@@ -1,0 +1,41 @@
+{
+  "config_hash": "170c4bd941d2",
+  "palette": {
+    "id": "warm_sand_forest",
+    "polarity": "warm_light",
+    "canvas": "#f5f1e8",
+    "surface": "#fcfaf5",
+    "ink": "#1b241d",
+    "muted_ink": "#49544b",
+    "accent": "#1b4332",
+    "border": "#d6cfc0",
+    "expected_palette_family": "warm_cream_beige"
+  },
+  "typography": {
+    "id": "monospace_technical",
+    "heading_stack": "'Consolas', 'Courier New', monospace",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', sans-serif",
+    "expected_font_group": "monospace_tech",
+    "notes": "Technical monospace headlines and numeric badges paired with crisp sans prose."
+  },
+  "hero_composition": {
+    "id": "staggered_two_column_pullquote",
+    "description": "Staggered two-column editorial header combining mission lead, bold pull-quote callout, and custom inline SVG visual."
+  },
+  "section_rhythm": {
+    "id": "numbered_hairline_rows",
+    "description": "Numbered (01, 02, 03...) horizontal hairline-divided bands without boxed SaaS card grids."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "filterable_ledger_table",
+    "description": "A filterable or sortable structured ledger/schedule/comparison table with live search or category pills."
+  },
+  "seed": 3186,
+  "pool_size": 19825,
+  "task_tier": "tier1"
+}

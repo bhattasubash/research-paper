@@ -1,0 +1,81 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1593,
+  "overflowDesktop": false,
+  "bodyBg": "#faf8f4",
+  "bodyColor": "#1c1917",
+  "bodyLum": 0.9399045046849207,
+  "bodyFont": "\"Segoe UI\", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 17,
+  "h1Font": "Georgia, \"Palatino Linotype\", \"Book Antiqua\", serif",
+  "h1FontSize": 54.4,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#faf8f4",
+  "heroHasGradient": false,
+  "ctaBg": "#faf8f4",
+  "cssVarCount": 16,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 40,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 35,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 283,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #faf8f4;\n      --bg-surface: #f1ece2;\n      --bg-card: #ffffff;\n      --ink-primary: #1c1917;\n      --ink-secondary: #57534e;\n      --ink-muted: #6b6560;\n      --accent-terracotta: #b4432c;\n      --accent-terracotta-hover: #963521;\n      --accent-sage: #2f523a;\n      --accent-sage-bg: #eef4f0;\n      --border-hairline: #dfd8cc;\n      --border-strong: #bfb5a4;\n      --font-display: 'Georgia', 'Palatino Linotype', 'Book Antiqua', serif;\n      --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;\n      --radius: 2px;\n      --max-width: 1180px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      padding: 0;\n      background-color: var(--bg-canvas);\n      color: var(--ink-primary);\n      font-family: var(--font-sans);\n      font-size: 17px;\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n    }\n\n    h1, h2, h3, h4 {\n      font-family: var(--font-display);\n      font-weight: 400;\n      line-height: 1.2;\n      margin: 0 0 0.75rem 0;\n      color: var(--ink-primary);\n    }\n\n    p {\n      margin: 0 0 1rem 0;\n    }\n\n    button, input, select, textarea {\n      font-family: inherit;\n      font-size: inherit;\n    }\n\n    .container {\n      width: 100%;\n      max-width: var(--max-width);\n      margin: 0 auto;\n      padding: 0 1.5rem;\n    }\n\n    /* Top Utility & Navigation Bar */\n    .site-header {\n      border-bottom: 1px solid var(--border-hairline);\n      background-color: var(--bg-canvas);\n      position: sticky;\n      top: 0;\n      z-index: 40;\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 1rem;\n      padding: 1rem 0;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      display: flex;\n      flex-direction: column;\n      text-decoration: none;\n      color: var(--ink-primary);\n    }\n\n    .brand-name {\n      font-family: var(--font-display);\n      font-size: 1.5rem;\n      letter-spacing: 0.04em;\n      text-transform: uppercase;\n    }\n\n    .brand-sub {\n      font-size: 0.8rem;\n      color: var(--ink-secondary);\n      letter-spacing: 0.06em;\n      text-transform: uppercase;\n    }\n\n    .nav-actions {\n      display: flex;\n      align-items: center;\n      gap: 1rem;\n      flex-wrap: wrap;\n    }\n\n    .nav-link {\n      color: var(--ink-primary);\n      text-decoration: none;\n      font-size: 0.95rem;\n      padding: 0.4rem 0.25rem;\n      border-bottom: 1px solid transparent;\n    }\n\n    .nav-link:hover, .nav-link:focus-visible {\n      border-bottom-color: var(--accent-terracotta);\n    }\n\n    .mode-toggle {\n      background: var(--bg-surface);\n      border: 1px solid var(--border-strong);\n      color: var(--ink-primary);\n      padding: 0.5rem 0.9rem;\n      border-radius: var(--radius);\n      cursor: pointer;\n      font-size: 0.9rem;\n      font-weight: 600;\n    }\n\n    .mode-toggle:hover {\n      background: #e6dfd2;\n    }\n\n    .mode-toggle[aria-pressed=\"true\"] {\n      background: var(--ink-primary);\n      color: var(--bg-canvas);\n      border-color: var(--ink-primary);\n    }\n\n    /* Hero Asymmetric 7:5 Split */\n    .hero {\n      padding: 3rem 0 3.5rem;\n      border-bottom: 1px solid var(--border-hairline);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 7fr 5fr;\n      gap: 3rem;\n      align-items: start;\n    }\n\n    .eyebrow {\n      font-size: 0.85rem;\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      color: var(--accent-terracotta);\n      font-weight: 600;\n      margin-bottom: 0.75rem;\n    }\n\n    .hero-title {\n      font-size: clamp(2.25rem, 4vw, 3.4rem);\n      margin-bottom: 1.25rem;\n      letter-spacing: -0.01em;\n    }\n\n    .hero-lead {\n      font-size: 1.15rem;\n      color: var(--ink-secondary);\n      max-width: 54ch;\n      margin-bottom: 2rem;\n    }\n\n    .hero-facts {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 1rem;\n      border-top: 1px solid var(--border-hairline);\n      border-bottom: 1px solid var(--border-hairline);\n      padding: 1.25rem 0;\n      margin-bottom: 2rem;\n    }\n\n    .fact-label {\n      font-size: 0.8rem;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--ink-muted);\n      display: block;\n      margin-bottom: 0.25rem;\n    }\n\n    .fact-value {\n      font-family: var(--font-display);\n      font-size: 1.05rem;\n      color: var(--ink-primary);\n    }\n\n    .hero-illustration {\n      background: var(--bg-surface);\n      border: 1px solid var(--border-hairline);\n      padding: 1.5rem;\n      border-radius: var(--radius);\n      display: flex;\n      align-items: center;\n      gap: 1.25rem;\n    }\n\n    .hero-illustration svg {\n      flex-shrink: 0;\n    }\n\n    .hero-illustration p {\n      margin: 0;\n      font-size: 0.95rem;\n      color: var(--ink-secondary);\n    }\n\n    /* Interactive Concierge Reservation Card */\n    .booking-card {\n      background: var(--bg-card);\n      border: 1px solid var(--border-strong);\n      border-radius: var(--radius);\n      padding: 1.75rem;\n    }\n\n    .booking-header {\n      border-bottom: 1px solid var(--border-hairline);\n      padding-bottom: 1rem;\n      margin-bottom: 1.25rem;\n    }\n\n    .booking-header h2 {\n      font-size: 1.5rem;\n      margin-bottom: 0.25rem;\n    }\n\n    .booking-subtitle {\n      font-size: 0.92rem;\n      color: var(--ink-secondary);\n      margin: 0;\n    }\n\n    .step-indicator {\n      display: flex;\n      gap: 0.5rem;\n      margin-bottom: 1.5rem;\n    }\n\n    .step-pill {\n      flex: 1;\n      text-align: center;\n      font-size: 0.82rem;\n      font-weight: 600;\n      padding: 0.45rem 0.4rem;\n      border: 1px solid var(--border-hairline);\n      background: var(--bg-canvas);\n      color: var(--ink-muted);\n      border-radius: var(--radius);\n    }\n\n    .step-pill.active {\n      border-color: var(--accent-terracotta);\n      background: #fdf3f1;\n     ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.16666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C4a_self_sampled__task3.1__r1"
+}

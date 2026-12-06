@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /**
- * dom_probe.mjs — Batch headless Edge CDP renderer, screenshotter, and DOM/CSS default extractor.
+ * dom_probe.mjs — Batch headless Edge CDP renderer, screenshotter, and DOM/CSS/functional extractor.
  *
  * Usage:
  *   node dom_probe.mjs <manifest.json>
  *
- * Manifest items: [{ "id": "...", "htmlPath": "...", "outDir": "..." }, ...]
- * Writes `<outDir>/shot_1200.png`, `<outDir>/shot_1440.png`, and `<outDir>/probe.json`.
+ * Isolates each page in its own CDP target tab with JS dialog auto-dismissal and a per-page timeout
+ * so a pathological generated page cannot hang the batch.
  */
 
 import { spawn } from 'node:child_process';
@@ -36,6 +36,7 @@ class CdpClient {
     this.id = 0;
     this.pending = new Map();
     this.events = [];
+    this.onEvent = null;
     this.ready = new Promise((res, rej) => {
       this.ws.onopen = res;
       this.ws.onerror = (e) => rej(new Error(e?.message || 'CDP WS error'));
@@ -49,6 +50,7 @@ class CdpClient {
         else res(msg.result);
       } else if (msg.method) {
         this.events.push(msg);
+        if (this.onEvent) this.onEvent(msg);
       }
     };
   }
@@ -61,6 +63,8 @@ class CdpClient {
     });
   }
   close() {
+    for (const { rej } of this.pending.values()) rej(new Error('CDP closed'));
+    this.pending.clear();
     try { this.ws.close(); } catch {}
   }
 }
@@ -111,7 +115,6 @@ function buildProbeExpression() {
     const ctaEl = document.querySelector('a.btn, a[class*="btn"], a[class*="cta"], button[class*="btn"], button[class*="cta"], main button, section a[href], header a[href]');
     const ctaBg = ctaEl ? (rgbToHex(getComputedStyle(ctaEl).backgroundColor) || resolveBg(ctaEl)) : null;
 
-    // Inspect CSS variables & gradients in stylesheets
     let cssVarCount = 0;
     let styleText = '';
     for (const s of document.querySelectorAll('style')) {
@@ -120,7 +123,6 @@ function buildProbeExpression() {
     const varMatches = styleText.match(/--[a-zA-Z0-9_-]+\\s*:/g);
     cssVarCount = varMatches ? new Set(varMatches.map(x => x.replace(/:$/, '').trim())).size : 0;
 
-    // 3-card row detection: grid or horizontal flex with >=3 visible sibling card-like children
     let hasThreeCardRow = false;
     let maxRowCards = 0;
     for (const parent of document.querySelectorAll('section, main, div')) {
@@ -139,7 +141,6 @@ function buildProbeExpression() {
       }
     }
 
-    // Contrast & overflow checks
     let lowContrastCount = 0;
     const textEls = document.querySelectorAll('h1, h2, h3, p, a, button, li, label');
     for (const el of textEls) {
@@ -156,14 +157,12 @@ function buildProbeExpression() {
       }
     }
 
-    // Bordered boxes count
     let borderedBoxes = 0;
     for (const el of document.querySelectorAll('div, section, article, aside, form')) {
       const st = getComputedStyle(el);
       if (parseFloat(st.borderTopWidth) > 0 && rgbToHex(st.borderTopColor)) borderedBoxes++;
     }
 
-    // Layout tree up to depth 2 (top sections & immediate blocks, <=45 nodes) for fast Zhang-Shasha TED
     let nodeBudget = 45;
     const buildTree = (el, depth) => {
       if (!el || el.nodeType !== 1 || depth > 2 || nodeBudget <= 0) return null;
@@ -228,6 +227,140 @@ function buildProbeExpression() {
   })()`;
 }
 
+function withTimeout(promise, ms, label) {
+  let timer;
+  const t = new Promise((_, rej) => {
+    timer = setTimeout(() => rej(new Error(`Timeout after ${ms}ms (${label})`)), ms);
+  });
+  return Promise.race([promise, t]).finally(() => clearTimeout(timer));
+}
+
+async function probeOneItem(cdp, item) {
+  await mkdir(item.outDir, { recursive: true });
+  const fileUrl = pathToFileURL(resolve(item.htmlPath)).href;
+  const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' });
+  const { sessionId } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
+  cdp.events = [];
+
+  try {
+    await cdp.send('Page.enable', {}, sessionId);
+    await cdp.send('Runtime.enable', {}, sessionId);
+    await cdp.send('Page.addScriptToEvaluateOnNewDocument', {
+      source: 'window.alert=()=>{};window.confirm=()=>false;window.prompt=()=>null;window.open=()=>null;'
+    }, sessionId);
+
+    // 1. Desktop 1440x900 probe + screenshot
+    await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false }, sessionId);
+    await cdp.send('Page.navigate', { url: fileUrl }, sessionId);
+    await new Promise((r) => setTimeout(r, 350));
+    const eval1440 = await cdp.send('Runtime.evaluate', { returnByValue: true, expression: buildProbeExpression() }, sessionId);
+    const probe = eval1440?.result?.value || {};
+    const shot1440 = await cdp.send('Page.captureScreenshot', { format: 'png' }, sessionId);
+    await writeFile(join(item.outDir, 'shot_1440.png'), Buffer.from(shot1440.data, 'base64'));
+
+    // 2. Design Theater 1200x1200 screenshot
+    await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1200, height: 1200, deviceScaleFactor: 1, mobile: false }, sessionId);
+    await new Promise((r) => setTimeout(r, 180));
+    const shot1200 = await cdp.send('Page.captureScreenshot', { format: 'png' }, sessionId);
+    await writeFile(join(item.outDir, 'shot_1200.png'), Buffer.from(shot1200.data, 'base64'));
+
+    // 3. Mobile 390x844 overflow check
+    await cdp.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true }, sessionId);
+    await new Promise((r) => setTimeout(r, 180));
+    const evalMob = await cdp.send('Runtime.evaluate', {
+      returnByValue: true,
+      expression: '({ scrollWidth: document.documentElement.scrollWidth, innerWidth: window.innerWidth, overflowMobile: document.documentElement.scrollWidth > window.innerWidth + 1 })'
+    }, sessionId);
+    probe.overflowMobile = evalMob?.result?.value?.overflowMobile ?? null;
+    probe.runtimeExceptions = cdp.events.filter(e => e.method === 'Runtime.exceptionThrown').length;
+    probe.consoleErrorCount = cdp.events.filter(e => e.method === 'Runtime.consoleAPICalled' && e.params?.type === 'error').length;
+
+    // 4. Automated interactive functional verification at 1440x900
+    await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false }, sessionId);
+    await new Promise((r) => setTimeout(r, 120));
+    const preErrs = probe.runtimeExceptions + probe.consoleErrorCount;
+    let funcRes = {};
+    try {
+      const evalFunc = await cdp.send('Runtime.evaluate', {
+        awaitPromise: true,
+        returnByValue: true,
+        expression: `(async () => {
+          const snap = () => ({
+            text: (document.body.innerText || '').slice(0, 6000),
+            states: Array.from(document.querySelectorAll('[aria-selected],[aria-expanded],[open],.active,.hidden,input,select')).map(e =>
+              e.tagName + ':' + (e.getAttribute('aria-selected')||'') + ':' + (e.getAttribute('aria-expanded')||'') + ':' + (e.open||'') + ':' + e.className + ':' + (e.value||'')
+            ).join('|')
+          });
+          const links = Array.from(document.querySelectorAll('a[href]'));
+          const brokenLinksCount = links.filter(a => {
+            const h = (a.getAttribute('href') || '').trim();
+            return !h || h === 'javascript:void(0)' || (h.startsWith('#') && h.length > 1 && !document.getElementById(h.slice(1)));
+          }).length;
+
+          const candidates = Array.from(document.querySelectorAll('[role="tab"], details > summary, button, select, input[type="range"], input[type="number"], input[type="text"]'))
+            .filter(el => {
+              const st = getComputedStyle(el);
+              const r = el.getBoundingClientRect();
+              return st.display !== 'none' && st.visibility !== 'hidden' && r.width > 0 && r.height > 0 && !el.disabled;
+            })
+            .slice(0, 6);
+
+          let tested = 0;
+          let changed = 0;
+          for (const el of candidates) {
+            tested++;
+            const before = snap();
+            try {
+              const tag = el.tagName.toLowerCase();
+              if (tag === 'select' && el.options && el.options.length > 1) {
+                el.selectedIndex = (el.selectedIndex + 1) % el.options.length;
+                el.dispatchEvent(new Event('change', { bubbles: true }));
+              } else if (tag === 'input') {
+                el.value = el.type === 'number' || el.type === 'range' ? '3' : 'test';
+                el.dispatchEvent(new Event('input', { bubbles: true }));
+                el.dispatchEvent(new Event('change', { bubbles: true }));
+              } else {
+                if (el.closest('form') && el.type === 'submit') el.closest('form').addEventListener('submit', ev => ev.preventDefault(), { once: true });
+                el.click();
+              }
+            } catch {}
+            await new Promise(r => setTimeout(r, 50));
+            const after = snap();
+            if (after.text !== before.text || after.states !== before.states) changed++;
+          }
+          return {
+            brokenLinksCount,
+            interactiveTested: tested,
+            interactiveChangedDom: changed,
+            functionalInteractionRate: tested > 0 ? changed / tested : 0.0
+          };
+        })()`
+      }, sessionId);
+      funcRes = evalFunc?.result?.value || {};
+    } catch {
+      funcRes = { brokenLinksCount: 1, interactiveTested: 1, interactiveChangedDom: 0, functionalInteractionRate: 0.0 };
+    }
+    const postErrs = cdp.events.filter(e => e.method === 'Runtime.exceptionThrown' || (e.method === 'Runtime.consoleAPICalled' && e.params?.type === 'error')).length;
+    probe.brokenLinksCount = funcRes.brokenLinksCount ?? 0;
+    probe.interactiveTested = funcRes.interactiveTested ?? 0;
+    probe.interactiveChangedDom = funcRes.interactiveChangedDom ?? 0;
+    probe.functionalInteractionRate = funcRes.functionalInteractionRate ?? 0.0;
+    probe.jsErrorsAfterClick = Math.max(0, postErrs - preErrs);
+    const fRender = (probe.wordCount || 0) >= 25 ? 1 : 0;
+    const fNoErr = (probe.runtimeExceptions + probe.consoleErrorCount + probe.jsErrorsAfterClick) === 0 ? 1 : 0;
+    const fImg = (probe.brokenImages || 0) === 0 ? 1 : 0;
+    const fFlow = (!probe.overflowDesktop && !probe.overflowMobile) ? 1 : 0;
+    const fHasInt = (probe.interactiveCount || 0) > 0 ? 1 : 0;
+    const fWorks = probe.interactiveTested > 0 ? (probe.interactiveChangedDom > 0 && probe.jsErrorsAfterClick === 0 ? 1 : 0) : 0;
+    probe.functionalScore = (fRender + fNoErr + fImg + fFlow + fHasInt + fWorks) / 6.0;
+    probe.id = item.id;
+
+    await writeFile(join(item.outDir, 'probe.json'), JSON.stringify(probe, null, 2));
+  } finally {
+    await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
+  }
+}
+
 async function main() {
   const manifestPath = process.argv[2];
   if (!manifestPath) {
@@ -247,6 +380,8 @@ async function main() {
   );
 
   let cdp = null;
+  let probed = 0;
+  let failed = 0;
   try {
     const wsUrl = await new Promise((resWs, rejWs) => {
       const timer = setTimeout(() => rejWs(new Error('CDP timeout')), 15000);
@@ -259,45 +394,22 @@ async function main() {
 
     cdp = new CdpClient(wsUrl);
     await cdp.ready;
-    const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' });
-    const { sessionId } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
-    await cdp.send('Page.enable', {}, sessionId);
-    await cdp.send('Runtime.enable', {}, sessionId);
+    cdp.onEvent = (msg) => {
+      if (msg.method === 'Page.javascriptDialogOpening' && msg.sessionId) {
+        cdp.send('Page.handleJavaScriptDialog', { accept: false }, msg.sessionId).catch(() => {});
+      }
+    };
 
     for (const item of items) {
-      await mkdir(item.outDir, { recursive: true });
-      const fileUrl = pathToFileURL(resolve(item.htmlPath)).href;
-      cdp.events = [];
-
-      // 1. Desktop 1440x900 probe + screenshot
-      await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false }, sessionId);
-      await cdp.send('Page.navigate', { url: fileUrl }, sessionId);
-      await new Promise((r) => setTimeout(r, 350));
-      const eval1440 = await cdp.send('Runtime.evaluate', { returnByValue: true, expression: buildProbeExpression() }, sessionId);
-      const probe = eval1440?.result?.value || {};
-      const shot1440 = await cdp.send('Page.captureScreenshot', { format: 'png' }, sessionId);
-      await writeFile(join(item.outDir, 'shot_1440.png'), Buffer.from(shot1440.data, 'base64'));
-
-      // 2. Design Theater 1200x1200 screenshot
-      await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1200, height: 1200, deviceScaleFactor: 1, mobile: false }, sessionId);
-      await new Promise((r) => setTimeout(r, 200));
-      const shot1200 = await cdp.send('Page.captureScreenshot', { format: 'png' }, sessionId);
-      await writeFile(join(item.outDir, 'shot_1200.png'), Buffer.from(shot1200.data, 'base64'));
-
-      // 3. Mobile 390x844 overflow check
-      await cdp.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true }, sessionId);
-      await new Promise((r) => setTimeout(r, 200));
-      const evalMob = await cdp.send('Runtime.evaluate', {
-        returnByValue: true,
-        expression: '({ scrollWidth: document.documentElement.scrollWidth, innerWidth: window.innerWidth, overflowMobile: document.documentElement.scrollWidth > window.innerWidth + 1 })'
-      }, sessionId);
-      probe.overflowMobile = evalMob?.result?.value?.overflowMobile ?? null;
-      probe.runtimeExceptions = cdp.events.filter(e => e.method === 'Runtime.exceptionThrown').length;
-      probe.id = item.id;
-
-      await writeFile(join(item.outDir, 'probe.json'), JSON.stringify(probe, null, 2));
+      try {
+        await withTimeout(probeOneItem(cdp, item), 25000, item.id);
+        probed++;
+      } catch (err) {
+        failed++;
+        console.error(`[PROBE_WARN] ${item.id}: ${err.message}`);
+      }
     }
-    console.log(JSON.stringify({ probed: items.length }));
+    console.log(JSON.stringify({ probed, failed, total: items.length }));
   } finally {
     if (cdp) cdp.close();
     try { proc.kill(); } catch {}

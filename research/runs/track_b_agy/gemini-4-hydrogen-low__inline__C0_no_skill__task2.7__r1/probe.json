@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1815,
+  "overflowDesktop": false,
+  "bodyBg": "#101114",
+  "bodyColor": "#f3efe6",
+  "bodyLum": 0.005615635156067489,
+  "bodyFont": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 49.6,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#101114",
+  "heroHasGradient": true,
+  "ctaBg": "#101114",
+  "cssVarCount": 14,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 17,
+  "lowContrastCount": 2,
+  "brokenImages": 0,
+  "interactiveCount": 26,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 7,
+  "imgCount": 0,
+  "wordCount": 294,
+  "styleTextSample": "\n\n    :root {\n      --bg: #101114;\n      --surface: #181a1f;\n      --surface-elevated: #21242b;\n      --border: rgba(243, 239, 230, 0.12);\n      --text: #f3efe6;\n      --text-muted: #a7a196;\n      --accent: #d4a259;\n      --accent-soft: rgba(212, 162, 89, 0.16);\n      --focus-ring: #f5c97b;\n      --radius-sm: 6px;\n      --radius-md: 12px;\n      --radius-lg: 18px;\n      --serif: Georgia, \"Times New Roman\", serif;\n      --sans: system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n    }\n\n    * {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    body {\n      background-color: var(--bg);\n      color: var(--text);\n      font-family: var(--sans);\n      line-height: 1.55;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    button {\n      font-family: inherit;\n      cursor: pointer;\n      border: none;\n      background: none;\n      color: inherit;\n    }\n\n    /* High-visibility focus for Smart TVs & keyboard navigation */\n    :focus-visible {\n      outline: 3px solid var(--focus-ring);\n      outline-offset: 3px;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1320px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Header */\n    header {\n      position: sticky;\n      top: 0;\n      z-index: 40;\n      background: rgba(16, 17, 20, 0.88);\n      backdrop-filter: blur(12px);\n      border-bottom: 1px solid var(--border);\n    }\n\n    .nav-bar {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 20px;\n      min-height: 72px;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      font-family: var(--serif);\n      font-size: 1.35rem;\n      letter-spacing: 0.02em;\n      font-weight: 700;\n    }\n\n    .brand-mark {\n      width: 28px;\n      height: 28px;\n      border-radius: 50%;\n      border: 1.5px solid var(--accent);\n      display: grid;\n      place-items: center;\n      color: var(--accent);\n      font-size: 0.8rem;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 24px;\n      list-style: none;\n    }\n\n    .nav-links a {\n      font-size: 0.95rem;\n      color: var(--text-muted);\n      padding: 8px 4px;\n      transition: color 0.2s ease;\n    }\n\n    .nav-links a:hover,\n    .nav-links a[aria-current=\"page\"] {\n      color: var(--text);\n    }\n\n    .nav-actions {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n    }\n\n    .search-wrap {\n      position: relative;\n    }\n\n    .search-input {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      color: var(--text);\n      padding: 9px 14px;\n      border-radius: 999px;\n      font-size: 0.9rem;\n      width: 210px;\n      transition: border-color 0.2s, width 0.2s;\n    }\n\n    .search-input::placeholder {\n      color: var(--text-muted);\n    }\n\n    .search-input:focus {\n      border-color: var(--accent);\n      width: 250px;\n    }\n\n    .watchlist-btn {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      padding: 9px 16px;\n      border-radius: 999px;\n      background: var(--surface-elevated);\n      border: 1px solid var(--border);\n      font-size: 0.9rem;\n      min-height: 44px;\n    }\n\n    .watchlist-count {\n      background: var(--accent);\n      color: #101114;\n      font-weight: 700;\n      font-size: 0.75rem;\n      padding: 1px 7px;\n      border-radius: 999px;\n    }\n\n    /* Hero Spotlight */\n    .hero {\n      padding: 40px 0 32px;\n    }\n\n    .hero-card {\n      position: relative;\n      border-radius: var(--radius-lg);\n      overflow: hidden;\n      border: 1px solid var(--border);\n      background:\n        radial-gradient(circle at 75% 30%, rgba(212, 162, 89, 0.22), transparent 52%),\n        linear-gradient(120deg, #16181d 0%, #1d2028 55%, #121317 100%);\n      padding: 48px;\n      display: grid;\n      grid-template-columns: 1.25fr 0.75fr;\n      gap: 36px;\n      align-items: center;\n    }\n\n    .eyebrow {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      font-size: 0.8rem;\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      color: var(--accent);\n      margin-bottom: 14px;\n      font-weight: 600;\n    }\n\n    .hero h1 {\n      font-family: var(--serif);\n      font-size: clamp(2rem, 3.6vw, 3.1rem);\n      line-height: 1.15;\n      font-weight: 400;\n      margin-bottom: 16px;\n    }\n\n    .hero-meta {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n      color: var(--text-muted);\n      font-size: 0.92rem;\n      margin-bottom: 18px;\n    }\n\n    .hero-desc {\n      color: #dcd6ca;\n      max-width: 58ch;\n      margin-bottom: 26px;\n      font-size: 1.02rem;\n    }\n\n    .hero-actions {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n    }\n\n    .btn-primary {\n      background: var(--accent);\n      color: #101114;\n      font-weight: 600;\n      padding: 12px 24px;\n      border-radius: 999px;\n      min-height: 44px;\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      transition: transform 0.15s ease, filter 0.15s ease;\n    }\n\n    .btn-primary:hover {\n      filter: brightness(1.08);\n      transform: translateY(-1px);\n    }\n\n    .btn-secondary {\n      background: rgba(243, 239, 230, 0.08);\n      border: 1px solid var(--border);\n      color: var(--text);\n      padding: 12px 22px;\n      border-radius: 999px;\n      min-height: 44px;\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      transition: background 0.15s ease;\n    }\n\n    .btn-secondary:hover {\n      background: rgba(243, 239, 230, 0.14);\n    }\n\n    .hero-poster {\n      aspect-ratio: 4 / 3;\n      border-radius: var(--radius-md);\n      border: 1px solid var(--border);\n      background: linear-gradient(145deg, #252932, #14161b);\n      display: flex;\n      flex-direction: column;\n      justify-content: flex-end;\n      padding: 20px;\n      position: relative;\n      overflow: hidden;\n    }\n\n    .hero-poster svg {\n      positi",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 6,
+  "functionalInteractionRate": 1,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C0_no_skill__task2.7__r1"
+}

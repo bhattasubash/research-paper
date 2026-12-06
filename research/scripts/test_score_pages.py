@@ -70,6 +70,13 @@ class ScorePagesTests(unittest.TestCase):
         self.assertEqual(cls_hc["palette_family"], "warm_cream_beige")
         self.assertEqual(cls_hc["font_group"], "serif_editorial")
 
+        p_mint = {"bodyLum": 0.91, "bodyBg": "#edf7f1", "heroBg": "#edf7f1", "heroHasGradient": False, "ctaBg": "#15803d", "h1Font": "Trebuchet MS, sans-serif", "hasThreeCardRow": False, "cssVarCount": 8}
+        self.assertEqual(classify_defaults(p_mint, "")["palette_family"], "tinted_green_canvas")
+        p_ice = {"bodyLum": 0.90, "bodyBg": "#eef4f8", "heroBg": "#eef4f8", "heroHasGradient": False, "ctaBg": "#1d4ed8", "h1Font": "Georgia, serif", "hasThreeCardRow": False, "cssVarCount": 8}
+        self.assertEqual(classify_defaults(p_ice, "")["palette_family"], "tinted_blue_canvas")
+        p_blush = {"bodyLum": 0.89, "bodyBg": "#f8eef2", "heroBg": "#f8eef2", "heroHasGradient": False, "ctaBg": "#7e22ce", "h1Font": "Georgia, serif", "hasThreeCardRow": False, "cssVarCount": 8}
+        self.assertEqual(classify_defaults(p_blush, "")["palette_family"], "tinted_other_canvas")
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

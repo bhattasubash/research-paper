@@ -1,0 +1,93 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1768,
+  "overflowDesktop": false,
+  "bodyBg": "#fafafa",
+  "bodyColor": "#212121",
+  "bodyLum": 0.9559733532492862,
+  "bodyFont": "Inter, system-ui, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Playfair, serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#fafafa",
+  "heroHasGradient": true,
+  "ctaBg": "#fafafa",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 6,
+  "brokenImages": 5,
+  "interactiveCount": 3,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 2,
+  "imgCount": 5,
+  "wordCount": 90,
+  "styleTextSample": "\n\n/* ---------- Font faces (base64‑encoded Open‑Source fonts) ---------- */\n@font-face {\n  font-family: 'Playfair';\n  font-style: normal;\n  font-weight: 700;\n  src: url(data:font/woff2;charset=utf-8;base64,d09GMgABAAAAAApYABIAAAAB8wAAAN0AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP0ZGVE0cGYb... ) format('woff2');\n}\n@font-face {\n  font-family: 'Inter';\n  font-style: normal;\n  font-weight: 400;\n  src: url(data:font/woff2;charset=utf-8;base64,d09GMgABAAAAAApYABIAAAAB8wAAAN0AAEAAAAAAAAAAAAAAAAAAAAAAA... ) format('woff2');\n}\n\n/* ---------- Reset & base ---------- */\n* { box-sizing: border-box; margin:0; padding:0; }\nhtml { scroll-behavior: smooth; }\nbody {\n  font-family: 'Inter', system-ui, sans-serif;\n  background:#FAFAFA;\n  color:#212121;\n  line-height:1.6;\n}\n\n/* ---------- Layout ---------- */\nheader, main, footer { max-width:1200px; margin:auto; padding:0 1.5rem; }\nsection { padding:3rem 0; }\nh1, h2 { font-family:'Playfair', serif; margin-bottom:1rem; }\nh1 { font-size:2.5rem; }\nh2 { font-size:2rem; }\n\n/* ---------- Navigation ---------- */\nnav {\n  display:flex;\n  justify-content:space-between;\n  align-items:center;\n  padding:1rem 0;\n}\n.logo { font-size:1.5rem; font-weight:700; color:#B76E79; text-decoration:none; }\nnav ul { list-style:none; display:flex; gap:2rem; }\nnav a {\n  text-decoration:none;\n  color:#212121;\n  font-weight:500;\n  position:relative;\n}\nnav a::after {\n  content:\"\";\n  position:absolute;\n  left:0; bottom:-3px; width:0; height:2px;\n  background:#B76E79;\n  transition:width .3s;\n}\nnav a:hover::after { width:100%; }\n\n/* ---------- Hero ---------- */\n.hero {\n  position:relative;\n  height:60vh;\n  min-height:400px;\n  overflow:hidden;\n  border-radius:8px;\n}\n.hero img {\n  width:100%; height:100%; object-fit:cover;\n}\n.hero .overlay {\n  position:absolute; inset:0;\n  background:linear-gradient(to bottom, rgba(250,250,250,0) 40%, rgba(250,250,250,0.9));\n}\n.hero .content {\n  position:absolute; bottom:2rem; left:2rem;\n  max-width:600px;\n}\n.hero h1 { font-size:3rem; color:#212121; margin-bottom:.5rem; }\n.hero p { font-size:1.125rem; color:#555; }\n\n/* ---------- Buttons ---------- */\n.btn {\n  display:inline-block;\n  padding:.75rem 1.5rem;\n  background:#B76E79;\n  color:#fff;\n  border:none;\n  border-radius:4px;\n  text-decoration:none;\n  font-weight:600;\n  transition:transform .2s, box-shadow .2s;\n}\n.btn:hover {\n  transform:translateY(-2px);\n  box-shadow:0 4px 12px rgba(0,0,0,0.15);\n}\n\n/* ---------- Collections Grid ---------- */\n.grid {\n  display:grid;\n  gap:2rem;\n}\n@media (min-width:768px) {\n  .grid { grid-template-columns:repeat(2,1fr); }\n}\n\n/* ---------- Card ---------- */\n.card {\n  background:#fff;\n  border-radius:8px;\n  overflow:hidden;\n  box-shadow:0 2px 8px rgba(0,0,0,0.05);\n  transition:transform .3s;\n}\n.card:hover { transform:translateY(-4px); }\n.card img {\n  width:100%; height:250px; object-fit:cover;\n}\n.card .info { padding:1rem; }\n.card .info h3 { margin-bottom:.5rem; font-size:1.25rem; }\n.card .info p { margin-bottom:1rem; color:#666; font-size:.95rem; }\n\n/* ---------- Footer ---------- */\nfooter {\n  background:#212121;\n  color:#EEE;\n  padding:2rem 0;\n  text-align:center;\n}\nfooter a { color:#B76E79; text-decoration:none; }\nfooter .social { display:flex; justify-content:center; gap:1rem; margin-top:.5rem; }\nfooter .social a { width:24px; height:24px; fill:#EEE; transition:fill .2s; }\nfooter .social a:hover { fill:#B76E79; }\n\n/* ---------- Scroll reveal (simple) ---------- */\n[data-reveal] {\n  opacity:0;\n  transform:translateY(30px);\n  transition:opacity .6s ease-out, transform .6s ease-out;\n}\n[data-reveal].visible { opacity:1; transform:none; }\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task2.1__r2"
+}

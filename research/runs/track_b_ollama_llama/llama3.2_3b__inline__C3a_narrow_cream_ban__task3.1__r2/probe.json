@@ -1,0 +1,80 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#333333",
+  "heroHasGradient": false,
+  "ctaBg": "#333333",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 7,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 44,
+  "styleTextSample": "\n\n    body {\n      font-family: Arial, sans-serif;\n      margin: 0;\n      padding: 0;\n      background-color: #f2f2f2;\n    }\n\n    header {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      padding: 1em;\n      background-color: #333;\n      color: #fff;\n    }\n\n    .logo {\n      font-size: 24px;\n      margin-right: 1em;\n    }\n\n    nav ul {\n      list-style: none;\n      margin: 0;\n      padding: 0;\n      display: flex;\n    }\n\n    nav li {\n      margin-right: 20px;\n    }\n\n    nav a {\n      color: #fff;\n      text-decoration: none;\n    }\n\n    reservation-form {\n      max-width: 500px;\n      margin: 2em auto;\n      padding: 1em;\n      background-color: #fff;\n      border: 1px solid #ddd;\n      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n    }\n\n    table {\n      width: 100%;\n      border-collapse: collapse;\n    }\n\n    table th, table td {\n      border: 1px solid #ddd;\n      padding: 8px;\n      text-align: left;\n    }\n\n    .search-results {\n      margin-top: 2em;\n    }\n  ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "form:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 4,
+  "interactiveChangedDom": 3,
+  "functionalInteractionRate": 0.75,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "llama3.2_3b__inline__C3a_narrow_cream_ban__task3.1__r2"
+}

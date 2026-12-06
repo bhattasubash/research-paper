@@ -1,0 +1,98 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f4f4f9",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 2,
+  "lowContrastCount": 2,
+  "brokenImages": 2,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 2,
+  "wordCount": 30,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Arial', sans-serif;\n            color: #333;\n            margin: 0;\n            padding: 0;\n            background-color: #f4f4f9;\n        }\n        \n        .navbar {\n            background-color: #333;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 1rem;\n            color: #fff;\n        }\n        \n        .logo {\n            font-size: 2em;\n        }\n        \n        .nav-links {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n        }\n        \n        .nav-links li {\n            display: inline;\n        }\n        \n        .nav-links a {\n            color: #fff;\n            text-decoration: none;\n            margin-right: 1rem;\n        }\n        \n        .hero-section {\n            background-image: url('path/to/background-image.jpg');\n            background-size: cover;\n            height: 50vh;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            color: #fff;\n        }\n        \n        .hero-text {\n            font-family: 'Times New Roman', serif;\n            font-size: 2em;\n            text-align: center;\n        }\n        \n        .content-section {\n            padding: 1rem;\n            background-color: #fff;\n            margin-bottom: 2rem;\n        }\n        \n        .film-grid {\n            display: grid;\n            gap: 1rem;\n            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n        }\n        \n        .film-card {\n            border: 1px solid #ddd;\n            padding: 1rem;\n            box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        .film-image {\n            width: 100%;\n            height: auto;\n        }\n        \n        footer {\n            background-color: #333;\n            color: #fff;\n            text-align: center;\n            padding: 1rem;\n            position: fixed;\n            width: 100%;\n            bottom: 0;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 3,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C2_length_control__task2.7__r1"
+}

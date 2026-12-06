@@ -1,0 +1,41 @@
+{
+  "config_hash": "4f6411f16465",
+  "palette": {
+    "id": "midnight_teal_lime",
+    "polarity": "dark",
+    "canvas": "#0b191e",
+    "surface": "#132930",
+    "ink": "#ecf7f8",
+    "muted_ink": "#9dc4ca",
+    "accent": "#84cc16",
+    "border": "#224652",
+    "expected_palette_family": "dark_slate_or_obsidian"
+  },
+  "typography": {
+    "id": "high_contrast_classic",
+    "heading_stack": "'Baskerville', 'Book Antiqua', 'Georgia', serif",
+    "body_stack": "'Georgia', 'Times New Roman', serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "All-serif classical literary typography with generous line height."
+  },
+  "hero_composition": {
+    "id": "asymmetric_7_5_split",
+    "description": "Asymmetric 7:5 two-column split with dominant headline/story left and interactive/status summary module right."
+  },
+  "section_rhythm": {
+    "id": "sticky_narrative_split",
+    "description": "Asymmetric two-column layout with sticky summary/controls column beside scrollable detail blocks."
+  },
+  "corner_geometry": {
+    "id": "brutalist_ink_offset",
+    "radius_px": 2,
+    "description": "2px corners with 2px solid high-contrast ink borders and crisp 4px solid offset shadow."
+  },
+  "signature_element": {
+    "id": "filterable_ledger_table",
+    "description": "A filterable or sortable structured ledger/schedule/comparison table with live search or category pills."
+  },
+  "seed": 8438,
+  "pool_size": 19825,
+  "task_tier": "tier3"
+}

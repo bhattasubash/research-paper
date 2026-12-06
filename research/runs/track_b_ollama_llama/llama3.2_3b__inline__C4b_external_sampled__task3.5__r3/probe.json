@@ -1,0 +1,67 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f7f7f7",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9301108583754237,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#f7f7f7",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 2,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 3,
+  "brokenImages": 0,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 29,
+  "styleTextSample": "\n\n        /* Color Scheme and Typography */\n        :root {\n            --primary-color: #3498db;\n            --secondary-color: #f7f7f7;\n            font-family: 'Open Sans', sans-serif;\n        }\n        \n        body {\n            background-color: var(--secondary-color);\n            margin: 0;\n            padding: 20px;\n        }\n        \n        /* Layout and Responsive Design */\n        .container {\n            max-width: 1200px;\n            margin: 40px auto;\n            display: flex;\n            justify-content: space-between;\n        }\n        \n        .left-navigation-rail {\n            width: 200px;\n            background-color: var(--primary-color);\n            padding: 20px;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        .main-content-canvas {\n            flex-grow: 1;\n            padding: 20px;\n        }\n        \n        .right-sidebar {\n            width: 200px;\n            background-color: var(--secondary-color);\n            padding: 20px;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        /* Responsive Design */\n        @media (max-width: 768px) {\n            .left-navigation-rail {\n                width: 100%;\n                padding: 10px;\n            }\n            \n            .right-sidebar {\n                display: none;\n            }\n        }\n        \n        @media (min-width: 769px) and (max-width: 1200px) {\n            .left-navigation-rail {\n                width: 250px;\n            }\n            \n            .main-content-canvas {\n                padding: 20px;\n            }\n        }\n        \n        @media (min-width: 1201px) {\n            .right-sidebar {\n                display: block;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "card:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C4b_external_sampled__task3.5__r3"
+}

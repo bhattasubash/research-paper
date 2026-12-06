@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#171a21",
+  "bodyColor": "#ffffff",
+  "bodyLum": 0.010307527678525016,
+  "bodyFont": "Georgia, \"Times New Roman\", serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#171a21",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 4,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 4,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 32,
+  "styleTextSample": "\n\n        :root {\n            --surface-color: #171a21;\n            --surface-tint: #e5e5e5;\n            --text-ink: #ffffff;\n            --accent-color: #3c8ed1;\n        }\n        body {\n            font-family: 'Georgia', 'Times New Roman', serif;\n            background-color: var(--surface-color);\n            color: var(--text-ink);\n            margin: 0;\n            padding: 0;\n        }\n        .hero-header {\n            background-color: var(--accent-color);\n            color: var(--surface-tint);\n            text-align: center;\n            padding: 2rem;\n        }\n        .content-section {\n            max-width: 1440px;\n            margin: 0 auto;\n            padding: 2rem;\n        }\n        .row {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task3.8__r1"
+}

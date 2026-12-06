@@ -1,0 +1,80 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f0f0f0",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8713671191987972,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f0f0f0",
+  "heroHasGradient": true,
+  "ctaBg": "#f0f0f0",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 3,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 0,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 57,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f0f0f0;\n        }\n\n        h1, h2, h3 {\n            color: #333;\n            margin-bottom: 20px;\n        }\n\n        * {\n            box-sizing: border-box;\n        }\n\n        /* Header Styles */\n        .header-container {\n            background-image: linear-gradient(to bottom, #333, #444);\n            padding: 10px;\n            text-align: center;\n        }\n\n        .logo {\n            width: 150px;\n            height: 50px;\n            margin-bottom: 20px;\n        }\n\n        /* EventFlow Styles */\n        .eventflow-container {\n            max-width: 800px;\n            margin: 40px auto;\n            padding: 20px;\n            background-color: #fff;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n\n        /* Session Management Styles */\n        .session-management {\n            margin-bottom: 40px;\n        }\n\n        /* Control Center Styles */\n        .control-center {\n            background-color: #333;\n            padding: 20px;\n            color: #fff;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n\n        /* Security & Backup Styles */\n        .security-and-backup {\n            margin-bottom: 40px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 3,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C4a_self_sampled__task3.8__r3"
+}

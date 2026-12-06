@@ -1,0 +1,80 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1167,
+  "overflowDesktop": false,
+  "bodyBg": "#fbf3e4",
+  "bodyColor": "#2a1810",
+  "bodyLum": 0.9021185019981566,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Arial Black\", Impact, \"Helvetica Neue\", sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#fffaf0",
+  "heroHasGradient": false,
+  "ctaBg": "#fffaf0",
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 85,
+  "styleTextSample": "\n\n        :root {\n            --bg-canvas: #fbf3e4;\n            --bg-surface: #fffaf0;\n            --text-ink: #2a1810;\n            --text-muted: #5e4337;\n            --accent: #c2410c;\n            --border: #e6d2b5;\n            --radius: 4px;\n        }\n\n        body {\n            font-family: 'Arial', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--bg-canvas);\n            color: var(--text-ink);\n        }\n\n        header {\n            background-color: #fffaf0;\n            padding: 2rem 1rem;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n\n        .hero-header {\n            width: 100%;\n            text-align: center;\n        }\n\n        h1 {\n            font-family: 'Arial Black', 'Impact', 'Helvetica Neue', sans-serif;\n            font-size: 3rem;\n            color: var(--accent);\n            margin-bottom: 1rem;\n        }\n\n        p {\n            font-family: 'Helvetica Neue', Arial, sans-serif;\n            font-size: 1.2rem;\n            line-height: 1.6;\n            margin-bottom: 2rem;\n        }\n\n        .hero-footer {\n            width: 100%;\n            text-align: center;\n        }\n\n        footer {\n            background-color: #fffaf0;\n            padding: 1rem 1rem;\n            position: fixed;\n            bottom: 0;\n            left: 0;\n            width: 100%;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n\n        .feature {\n            text-align: center;\n            margin-bottom: 2rem;\n        }\n\n        .feature-icon {\n            width: 50px;\n            height: 50px;\n            background-color: var(--accent);\n            border-radius: 50%;\n            display: inline-block;\n            margin-right: 1rem;\n        }\n\n        .feature-content {\n            font-family: 'Helvetica Neue', Arial, sans-serif;\n            font-size: 1.2rem;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C4b_external_sampled__task3.8__r1"
+}

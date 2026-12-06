@@ -1,0 +1,93 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 3489,
+  "overflowDesktop": false,
+  "bodyBg": "#161416",
+  "bodyColor": "#f7f3f5",
+  "bodyLum": 0.00728812272816985,
+  "bodyFont": "\"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Palatino Linotype\", \"Times New Roman\", serif",
+  "h1FontSize": 56,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#161416",
+  "heroHasGradient": false,
+  "ctaBg": "#161416",
+  "cssVarCount": 9,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 17,
+  "lowContrastCount": 10,
+  "brokenImages": 0,
+  "interactiveCount": 26,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 682,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #161416;\n      --bg-surface: #221e22;\n      --text-ink: #f7f3f5;\n      --text-muted: #c7bcc2;\n      --accent: #f43f5e;\n      --border: #3a323a;\n      --font-heading: 'Georgia', 'Palatino Linotype', 'Times New Roman', serif;\n      --font-body: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;\n      --radius: 4px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    html {\n      scroll-behavior: smooth;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    body {\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      overflow-x: hidden;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    button, input, select {\n      font-family: inherit;\n      color: inherit;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Header */\n    .site-header {\n      border-bottom: 1px solid var(--border);\n      background-color: var(--bg-canvas);\n      position: sticky;\n      top: 0;\n      z-index: 40;\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 68px;\n      gap: 16px;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      font-family: var(--font-heading);\n      font-size: 1.35rem;\n      font-weight: 700;\n      letter-spacing: -0.01em;\n    }\n\n    .brand-mark {\n      width: 10px;\n      height: 10px;\n      background-color: var(--accent);\n      border-radius: 2px;\n      display: inline-block;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 28px;\n      font-size: 0.92rem;\n      color: var(--text-muted);\n    }\n\n    .nav-links a:hover,\n    .nav-links a:focus-visible {\n      color: var(--text-ink);\n      outline: none;\n    }\n\n    .header-actions {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 8px;\n      padding: 10px 18px;\n      border-radius: var(--radius);\n      font-size: 0.9rem;\n      font-weight: 600;\n      cursor: pointer;\n      border: 1px solid var(--border);\n      background-color: var(--bg-surface);\n      color: var(--text-ink);\n      transition: border-color 0.15s ease, background-color 0.15s ease;\n    }\n\n    .btn:hover,\n    .btn:focus-visible {\n      border-color: var(--text-muted);\n      outline: none;\n    }\n\n    .btn-primary {\n      background-color: var(--accent);\n      border-color: var(--accent);\n      color: #ffffff;\n    }\n\n    .btn-primary:hover,\n    .btn-primary:focus-visible {\n      background-color: #e11d48;\n      border-color: #e11d48;\n    }\n\n    /* Staggered Two-Column Pullquote Hero */\n    .hero {\n      padding: 64px 0 72px;\n      border-bottom: 1px solid var(--border);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: 48px;\n      align-items: start;\n    }\n\n    .hero-eyebrow {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      font-size: 0.8rem;\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      color: var(--accent);\n      font-weight: 700;\n      margin-bottom: 18px;\n    }\n\n    .hero h1 {\n      font-family: var(--font-heading);\n      font-size: clamp(2.25rem, 4.2vw, 3.5rem);\n      line-height: 1.12;\n      font-weight: 700;\n      letter-spacing: -0.02em;\n      margin-bottom: 22px;\n    }\n\n    .hero-lead {\n      font-size: 1.1rem;\n      color: var(--text-muted);\n      max-width: 56ch;\n      margin-bottom: 28px;\n    }\n\n    .hero-cta-row {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n      margin-bottom: 36px;\n    }\n\n    .hero-metrics {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 32px;\n      padding-top: 24px;\n      border-top: 1px solid var(--border);\n    }\n\n    .metric-item strong {\n      display: block;\n      font-family: var(--font-heading);\n      font-size: 1.5rem;\n      color: var(--text-ink);\n    }\n\n    .metric-item span {\n      font-size: 0.85rem;\n      color: var(--text-muted);\n    }\n\n    .hero-staggered-col {\n      margin-top: 40px;\n      display: flex;\n      flex-direction: column;\n      gap: 24px;\n    }\n\n    .pullquote-box {\n      background-color: var(--bg-surface);\n      border: 1px solid var(--border);\n      border-left: 3px solid var(--accent);\n      border-radius: var(--radius);\n      padding: 24px;\n    }\n\n    .pullquote-box blockquote {\n      font-family: var(--font-heading);\n      font-size: 1.15rem;\n      line-height: 1.5;\n      color: var(--text-ink);\n      margin-bottom: 12px;\n    }\n\n    .pullquote-box cite {\n      font-style: normal;\n      font-size: 0.85rem;\n      color: var(--text-muted);\n    }\n\n    .hero-svg-frame {\n      background-color: var(--bg-surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 16px;\n    }\n\n    /* Numbered Hairline Rows */\n    .band {\n      padding: 64px 0;\n      border-bottom: 1px solid var(--border);\n    }\n\n    .band-header {\n      display: grid;\n      grid-template-columns: 88px 1fr;\n      gap: 24px;\n      align-items: baseline;\n      margin-bottom: 36px;\n    }\n\n    .band-num {\n      font-family: var(--font-heading);\n      font-size: 2rem;\n      font-weight: 700;\n      color: var(--accent);\n      line-height: 1;\n    }\n\n    .band-title-group h2 {\n      font-family: var(--font-heading);\n      font-size: clamp(1.6rem, 2.6vw, 2.2rem);\n      font-weight: 700;\n      margin-bottom: 8px;\n    }\n\n    .band-title-group p {\n      color: var(--text-muted);\n      max-width: 65ch;\n    }\n\n    /* Band 01: Discovery & Live Status Schedule Card */\n    .discovery-layout {\n      display: grid;\n      grid-template-columns: 1fr 390px;\n      gap: 32px;\n      align-items: start;\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 6,
+  "functionalInteractionRate": 1,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C4b_external_sampled__task3.2__r2"
+}

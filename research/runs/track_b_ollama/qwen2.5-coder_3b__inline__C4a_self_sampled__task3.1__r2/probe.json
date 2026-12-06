@@ -1,0 +1,80 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#335c3e",
+  "bodyColor": "#ffffff",
+  "bodyLum": 0.08705900233220856,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#335c3e",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 5,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 1,
+  "interactiveCount": 6,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 26,
+  "styleTextSample": "\n\n        :root {\n            --bg-color: #335c3e;\n            --text-color: white;\n            --accent-color: #67b2a4;\n            --error-color: #f2805d;\n            --border-radius: 0px;\n        }\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--bg-color);\n            color: var(--text-color);\n            line-height: 1.6;\n        }\n        header {\n            height: 200px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            background-color: #335c3e;\n            color: white;\n        }\n        .container {\n            max-width: 1440px;\n            margin: 0 auto;\n            padding: 20px;\n            display: flex;\n        }\n        .menu, .reservation, .contact {\n            width: calc(50% - 20px);\n            padding: 20px;\n            box-sizing: border-box;\n            background-color: var(--bg-color);\n            color: var(--text-color);\n            border-radius: var(--border-radius);\n        }\n        .menu h2, .reservation h2, .contact h2 {\n            margin-bottom: 10px;\n        }\n        .booking-form {\n            display: flex;\n            flex-direction: column;\n            gap: 10px;\n        }\n        .booking-form input[type=\"text\"], .booking-form select {\n            padding: 8px;\n            border: 1px solid #ccc;\n            border-radius: var(--border-radius);\n        }\n        .booking-form button {\n            background-color: var(--accent-color);\n            color: white;\n            padding: 10px;\n            border: none;\n            border-radius: var(--border-radius);\n            cursor: pointer;\n        }\n        .booking-form button:hover {\n            background-color: #67b2a4;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "img:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 4,
+  "interactiveChangedDom": 3,
+  "functionalInteractionRate": 0.75,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task3.1__r2"
+}

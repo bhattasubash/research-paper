@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1625,
+  "overflowDesktop": false,
+  "bodyBg": "#161416",
+  "bodyColor": "#f7f3f5",
+  "bodyLum": 0.00728812272816985,
+  "bodyFont": "\"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Arial Black\", Impact, \"Helvetica Neue\", sans-serif",
+  "h1FontSize": 57.6,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#161416",
+  "heroHasGradient": false,
+  "ctaBg": "#161416",
+  "cssVarCount": 9,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 24,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 20,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 329,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #161416;\n      --bg-surface: #221e22;\n      --text-ink: #f7f3f5;\n      --text-muted: #c7bcc2;\n      --accent: #f43f5e;\n      --border: #3a323a;\n      --font-heading: 'Arial Black', 'Impact', 'Helvetica Neue', sans-serif;\n      --font-body: 'Helvetica Neue', Arial, sans-serif;\n      --radius: 0px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n      border-radius: var(--radius);\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      line-height: 1.55;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    button {\n      font-family: var(--font-body);\n      cursor: pointer;\n      border-radius: var(--radius);\n    }\n\n    /* Top Navigation */\n    .topbar {\n      border-bottom: 1px solid var(--border);\n      background-color: var(--bg-canvas);\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n\n    .topbar-inner {\n      max-width: 1320px;\n      margin: 0 auto;\n      padding: 14px 20px;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 16px;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      font-family: var(--font-heading);\n      font-size: 1.15rem;\n      letter-spacing: 0.04em;\n      text-transform: uppercase;\n    }\n\n    .brand-mark {\n      width: 28px;\n      height: 28px;\n      border: 1px solid var(--accent);\n      display: grid;\n      place-items: center;\n      background: var(--bg-surface);\n    }\n\n    .nav-links {\n      display: flex;\n      gap: 20px;\n      font-size: 0.9rem;\n      color: var(--text-muted);\n      text-transform: uppercase;\n      letter-spacing: 0.06em;\n    }\n\n    .nav-links a:hover,\n    .nav-links a:focus-visible {\n      color: var(--text-ink);\n      outline: none;\n      text-decoration: underline;\n      text-decoration-color: var(--accent);\n      text-underline-offset: 4px;\n    }\n\n    .status-pill {\n      border: 1px solid var(--border);\n      background: var(--bg-surface);\n      padding: 6px 12px;\n      font-size: 0.8rem;\n      letter-spacing: 0.05em;\n      text-transform: uppercase;\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n    }\n\n    .status-dot {\n      width: 8px;\n      height: 8px;\n      background: var(--accent);\n      display: inline-block;\n    }\n\n    /* Interactive Top Utility Hero */\n    .hero {\n      border-bottom: 1px solid var(--border);\n      background: var(--bg-canvas);\n    }\n\n    .hero-inner {\n      max-width: 1320px;\n      margin: 0 auto;\n      padding: 36px 20px 44px;\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: 28px;\n      align-items: stretch;\n    }\n\n    .hero-copy {\n      border: 1px solid var(--border);\n      background: var(--bg-surface);\n      padding: 32px;\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n      gap: 24px;\n    }\n\n    .eyebrow {\n      font-size: 0.78rem;\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      color: var(--accent);\n      font-weight: 700;\n    }\n\n    h1 {\n      font-family: var(--font-heading);\n      font-size: clamp(2.1rem, 4.2vw, 3.6rem);\n      line-height: 1.02;\n      margin: 8px 0 14px;\n      text-transform: uppercase;\n      letter-spacing: -0.01em;\n    }\n\n    .hero-lead {\n      color: var(--text-muted);\n      font-size: 1.05rem;\n      max-width: 56ch;\n      margin: 0;\n    }\n\n    .hero-metrics {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      border-top: 1px solid var(--border);\n      padding-top: 18px;\n      gap: 12px;\n    }\n\n    .metric-val {\n      font-family: var(--font-heading);\n      font-size: 1.35rem;\n      color: var(--text-ink);\n    }\n\n    .metric-label {\n      font-size: 0.8rem;\n      color: var(--text-muted);\n      text-transform: uppercase;\n      letter-spacing: 0.05em;\n    }\n\n    /* Utility Widget */\n    .utility-widget {\n      border: 1px solid var(--border);\n      background: var(--bg-surface);\n      padding: 24px;\n      display: flex;\n      flex-direction: column;\n      gap: 18px;\n    }\n\n    .widget-header {\n      display: flex;\n      justify-content: space-between;\n      align-items: baseline;\n      border-bottom: 1px solid var(--border);\n      padding-bottom: 12px;\n    }\n\n    .widget-title {\n      font-family: var(--font-heading);\n      font-size: 1.05rem;\n      text-transform: uppercase;\n      margin: 0;\n    }\n\n    .filter-group {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      gap: 8px;\n    }\n\n    .filter-btn {\n      background: var(--bg-canvas);\n      color: var(--text-muted);\n      border: 1px solid var(--border);\n      padding: 10px 8px;\n      font-size: 0.82rem;\n      text-transform: uppercase;\n      letter-spacing: 0.04em;\n      font-weight: 700;\n      transition: border-color 0.15s, color 0.15s, background-color 0.15s;\n    }\n\n    .filter-btn:hover {\n      border-color: var(--text-ink);\n      color: var(--text-ink);\n    }\n\n    .filter-btn.active {\n      background: var(--accent);\n      color: #161416;\n      border-color: var(--accent);\n    }\n\n    .utility-result {\n      border: 1px solid var(--border);\n      background: var(--bg-canvas);\n      padding: 16px;\n      display: flex;\n      flex-direction: column;\n      gap: 10px;\n      flex: 1;\n    }\n\n    .utility-result-title {\n      font-family: var(--font-heading);\n      font-size: 0.95rem;\n      text-transform: uppercase;\n      color: var(--text-ink);\n      margin: 0;\n    }\n\n    .utility-result-desc {\n      font-size: 0.9rem;\n      color: var(--text-muted);\n      margin: 0;\n    }\n\n    .utility-tags {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-top: auto;\n    }\n\n    .tag {\n      border: 1px solid var(--border);\n      padding: 4px 8px;\n      font-size:",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 4,
+  "functionalInteractionRate": 0.6666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C4b_external_sampled__task1.1__r3"
+}

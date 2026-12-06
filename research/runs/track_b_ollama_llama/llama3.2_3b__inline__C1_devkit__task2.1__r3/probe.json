@@ -1,0 +1,106 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1397,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f5f7",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9143269331086399,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 24,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f5f5f7",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 5,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 64,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #F5F5F7; /* Light gray base color, inspired by Scandinavian design principles */\n        }\n        \n        a {\n            text-decoration: none;\n            color: #333;\n        }\n        \n        img {\n            max-width: 100%;\n            height: auto;\n        }\n        \n        /* Typography */\n        h1, h2, p {\n            font-weight: bold;\n        }\n        \n        .heading {\n            font-size: 24px;\n            line-height: 36px;\n            margin-bottom: 16px;\n            color: #333; /* Text color inspired by dark gray-blue tones */\n        }\n        \n        .description {\n            font-size: 18px;\n            line-height: 24px;\n            margin-bottom: 32px;\n            color: #666; /* Descriptive text color, slightly darker than the base color */\n        }\n        \n        .call-to-action {\n            font-size: 20px;\n            line-height: 24px;\n            margin-top: 16px;\n            background-color: #333; /* Dark gray background for CTA button */\n            color: #fff;\n            padding: 8px 12px;\n            border-radius: 4px;\n        }\n        \n        /* Spacing */\n        .grid-container {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 16px;\n        }\n        \n        .item {\n            background-color: #F7F7F7; /* Light gray background for individual items in the grid */\n            padding: 24px;\n            border-radius: 8px;\n        }\n        \n        /* Imagery */\n        .hero-image {\n            width: 100%;\n            height: 600px;\n            object-fit: cover;\n            background-size: cover;\n            position: relative;\n        }\n        \n        .hero-image::before {\n            content: '';\n            position: absolute;\n            top: 50%;\n            left: 0;\n            transform: translateY(-50%);\n            width: 100%;\n            height: 100%;\n            background-color: rgba(0, 0, 0, 0.5);\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "div:L",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:S",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 5,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C1_devkit__task2.1__r3"
+}

@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f9f9f9",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9473065367331998,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#333333",
+  "heroHasGradient": false,
+  "ctaBg": "#333333",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 26,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f9f9f9;\n        }\n        \n        * {\n            box-sizing: border-box;\n            margin: 0;\n            padding: 0;\n        }\n        \n        a {\n            text-decoration: none;\n            color: #337ab7;\n        }\n        \n        /* Navigation Bar */\n        .nav-bar {\n            background-color: #333;\n            padding: 1em;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n        \n        .nav-bar a {\n            color: #fff;\n            margin-right: 20px;\n        }\n        \n        /* Project Manager Dashboard */\n        .project-manager-dashboard {\n            background-color: #f9f9f9;\n            padding: 2em;\n            display: flex;\n            flex-direction: column;\n        }\n        \n        .task-assignments {\n            background-color: #e5e5e5;\n            padding: 1em;\n            border-bottom: 1px solid #ddd;\n        }\n        \n        /* Executive Dashboard */\n        .executive-dashboard {\n            background-color: #333;\n            padding: 2em;\n            display: flex;\n            flex-direction: column;\n        }\n        \n        .key-metrics {\n            background-color: #e5e5e5;\n            padding: 1em;\n            border-bottom: 1px solid #ddd;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:M",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C0_no_skill__task3.5__r3"
+}

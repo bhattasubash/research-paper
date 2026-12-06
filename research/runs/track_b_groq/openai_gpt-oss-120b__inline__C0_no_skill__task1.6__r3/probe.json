@@ -1,0 +1,88 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f9f6f0",
+  "bodyColor": "#2d2d2d",
+  "bodyLum": 0.9234254193251525,
+  "bodyFont": "system-ui, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#2e5a2a",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 7,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 10,
+  "brokenImages": 0,
+  "interactiveCount": 8,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 4
+  },
+  "svgCount": 6,
+  "imgCount": 0,
+  "wordCount": 39,
+  "styleTextSample": "\n\n  :root{\n    --clr-primary:#2E5A2A;      /* deep green */\n    --clr-accent:#C86E1E;       /* terracotta */\n    --clr-bg:#F9F6F0;           /* warm beige */\n    --clr-text:#2D2D2D;\n    --clr-muted:#777;\n    --radius:8px;\n    --gap:1rem;\n    font-size:16px;\n  }\n  *{box-sizing:border-box;margin:0;padding:0;}\n  body{\n    font-family:system-ui,Arial,sans-serif;\n    background:var(--clr-bg);\n    color:var(--clr-text);\n    line-height:1.5;\n    display:flex;\n    flex-direction:column;\n    min-height:100vh;\n  }\n  a{color:inherit;text-decoration:none;}\n  header{\n    background:var(--clr-primary);\n    color:#fff;\n    padding:var(--gap);\n    position:sticky;top:0;z-index:10;\n  }\n  .logo{font-size:1.4rem;font-weight:600;}\n  nav{\n    margin-top:var(--gap);\n    display:flex;\n    gap:var(--gap);\n    flex-wrap:wrap;\n  }\n  nav a{\n    background:rgba(255,255,255,.15);\n    padding:.5rem 1rem;\n    border-radius:var(--radius);\n    font-size:.9rem;\n    transition:background .2s;\n  }\n  nav a:focus,nav a:hover{\n    background:rgba(255,255,255,.3);\n    outline:2px solid #fff;\n  }\n  main{flex:1;padding:var(--gap);}\n  .hero{\n    display:grid;\n    gap:var(--gap);\n    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));\n    margin-bottom:2rem;\n  }\n  .card{\n    background:#fff;\n    border-radius:var(--radius);\n    box-shadow:0 2px 6px rgba(0,0,0,.1);\n    padding:1.5rem;\n    text-align:center;\n    cursor:pointer;\n    transition:transform .2s,box-shadow .2s;\n  }\n  .card:focus,.card:hover{\n    transform:translateY(-3px);\n    box-shadow:0 6px 12px rgba(0,0,0,.15);\n    outline:3px solid var(--clr-accent);\n  }\n  .card svg{width:48px;height:48px;margin-bottom:.5rem;}\n  .card h2{font-size:1.2rem;margin-bottom:.3rem;}\n  .card p{font-size:.9rem;color:var(--clr-muted);}\n  .search-section{\n    margin-bottom:2rem;\n    display:flex;\n    flex-direction:column;\n    gap:.5rem;\n  }\n  .search-section input{\n    padding:.8rem 1rem;\n    font-size:1rem;\n    border:2px solid var(--clr-primary);\n    border-radius:var(--radius);\n    width:100%;\n  }\n  .search-section button{\n    align-self:flex-start;\n    background:var(--clr-primary);\n    color:#fff;\n    border:none;\n    padding:.6rem 1.2rem;\n    border-radius:var(--radius);\n    cursor:pointer;\n  }\n  .carousel{\n    display:flex;\n    overflow-x:auto;\n    scroll-snap-type:x mandatory;\n    gap:var(--gap);\n    padding-bottom:.5rem;\n  }\n  .carousel::-webkit-scrollbar{display:none;}\n  .category{\n    flex:0 0 200px;\n    background:#fff;\n    border-radius:var(--radius);\n    box-shadow:0 2px 4px rgba(0,0,0,.1);\n    scroll-snap-align:start;\n    padding:1rem;\n    text-align:center;\n  }\n  .category img{width:80px;height:80px;margin-bottom:.5rem;}\n  .quick-actions{\n    display:grid;\n    gap:var(--gap);\n    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));\n    margin-top:2rem;\n  }\n  .action{\n    background:#fff;\n    border-radius:var(--radius);\n    padding:1rem;\n    text-align:center;\n    box-shadow:0 2px 4px rgba(0,0,0,.1);\n  }\n  .action button{\n    margin-top:.5rem;\n    background:var(--clr-accent);\n    color:#fff;\n    border:none;\n    padding:.5rem 1rem;\n    border-radius:var(--radius);\n    cursor:pointer;\n  }\n  /* Toast */\n  #toast{\n    position:fixed;\n    bottom:1rem;\n    right:1rem;\n    background:#333;\n    color:#fff;\n    padding:.8rem 1.2rem;\n    border-radius:var(--radius);\n    opacity:0;\n    transform:translateY(20px);\n    transition:opacity .3s,transform .3s;\n    display:flex;\n    align-items:center;\n    gap:.5rem;\n  }\n  #toast.show{opacity:1;transform:translateY(0);}\n  #toast button{\n    background:none;border:none;color:#fff;cursor:pointer;font-size:.9rem;\n  }\n  /* Modal */\n  .modal{\n    position:fixed;\n    inset:0;\n    background:rgba(0,0,0,.5);\n    display:none;\n    align-items:center;\n    justify-content:center;\n    padding:1rem;\n  }\n  .modal[open]{display:flex;}\n  .modal-content{\n    background:#fff;\n    border-radius:var(--radius);\n    max-width:500px;\n    width:100%;\n    padding:1.5rem;\n    position:relative;\n  }\n  .modal-content h3{margin-bottom:.5rem;}\n  .modal-content button.close{\n    position:absolute;\n    top:.5rem;\n    right:.5rem;\n    background:none;\n    border:none;\n    font-size:1.2rem;\n    cursor:pointer;\n  }\n  @media (prefers-reduced-motion: reduce){\n    *,*::before,*::after{transition:none !important;animation:none !important;}\n  }\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:S",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 5,
+  "interactiveChangedDom": 5,
+  "functionalInteractionRate": 1,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task1.6__r3"
+}

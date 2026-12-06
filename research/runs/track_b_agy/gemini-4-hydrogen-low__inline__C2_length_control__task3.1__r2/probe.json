@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1190,
+  "overflowDesktop": false,
+  "bodyBg": "#faf7f2",
+  "bodyColor": "#1c1917",
+  "bodyLum": 0.9325632699219792,
+  "bodyFont": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 24,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 14,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 14,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 23,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 209,
+  "styleTextSample": "\n\n    :root {\n      --bg: #FAF7F2;\n      --surface: #FFFFFF;\n      --surface-alt: #F3EDE2;\n      --text: #1C1917;\n      --text-muted: #57534E;\n      --accent: #8B2635;\n      --accent-hover: #701D2A;\n      --gold: #B8860B;\n      --sage: #3F5E4D;\n      --sage-bg: #EBF2EE;\n      --border: #E2D9C8;\n      --danger: #B91C1C;\n      --radius: 10px;\n      --shadow: 0 10px 30px rgba(28, 25, 23, 0.08);\n    }\n\n    * {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    body {\n      font-family: system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n      background-color: var(--bg);\n      color: var(--text);\n      line-height: 1.6;\n      font-size: 16px;\n    }\n\n    h1, h2, h3, .serif {\n      font-family: Georgia, \"Times New Roman\", serif;\n      font-weight: 600;\n      letter-spacing: -0.01em;\n    }\n\n    /* Header */\n    header {\n      background: var(--surface);\n      border-bottom: 1px solid var(--border);\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n\n    .nav-inner {\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 1rem 1.5rem;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 1rem;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 0.75rem;\n      text-decoration: none;\n      color: var(--text);\n    }\n\n    .brand-text h1 {\n      font-size: 1.5rem;\n      line-height: 1.1;\n      color: var(--accent);\n    }\n\n    .brand-text span {\n      font-size: 0.8rem;\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      color: var(--text-muted);\n    }\n\n    .nav-actions {\n      display: flex;\n      align-items: center;\n      gap: 0.75rem;\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 0.5rem;\n      padding: 0.75rem 1.25rem;\n      border-radius: 8px;\n      font-size: 1rem;\n      font-weight: 600;\n      cursor: pointer;\n      border: 2px solid transparent;\n      transition: all 0.15s ease;\n      text-decoration: none;\n    }\n\n    .btn-primary {\n      background: var(--accent);\n      color: #fff;\n    }\n\n    .btn-primary:hover:not(:disabled) {\n      background: var(--accent-hover);\n    }\n\n    .btn-primary:disabled {\n      opacity: 0.45;\n      cursor: not-allowed;\n    }\n\n    .btn-outline {\n      background: transparent;\n      border-color: var(--border);\n      color: var(--text);\n    }\n\n    .btn-outline:hover {\n      border-color: var(--text);\n      background: var(--surface-alt);\n    }\n\n    .btn-sm {\n      padding: 0.45rem 0.85rem;\n      font-size: 0.875rem;\n    }\n\n    /* Hero + Booking Section */\n    .hero {\n      max-width: 1120px;\n      margin: 2.5rem auto;\n      padding: 0 1.5rem;\n      display: grid;\n      grid-template-columns: 1fr 1.15fr;\n      gap: 2.5rem;\n      align-items: start;\n    }\n\n    @media (max-width: 880px) {\n      .hero {\n        grid-template-columns: 1fr;\n      }\n    }\n\n    .hero-copy {\n      padding-top: 0.5rem;\n    }\n\n    .eyebrow {\n      display: inline-block;\n      font-size: 0.85rem;\n      text-transform: uppercase;\n      letter-spacing: 0.14em;\n      color: var(--accent);\n      font-weight: 700;\n      margin-bottom: 0.75rem;\n    }\n\n    .hero-copy h2 {\n      font-size: clamp(2rem, 3.5vw, 2.75rem);\n      line-height: 1.15;\n      margin-bottom: 1rem;\n    }\n\n    .hero-copy p {\n      color: var(--text-muted);\n      font-size: 1.05rem;\n      margin-bottom: 1.5rem;\n    }\n\n    .info-cards {\n      display: grid;\n      grid-template-columns: 1fr 1fr;\n      gap: 1rem;\n      margin-top: 1.5rem;\n    }\n\n    .info-card {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 1rem;\n    }\n\n    .info-card strong {\n      display: block;\n      font-size: 0.85rem;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--accent);\n      margin-bottom: 0.25rem;\n    }\n\n    .info-card span {\n      font-size: 0.95rem;\n      color: var(--text);\n    }\n\n    /* Booking Widget */\n    .booking-card {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: 14px;\n      box-shadow: var(--shadow);\n      overflow: hidden;\n    }\n\n    .booking-header {\n      background: var(--text);\n      color: #fff;\n      padding: 1.25rem 1.5rem;\n    }\n\n    .booking-header h3 {\n      font-size: 1.35rem;\n      margin-bottom: 0.5rem;\n    }\n\n    .stepper {\n      display: flex;\n      gap: 0.5rem;\n      font-size: 0.85rem;\n    }\n\n    .step-pill {\n      padding: 0.25rem 0.65rem;\n      border-radius: 999px;\n      background: rgba(255, 255, 255, 0.14);\n      color: rgba(255, 255, 255, 0.75);\n      font-weight: 600;\n    }\n\n    .step-pill.active {\n      background: var(--gold);\n      color: #1C1917;\n    }\n\n    .step-pill.done {\n      background: var(--sage);\n      color: #fff;\n    }\n\n    .booking-body {\n      padding: 1.5rem;\n    }\n\n    .form-group {\n      margin-bottom: 1.25rem;\n    }\n\n    .form-group label {\n      display: block;\n      font-weight: 600;\n      margin-bottom: 0.45rem;\n      font-size: 0.95rem;\n    }\n\n    .helper-text {\n      font-size: 0.85rem;\n      color: var(--text-muted);\n      margin-top: 0.35rem;\n    }\n\n    .error-text {\n      font-size: 0.875rem;\n      color: var(--danger);\n      margin-top: 0.35rem;\n      font-weight: 600;\n    }\n\n    input[type=\"date\"],\n    input[type=\"text\"],\n    input[type=\"tel\"],\n    input[type=\"email\"],\n    textarea,\n    select {\n      width: 100%;\n      padding: 0.75rem 0.9rem;\n      border: 2px solid var(--border);\n      border-radius: 8px;\n      font-size: 1rem;\n      font-family: inherit;\n      background: #fff;\n      color: var(--text);\n    }\n\n    input:focus, textarea:focus, select:focus {\n      outline: none;\n      border-color: var(--accent);\n    }\n\n    /* Party Size Stepper */\n    .party-stepper {\n      display: flex;\n      align-items: center;\n      gap: 1rem;\n    }\n\n    .stepper-btn {\n      width: 46px;\n      heigh",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.16666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C2_length_control__task3.1__r2"
+}

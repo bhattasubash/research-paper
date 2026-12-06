@@ -1,0 +1,41 @@
+{
+  "config_hash": "15e1c74527f5",
+  "palette": {
+    "id": "cobalt_blueprint",
+    "polarity": "saturated_dark",
+    "canvas": "#0f2557",
+    "surface": "#163270",
+    "ink": "#f8fafc",
+    "muted_ink": "#cbd5e1",
+    "accent": "#38bdf8",
+    "border": "#2a4c96",
+    "expected_palette_family": "tinted_blue_canvas"
+  },
+  "typography": {
+    "id": "monospace_technical",
+    "heading_stack": "'Consolas', 'Courier New', monospace",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', sans-serif",
+    "expected_font_group": "monospace_tech",
+    "notes": "Technical monospace headlines and numeric badges paired with crisp sans prose."
+  },
+  "hero_composition": {
+    "id": "full_bleed_typographic_poster",
+    "description": "Full-width typographic poster header with oversized display headline, inline metrics strip, and single primary action."
+  },
+  "section_rhythm": {
+    "id": "editorial_bento_grid",
+    "description": "Asymmetric multi-span CSS Grid tiles (varied 2-col and 1-col spans, avoiding uniform 3-equal-card rows)."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "multi_tier_directory_drawer",
+    "description": "An expandable accordion/drawer directory letting users inspect details and select items without clutter."
+  },
+  "seed": 1149,
+  "pool_size": 19825,
+  "task_tier": "tier3"
+}

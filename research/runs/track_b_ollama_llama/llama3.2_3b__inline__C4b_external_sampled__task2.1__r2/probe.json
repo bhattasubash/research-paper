@@ -1,0 +1,67 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1550,
+  "overflowDesktop": false,
+  "bodyBg": "#f3f4f6",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9040987464751399,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 40,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f3f4f6",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 12,
+  "styleTextSample": "\n\n        /* Global Styles */\n        :root {\n            --bg-canvas: #f3f4f6;\n            --bg-surface: #1c2029;\n            --text-ink: #f59e0b;\n            --text-muted: #b8c0cc;\n            --accent: #2d3342;\n            --border: #111318;\n            --radius: 20px;\n        }\n\n        body {\n            margin: 0;\n            padding: 0;\n            font-family: 'Open Sans', sans-serif;\n            line-height: 1.5;\n            background-color: var(--bg-canvas);\n        }\n\n        .hero-container {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            height: 100vh;\n            padding: 20% 10%;\n            color: var(--text-ink);\n        }\n\n        .header {\n            font-size: 2.5rem;\n            font-weight: bold;\n            margin-bottom: 1em;\n        }\n\n        .description {\n            max-width: 50%;\n            line-height: 1.8;\n            padding: 20px;\n            background-color: var(--bg-surface);\n            border-radius: var(--radius);\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n\n        .products {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 20px;\n            padding: 40px;\n        }\n\n        .product {\n            background-color: var(--bg-surface);\n            border-radius: var(--radius);\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n\n        .product img {\n            width: 100%;\n            height: 150px;\n            object-fit: cover;\n            border-radius: var(--radius);\n        }\n\n        /* Responsive Design */\n        @media (max-width: 768px) {\n            .hero-container {\n                flex-direction: column;\n            }\n            .header {\n                font-size: 2rem;\n            }\n            .description {\n                max-width: 100%;\n            }\n            .products {\n                grid-template-columns: repeat(2, 1fr);\n            }\n        }\n\n        @media (max-width: 480px) {\n            .hero-container {\n                padding: 10% 5%;\n            }\n            .header {\n                font-size: 1.5rem;\n            }\n            .description {\n                padding: 15px;\n            }\n            .products {\n                gap: 10px;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.3333333333333333,
+  "id": "llama3.2_3b__inline__C4b_external_sampled__task2.1__r2"
+}

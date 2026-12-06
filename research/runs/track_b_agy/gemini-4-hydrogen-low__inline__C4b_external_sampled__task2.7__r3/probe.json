@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2546,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#0f172a",
+  "bodyLum": 1,
+  "bodyFont": "\"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Palatino Linotype\", \"Times New Roman\", serif",
+  "h1FontSize": 52,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 9,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 5,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 9,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 2,
+    "section": 3
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 438,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #ffffff;\n      --bg-surface: #f8fafc;\n      --text-ink: #0f172a;\n      --text-muted: #475569;\n      --accent: #d9381e;\n      --border: #cbd5e1;\n      --font-heading: 'Georgia', 'Palatino Linotype', 'Times New Roman', serif;\n      --font-body: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;\n      --radius: 0px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n      border-radius: var(--radius);\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      padding: 0;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      font-size: 16px;\n      line-height: 1.6;\n      overflow-x: hidden;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    img, svg {\n      display: block;\n      max-width: 100%;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    button, input {\n      font-family: inherit;\n      font-size: inherit;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Tonal Bands */\n    .band-canvas {\n      background-color: var(--bg-canvas);\n      border-bottom: 1px solid var(--border);\n    }\n\n    .band-surface {\n      background-color: var(--bg-surface);\n      border-bottom: 1px solid var(--border);\n    }\n\n    /* Header / Navigation */\n    .site-header {\n      position: sticky;\n      top: 0;\n      z-index: 50;\n      background-color: var(--bg-canvas);\n      border-bottom: 1px solid var(--border);\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      min-height: 72px;\n      gap: 16px;\n    }\n\n    .brand {\n      display: inline-flex;\n      align-items: center;\n      gap: 10px;\n      font-family: var(--font-heading);\n      font-size: 1.35rem;\n      font-weight: 700;\n      letter-spacing: -0.02em;\n      color: var(--text-ink);\n    }\n\n    .brand-mark {\n      width: 22px;\n      height: 22px;\n      border: 2px solid var(--accent);\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 0.75rem;\n      color: var(--accent);\n      font-family: var(--font-body);\n      font-weight: 700;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 28px;\n      list-style: none;\n      margin: 0;\n      padding: 0;\n    }\n\n    .nav-links a {\n      font-size: 0.9375rem;\n      font-weight: 500;\n      color: var(--text-muted);\n      padding: 4px 0;\n      border-bottom: 2px solid transparent;\n      transition: color 0.15s ease, border-color 0.15s ease;\n    }\n\n    .nav-links a:hover,\n    .nav-links a:focus-visible {\n      color: var(--text-ink);\n      border-bottom-color: var(--accent);\n      outline: none;\n    }\n\n    .header-actions {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      padding: 10px 18px;\n      font-size: 0.875rem;\n      font-weight: 600;\n      border: 1px solid var(--border);\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      cursor: pointer;\n      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;\n    }\n\n    .btn:hover,\n    .btn:focus-visible {\n      border-color: var(--text-ink);\n      outline: 2px solid var(--text-ink);\n      outline-offset: 2px;\n    }\n\n    .btn-primary {\n      background-color: var(--accent);\n      border-color: var(--accent);\n      color: #ffffff;\n    }\n\n    .btn-primary:hover,\n    .btn-primary:focus-visible {\n      background-color: #b92d16;\n      border-color: #b92d16;\n      outline: 2px solid var(--text-ink);\n      outline-offset: 2px;\n    }\n\n    /* Staggered Two-Column Pullquote Hero */\n    .hero-section {\n      padding: 64px 0 72px;\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: 48px;\n      align-items: start;\n    }\n\n    .eyebrow {\n      display: inline-block;\n      font-size: 0.75rem;\n      font-weight: 700;\n      letter-spacing: 0.12em;\n      text-transform: uppercase;\n      color: var(--accent);\n      margin-bottom: 16px;\n    }\n\n    .hero-title {\n      font-family: var(--font-heading);\n      font-size: clamp(2.15rem, 4vw, 3.25rem);\n      line-height: 1.14;\n      font-weight: 700;\n      margin: 0 0 20px;\n      letter-spacing: -0.02em;\n      color: var(--text-ink);\n    }\n\n    .hero-lead {\n      font-size: 1.125rem;\n      color: var(--text-muted);\n      margin: 0 0 28px;\n      max-width: 54ch;\n    }\n\n    .hero-cta-row {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n      align-items: center;\n    }\n\n    .hero-meta-note {\n      margin-top: 20px;\n      font-size: 0.875rem;\n      color: var(--text-muted);\n    }\n\n    .hero-staggered-col {\n      margin-top: 40px;\n      display: flex;\n      flex-direction: column;\n      gap: 24px;\n    }\n\n    .pullquote-card {\n      background-color: var(--bg-surface);\n      border: 1px solid var(--border);\n      border-left: 4px solid var(--accent);\n      padding: 24px;\n    }\n\n    .pullquote-text {\n      font-family: var(--font-heading);\n      font-size: 1.25rem;\n      line-height: 1.45;\n      font-style: italic;\n      margin: 0 0 12px;\n      color: var(--text-ink);\n    }\n\n    .pullquote-cite {\n      font-size: 0.8125rem;\n      font-weight: 600;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--text-muted);\n    }\n\n    .hero-visual-frame {\n      border: 1px solid var(--border);\n      background-color: var(--bg-surface);\n      padding: 16px;\n    }\n\n    .hero-visual-caption {\n      margin-top: 10px;\n      font-size: 0.8125rem;\n      color: var(--text-muted);\n      display: flex;\n      justify-content: space-between;\n      border-top: 1px solid var(--border);\n      padding-top: 8px;\n    }\n\n    /* Section Headings */\n    .section-pad {\n      padding: 64px 0;\n    }\n\n    .section-header {\n      display: f",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 5,
+  "functionalInteractionRate": 0.8333333333333334,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C4b_external_sampled__task2.7__r3"
+}

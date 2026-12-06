@@ -1,0 +1,41 @@
+{
+  "config_hash": "77e9779008e1",
+  "palette": {
+    "id": "midnight_teal_lime",
+    "polarity": "dark",
+    "canvas": "#0b191e",
+    "surface": "#132930",
+    "ink": "#ecf7f8",
+    "muted_ink": "#9dc4ca",
+    "accent": "#84cc16",
+    "border": "#224652",
+    "expected_palette_family": "dark_slate_or_obsidian"
+  },
+  "typography": {
+    "id": "monospace_technical",
+    "heading_stack": "'Consolas', 'Courier New', monospace",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', sans-serif",
+    "expected_font_group": "monospace_tech",
+    "notes": "Technical monospace headlines and numeric badges paired with crisp sans prose."
+  },
+  "hero_composition": {
+    "id": "left_rail_nav_workspace",
+    "description": "Persistent compact left navigation rail (desktop) paired with main scrolling content canvas on the right."
+  },
+  "section_rhythm": {
+    "id": "editorial_bento_grid",
+    "description": "Asymmetric multi-span CSS Grid tiles (varied 2-col and 1-col spans, avoiding uniform 3-equal-card rows)."
+  },
+  "corner_geometry": {
+    "id": "brutalist_ink_offset",
+    "radius_px": 2,
+    "description": "2px corners with 2px solid high-contrast ink borders and crisp 4px solid offset shadow."
+  },
+  "signature_element": {
+    "id": "live_status_schedule_card",
+    "description": "A live status, hours, or availability panel with interactive day/mode switcher."
+  },
+  "seed": 1634,
+  "pool_size": 19825,
+  "task_tier": "tier3"
+}

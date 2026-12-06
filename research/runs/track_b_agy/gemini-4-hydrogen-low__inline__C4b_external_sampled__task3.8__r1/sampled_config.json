@@ -1,0 +1,41 @@
+{
+  "config_hash": "f6daf637b563",
+  "palette": {
+    "id": "midnight_teal_lime",
+    "polarity": "dark",
+    "canvas": "#0b191e",
+    "surface": "#132930",
+    "ink": "#ecf7f8",
+    "muted_ink": "#9dc4ca",
+    "accent": "#84cc16",
+    "border": "#224652",
+    "expected_palette_family": "dark_slate_or_obsidian"
+  },
+  "typography": {
+    "id": "swiss_grotesque",
+    "heading_stack": "'Arial Black', 'Impact', 'Helvetica Neue', sans-serif",
+    "body_stack": "'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "default_system_or_inter",
+    "notes": "Bold condensed Swiss-poster headings paired with utilitarian sans body text."
+  },
+  "hero_composition": {
+    "id": "staggered_two_column_pullquote",
+    "description": "Staggered two-column editorial header combining mission lead, bold pull-quote callout, and custom inline SVG visual."
+  },
+  "section_rhythm": {
+    "id": "tabbed_filtered_directory",
+    "description": "Compact interactive tabbed/filtered directory allowing instant switching across offerings or audience views."
+  },
+  "corner_geometry": {
+    "id": "brutalist_ink_offset",
+    "radius_px": 2,
+    "description": "2px corners with 2px solid high-contrast ink borders and crisp 4px solid offset shadow."
+  },
+  "signature_element": {
+    "id": "split_comparison_matrix",
+    "description": "An interactive side-by-side comparison or audience-role switcher updating visible recommendations."
+  },
+  "seed": 8096,
+  "pool_size": 19825,
+  "task_tier": "tier3"
+}

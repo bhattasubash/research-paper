@@ -1,0 +1,136 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1603,
+  "overflowDesktop": false,
+  "bodyBg": "#f7fafc",
+  "bodyColor": "#2d3748",
+  "bodyLum": 0.9517364607012699,
+  "bodyFont": "\"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Helvetica Neue\", Arial, sans-serif",
+  "h1FontSize": 40,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f7fafc",
+  "heroHasGradient": true,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 8,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 5,
+  "lowContrastCount": 2,
+  "brokenImages": 0,
+  "interactiveCount": 9,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 4,
+  "imgCount": 3,
+  "wordCount": 175,
+  "styleTextSample": "\n\n  :root {\n    --primary:#2C7A7B;\n    --accent:#F2C94C;\n    --bg:#F7FAFC;\n    --text:#2D3748;\n    --light:#EDF2F7;\n    --radius:8px;\n    --transition:.3s ease;\n    --font-sans:'Helvetica Neue',Arial,sans-serif;\n  }\n  *{box-sizing:border-box;margin:0;padding:0;}\n  body{\n    font-family:var(--font-sans);\n    line-height:1.6;\n    color:var(--text);\n    background:var(--bg);\n  }\n  a{color:var(--primary);text-decoration:none;}\n  a:hover{text-decoration:underline;}\n  button, input[type=submit]{\n    cursor:pointer;\n    border:none;\n    border-radius:var(--radius);\n    background:var(--primary);\n    color:#fff;\n    padding:.6rem 1.2rem;\n    transition:var(--transition);\n  }\n  button:hover, input[type=submit]:hover{background:#225e5f;}\n  header{\n    background:linear-gradient(135deg,var(--primary),var(--accent));\n    color:#fff;\n    padding:3rem 1rem;\n    text-align:center;\n    position:relative;\n  }\n  header h1{font-size:2.5rem;margin-bottom:.5rem;}\n  header p{font-size:1.2rem;margin-bottom:1.5rem;}\n  .hero-btn{\n    background:#fff;\n    color:var(--primary);\n    font-weight:bold;\n    padding:.8rem 1.6rem;\n    border-radius:var(--radius);\n  }\n  .hero-btn:hover{background:#f0f0f0;}\n  /* Why us */\n  .why{\n    display:grid;\n    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));\n    gap:1rem;\n    max-width:1100px;\n    margin:2rem auto;\n    padding:0 1rem;\n  }\n  .why-card{\n    background:#fff;\n    border-radius:var(--radius);\n    padding:1.5rem;\n    text-align:center;\n    box-shadow:0 2px 6px rgba(0,0,0,.05);\n    transition:var(--transition);\n  }\n  .why-card:hover{transform:translateY(-4px);box-shadow:0 4px 12px rgba(0,0,0,.1);}\n  .why-card svg{width:48px;height:48px;margin-bottom:.8rem;fill:var(--primary);}\n  /* Schedule */\n  .schedule{\n    max-width:1100px;\n    margin:2rem auto;\n    padding:0 1rem;\n  }\n  .schedule h2{margin-bottom:.5rem;text-align:center;}\n  .day{\n    border:1px solid #e2e8f0;\n    border-radius:var(--radius);\n    margin-bottom:.8rem;\n    overflow:hidden;\n  }\n  .day-header{\n    background:var(--light);\n    padding:.8rem 1rem;\n    font-weight:bold;\n    cursor:pointer;\n    display:flex;\n    justify-content:space-between;\n    align-items:center;\n  }\n  .day-header:hover{background:#e2e8f0;}\n  .day-content{\n    max-height:0;\n    overflow:hidden;\n    transition:max-height var(--transition);\n  }\n  .day.open .day-content{max-height:500px;}\n  .class-item{\n    display:flex;\n    justify-content:space-between;\n    align-items:center;\n    padding:.6rem 1rem;\n    border-top:1px solid #e2e8f0;\n  }\n  .class-item:first-child{border-top:none;}\n  .class-type{font-weight:600;color:var(--primary);}\n  .book-btn{\n    background:var(--accent);\n    color:#222;\n    font-size:.85rem;\n    padding:.4rem .8rem;\n  }\n  .book-btn:hover{background:#e5b73a;}\n  /* Trainers */\n  .trainers{\n    max-width:1100px;\n    margin:2rem auto;\n    padding:0 1rem;\n  }\n  .trainers h2{text-align:center;margin-bottom:1rem;}\n  .trainer-list{\n    display:flex;\n    overflow-x:auto;\n    gap:1rem;\n    scroll-snap-type:x mandatory;\n    padding-bottom:.5rem;\n  }\n  .trainer-card{\n    flex:0 0 260px;\n    background:#fff;\n    border-radius:var(--radius);\n    padding:1rem;\n    box-shadow:0 2px 6px rgba(0,0,0,.05);\n    scroll-snap-align:start;\n    text-align:center;\n  }\n  .trainer-card img{\n    width:100px;height:100px;\n    border-radius:50%;\n    margin-bottom:.8rem;\n    background:#ddd;\n  }\n  .trainer-card h3{margin-bottom:.3rem;}\n  .trainer-card p{font-size:.9rem;color:#555;margin-bottom:.6rem;}\n  .trainer-card a{font-size:.85rem;color:var(--primary);}\n  /* Philosophy */\n  .philosophy{\n    background:#fff;\n    padding:3rem 1rem;\n  }\n  .philo-grid{\n    max-width:1100px;\n    margin:auto;\n    display:grid;\n    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));\n    gap:2rem;\n    align-items:center;\n  }\n  .philo-text h2{margin-bottom:.5rem;}\n  .philo-illustration svg{\n    width:100%;max-width:300px;\n    display:block;\n    margin:auto;\n    fill:var(--primary);\n  }\n  /* Footer CTA */\n  .footer-cta{\n    background:var(--primary);\n    color:#fff;\n    padding:2rem 1rem;\n    text-align:center;\n    position:sticky;\n    bottom:0;\n    z-index:10;\n  }\n  .footer-cta h2{margin-bottom:.5rem;}\n  .footer-cta form{\n    max-width:500px;\n    margin:auto;\n    display:flex;\n    flex-wrap:wrap;\n    gap:.5rem;\n    justify-content:center;\n  }\n  .footer-cta input[type=email]{\n    flex:1 1 200px;\n    padding:.6rem;\n    border-radius:var(--radius);\n    border:none;\n  }\n  .footer-cta input[type=submit]{\n    background:#fff;\n    color:var(--primary);\n    font-weight:bold;\n  }\n  .footer-cta input[type=submit]:hover{background:#f0f0f0;}\n  @media (prefers-reduced-motion:reduce){\n    *,*::before,*::after{transition:none!important;}\n  }\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "card:M",
+            "children": []
+          },
+          {
+            "label": "card:M",
+            "children": []
+          },
+          {
+            "label": "card:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "form:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task1.2__r2"
+}

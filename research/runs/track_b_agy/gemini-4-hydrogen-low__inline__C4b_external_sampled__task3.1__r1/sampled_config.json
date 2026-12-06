@@ -1,0 +1,41 @@
+{
+  "config_hash": "de4dc650679a",
+  "palette": {
+    "id": "deep_obsidian_amber",
+    "polarity": "dark",
+    "canvas": "#111318",
+    "surface": "#1c2029",
+    "ink": "#f3f4f6",
+    "muted_ink": "#b8c0cc",
+    "accent": "#f59e0b",
+    "border": "#2d3342",
+    "expected_palette_family": "dark_slate_or_obsidian"
+  },
+  "typography": {
+    "id": "editorial_serif",
+    "heading_stack": "'Georgia', 'Palatino Linotype', 'Times New Roman', serif",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "High-contrast serif display headlines paired with clean sans body text."
+  },
+  "hero_composition": {
+    "id": "asymmetric_7_5_split",
+    "description": "Asymmetric 7:5 two-column split with dominant headline/story left and interactive/status summary module right."
+  },
+  "section_rhythm": {
+    "id": "alternating_tonal_bands",
+    "description": "Alternating full-width canvas and surface tonal bands separating content chapters cleanly."
+  },
+  "corner_geometry": {
+    "id": "soft_tonal_20px",
+    "radius_px": 20,
+    "description": "Generous 20px rounded borderless tonal blocks using surface contrast instead of outlines."
+  },
+  "signature_element": {
+    "id": "multi_tier_directory_drawer",
+    "description": "An expandable accordion/drawer directory letting users inspect details and select items without clutter."
+  },
+  "seed": 8265,
+  "pool_size": 19825,
+  "task_tier": "tier3"
+}

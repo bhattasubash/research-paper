@@ -1,0 +1,107 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f6f7",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9203941209555075,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 8,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 8,
+  "wordCount": 23,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f5f6f7; /* Creamy background */\n            color: #333;\n            line-height: 1.6;\n        }\n        .container {\n            width: 80%;\n            max-width: 1200px;\n            margin: auto;\n        }\n        header, footer {\n            background-color: #fff;\n            padding: 20px 0;\n            text-align: center;\n        }\n        nav ul {\n            list-style-type: none;\n            padding: 0;\n        }\n        nav ul li {\n            display: inline;\n            margin-right: 15px;\n        }\n        nav ul li a {\n            color: #333;\n            text-decoration: none;\n        }\n        section {\n            padding: 40px 20px;\n        }\n        .key-features img {\n            width: 100px;\n            height: 100px;\n            margin-right: 15px;\n        }\n        @media (max-width: 768px) {\n            nav ul li {\n                display: block;\n                text-align: center;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nav:S",
+        "children": [
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 2,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.3333333333333333,
+  "id": "qwen2.5-coder_3b__inline__C3a_narrow_cream_ban__task3.5__r3"
+}

@@ -1,0 +1,80 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f5dc",
+  "bodyColor": "#434a54",
+  "bodyLum": 0.8988459998705022,
+  "bodyFont": "Merriweather, serif",
+  "bodyFontSize": 16,
+  "h1Font": "Merriweather, serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#660066",
+  "heroHasGradient": false,
+  "ctaBg": "#660066",
+  "cssVarCount": 5,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 3,
+  "brokenImages": 3,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 37,
+  "styleTextSample": "\n\n        /* Global Styles */\n        :root {\n            --beige: #F5F5DC;\n            --charcoal: #434A54;\n            --plum: #660066;\n            --gold: #FFD700;\n            --indigo: #2F4F7F;\n        }\n\n        body {\n            font-family: 'Merriweather', serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--beige);\n            color: var(--charcoal);\n        }\n\n        /* Header & Navigation */\n        header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 1em;\n            background-color: var(--plum);\n            color: #fff;\n        }\n\n        header nav ul {\n            list-style: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n            justify-content: space-between;\n        }\n\n        header nav li {\n            margin-right: 20px;\n        }\n\n        /* Film Cards & Sections */\n        .film-card {\n            display: grid;\n            grid-template-columns: repeat(2, 1fr);\n            gap: 10px;\n            padding: 20px;\n            background-color: var(--beige);\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n\n        .film-card img {\n            width: 100%;\n            height: 150px;\n            object-fit: cover;\n            border-radius: 5px;\n        }\n\n        /* Accordion-Style Sub-Menus */\n        .sub-menu {\n            display: none;\n            background-color: var(--beige);\n            padding: 10px;\n            border-bottom: 1px solid var(--charcoal);\n        }\n\n        .sub-menu.show {\n            display: block;\n        }\n\n        .sub-menu li {\n            margin-bottom: 5px;\n        }\n\n        /* Accessibility Features */\n        .subtitles-toggle {\n            cursor: pointer;\n        }\n\n        /* Responsive Design */\n        @media (max-width: 768px) {\n            body {\n                font-size: 14px;\n            }\n            header nav ul {\n                flex-direction: column;\n                align-items: center;\n            }\n            .film-card {\n                grid-template-columns: repeat(1, 100%);\n            }\n        }\n\n        @media (max-width: 480px) {\n            body {\n                padding: 10px;\n            }\n            header {\n                padding: 5px;\n            }\n            .sub-menu {\n                padding: 5px;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 1,
+  "functionalScore": 0.5,
+  "id": "llama3.2_3b__inline__C4a_self_sampled__task2.7__r3"
+}

@@ -1,0 +1,68 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1331,
+  "overflowDesktop": false,
+  "bodyBg": "#f8fafc",
+  "bodyColor": "#0f172a",
+  "bodyLum": 0.9535594780808019,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": true,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 15,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 17,
+  "lowContrastCount": 4,
+  "brokenImages": 0,
+  "interactiveCount": 29,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 252,
+  "styleTextSample": "\n\n    :root {\n      --bg: #f8fafc;\n      --surface: #ffffff;\n      --surface-alt: #f1f5f9;\n      --text: #0f172a;\n      --text-muted: #475569;\n      --border: #e2e8f0;\n      --primary: #2563eb;\n      --primary-hover: #1d4ed8;\n      --primary-soft: #eff6ff;\n      --success: #059669;\n      --success-soft: #ecfdf5;\n      --warning: #d97706;\n      --warning-soft: #fffbeb;\n      --radius: 12px;\n      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);\n    }\n\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n      background: var(--bg);\n      color: var(--text);\n      line-height: 1.5;\n    }\n\n    /* Header */\n    header {\n      background: var(--surface);\n      border-bottom: 1px solid var(--border);\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n    .nav-inner {\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0.9rem 1.5rem;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 1rem;\n      flex-wrap: wrap;\n    }\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 0.6rem;\n      font-weight: 700;\n      font-size: 1.25rem;\n      color: var(--text);\n    }\n    .brand-icon {\n      width: 34px;\n      height: 34px;\n      border-radius: 9px;\n      background: var(--primary);\n      display: grid;\n      place-items: center;\n      color: #fff;\n    }\n    .role-switch {\n      display: inline-flex;\n      background: var(--surface-alt);\n      padding: 4px;\n      border-radius: 10px;\n      border: 1px solid var(--border);\n    }\n    .role-btn {\n      border: none;\n      background: transparent;\n      padding: 0.45rem 1rem;\n      border-radius: 7px;\n      font-size: 0.875rem;\n      font-weight: 600;\n      color: var(--text-muted);\n      cursor: pointer;\n      transition: all 0.15s ease;\n    }\n    .role-btn.active {\n      background: var(--surface);\n      color: var(--primary);\n      box-shadow: 0 1px 3px rgba(0,0,0,0.08);\n    }\n\n    /* Layout */\n    .container {\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 2rem 1.5rem 4rem;\n    }\n    .hidden { display: none !important; }\n\n    /* Hero */\n    .hero {\n      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);\n      color: #fff;\n      border-radius: 16px;\n      padding: 2.5rem;\n      margin-bottom: 2rem;\n      display: grid;\n      grid-template-columns: 1.4fr 1fr;\n      gap: 2rem;\n      align-items: center;\n    }\n    @media (max-width: 820px) {\n      .hero { grid-template-columns: 1fr; padding: 1.75rem; }\n    }\n    .hero h1 { font-size: 2rem; line-height: 1.2; margin-bottom: 0.75rem; }\n    .hero p { color: #dbeafe; margin-bottom: 1.25rem; max-width: 540px; }\n    .hero-badges { display: flex; gap: 0.75rem; flex-wrap: wrap; }\n    .hero-badge {\n      background: rgba(255,255,255,0.14);\n      padding: 0.35rem 0.75rem;\n      border-radius: 999px;\n      font-size: 0.8rem;\n      font-weight: 500;\n    }\n    .hero-card {\n      background: rgba(255,255,255,0.1);\n      border: 1px solid rgba(255,255,255,0.2);\n      border-radius: 12px;\n      padding: 1.25rem;\n      backdrop-filter: blur(6px);\n    }\n    .hero-card h3 { font-size: 0.95rem; margin-bottom: 0.75rem; color: #eff6ff; }\n    .step-mini {\n      display: flex;\n      align-items: center;\n      gap: 0.65rem;\n      font-size: 0.85rem;\n      margin-bottom: 0.55rem;\n      color: #e0e7ff;\n    }\n    .step-num {\n      width: 22px; height: 22px; border-radius: 50%;\n      background: #fff; color: var(--primary);\n      font-weight: 700; font-size: 0.75rem;\n      display: grid; place-items: center; flex-shrink: 0;\n    }\n\n    /* Upcoming Sessions Bar */\n    .sessions-bar {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 1rem 1.25rem;\n      margin-bottom: 1.75rem;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 1rem;\n      flex-wrap: wrap;\n      box-shadow: var(--shadow);\n    }\n    .session-pill {\n      display: flex;\n      align-items: center;\n      gap: 0.75rem;\n      font-size: 0.9rem;\n    }\n    .dot-live {\n      width: 10px; height: 10px; border-radius: 50%;\n      background: var(--success);\n      box-shadow: 0 0 0 4px var(--success-soft);\n    }\n\n    /* Filters */\n    .filters {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 1.25rem;\n      margin-bottom: 1.75rem;\n      display: grid;\n      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));\n      gap: 1rem;\n      align-items: end;\n    }\n    .field label {\n      display: block;\n      font-size: 0.8rem;\n      font-weight: 600;\n      color: var(--text-muted);\n      margin-bottom: 0.35rem;\n    }\n    .field input, .field select, .field textarea {\n      width: 100%;\n      padding: 0.55rem 0.75rem;\n      border: 1px solid var(--border);\n      border-radius: 8px;\n      font-size: 0.9rem;\n      background: var(--bg);\n      color: var(--text);\n    }\n\n    /* Tutor Grid */\n    .tutor-grid {\n      display: grid;\n      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));\n      gap: 1.25rem;\n    }\n    .tutor-card {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 1.25rem;\n      display: flex;\n      flex-direction: column;\n      gap: 0.9rem;\n      transition: transform 0.15s ease, box-shadow 0.15s ease;\n    }\n    .tutor-card:hover {\n      transform: translateY(-2px);\n      box-shadow: var(--shadow);\n    }\n    .tutor-top { display: flex; gap: 0.9rem; align-items: center; }\n    .avatar {\n      width: 52px; height: 52px; border-radius: 50%;\n      display: grid; place-items: center;\n      font-weight: 700; font-size: 1.1rem; color: #fff;\n      flex-shrink: 0;\n    }\n    .tutor-name { font-weight: 700; font-size: 1.05rem; }\n    .tutor-cred { font-size: 0.82rem; color: var(--text-muted); }\n    .rating",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 4,
+  "functionalInteractionRate": 0.6666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C2_length_control__task3.2__r2"
+}

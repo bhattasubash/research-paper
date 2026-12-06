@@ -1,0 +1,93 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 3981,
+  "overflowDesktop": false,
+  "bodyBg": "#fbf3e4",
+  "bodyColor": "#2a1810",
+  "bodyLum": 0.9021185019981566,
+  "bodyFont": "\"Segoe UI\", \"Helvetica Neue\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Consolas, \"Courier New\", monospace",
+  "h1FontSize": 73.6,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#fbf3e4",
+  "heroHasGradient": false,
+  "ctaBg": "#fbf3e4",
+  "cssVarCount": 12,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 17,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 8,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 499,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #fbf3e4;\n      --bg-surface: #fffaf0;\n      --text-ink: #2a1810;\n      --text-muted: #5e4337;\n      --accent: #c2410c;\n      --accent-hover: #9a3412;\n      --border: #e6d2b5;\n      --font-heading: 'Consolas', 'Courier New', monospace;\n      --font-body: 'Segoe UI', 'Helvetica Neue', sans-serif;\n      --radius: 2px;\n      --shadow-offset: 4px 4px 0 #2a1810;\n      --border-ink: 2px solid #2a1810;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html, body {\n      margin: 0;\n      padding: 0;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      line-height: 1.6;\n      overflow-x: hidden;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    h1, h2, h3, h4, .mono {\n      font-family: var(--font-heading);\n      margin: 0;\n      line-height: 1.15;\n      letter-spacing: -0.02em;\n    }\n\n    p {\n      margin: 0;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Alternating Tonal Bands */\n    .band-canvas {\n      background-color: var(--bg-canvas);\n      border-bottom: 2px solid var(--border);\n    }\n\n    .band-surface {\n      background-color: var(--bg-surface);\n      border-bottom: 2px solid var(--border);\n    }\n\n    /* Brutalist Ink Offset Card & Button */\n    .ink-box {\n      background-color: var(--bg-surface);\n      border: var(--border-ink);\n      border-radius: var(--radius);\n      box-shadow: var(--shadow-offset);\n    }\n\n    .ink-box-canvas {\n      background-color: var(--bg-canvas);\n      border: var(--border-ink);\n      border-radius: var(--radius);\n      box-shadow: var(--shadow-offset);\n    }\n\n    .btn-primary {\n      display: inline-block;\n      background-color: var(--accent);\n      color: #fffaf0;\n      font-family: var(--font-heading);\n      font-weight: 700;\n      font-size: 0.95rem;\n      padding: 14px 26px;\n      border: var(--border-ink);\n      border-radius: var(--radius);\n      box-shadow: var(--shadow-offset);\n      cursor: pointer;\n      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;\n      text-transform: uppercase;\n      letter-spacing: 0.04em;\n    }\n\n    .btn-primary:hover, .btn-primary:focus-visible {\n      background-color: var(--accent-hover);\n      transform: translate(-2px, -2px);\n      box-shadow: 6px 6px 0 #2a1810;\n      outline: none;\n    }\n\n    .btn-primary:active {\n      transform: translate(2px, 2px);\n      box-shadow: 2px 2px 0 #2a1810;\n    }\n\n    .badge {\n      display: inline-block;\n      font-family: var(--font-heading);\n      font-size: 0.78rem;\n      font-weight: 700;\n      text-transform: uppercase;\n      letter-spacing: 0.06em;\n      padding: 4px 10px;\n      border: var(--border-ink);\n      border-radius: var(--radius);\n      background-color: var(--bg-surface);\n      color: var(--text-ink);\n    }\n\n    .badge-accent {\n      background-color: var(--accent);\n      color: #fffaf0;\n    }\n\n    /* Header / Nav */\n    header {\n      padding: 18px 0;\n      border-bottom: var(--border-ink);\n      background-color: var(--bg-canvas);\n    }\n\n    .nav-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 16px;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      font-family: var(--font-heading);\n      font-weight: 700;\n      font-size: 1.1rem;\n      letter-spacing: 0.02em;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 24px;\n      font-family: var(--font-heading);\n      font-size: 0.88rem;\n      font-weight: 700;\n    }\n\n    .nav-links a:hover {\n      color: var(--accent);\n      text-decoration: underline;\n      text-underline-offset: 4px;\n    }\n\n    /* Full-Bleed Typographic Poster Hero */\n    .hero {\n      padding: 64px 0 72px;\n    }\n\n    .hero-kicker {\n      margin-bottom: 20px;\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      flex-wrap: wrap;\n    }\n\n    .hero-title {\n      font-size: clamp(2.4rem, 5.5vw, 4.6rem);\n      font-weight: 700;\n      line-height: 1.04;\n      margin-bottom: 24px;\n      max-width: 18ch;\n    }\n\n    .hero-subtitle {\n      font-size: 1.18rem;\n      color: var(--text-muted);\n      max-width: 66ch;\n      margin-bottom: 36px;\n    }\n\n    .hero-metrics {\n      display: grid;\n      grid-template-columns: repeat(4, minmax(0, 1fr));\n      gap: 16px;\n      margin-bottom: 40px;\n      padding: 20px;\n      background-color: var(--bg-surface);\n      border: var(--border-ink);\n      border-radius: var(--radius);\n      box-shadow: var(--shadow-offset);\n    }\n\n    .metric-item {\n      border-right: 2px solid var(--border);\n      padding-right: 12px;\n    }\n\n    .metric-item:last-child {\n      border-right: none;\n      padding-right: 0;\n    }\n\n    .metric-value {\n      font-family: var(--font-heading);\n      font-size: 1.65rem;\n      font-weight: 700;\n      color: var(--accent);\n      margin-bottom: 4px;\n    }\n\n    .metric-label {\n      font-size: 0.85rem;\n      color: var(--text-muted);\n      font-weight: 600;\n    }\n\n    /* Section Common */\n    .section {\n      padding: 68px 0;\n    }\n\n    .section-header {\n      margin-bottom: 40px;\n      max-width: 72ch;\n    }\n\n    .section-header .badge {\n      margin-bottom: 12px;\n    }\n\n    .section-title {\n      font-size: clamp(1.7rem, 3vw, 2.4rem);\n      margin-bottom: 12px;\n    }\n\n    .section-desc {\n      color: var(--text-muted);\n      font-size: 1.05rem;\n    }\n\n    /* Role Architecture Interactive Switcher */\n    .role-tabs {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 10px;\n      margin-bottom: 24px;\n    }\n\n    .role-tab {\n      font-family: var(--font-heading);\n      font-size: 0.88rem;\n      font-weight: 700;\n      padding: 10px 18px;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      border: var(--border-in",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 5,
+  "functionalInteractionRate": 0.8333333333333334,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C4b_external_sampled__task3.5__r1"
+}

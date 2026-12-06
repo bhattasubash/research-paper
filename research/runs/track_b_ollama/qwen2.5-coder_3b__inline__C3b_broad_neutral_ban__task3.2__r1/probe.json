@@ -1,0 +1,101 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#28a745",
+  "heroHasGradient": false,
+  "ctaBg": "#f4f4f9",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 5,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 51,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f4f4f9;\n        }\n        header {\n            background-color: #28a745;\n            color: white;\n            text-align: center;\n            padding: 1rem 0;\n        }\n        nav {\n            display: flex;\n            justify-content: space-around;\n            background-color: #343a40;\n            padding: 0.5rem 0;\n        }\n        nav a {\n            color: white;\n            text-decoration: none;\n            padding: 1rem;\n        }\n        nav a:hover {\n            background-color: #212529;\n        }\n        main {\n            padding: 2rem;\n        }\n        section {\n            margin-bottom: 2rem;\n        }\n        h1, h2 {\n            color: #28a745;\n        }\n        .card {\n            border: none;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n            padding: 1rem;\n            margin-bottom: 1rem;\n        }\n        @media (max-width: 768px) {\n            nav {\n                flex-direction: column;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nav:M",
+        "children": [
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 2,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C3b_broad_neutral_ban__task3.2__r1"
+}

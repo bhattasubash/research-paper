@@ -1,0 +1,41 @@
+{
+  "config_hash": "b1f397f89257",
+  "palette": {
+    "id": "warm_sand_forest",
+    "polarity": "warm_light",
+    "canvas": "#f5f1e8",
+    "surface": "#fcfaf5",
+    "ink": "#1b241d",
+    "muted_ink": "#49544b",
+    "accent": "#1b4332",
+    "border": "#d6cfc0",
+    "expected_palette_family": "warm_cream_beige"
+  },
+  "typography": {
+    "id": "editorial_serif",
+    "heading_stack": "'Georgia', 'Palatino Linotype', 'Times New Roman', serif",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "High-contrast serif display headlines paired with clean sans body text."
+  },
+  "hero_composition": {
+    "id": "left_rail_nav_workspace",
+    "description": "Persistent compact left navigation rail (desktop) paired with main scrolling content canvas on the right."
+  },
+  "section_rhythm": {
+    "id": "editorial_bento_grid",
+    "description": "Asymmetric multi-span CSS Grid tiles (varied 2-col and 1-col spans, avoiding uniform 3-equal-card rows)."
+  },
+  "corner_geometry": {
+    "id": "soft_tonal_20px",
+    "radius_px": 20,
+    "description": "Generous 20px rounded borderless tonal blocks using surface contrast instead of outlines."
+  },
+  "signature_element": {
+    "id": "live_status_schedule_card",
+    "description": "A live status, hours, or availability panel with interactive day/mode switcher."
+  },
+  "seed": 2326,
+  "pool_size": 19825,
+  "task_tier": "tier2"
+}

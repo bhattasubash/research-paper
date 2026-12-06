@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2086,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#141418",
+  "bodyLum": 1,
+  "bodyFont": "system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 56,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": true,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 52,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 15,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 35,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 4,
+  "imgCount": 0,
+  "wordCount": 355,
+  "styleTextSample": "\n\n    :root {\n      /* Neutrals */\n      --color-canvas: #ffffff;\n      --color-surface: #f7f8fb;\n      --color-surface-alt: #eef0f5;\n      --color-border: #dde1ea;\n      --color-border-strong: #c5cbd8;\n      --color-ink: #141418;\n      --color-ink-muted: #525866;\n      --color-ink-subtle: #6e7585;\n\n      /* Brand & Accent */\n      --color-brand: #8b261d;\n      --color-brand-hover: #6d1c15;\n      --color-brand-tint: #fdf2f1;\n      --color-accent: #b45309;\n      --color-accent-tint: #fef7ec;\n      --color-dark: #141418;\n      --color-dark-surface: #1e2028;\n\n      /* Semantic */\n      --color-success: #15803d;\n      --color-success-bg: #f0fdf4;\n      --color-warning: #a16207;\n      --color-warning-bg: #fefce8;\n      --color-danger: #b91c1c;\n      --color-danger-bg: #fef2f2;\n      --color-info: #1d4ed8;\n      --color-info-bg: #eff6ff;\n\n      /* Typography */\n      --font-heading: Georgia, 'Times New Roman', serif;\n      --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;\n      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;\n\n      /* Type Scale */\n      --text-display: clamp(2.125rem, 4.5vw, 3.5rem);\n      --text-h2: clamp(1.5rem, 2.5vw, 2.125rem);\n      --text-h3: 1.25rem;\n      --text-body: 1rem;\n      --text-sm: 0.875rem;\n      --text-xs: 0.75rem;\n\n      /* Spacing */\n      --space-1: 0.25rem;\n      --space-2: 0.5rem;\n      --space-3: 0.75rem;\n      --space-4: 1rem;\n      --space-5: 1.25rem;\n      --space-6: 1.5rem;\n      --space-8: 2rem;\n      --space-10: 2.5rem;\n      --space-12: 3rem;\n      --space-16: 4rem;\n\n      /* Radius & Shadows */\n      --radius-sm: 0.5rem;\n      --radius-md: 0.75rem;\n      --radius-lg: 1.25rem;\n      --radius-pill: 9999px;\n      --shadow-sm: 0 1px 3px rgba(20, 20, 24, 0.06);\n      --shadow-md: 0 8px 24px rgba(20, 20, 24, 0.08);\n      --scrim-nav: rgba(255, 255, 255, 0.92);\n\n      /* Motion */\n      --duration-enter: 220ms;\n      --duration-exit: 150ms;\n      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      font-family: var(--font-body);\n      font-size: var(--text-body);\n      line-height: 1.6;\n      color: var(--color-ink);\n      background-color: var(--color-canvas);\n      -webkit-font-smoothing: antialiased;\n    }\n\n    h1, h2, h3, h4 {\n      margin: 0;\n      font-family: var(--font-heading);\n      font-weight: 400;\n      line-height: 1.2;\n      letter-spacing: -0.01em;\n    }\n\n    p {\n      margin: 0;\n    }\n\n    button, input, select, textarea {\n      font-family: inherit;\n      font-size: inherit;\n    }\n\n    .tabular {\n      font-variant-numeric: tabular-nums;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 0 var(--space-5);\n    }\n\n    /* Header */\n    .site-header {\n      position: sticky;\n      top: 0;\n      z-index: 50;\n      background: var(--scrim-nav);\n      backdrop-filter: blur(10px);\n      border-bottom: 1px solid var(--color-border);\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: var(--space-4);\n      min-height: 4.5rem;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: var(--space-3);\n      text-decoration: none;\n      color: var(--color-ink);\n    }\n\n    .brand-name {\n      font-family: var(--font-heading);\n      font-size: 1.375rem;\n      letter-spacing: 0.02em;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: var(--space-6);\n    }\n\n    .nav-links a {\n      text-decoration: none;\n      color: var(--color-ink-muted);\n      font-size: var(--text-sm);\n      font-weight: 500;\n      transition: color var(--duration-exit) var(--ease-out);\n    }\n\n    .nav-links a:hover {\n      color: var(--color-brand);\n    }\n\n    .mode-toggle {\n      display: inline-flex;\n      align-items: center;\n      gap: var(--space-2);\n      padding: var(--space-2) var(--space-4);\n      border-radius: var(--radius-pill);\n      border: 1px solid var(--color-border-strong);\n      background: var(--color-canvas);\n      color: var(--color-ink);\n      font-size: var(--text-sm);\n      font-weight: 600;\n      cursor: pointer;\n      transition: background var(--duration-exit) var(--ease-out), border-color var(--duration-exit) var(--ease-out);\n    }\n\n    .mode-toggle:hover {\n      background: var(--color-surface);\n      border-color: var(--color-ink-muted);\n    }\n\n    .mode-toggle.active {\n      background: var(--color-dark);\n      color: var(--color-canvas);\n      border-color: var(--color-dark);\n    }\n\n    /* Hero */\n    .hero {\n      padding: var(--space-12) 0 var(--space-16);\n      background: linear-gradient(180deg, var(--color-surface) 0%, var(--color-canvas) 100%);\n      border-bottom: 1px solid var(--color-border);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);\n      gap: var(--space-10);\n      align-items: start;\n    }\n\n    .hero-copy {\n      padding-top: var(--space-4);\n    }\n\n    .eyebrow {\n      display: inline-flex;\n      align-items: center;\n      gap: var(--space-2);\n      padding: var(--space-1) var(--space-3);\n      border-radius: var(--radius-pill);\n      background: var(--color-brand-tint);\n      color: var(--color-brand);\n      font-size: var(--text-xs);\n      font-weight: 700;\n      letter-spacing: 0.06em;\n      text-transform: uppercase;\n      margin-bottom: var(--space-4);\n    }\n\n    .hero-title {\n      font-size: var(--text-display);\n      margin-bottom: var(--space-4);\n      color: var(--color-ink);\n    }\n\n    .hero-lead {\n      font-size: 1.125rem;\n      color: var(--color-ink-muted);\n      max-width: 44ch;\n      margin-bottom: var(--space-6);\n    }\n\n    .info-strip {\n      display: grid;\n      grid-template-columns: repeat(2, minmax(0, 1fr));\n      gap: var(--space-4);\n      padding: var(--spa",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 1,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.16666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C1_devkit__task3.1__r1"
+}

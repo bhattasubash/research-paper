@@ -1,0 +1,97 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2893,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#14181f",
+  "bodyLum": 1,
+  "bodyFont": "system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "h1FontSize": 56,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#faf9f6",
+  "heroHasGradient": false,
+  "ctaBg": "#faf9f6",
+  "cssVarCount": 39,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 18,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 7,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 10,
+  "imgCount": 0,
+  "wordCount": 439,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #FAF9F6;\n      --bg-surface: #FFFFFF;\n      --bg-muted: #F1EFEA;\n      --bg-ink: #14181F;\n      --text-primary: #14181F;\n      --text-secondary: #4A5260;\n      --text-muted: #6E7685;\n      --accent-primary: #254EDB;\n      --accent-primary-hover: #1D3EB3;\n      --accent-soft: #EBF0FF;\n      --status-live: #157A5E;\n      --status-live-bg: #E6F4EF;\n      --border-subtle: #E2DFD7;\n      --border-strong: #C9C4B8;\n\n      --font-sans: system-ui, -apple-system, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;\n\n      --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);\n      --text-sm: clamp(0.875rem, 0.84rem + 0.2vw, 0.9375rem);\n      --text-base: clamp(1rem, 0.96rem + 0.25vw, 1.0625rem);\n      --text-lg: clamp(1.125rem, 1.05rem + 0.4vw, 1.25rem);\n      --text-xl: clamp(1.375rem, 1.2rem + 0.8vw, 1.75rem);\n      --text-2xl: clamp(1.875rem, 1.5rem + 1.8vw, 2.75rem);\n      --text-3xl: clamp(2.25rem, 1.75rem + 2.5vw, 3.5rem);\n\n      --space-1: 0.25rem;\n      --space-2: 0.5rem;\n      --space-3: 0.75rem;\n      --space-4: 1rem;\n      --space-6: 1.5rem;\n      --space-8: 2rem;\n      --space-12: 3rem;\n      --space-16: 4rem;\n      --space-24: 6rem;\n\n      --radius-sm: 6px;\n      --radius-md: 10px;\n      --radius-lg: 16px;\n      --radius-pill: 999px;\n\n      --transition-fast: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);\n      --transition-med: 240ms cubic-bezier(0.2, 0.8, 0.2, 1);\n      --container-max: 1120px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n      background-color: var(--bg-canvas);\n      color: var(--text-primary);\n      font-family: var(--font-sans);\n      line-height: 1.55;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    body {\n      margin: 0;\n    }\n\n    :focus-visible {\n      outline: 3px solid var(--accent-primary);\n      outline-offset: 2px;\n    }\n\n    .skip-link {\n      position: absolute;\n      top: -100px;\n      left: var(--space-4);\n      background: var(--bg-ink);\n      color: #FFFFFF;\n      padding: var(--space-2) var(--space-4);\n      border-radius: var(--radius-sm);\n      font-weight: 600;\n      z-index: 100;\n      text-decoration: none;\n      transition: top var(--transition-fast);\n    }\n\n    .skip-link:focus {\n      top: var(--space-4);\n    }\n\n    .container {\n      width: 100%;\n      max-width: var(--container-max);\n      margin-inline: auto;\n      padding-inline: var(--space-6);\n    }\n\n    /* Header */\n    .site-header {\n      position: sticky;\n      top: 0;\n      z-index: 40;\n      background: rgba(250, 249, 246, 0.92);\n      backdrop-filter: blur(10px);\n      border-bottom: 1px solid var(--border-subtle);\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 68px;\n      gap: var(--space-4);\n    }\n\n    .brand {\n      display: inline-flex;\n      align-items: center;\n      gap: var(--space-2);\n      font-weight: 700;\n      font-size: var(--text-lg);\n      color: var(--text-primary);\n      text-decoration: none;\n      letter-spacing: -0.02em;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: var(--space-6);\n    }\n\n    .nav-links a {\n      color: var(--text-secondary);\n      text-decoration: none;\n      font-size: var(--text-sm);\n      font-weight: 500;\n      transition: color var(--transition-fast);\n    }\n\n    .nav-links a:hover {\n      color: var(--text-primary);\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: var(--space-2);\n      padding: 0.625rem 1.25rem;\n      border-radius: var(--radius-sm);\n      font-size: var(--text-sm);\n      font-weight: 600;\n      text-decoration: none;\n      cursor: pointer;\n      border: 1px solid transparent;\n      transition: background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);\n    }\n\n    .btn:active {\n      transform: translateY(1px);\n    }\n\n    .btn-primary {\n      background-color: var(--accent-primary);\n      color: #FFFFFF;\n    }\n\n    .btn-primary:hover {\n      background-color: var(--accent-primary-hover);\n    }\n\n    .btn-secondary {\n      background-color: var(--bg-surface);\n      color: var(--text-primary);\n      border-color: var(--border-strong);\n    }\n\n    .btn-secondary:hover {\n      background-color: var(--bg-muted);\n    }\n\n    /* Hero */\n    .hero {\n      padding-block: var(--space-16) var(--space-12);\n      border-bottom: 1px solid var(--border-subtle);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: var(--space-12);\n      align-items: center;\n    }\n\n    .eyebrow {\n      display: inline-flex;\n      align-items: center;\n      gap: var(--space-2);\n      font-family: var(--font-mono);\n      font-size: var(--text-xs);\n      text-transform: uppercase;\n      letter-spacing: 0.06em;\n      color: var(--accent-primary);\n      background: var(--accent-soft);\n      padding: 0.3rem 0.7rem;\n      border-radius: var(--radius-pill);\n      margin-bottom: var(--space-4);\n      font-weight: 600;\n    }\n\n    h1 {\n      font-size: var(--text-3xl);\n      line-height: 1.08;\n      letter-spacing: -0.03em;\n      margin: 0 0 var(--space-4);\n    }\n\n    .hero-lead {\n      font-size: var(--text-lg);\n      color: var(--text-secondary);\n      margin: 0 0 var(--space-6);\n      max-width: 54ch;\n    }\n\n    .hero-actions {\n      display: flex;\n      flex-wrap: wrap;\n      gap: var(--space-3);\n      margin-bottom: var(--space-6);\n    }\n\n    .hero-meta {\n      display: flex;\n      flex-wrap: wrap;\n      gap: var(--space-6);\n      font-size: var(--text-xs);\n      color: var(--text-muted);\n      font-family: var(--font-mono);\n    }\n\n    /* Hero Interactive Stage Card */\n    .stage-card {\n      background: var(--bg-surface);\n      border: 1px solid var(--border-subtle);\n      border-radius: var(--radiu",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "a:S",
+        "children": []
+      },
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 5,
+  "functionalInteractionRate": 0.8333333333333334,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C1_devkit__task3.8__r3"
+}

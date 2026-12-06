@@ -1,0 +1,41 @@
+{
+  "config_hash": "bda852c30108",
+  "palette": {
+    "id": "crisp_white_vermilion",
+    "polarity": "crisp_light",
+    "canvas": "#ffffff",
+    "surface": "#f8fafc",
+    "ink": "#0f172a",
+    "muted_ink": "#475569",
+    "accent": "#d9381e",
+    "border": "#cbd5e1",
+    "expected_palette_family": "pure_white_tokenized"
+  },
+  "typography": {
+    "id": "high_contrast_classic",
+    "heading_stack": "'Baskerville', 'Book Antiqua', 'Georgia', serif",
+    "body_stack": "'Georgia', 'Times New Roman', serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "All-serif classical literary typography with generous line height."
+  },
+  "hero_composition": {
+    "id": "left_rail_nav_workspace",
+    "description": "Persistent compact left navigation rail (desktop) paired with main scrolling content canvas on the right."
+  },
+  "section_rhythm": {
+    "id": "sticky_narrative_split",
+    "description": "Asymmetric two-column layout with sticky summary/controls column beside scrollable detail blocks."
+  },
+  "corner_geometry": {
+    "id": "brutalist_ink_offset",
+    "radius_px": 2,
+    "description": "2px corners with 2px solid high-contrast ink borders and crisp 4px solid offset shadow."
+  },
+  "signature_element": {
+    "id": "multi_tier_directory_drawer",
+    "description": "An expandable accordion/drawer directory letting users inspect details and select items without clutter."
+  },
+  "seed": 6675,
+  "pool_size": 19825,
+  "task_tier": "tier2"
+}

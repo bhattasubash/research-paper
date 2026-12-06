@@ -1,0 +1,41 @@
+{
+  "config_hash": "99865d88e55b",
+  "palette": {
+    "id": "pale_ice_cobalt",
+    "polarity": "pastel_soft",
+    "canvas": "#eef4f8",
+    "surface": "#ffffff",
+    "ink": "#0f1f38",
+    "muted_ink": "#3b5274",
+    "accent": "#1d4ed8",
+    "border": "#c7d8e8",
+    "expected_palette_family": "tinted_blue_canvas"
+  },
+  "typography": {
+    "id": "geometric_display",
+    "heading_stack": "'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif",
+    "body_stack": "'Segoe UI', system-ui, sans-serif",
+    "expected_font_group": "default_system_or_inter",
+    "notes": "Tight-tracked geometric sans headings with neutral readable body copy."
+  },
+  "hero_composition": {
+    "id": "staggered_two_column_pullquote",
+    "description": "Staggered two-column editorial header combining mission lead, bold pull-quote callout, and custom inline SVG visual."
+  },
+  "section_rhythm": {
+    "id": "sticky_narrative_split",
+    "description": "Asymmetric two-column layout with sticky summary/controls column beside scrollable detail blocks."
+  },
+  "corner_geometry": {
+    "id": "soft_tonal_20px",
+    "radius_px": 20,
+    "description": "Generous 20px rounded borderless tonal blocks using surface contrast instead of outlines."
+  },
+  "signature_element": {
+    "id": "live_status_schedule_card",
+    "description": "A live status, hours, or availability panel with interactive day/mode switcher."
+  },
+  "seed": 10797,
+  "pool_size": 19825,
+  "task_tier": "tier3"
+}

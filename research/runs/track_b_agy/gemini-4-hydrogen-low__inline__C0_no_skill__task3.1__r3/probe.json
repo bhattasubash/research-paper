@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2062,
+  "overflowDesktop": false,
+  "bodyBg": "#faf7f2",
+  "bodyColor": "#1e1916",
+  "bodyLum": 0.9325632699219792,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 17,
+  "h1Font": "Georgia, \"Times New Roman\", Times, serif",
+  "h1FontSize": 52,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#faf7f2",
+  "heroHasGradient": false,
+  "ctaBg": "#faf7f2",
+  "cssVarCount": 15,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 16,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 34,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 2,
+  "imgCount": 0,
+  "wordCount": 248,
+  "styleTextSample": "\n\n    :root {\n      --bg: #FAF7F2;\n      --surface: #FFFFFF;\n      --surface-warm: #F3EDE2;\n      --ink: #1E1916;\n      --ink-muted: #5C534D;\n      --accent: #8B261D;\n      --accent-hover: #6E1C15;\n      --gold: #A67C2E;\n      --border: #E2D9CC;\n      --success: #245C38;\n      --success-bg: #EAF4ED;\n      --warn: #8A5300;\n      --warn-bg: #FDF4E3;\n      --radius: 10px;\n      --shadow: 0 8px 28px rgba(30, 25, 22, 0.08);\n    }\n\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n\n    html { scroll-behavior: smooth; }\n\n    body {\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n      background: var(--bg);\n      color: var(--ink);\n      line-height: 1.6;\n      font-size: 17px;\n    }\n\n    h1, h2, h3, .serif {\n      font-family: Georgia, \"Times New Roman\", Times, serif;\n      font-weight: 600;\n      letter-spacing: -0.01em;\n    }\n\n    a { color: inherit; text-decoration: none; }\n\n    /* Header */\n    header {\n      position: sticky;\n      top: 0;\n      z-index: 50;\n      background: rgba(250, 247, 242, 0.96);\n      backdrop-filter: blur(8px);\n      border-bottom: 1px solid var(--border);\n    }\n\n    .nav-wrap {\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 14px 20px;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 16px;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n    }\n\n    .brand-name {\n      font-family: Georgia, serif;\n      font-size: 1.45rem;\n      font-weight: 700;\n      color: var(--ink);\n    }\n\n    .brand-sub {\n      font-size: 0.78rem;\n      text-transform: uppercase;\n      letter-spacing: 0.14em;\n      color: var(--gold);\n      display: block;\n    }\n\n    nav {\n      display: flex;\n      align-items: center;\n      gap: 22px;\n      flex-wrap: wrap;\n    }\n\n    nav a {\n      font-size: 0.98rem;\n      font-weight: 500;\n      color: var(--ink-muted);\n      padding: 6px 4px;\n    }\n\n    nav a:hover { color: var(--accent); }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 8px;\n      min-height: 48px;\n      padding: 12px 24px;\n      border-radius: var(--radius);\n      font-size: 1rem;\n      font-weight: 600;\n      border: 2px solid transparent;\n      cursor: pointer;\n      transition: background 0.18s, transform 0.1s, border-color 0.18s;\n    }\n\n    .btn:active { transform: translateY(1px); }\n\n    .btn-primary {\n      background: var(--accent);\n      color: #fff;\n    }\n\n    .btn-primary:hover { background: var(--accent-hover); }\n\n    .btn-outline {\n      background: transparent;\n      border-color: var(--ink);\n      color: var(--ink);\n    }\n\n    .btn-outline:hover { background: var(--surface-warm); }\n\n    .btn-sm {\n      min-height: 38px;\n      padding: 6px 14px;\n      font-size: 0.9rem;\n    }\n\n    /* Hero */\n    .hero {\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 56px 20px 44px;\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: 40px;\n      align-items: center;\n    }\n\n    .hero-tag {\n      display: inline-block;\n      font-size: 0.85rem;\n      text-transform: uppercase;\n      letter-spacing: 0.14em;\n      color: var(--accent);\n      font-weight: 700;\n      margin-bottom: 12px;\n    }\n\n    .hero h1 {\n      font-size: clamp(2.2rem, 4vw, 3.25rem);\n      line-height: 1.15;\n      margin-bottom: 18px;\n    }\n\n    .hero p {\n      color: var(--ink-muted);\n      font-size: 1.1rem;\n      margin-bottom: 26px;\n      max-width: 540px;\n    }\n\n    .hero-actions {\n      display: flex;\n      gap: 14px;\n      flex-wrap: wrap;\n      align-items: center;\n    }\n\n    .hours-pill {\n      margin-top: 22px;\n      display: inline-flex;\n      align-items: center;\n      gap: 10px;\n      background: var(--surface-warm);\n      padding: 10px 16px;\n      border-radius: 999px;\n      font-size: 0.95rem;\n      color: var(--ink);\n      border: 1px solid var(--border);\n    }\n\n    .hero-art {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: 16px;\n      padding: 24px;\n      box-shadow: var(--shadow);\n      text-align: center;\n    }\n\n    /* Sections */\n    section {\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 52px 20px;\n    }\n\n    .section-head {\n      text-align: center;\n      max-width: 640px;\n      margin: 0 auto 34px;\n    }\n\n    .section-head h2 {\n      font-size: clamp(1.75rem, 3vw, 2.35rem);\n      margin-bottom: 10px;\n    }\n\n    .section-head p { color: var(--ink-muted); }\n\n    /* Menu Highlights */\n    .menu-grid {\n      display: grid;\n      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));\n      gap: 20px;\n    }\n\n    .menu-card {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 22px;\n    }\n\n    .menu-card-top {\n      display: flex;\n      justify-content: space-between;\n      align-items: baseline;\n      gap: 12px;\n      margin-bottom: 8px;\n    }\n\n    .menu-card h3 { font-size: 1.2rem; }\n    .price { font-weight: 700; color: var(--accent); }\n    .menu-card p { font-size: 0.96rem; color: var(--ink-muted); }\n\n    /* Reservation Widget */\n    .reserve-box {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: 16px;\n      box-shadow: var(--shadow);\n      padding: 32px;\n      max-width: 820px;\n      margin: 0 auto;\n    }\n\n    .stepper {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      gap: 10px;\n      margin-bottom: 28px;\n      padding-bottom: 18px;\n      border-bottom: 1px solid var(--border);\n    }\n\n    .step-pill {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      padding: 10px 12px;\n      border-radius: 8px;\n      background: var(--bg);\n      color: var(--ink-muted);\n      font-size: 0.95rem;\n      font-weight: 600;\n    }\n\n    .step-pill.active {\n      background: var(--surface-warm);\n      color: var(--ink);\n      border: 1px solid v",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.16666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C0_no_skill__task3.1__r3"
+}

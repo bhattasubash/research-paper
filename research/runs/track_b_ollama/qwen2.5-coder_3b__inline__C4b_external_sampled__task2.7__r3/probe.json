@@ -1,0 +1,105 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1471,
+  "overflowDesktop": false,
+  "bodyBg": "#fbf3e4",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9021185019981566,
+  "bodyFont": "\"Segoe UI\", system-ui, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Trebuchet MS\", \"Segoe UI\", \"Avenir Next\", sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#fbf3e4",
+  "heroHasGradient": false,
+  "ctaBg": "#c2410c",
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 3,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 30,
+  "styleTextSample": "\n\n        :root {\n            --bg-canvas: #fbf3e4;\n            --bg-surface: #fffaf0;\n            --text-ink: #2a1810;\n            --text-muted: #5e4337;\n            --accent: #c2410c;\n            --border: #e6d2b5;\n            --radius: 4px;\n        }\n        body {\n            font-family: 'Segoe UI', system-ui, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--bg-canvas);\n        }\n        .hero-section {\n            height: 100vh;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            color: #fff;\n            text-align: center;\n            background-image: url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 500\"><path d=\"M720,250C360,125,0,250,0,250V490H1440V250Z\" fill=\"#c2410c\"/></svg>');\n            background-size: cover;\n            padding: 50px;\n        }\n        .hero-section h1 {\n            font-family: 'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif;\n            font-size: 3rem;\n            margin-bottom: 20px;\n        }\n        .hero-section p {\n            font-size: 1.5rem;\n            color: #7a6b6b;\n        }\n        .hero-section button {\n            background-color: var(--accent);\n            color: #fff;\n            padding: 10px 20px;\n            border: none;\n            cursor: pointer;\n            font-family: 'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif;\n        }\n        .featured-films {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n            gap: 20px;\n            padding: 50px;\n        }\n        .card {\n            background-color: var(--bg-surface);\n            border-radius: var(--radius);\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n            overflow: hidden;\n        }\n        .card h2 {\n            font-size: 1.5rem;\n            margin-bottom: 10px;\n            padding: 20px;\n        }\n        .card p {\n            font-size: 1rem;\n            color: var(--text-muted);\n            padding: 20px;\n        }\n        .cinephile-corner {\n            text-align: center;\n            background-color: #fff;\n            padding: 50px;\n            margin-top: -50px;\n        }\n        .cinephile-corner h3 {\n            font-size: 1.5rem;\n            color: var(--text-ink);\n        }\n        .subscribe-btn {\n            background-color: var(--accent);\n            color: #fff;\n            padding: 10px 20px;\n            border: none;\n            cursor: pointer;\n            margin-top: 20px;\n            font-family: 'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif;\n        }\n        @media (max-width: 768px) {\n            .hero-section h1, .hero-section p {\n                font-size: 2rem;\n            }\n            .card h2, .card p {\n                font-size: 1rem;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:L",
+        "children": [
+          {
+            "label": "h3:S",
+            "children": []
+          },
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C4b_external_sampled__task2.7__r3"
+}

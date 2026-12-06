@@ -1,0 +1,89 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1732,
+  "overflowDesktop": false,
+  "bodyBg": "#fafafa",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9559733532492862,
+  "bodyFont": "Inter, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Playfair, serif",
+  "h1FontSize": 40,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#fafafa",
+  "heroHasGradient": false,
+  "ctaBg": "#fafafa",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 5,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 2,
+  "imgCount": 3,
+  "wordCount": 110,
+  "styleTextSample": "\n\n/* ---------- Base64‑encoded fonts (Inter & Playfair) ---------- */\n@font-face {\n  font-family: 'Inter';\n  font-style: normal;\n  font-weight: 400;\n  src: url(data:font/woff2;charset=utf-8;base64,/* Inter Regular base64 */) format('woff2');\n}\n@font-face {\n  font-family: 'Playfair';\n  font-style: normal;\n  font-weight: 700;\n  src: url(data:font/woff2;charset=utf-8;base64,/* Playfair Bold base64 */) format('woff2');\n}\n\n/* ---------- Reset & Core ---------- */\n*, *::before, *::after { box-sizing: border-box; margin:0; padding:0; }\nhtml { font-size: 100%; scroll-behavior: smooth; }\nbody {\n  font-family: 'Inter', sans-serif;\n  background:#FAFAFA;\n  color:#333333;\n  line-height:1.5;\n  -webkit-font-smoothing: antialiased;\n}\nimg, svg { display:block; max-width:100%; height:auto; }\na { color:inherit; text-decoration:none; }\nbutton { font-family:inherit; cursor:pointer; border:none; }\n\n/* ---------- Layout Grid ---------- */\n.container {\n  width: min(100% - 2rem, 1200px);\n  margin-inline:auto;\n  padding:2rem 0;\n}\n.grid {\n  display:grid;\n  gap:2rem;\n}\n@media (min-width: 768px) {\n  .grid-2 { grid-template-columns: repeat(2,1fr); }\n  .grid-3 { grid-template-columns: repeat(3,1fr); }\n}\n\n/* ---------- Header ---------- */\nheader {\n  padding:1rem 0;\n}\n.logo {\n  font-family:'Playfair', serif;\n  font-size:1.75rem;\n  letter-spacing:0.02em;\n}\nnav a {\n  margin-left:1.5rem;\n  font-weight:500;\n  transition:color .2s;\n}\nnav a:hover { color:#C5A880; }\n\n/* ---------- Hero ---------- */\n.hero {\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  text-align:center;\n  padding:4rem 0 6rem;\n}\n.hero h1 {\n  font-family:'Playfair', serif;\n  font-size:2.5rem;\n  margin-bottom:.5rem;\n}\n.hero p {\n  max-width:45ch;\n  margin:auto;\n  font-size:1.125rem;\n  color:#555;\n}\n.hero .cta {\n  margin-top:2rem;\n  background:#C5A880;\n  color:#fff;\n  padding:.75rem 1.5rem;\n  border-radius:4px;\n  font-weight:600;\n  transition:background .3s, transform .2s;\n}\n.hero .cta:hover {\n  background:#b39570;\n  transform:scale(1.02);\n}\n\n/* ---------- Product Cards ---------- */\n.product-card {\n  background:#fff;\n  border-radius:8px;\n  overflow:hidden;\n  box-shadow:0 2px 6px rgba(0,0,0,0.07);\n  transition:transform .2s, box-shadow .2s;\n}\n.product-card:hover {\n  transform:scale(1.02);\n  box-shadow:0 6px 12px rgba(0,0,0,0.12);\n}\n.product-img {\n  aspect-ratio:1/1;\n  background:#f5f5f5;\n  display:flex;\n  align-items:center;\n  justify-content:center;\n}\n.product-img img {\n  object-fit:cover;\n  width:100%;\n  height:100%;\n}\n.product-info {\n  padding:1rem;\n}\n.product-info h3 {\n  font-family:'Playfair', serif;\n  font-size:1.125rem;\n  margin-bottom:.25rem;\n}\n.product-info p {\n  font-size:.875rem;\n  color:#777;\n}\n\n/* ---------- Footer ---------- */\nfooter {\n  background:#333333;\n  color:#f0f0f0;\n  padding:2rem 0;\n  font-size:.875rem;\n}\nfooter a { color:#C5A880; }\nfooter .social {\n  display:flex;\n  gap:.75rem;\n  margin-top:.5rem;\n}\nfooter .social a {\n  width:24px; height:24px;\n  fill:#f0f0f0;\n  transition:fill .2s;\n}\nfooter .social a:hover { fill:#C5A880; }\n\n/* ---------- Accessibility ---------- */\na:focus, button:focus {\n  outline:2px solid #C5A880;\n  outline-offset:2px;\n}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 2,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task2.1__r1"
+}

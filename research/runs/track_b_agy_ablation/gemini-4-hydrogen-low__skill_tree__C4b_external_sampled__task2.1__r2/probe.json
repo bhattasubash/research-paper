@@ -1,0 +1,93 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2697,
+  "overflowDesktop": false,
+  "bodyBg": "#0f2557",
+  "bodyColor": "#f8fafc",
+  "bodyLum": 0.021128136836568296,
+  "bodyFont": "Georgia, \"Times New Roman\", serif",
+  "bodyFontSize": 16,
+  "h1Font": "Baskerville, \"Book Antiqua\", Georgia, serif",
+  "h1FontSize": 52,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#0f2557",
+  "heroHasGradient": false,
+  "ctaBg": "#0f2557",
+  "cssVarCount": 9,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 12,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 14,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 6,
+  "imgCount": 0,
+  "wordCount": 372,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #0f2557;\n      --bg-surface: #163270;\n      --text-ink: #f8fafc;\n      --text-muted: #cbd5e1;\n      --accent: #38bdf8;\n      --border: #2a4c96;\n      --font-heading: 'Baskerville', 'Book Antiqua', 'Georgia', serif;\n      --font-body: 'Georgia', 'Times New Roman', serif;\n      --radius: 0px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n      border-radius: var(--radius);\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      padding: 0;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      font-size: 16px;\n      line-height: 1.7;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n    }\n\n    h1, h2, h3, h4 {\n      font-family: var(--font-heading);\n      font-weight: 400;\n      margin: 0;\n      line-height: 1.2;\n      letter-spacing: 0.01em;\n    }\n\n    p {\n      margin: 0;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    button {\n      font-family: var(--font-body);\n      cursor: pointer;\n      border-radius: var(--radius);\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Header */\n    .site-header {\n      border-bottom: 1px solid var(--border);\n      background-color: var(--bg-canvas);\n      position: sticky;\n      top: 0;\n      z-index: 20;\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      padding: 18px 0;\n      gap: 16px;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      font-family: var(--font-heading);\n      font-size: 1.25rem;\n      letter-spacing: 0.08em;\n      text-transform: uppercase;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 28px;\n      font-size: 0.9rem;\n      color: var(--text-muted);\n    }\n\n    .nav-links a:hover,\n    .nav-links a:focus-visible {\n      color: var(--accent);\n      outline: none;\n    }\n\n    /* Interactive Top Utility Hero */\n    .hero {\n      border-bottom: 1px solid var(--border);\n      padding: 48px 0 56px;\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.05fr 1.15fr;\n      gap: 40px;\n      align-items: start;\n    }\n\n    .hero-eyebrow {\n      font-size: 0.8rem;\n      text-transform: uppercase;\n      letter-spacing: 0.16em;\n      color: var(--accent);\n      margin-bottom: 16px;\n    }\n\n    .hero-title {\n      font-size: clamp(2.1rem, 4vw, 3.25rem);\n      margin-bottom: 20px;\n      color: var(--text-ink);\n    }\n\n    .hero-copy {\n      color: var(--text-muted);\n      font-size: 1.05rem;\n      max-width: 48ch;\n      margin-bottom: 28px;\n    }\n\n    .hero-metrics {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      border-top: 1px solid var(--border);\n      border-left: 1px solid var(--border);\n    }\n\n    .metric-cell {\n      padding: 16px;\n      border-right: 1px solid var(--border);\n      border-bottom: 1px solid var(--border);\n    }\n\n    .metric-value {\n      font-family: var(--font-heading);\n      font-size: 1.35rem;\n      color: var(--text-ink);\n      display: block;\n    }\n\n    .metric-label {\n      font-size: 0.8rem;\n      color: var(--text-muted);\n    }\n\n    /* Interactive Piece Finder Panel */\n    .utility-panel {\n      background-color: var(--bg-surface);\n      border: 1px solid var(--border);\n      padding: 28px;\n    }\n\n    .utility-header {\n      display: flex;\n      justify-content: space-between;\n      align-items: baseline;\n      border-bottom: 1px solid var(--border);\n      padding-bottom: 14px;\n      margin-bottom: 20px;\n      gap: 12px;\n    }\n\n    .utility-title {\n      font-family: var(--font-heading);\n      font-size: 1.2rem;\n    }\n\n    .utility-tag {\n      font-size: 0.75rem;\n      text-transform: uppercase;\n      letter-spacing: 0.12em;\n      color: var(--accent);\n    }\n\n    .filter-group {\n      margin-bottom: 18px;\n    }\n\n    .filter-label {\n      display: block;\n      font-size: 0.8rem;\n      text-transform: uppercase;\n      letter-spacing: 0.1em;\n      color: var(--text-muted);\n      margin-bottom: 8px;\n    }\n\n    .filter-options {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n\n    .filter-btn {\n      background-color: var(--bg-canvas);\n      color: var(--text-muted);\n      border: 1px solid var(--border);\n      padding: 8px 14px;\n      font-size: 0.875rem;\n      transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;\n    }\n\n    .filter-btn:hover {\n      border-color: var(--accent);\n      color: var(--text-ink);\n    }\n\n    .filter-btn.active {\n      background-color: var(--accent);\n      color: var(--bg-canvas);\n      border-color: var(--accent);\n      font-weight: 700;\n    }\n\n    .finder-result {\n      margin-top: 22px;\n      padding-top: 20px;\n      border-top: 1px solid var(--border);\n      display: grid;\n      grid-template-columns: 88px 1fr;\n      gap: 18px;\n      align-items: center;\n    }\n\n    .result-thumb {\n      width: 88px;\n      height: 88px;\n      border: 1px solid var(--border);\n      background-color: var(--bg-canvas);\n      display: flex;\n      align-items: center;\n      justify-content: center;\n    }\n\n    .result-meta {\n      font-size: 0.78rem;\n      text-transform: uppercase;\n      letter-spacing: 0.1em;\n      color: var(--accent);\n      margin-bottom: 4px;\n    }\n\n    .result-name {\n      font-family: var(--font-heading);\n      font-size: 1.25rem;\n      margin-bottom: 4px;\n    }\n\n    .result-desc {\n      font-size: 0.9rem;\n      color: var(--text-muted);\n      margin-bottom: 10px;\n    }\n\n    .result-footer {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 12px;\n      flex-wrap: wrap;\n    }\n\n    .result-price {\n      font-family: var(--font-heading);\n      font-size: 1.1rem;\n      color: var(--text-ink);\n    }\n\n    .btn-primary {\n      background-color: var(--accent",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 4,
+  "functionalInteractionRate": 0.6666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C4b_external_sampled__task2.1__r2"
+}

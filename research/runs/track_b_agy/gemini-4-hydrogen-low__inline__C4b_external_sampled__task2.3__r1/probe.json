@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2353,
+  "overflowDesktop": false,
+  "bodyBg": "#fbf3e4",
+  "bodyColor": "#2a1810",
+  "bodyLum": 0.9021185019981566,
+  "bodyFont": "Georgia, \"Times New Roman\", serif",
+  "bodyFontSize": 17,
+  "h1Font": "Baskerville, \"Book Antiqua\", Georgia, serif",
+  "h1FontSize": 100,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#fffaf0",
+  "heroHasGradient": false,
+  "ctaBg": "#fffaf0",
+  "cssVarCount": 9,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 7,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 7,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 4,
+  "imgCount": 0,
+  "wordCount": 347,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #fbf3e4;\n      --bg-surface: #fffaf0;\n      --text-ink: #2a1810;\n      --text-muted: #5e4337;\n      --accent: #c2410c;\n      --border: #e6d2b5;\n      --font-heading: 'Baskerville', 'Book Antiqua', 'Georgia', serif;\n      --font-body: 'Georgia', 'Times New Roman', serif;\n      --radius: 4px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      padding: 0;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      font-size: 1.0625rem;\n      line-height: 1.65;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    h1, h2, h3, h4 {\n      font-family: var(--font-heading);\n      font-weight: 700;\n      line-height: 1.1;\n      margin: 0;\n      letter-spacing: -0.02em;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1320px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Top Navigation */\n    .site-header {\n      border-bottom: 1px solid var(--border);\n      background-color: var(--bg-surface);\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n\n    .nav-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 64px;\n      gap: 16px;\n    }\n\n    .brand-mark {\n      display: inline-flex;\n      align-items: center;\n      gap: 10px;\n      font-family: var(--font-heading);\n      font-size: 1.25rem;\n      font-weight: 700;\n      letter-spacing: -0.01em;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 24px;\n      font-size: 0.9375rem;\n      color: var(--text-muted);\n    }\n\n    .nav-links a:hover {\n      color: var(--accent);\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      padding: 12px 22px;\n      font-family: var(--font-body);\n      font-size: 0.95rem;\n      font-weight: 700;\n      border-radius: var(--radius);\n      border: 1px solid var(--accent);\n      background-color: var(--accent);\n      color: var(--bg-surface);\n      cursor: pointer;\n      transition: background-color 0.15s ease, color 0.15s ease;\n    }\n\n    .btn:hover {\n      background-color: var(--text-ink);\n      border-color: var(--text-ink);\n    }\n\n    .btn-outline {\n      background-color: transparent;\n      color: var(--text-ink);\n      border: 1px solid var(--border);\n    }\n\n    .btn-outline:hover {\n      background-color: var(--bg-surface);\n      border-color: var(--text-ink);\n      color: var(--text-ink);\n    }\n\n    /* Full-Bleed Typographic Poster Hero */\n    .hero-poster {\n      border-bottom: 1px solid var(--border);\n      background-color: var(--bg-canvas);\n      padding: 72px 0 56px;\n    }\n\n    .hero-kicker {\n      display: inline-block;\n      font-size: 0.8125rem;\n      text-transform: uppercase;\n      letter-spacing: 0.14em;\n      color: var(--accent);\n      font-weight: 700;\n      margin-bottom: 20px;\n      border: 1px solid var(--border);\n      background-color: var(--bg-surface);\n      padding: 4px 10px;\n      border-radius: var(--radius);\n    }\n\n    .hero-title {\n      font-size: clamp(2.75rem, 7.2vw, 6.25rem);\n      line-height: 0.98;\n      letter-spacing: -0.03em;\n      max-width: 16ch;\n      margin-bottom: 28px;\n    }\n\n    .hero-title em {\n      font-style: italic;\n      color: var(--accent);\n    }\n\n    .hero-subrow {\n      display: flex;\n      flex-wrap: wrap;\n      align-items: flex-end;\n      justify-content: space-between;\n      gap: 24px;\n      padding-bottom: 40px;\n      border-bottom: 1px solid var(--border);\n    }\n\n    .hero-lead {\n      max-width: 54ch;\n      font-size: 1.2rem;\n      color: var(--text-muted);\n      margin: 0;\n    }\n\n    .metrics-strip {\n      display: grid;\n      grid-template-columns: repeat(4, minmax(0, 1fr));\n      gap: 1px;\n      background-color: var(--border);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      margin-top: 32px;\n      overflow: hidden;\n    }\n\n    .metric-cell {\n      background-color: var(--bg-surface);\n      padding: 20px 22px;\n    }\n\n    .metric-value {\n      font-family: var(--font-heading);\n      font-size: 1.85rem;\n      font-weight: 700;\n      color: var(--text-ink);\n      display: block;\n      margin-bottom: 4px;\n    }\n\n    .metric-label {\n      font-size: 0.875rem;\n      color: var(--text-muted);\n    }\n\n    /* Sticky Narrative Split */\n    .split-section {\n      padding: 64px 0;\n      border-bottom: 1px solid var(--border);\n    }\n\n    .split-grid {\n      display: grid;\n      grid-template-columns: 5fr 7fr;\n      gap: 48px;\n      align-items: start;\n    }\n\n    .sticky-col {\n      position: sticky;\n      top: 88px;\n      background-color: var(--bg-surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 32px;\n    }\n\n    .sticky-col h2 {\n      font-size: 2.25rem;\n      margin-bottom: 16px;\n    }\n\n    .sticky-col p {\n      color: var(--text-muted);\n      margin: 0 0 24px;\n    }\n\n    .audience-toggle {\n      display: flex;\n      gap: 8px;\n      margin-bottom: 20px;\n    }\n\n    .toggle-pill {\n      flex: 1;\n      padding: 10px 12px;\n      font-family: var(--font-body);\n      font-size: 0.875rem;\n      font-weight: 700;\n      border-radius: var(--radius);\n      border: 1px solid var(--border);\n      background-color: var(--bg-canvas);\n      color: var(--text-muted);\n      cursor: pointer;\n    }\n\n    .toggle-pill.active {\n      background-color: var(--text-ink);\n      color: var(--bg-surface);\n      border-color: var(--text-ink);\n    }\n\n    .audience-note {\n      padding: 16px;\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      background-color: var(--bg-canvas);\n      font-size: 0.9375rem;\n      color: var(--text-ink);\n    }\n\n    .narrative-stack {\n      display: flex;\n      flex-direction: column;\n      gap: 24px;\n    }\n\n    .narrative-ca",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 4,
+  "functionalInteractionRate": 0.6666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C4b_external_sampled__task2.3__r1"
+}

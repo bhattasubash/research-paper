@@ -1,0 +1,88 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f1e8",
+  "bodyColor": "#000000",
+  "bodyLum": 0.881492664629178,
+  "bodyFont": "Roboto, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#f5f1e8",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 4,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 7,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 7,
+  "wordCount": 69,
+  "styleTextSample": "\n\n        :root {\n            --main-background: #f5f1e8;\n            --primary-text: #1b4332;\n            --accent-color: #d9381e;\n            --secondary-text: #666666;\n        }\n        \n        body {\n            font-family: 'Roboto', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--main-background);\n        }\n        \n        .hero-container {\n            position: relative;\n            height: 50vh;\n            overflow: hidden;\n        }\n        \n        .hero-image {\n            width: 100%;\n            height: 100%;\n            object-fit: cover;\n        }\n        \n        .featured-products {\n            margin-top: 30px;\n            display: flex;\n            justify-content: space-between;\n        }\n        \n        .product {\n            width: calc(50% - 20px);\n            background-color: #fff;\n            border-radius: 8px;\n            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);\n            overflow: hidden;\n        }\n        \n        .product-image {\n            width: 100%;\n            height: 350px;\n            object-fit: cover;\n        }\n        \n        .product-title {\n            padding: 20px;\n            font-size: 18px;\n            color: var(--primary-text);\n        }\n        \n        .product-description {\n            padding: 20px;\n            font-size: 14px;\n            color: var(--secondary-text);\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "div:L",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task2.1__r3"
+}

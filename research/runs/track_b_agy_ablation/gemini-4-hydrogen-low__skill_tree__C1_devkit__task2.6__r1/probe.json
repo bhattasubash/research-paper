@@ -1,0 +1,102 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2993,
+  "overflowDesktop": false,
+  "bodyBg": "#0d131a",
+  "bodyColor": "#e8eff5",
+  "bodyLum": 0.006258915395734949,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 45.6,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#0d131a",
+  "heroHasGradient": false,
+  "ctaBg": "#3b9eff",
+  "cssVarCount": 27,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 21,
+  "lowContrastCount": 5,
+  "brokenImages": 0,
+  "interactiveCount": 4,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 2,
+  "imgCount": 0,
+  "wordCount": 591,
+  "styleTextSample": "\n\n    /* ==========================================================================\n       DESIGN TOKENS: Dual-Environment Clinical Palette (WCAG AAA-targeted)\n       ========================================================================== */\n    :root {\n      /* Default: Radiology Suite (Low-glare, dim-room optimized) */\n      --bg-canvas: #0d131a;\n      --bg-surface: #141d26;\n      --bg-surface-elevated: #1b2733;\n      --bg-subtle: #111820;\n      --border-hairline: rgba(148, 175, 201, 0.16);\n      --border-strong: rgba(148, 175, 201, 0.32);\n\n      --text-primary: #e8eff5;\n      --text-secondary: #a8b9c9;\n      --text-muted: #788b9e;\n\n      /* Clinical Trust & Precision Accents */\n      --accent-primary: #3b9eff;\n      --accent-primary-soft: rgba(59, 158, 255, 0.14);\n      --accent-teal: #2dd4bf;\n      --accent-teal-soft: rgba(45, 212, 191, 0.12);\n\n      /* Diagnostic Confidence Semantic Scale */\n      --conf-high: #34d399;\n      --conf-high-bg: rgba(52, 211, 153, 0.12);\n      --conf-mod: #fbbf24;\n      --conf-mod-bg: rgba(251, 191, 36, 0.12);\n      --conf-low: #f87171;\n      --conf-low-bg: rgba(248, 113, 113, 0.12);\n\n      /* Typography & Spacing */\n      --font-sans: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n      --font-serif: Georgia, \"Times New Roman\", serif;\n      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;\n\n      --radius-sm: 6px;\n      --radius-md: 10px;\n      --radius-lg: 14px;\n      --container-max: 1200px;\n      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.28);\n    }\n\n    /* Bright ER / Daylight Mode (High-ambient-light optimized, zero-glare warm slate) */\n    [data-theme=\"er-bright\"] {\n      --bg-canvas: #f4f6f8;\n      --bg-surface: #ffffff;\n      --bg-surface-elevated: #f9fafb;\n      --bg-subtle: #eaeef2;\n      --border-hairline: rgba(15, 35, 55, 0.12);\n      --border-strong: rgba(15, 35, 55, 0.25);\n\n      --text-primary: #0f1c29;\n      --text-secondary: #3b4d5e;\n      --text-muted: #5d7082;\n\n      --accent-primary: #005eb8; /* NHS/Clinical Blue */\n      --accent-primary-soft: rgba(0, 94, 184, 0.09);\n      --accent-teal: #0d9488;\n      --accent-teal-soft: rgba(13, 148, 136, 0.1);\n\n      --conf-high: #047857;\n      --conf-high-bg: rgba(4, 120, 87, 0.1);\n      --conf-mod: #b45309;\n      --conf-mod-bg: rgba(180, 83, 9, 0.1);\n      --conf-low: #b91c1c;\n      --conf-low-bg: rgba(185, 28, 28, 0.1);\n\n      --shadow-card: 0 2px 12px rgba(15, 28, 41, 0.06);\n    }\n\n    /* ==========================================================================\n       BASE & ACCESSIBILITY\n       ========================================================================== */\n    *, *::before, *::after {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    html {\n      scroll-behavior: smooth;\n      font-size: 16px;\n    }\n\n    body {\n      font-family: var(--font-sans);\n      background-color: var(--bg-canvas);\n      color: var(--text-primary);\n      line-height: 1.55;\n      -webkit-font-smoothing: antialiased;\n      transition: background-color 0.2s ease, color 0.2s ease;\n    }\n\n    .container {\n      width: 100%;\n      max-width: var(--container-max);\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    .tabular-nums {\n      font-variant-numeric: tabular-nums;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    button {\n      font-family: inherit;\n      cursor: pointer;\n    }\n\n    :focus-visible {\n      outline: 2px solid var(--accent-primary);\n      outline-offset: 2px;\n    }\n\n    /* ==========================================================================\n       TOP CLINICAL BAR & NAVIGATION\n       ========================================================================== */\n    .clinical-topbar {\n      background-color: var(--bg-subtle);\n      border-bottom: 1px solid var(--border-hairline);\n      font-size: 0.78rem;\n      color: var(--text-secondary);\n      padding: 6px 0;\n    }\n\n    .clinical-topbar .container {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 10px;\n    }\n\n    .compliance-badges {\n      display: flex;\n      gap: 16px;\n      align-items: center;\n      flex-wrap: wrap;\n    }\n\n    .compliance-badge {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      font-weight: 500;\n    }\n\n    .compliance-dot {\n      width: 7px;\n      height: 7px;\n      border-radius: 50%;\n      background-color: var(--conf-high);\n    }\n\n    .env-switcher {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n    }\n\n    .env-label {\n      font-weight: 600;\n      color: var(--text-muted);\n      text-transform: uppercase;\n      letter-spacing: 0.04em;\n      font-size: 0.7rem;\n    }\n\n    .env-btn-group {\n      display: inline-flex;\n      background: var(--bg-surface);\n      border: 1px solid var(--border-hairline);\n      border-radius: var(--radius-sm);\n      padding: 2px;\n    }\n\n    .env-btn {\n      border: none;\n      background: transparent;\n      color: var(--text-secondary);\n      padding: 3px 10px;\n      font-size: 0.75rem;\n      font-weight: 600;\n      border-radius: 4px;\n      transition: background-color 0.15s, color 0.15s;\n    }\n\n    .env-btn.active {\n      background-color: var(--accent-primary);\n      color: #ffffff;\n    }\n\n    header.main-nav {\n      position: sticky;\n      top: 0;\n      z-index: 50;\n      background-color: var(--bg-canvas);\n      border-bottom: 1px solid var(--border-hairline);\n      padding: 14px 0;\n    }\n\n    .nav-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 24px;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      font-weight: 700;\n      font-size: 1.125rem;\n      letter-spacing: -0.01em;\n    }\n\n    .brand-sub {\n      font-weight: 400;\n      color: var(--text-muted);\n      font-size: 0.85rem;\n      border-left: 1px solid var(--border-strong",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "div:S",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 4,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.25,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C1_devkit__task2.6__r1"
+}

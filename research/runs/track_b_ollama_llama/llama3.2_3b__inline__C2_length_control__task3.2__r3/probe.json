@@ -1,0 +1,81 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1155,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#333333",
+  "heroHasGradient": false,
+  "ctaBg": "#333333",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 2,
+  "brokenImages": 0,
+  "interactiveCount": 7,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 52,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            background-color: #f2f2f2;\n            margin: 0;\n            padding: 0;\n        }\n\n        header {\n            background-color: #333;\n            color: #fff;\n            padding: 1em;\n            text-align: center;\n        }\n\n        nav {\n            list-style: none;\n            display: flex;\n            justify-content: space-around;\n            margin-top: 2em;\n        }\n\n        nav a {\n            color: #fff;\n            text-decoration: none;\n            transition: color 0.3s ease-in-out;\n        }\n\n        nav a:hover {\n            color: #ccc;\n        }\n\n        main {\n            max-width: 800px;\n            margin: 2em auto;\n            padding: 1em;\n            background-color: #fff;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n\n        .tutor-profile {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 1em;\n            padding-bottom: 2em;\n        }\n\n        .tutor-profile img {\n            width: 100%;\n            height: 150px;\n            object-fit: cover;\n            border-radius: 50%;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n\n        .book-now {\n            background-color: #333;\n            color: #fff;\n            padding: 0.5em 1em;\n            border-radius: 0.25em;\n            cursor: pointer;\n        }\n\n        .book-now:hover {\n            background-color: #444;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nav:M",
+        "children": [
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 2,
+  "functionalInteractionRate": 0.3333333333333333,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "llama3.2_3b__inline__C2_length_control__task3.2__r3"
+}

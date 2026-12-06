@@ -1,0 +1,115 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1590,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f2f2f2",
+  "heroHasGradient": true,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 8,
+  "brokenImages": 3,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 0,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 96,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f2f2f2;\n        }\n\n        a {\n            text-decoration: none;\n            color: #337ab7;\n        }\n\n        .hero-header {\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            height: 100vh;\n            background-image: linear-gradient(to bottom, #337ab7, #5cb85c);\n            color: #fff;\n        }\n\n        .hero-image {\n            width: 50%;\n            height: auto;\n            border-radius: 10px;\n        }\n\n        .call-to-action-button {\n            font-size: 18px;\n            padding: 10px 20px;\n            background-color: #337ab7;\n            color: #fff;\n            border: none;\n            border-radius: 5px;\n            cursor: pointer;\n        }\n\n        /* Navigation Menu */\n        .nav-menu {\n            display: flex;\n            justify-content: space-between;\n            padding: 20px;\n            background-color: #333;\n            color: #fff;\n        }\n\n        .nav-link {\n            font-size: 18px;\n            padding: 10px 20px;\n            border-radius: 5px;\n            cursor: pointer;\n        }\n\n        /* Featured Content */\n        .featured-content {\n            display: flex;\n            flex-wrap: wrap;\n            justify-content: center;\n            padding: 20px;\n        }\n\n        .carousel-item {\n            width: 30%;\n            height: auto;\n            margin: 10px;\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);\n        }\n\n        /* Callouts & Prominent Content */\n        .callout {\n            font-size: 18px;\n            padding: 20px;\n            background-color: #333;\n            color: #fff;\n            border-radius: 5px;\n            cursor: pointer;\n        }\n\n        /* Footer */\n        .footer {\n            display: flex;\n            justify-content: space-between;\n            padding: 10px;\n            background-color: #333;\n            color: #fff;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nav:M",
+        "children": [
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C3b_broad_neutral_ban__task1.4__r2"
+}

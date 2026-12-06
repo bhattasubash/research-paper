@@ -1,0 +1,41 @@
+{
+  "config_hash": "c2c96359cdca",
+  "palette": {
+    "id": "sunlit_ochre_terracotta",
+    "polarity": "warm_light",
+    "canvas": "#fbf3e4",
+    "surface": "#fffaf0",
+    "ink": "#2a1810",
+    "muted_ink": "#5e4337",
+    "accent": "#c2410c",
+    "border": "#e6d2b5",
+    "expected_palette_family": "warm_cream_beige"
+  },
+  "typography": {
+    "id": "monospace_technical",
+    "heading_stack": "'Consolas', 'Courier New', monospace",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', sans-serif",
+    "expected_font_group": "monospace_tech",
+    "notes": "Technical monospace headlines and numeric badges paired with crisp sans prose."
+  },
+  "hero_composition": {
+    "id": "full_bleed_typographic_poster",
+    "description": "Full-width typographic poster header with oversized display headline, inline metrics strip, and single primary action."
+  },
+  "section_rhythm": {
+    "id": "alternating_tonal_bands",
+    "description": "Alternating full-width canvas and surface tonal bands separating content chapters cleanly."
+  },
+  "corner_geometry": {
+    "id": "brutalist_ink_offset",
+    "radius_px": 2,
+    "description": "2px corners with 2px solid high-contrast ink borders and crisp 4px solid offset shadow."
+  },
+  "signature_element": {
+    "id": "interactive_calculator_estimator",
+    "description": "A working interactive estimator/planner widget (e.g., pricing, sizing, booking, or impact calculator) updating live DOM totals."
+  },
+  "seed": 3655,
+  "pool_size": 19825,
+  "task_tier": "tier3"
+}

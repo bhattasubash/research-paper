@@ -1,0 +1,93 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 4101,
+  "overflowDesktop": false,
+  "bodyBg": "#faf8f5",
+  "bodyColor": "#1e2420",
+  "bodyLum": 0.9405136905533645,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 57.6,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#faf8f5",
+  "heroHasGradient": false,
+  "ctaBg": "#faf8f5",
+  "cssVarCount": 14,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 25,
+  "lowContrastCount": 3,
+  "brokenImages": 0,
+  "interactiveCount": 27,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 12,
+  "imgCount": 0,
+  "wordCount": 627,
+  "styleTextSample": "\n\n    :root {\n      --bg: #FAF8F5;\n      --bg-alt: #EFECE6;\n      --surface: #FFFFFF;\n      --ink: #1E2420;\n      --ink-muted: #58605A;\n      --accent: #C85A38;\n      --accent-hover: #B04A2B;\n      --sage: #5E7565;\n      --sage-light: #E7EDE9;\n      --border: #E2DDD5;\n      --radius: 14px;\n      --radius-sm: 8px;\n      --shadow: 0 10px 30px rgba(30, 36, 32, 0.06);\n      --max-w: 1140px;\n    }\n\n    * {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n      background-color: var(--bg);\n      color: var(--ink);\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    h1, h2, h3, .serif {\n      font-family: Georgia, \"Times New Roman\", serif;\n      font-weight: 400;\n      line-height: 1.18;\n      letter-spacing: -0.01em;\n    }\n\n    a {\n      color: inherit;\n      text-decoration: none;\n    }\n\n    .container {\n      width: 100%;\n      max-width: var(--max-w);\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Buttons */\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 8px;\n      padding: 13px 24px;\n      border-radius: 999px;\n      font-size: 0.95rem;\n      font-weight: 600;\n      cursor: pointer;\n      border: 1.5px solid transparent;\n      transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;\n    }\n\n    .btn:active {\n      transform: scale(0.98);\n    }\n\n    .btn-primary {\n      background-color: var(--accent);\n      color: #FFFFFF;\n    }\n\n    .btn-primary:hover {\n      background-color: var(--accent-hover);\n    }\n\n    .btn-secondary {\n      background-color: transparent;\n      border-color: var(--ink);\n      color: var(--ink);\n    }\n\n    .btn-secondary:hover {\n      background-color: var(--ink);\n      color: #FFFFFF;\n    }\n\n    .btn-sm {\n      padding: 8px 16px;\n      font-size: 0.85rem;\n    }\n\n    /* Header */\n    header {\n      position: sticky;\n      top: 0;\n      z-index: 50;\n      background: rgba(250, 248, 245, 0.92);\n      backdrop-filter: blur(10px);\n      border-bottom: 1px solid var(--border);\n    }\n\n    .nav-wrap {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 72px;\n    }\n\n    .logo {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      font-weight: 700;\n      font-size: 1.1rem;\n      letter-spacing: -0.02em;\n    }\n\n    nav ul {\n      display: flex;\n      list-style: none;\n      gap: 28px;\n      align-items: center;\n    }\n\n    nav a {\n      font-size: 0.92rem;\n      font-weight: 500;\n      color: var(--ink-muted);\n      transition: color 0.15s ease;\n    }\n\n    nav a:hover {\n      color: var(--ink);\n    }\n\n    .menu-toggle {\n      display: none;\n      background: none;\n      border: none;\n      cursor: pointer;\n      padding: 6px;\n      color: var(--ink);\n    }\n\n    /* Hero */\n    .hero {\n      padding: 72px 0 80px;\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: 48px;\n      align-items: center;\n    }\n\n    .eyebrow {\n      display: inline-block;\n      font-size: 0.78rem;\n      font-weight: 700;\n      text-transform: uppercase;\n      letter-spacing: 0.1em;\n      color: var(--sage);\n      background: var(--sage-light);\n      padding: 6px 12px;\n      border-radius: 999px;\n      margin-bottom: 20px;\n    }\n\n    .hero h1 {\n      font-size: clamp(2.4rem, 4.5vw, 3.6rem);\n      margin-bottom: 20px;\n    }\n\n    .hero p {\n      font-size: 1.1rem;\n      color: var(--ink-muted);\n      max-width: 520px;\n      margin-bottom: 32px;\n    }\n\n    .hero-actions {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 14px;\n      margin-bottom: 36px;\n    }\n\n    .hero-stats {\n      display: flex;\n      gap: 32px;\n      padding-top: 24px;\n      border-top: 1px solid var(--border);\n    }\n\n    .stat-num {\n      font-family: Georgia, serif;\n      font-size: 1.6rem;\n      color: var(--ink);\n    }\n\n    .stat-label {\n      font-size: 0.82rem;\n      color: var(--ink-muted);\n    }\n\n    .hero-visual {\n      background: var(--bg-alt);\n      border-radius: var(--radius);\n      padding: 28px;\n      border: 1px solid var(--border);\n      box-shadow: var(--shadow);\n    }\n\n    /* Sections */\n    section {\n      padding: 80px 0;\n    }\n\n    .section-alt {\n      background-color: var(--bg-alt);\n    }\n\n    .section-head {\n      max-width: 640px;\n      margin-bottom: 44px;\n    }\n\n    .section-head h2 {\n      font-size: clamp(1.9rem, 3vw, 2.5rem);\n      margin-bottom: 12px;\n    }\n\n    .section-head p {\n      color: var(--ink-muted);\n      font-size: 1.02rem;\n    }\n\n    /* Philosophy / Big Gym Comparison */\n    .diff-grid {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      gap: 24px;\n      margin-bottom: 40px;\n    }\n\n    .card {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 28px;\n      box-shadow: 0 4px 16px rgba(30, 36, 32, 0.03);\n    }\n\n    .card-icon {\n      width: 44px;\n      height: 44px;\n      border-radius: 10px;\n      background: var(--sage-light);\n      color: var(--sage);\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      margin-bottom: 18px;\n    }\n\n    .card h3 {\n      font-size: 1.25rem;\n      margin-bottom: 10px;\n    }\n\n    .card p {\n      font-size: 0.94rem;\n      color: var(--ink-muted);\n    }\n\n    .compare-box {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      overflow: hidden;\n    }\n\n    .compare-row {\n      display: grid;\n      grid-template-columns: 1fr 1fr;\n      border-bottom: 1px solid var(--border);\n    }\n\n    .compare-row:last-child {\n      border-bottom: none;\n    }\n\n    .compare-cell {\n      padding: 18px 24px;\n      font-size: 0.94rem;\n    }\n\n    .compare-cell.big-gym {\n      color:",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:L",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 5,
+  "functionalInteractionRate": 0.8333333333333334,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C0_no_skill__task1.2__r1"
+}

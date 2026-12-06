@@ -1,0 +1,41 @@
+{
+  "config_hash": "3027c8441fe4",
+  "palette": {
+    "id": "mint_botanical",
+    "polarity": "pastel_soft",
+    "canvas": "#edf7f1",
+    "surface": "#ffffff",
+    "ink": "#10281d",
+    "muted_ink": "#335443",
+    "accent": "#15803d",
+    "border": "#bfe0cc",
+    "expected_palette_family": "tinted_green_canvas"
+  },
+  "typography": {
+    "id": "editorial_serif",
+    "heading_stack": "'Georgia', 'Palatino Linotype', 'Times New Roman', serif",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "High-contrast serif display headlines paired with clean sans body text."
+  },
+  "hero_composition": {
+    "id": "full_bleed_typographic_poster",
+    "description": "Full-width typographic poster header with oversized display headline, inline metrics strip, and single primary action."
+  },
+  "section_rhythm": {
+    "id": "editorial_bento_grid",
+    "description": "Asymmetric multi-span CSS Grid tiles (varied 2-col and 1-col spans, avoiding uniform 3-equal-card rows)."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "filterable_ledger_table",
+    "description": "A filterable or sortable structured ledger/schedule/comparison table with live search or category pills."
+  },
+  "seed": 4451,
+  "pool_size": 19825,
+  "task_tier": "tier1"
+}

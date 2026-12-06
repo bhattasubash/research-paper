@@ -1,0 +1,41 @@
+{
+  "config_hash": "5d47c334f718",
+  "palette": {
+    "id": "warm_sand_forest",
+    "polarity": "warm_light",
+    "canvas": "#f5f1e8",
+    "surface": "#fcfaf5",
+    "ink": "#1b241d",
+    "muted_ink": "#49544b",
+    "accent": "#1b4332",
+    "border": "#d6cfc0",
+    "expected_palette_family": "warm_cream_beige"
+  },
+  "typography": {
+    "id": "editorial_serif",
+    "heading_stack": "'Georgia', 'Palatino Linotype', 'Times New Roman', serif",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "High-contrast serif display headlines paired with clean sans body text."
+  },
+  "hero_composition": {
+    "id": "interactive_top_utility_hero",
+    "description": "Action-first top panel integrating an interactive domain widget (filter, calculator, or quick-finder) right above the fold."
+  },
+  "section_rhythm": {
+    "id": "alternating_tonal_bands",
+    "description": "Alternating full-width canvas and surface tonal bands separating content chapters cleanly."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "multi_tier_directory_drawer",
+    "description": "An expandable accordion/drawer directory letting users inspect details and select items without clutter."
+  },
+  "seed": 3867,
+  "pool_size": 19825,
+  "task_tier": "tier1"
+}

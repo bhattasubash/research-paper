@@ -1,0 +1,63 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1282,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 5,
+  "wordCount": 33,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            background-color: #f2f2f2;\n        }\n\n        .container {\n            max-width: 800px;\n            margin: 40px auto;\n            padding: 20px;\n            background-color: #fff;\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n        }\n\n        .header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 20px;\n            background-color: #333;\n            color: #fff;\n        }\n\n        .header img {\n            width: 40px;\n            height: auto;\n            margin-right: 10px;\n        }\n\n        .nav {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 20px;\n            background-color: #333;\n            color: #fff;\n        }\n\n        .nav ul {\n            list-style: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n        }\n\n        .nav li {\n            margin-right: 20px;\n        }\n\n        .nav a {\n            color: #fff;\n            text-decoration: none;\n            transition: color 0.2s ease-in-out;\n        }\n\n        .nav a:hover {\n            color: #ccc;\n        }\n\n        .content {\n            padding: 20px;\n        }\n\n        .speakers {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 20px;\n        }\n\n        .speaker {\n            margin-right: 20px;\n            width: calc(33.333% - 10px);\n        }\n\n        .speaker img {\n            width: 100%;\n            height: auto;\n            border-radius: 50%;\n        }\n\n        .session {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 20px;\n        }\n\n        .session h2 {\n            margin-bottom: 10px;\n        }\n\n        .session p {\n            color: #666;\n            font-size: 16px;\n            line-height: 1.5;\n        }\n\n        .attendees {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 20px;\n        }\n\n        .attendee {\n            margin-right: 10px;\n            width: calc(33.333% - 10px);\n        }\n\n        .attendee img {\n            width: 100%;\n            height: auto;\n            border-radius: 50%;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "header:M",
+            "children": []
+          },
+          {
+            "label": "main:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "llama3.2_3b__inline__C1_devkit__task3.8__r1"
+}

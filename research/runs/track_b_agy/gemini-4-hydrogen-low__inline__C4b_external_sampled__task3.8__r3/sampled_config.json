@@ -1,0 +1,41 @@
+{
+  "config_hash": "aa66837cdfbd",
+  "palette": {
+    "id": "charcoal_crimson",
+    "polarity": "dark",
+    "canvas": "#161416",
+    "surface": "#221e22",
+    "ink": "#f7f3f5",
+    "muted_ink": "#c7bcc2",
+    "accent": "#f43f5e",
+    "border": "#3a323a",
+    "expected_palette_family": "dark_slate_or_obsidian"
+  },
+  "typography": {
+    "id": "high_contrast_classic",
+    "heading_stack": "'Baskerville', 'Book Antiqua', 'Georgia', serif",
+    "body_stack": "'Georgia', 'Times New Roman', serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "All-serif classical literary typography with generous line height."
+  },
+  "hero_composition": {
+    "id": "full_bleed_typographic_poster",
+    "description": "Full-width typographic poster header with oversized display headline, inline metrics strip, and single primary action."
+  },
+  "section_rhythm": {
+    "id": "editorial_bento_grid",
+    "description": "Asymmetric multi-span CSS Grid tiles (varied 2-col and 1-col spans, avoiding uniform 3-equal-card rows)."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "interactive_calculator_estimator",
+    "description": "A working interactive estimator/planner widget (e.g., pricing, sizing, booking, or impact calculator) updating live DOM totals."
+  },
+  "seed": 11110,
+  "pool_size": 19825,
+  "task_tier": "tier3"
+}

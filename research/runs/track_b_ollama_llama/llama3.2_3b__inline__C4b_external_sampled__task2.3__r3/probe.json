@@ -1,0 +1,67 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1425,
+  "overflowDesktop": false,
+  "bodyBg": "#ffc5c5",
+  "bodyColor": "#000000",
+  "bodyLum": 0.6522372227980224,
+  "bodyFont": "\"Times New Roman\"",
+  "bodyFontSize": 16,
+  "h1Font": "\"Times New Roman\"",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffc5c5",
+  "heroHasGradient": true,
+  "ctaBg": "#8b0a1a",
+  "cssVarCount": 4,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 43,
+  "styleTextSample": "\n\n    /* Global styles */\n    :root {\n      --main-color: #FFC5C5;\n      --secondary-color-1: #34A85A;\n      --secondary-color-2: #F7DC6F;\n      --accent-color: #8B0A1A;\n    }\n\n    body {\n      font-family: 'Pacifico', 'Great Vibes', cursive sans-serif;\n      line-height: 1.5;\n      margin: 0;\n      background-color: var(--main-color);\n      color: #000;\n    }\n\n    .container {\n      max-width: 1200px;\n      margin: 40px auto;\n      padding: 20px;\n      background-color: transparent;\n      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n    }\n\n    .hero-section {\n      display: flex;\n      justify-content: center;\n      align-items: center;\n      height: 100vh;\n      background-image: linear-gradient(to bottom, #34A85A, #F7DC6F);\n    }\n\n    .product-cards {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      gap: 20px;\n      padding-bottom: 40px;\n    }\n\n    .cta-button {\n      background-color: var(--accent-color);\n      color: #fff;\n      border: none;\n      padding: 10px 20px;\n      font-size: 16px;\n      cursor: pointer;\n    }\n  ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "footer:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C4b_external_sampled__task2.3__r3"
+}

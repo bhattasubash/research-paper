@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#f0f0f0",
+  "heroHasGradient": false,
+  "ctaBg": "#f0f0f0",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 4,
+  "brokenImages": 0,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 34,
+  "styleTextSample": "\n\n        /* Add your styles here */\n        body {\n            font-family: Arial, sans-serif;\n            margin: 20px;\n        }\n\n        .header {\n            background-color: #f0f0f0;\n            padding: 10px;\n            border-bottom: 1px solid #ccc;\n        }\n\n        .header .logo {\n            float: left;\n            width: 50px;\n            height: 50px;\n            margin-right: 10px;\n        }\n\n        .header .nav {\n            float: right;\n            margin-top: 20px;\n        }\n\n        .nav ul {\n            list-style-type: none;\n            padding: 0;\n            margin: 0;\n        }\n\n        .nav li {\n            display: inline-block;\n            margin-right: 10px;\n        }\n\n        .nav a {\n            color: #337ab7;\n            text-decoration: none;\n        }\n\n        .nav a:hover {\n            color: #23527c;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:S",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C2_length_control__task3.5__r2"
+}

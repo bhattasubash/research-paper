@@ -1,0 +1,41 @@
+{
+  "config_hash": "9d5269b5c084",
+  "palette": {
+    "id": "mint_botanical",
+    "polarity": "pastel_soft",
+    "canvas": "#edf7f1",
+    "surface": "#ffffff",
+    "ink": "#10281d",
+    "muted_ink": "#335443",
+    "accent": "#15803d",
+    "border": "#bfe0cc",
+    "expected_palette_family": "tinted_green_canvas"
+  },
+  "typography": {
+    "id": "swiss_grotesque",
+    "heading_stack": "'Arial Black', 'Impact', 'Helvetica Neue', sans-serif",
+    "body_stack": "'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "default_system_or_inter",
+    "notes": "Bold condensed Swiss-poster headings paired with utilitarian sans body text."
+  },
+  "hero_composition": {
+    "id": "asymmetric_7_5_split",
+    "description": "Asymmetric 7:5 two-column split with dominant headline/story left and interactive/status summary module right."
+  },
+  "section_rhythm": {
+    "id": "tabbed_filtered_directory",
+    "description": "Compact interactive tabbed/filtered directory allowing instant switching across offerings or audience views."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "filterable_ledger_table",
+    "description": "A filterable or sortable structured ledger/schedule/comparison table with live search or category pills."
+  },
+  "seed": 2368,
+  "pool_size": 19825,
+  "task_tier": "tier2"
+}

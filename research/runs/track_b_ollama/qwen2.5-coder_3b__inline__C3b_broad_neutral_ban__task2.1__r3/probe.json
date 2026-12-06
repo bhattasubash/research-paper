@@ -1,0 +1,67 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#d1d4d6",
+  "bodyColor": "#333333",
+  "bodyLum": 0.6549731606617378,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#d1d4d6",
+  "heroHasGradient": false,
+  "ctaBg": "#d1d4d6",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 2,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 2,
+  "wordCount": 89,
+  "styleTextSample": "\n\n        /* Base styles */\n        body {\n            font-family: 'Open Sans', sans-serif;\n            background-color: #d1d4d6;\n            margin: 0;\n            padding: 0;\n            color: #333;\n            line-height: 1.6;\n        }\n        \n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 20px;\n        }\n        \n        /* Grid system */\n        .row { display: flex; justify-content: space-between; }\n        .column-1of3 { flex: 0 0 calc(33.33% - 40px); margin-right: 20px; }\n        .column-1of2 { flex: 0 0 calc(50% - 40px); margin-right: 20px; }\n        .column-1of1 { flex: 0 0 calc(100% - 80px); }\n\n        /* Typography styles */\n        h1, h2, h3 {\n            font-weight: 700;\n        }\n        \n        p {\n            margin-bottom: 16px;\n        }\n\n        /* Button styles */\n        .btn {\n            background-color: #007bff;\n            color: white;\n            padding: 12px 24px;\n            border: none;\n            border-radius: 8px;\n            cursor: pointer;\n        }\n        \n        .btn:hover {\n            background-color: #0056b3;\n        }\n\n        /* Icon styles */\n        .icon {\n            fill: #007bff;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "header:M",
+            "children": []
+          },
+          {
+            "label": "main:L",
+            "children": []
+          },
+          {
+            "label": "footer:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C3b_broad_neutral_ban__task2.1__r3"
+}

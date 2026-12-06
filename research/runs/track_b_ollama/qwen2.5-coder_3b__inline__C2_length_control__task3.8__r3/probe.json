@@ -1,0 +1,96 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1391,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#28a745",
+  "heroHasGradient": false,
+  "ctaBg": "#28a745",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 19,
+  "brokenImages": 0,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 6
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 409,
+  "styleTextSample": "\n\nbody {\nfont-family: Arial, sans-serif;\nbackground-color: #f4f4f9;\ncolor: #333;\n}\nheader {\nbackground-color: #28a745;\npadding: 1.25rem 0;\ntext-align: center;\n}\nnav ul {\nlist-style-type: none;\nmargin: 0 auto;\ndisplay: flex;\njustify-content: space-around;\n}\nnav ul li a {\ncolor: white;\ntext-decoration: none;\npadding: 1rem 2rem;\n}\nnav ul li.active a {\nbackground-color: #218838;\n}\nmain {\npadding: 4rem;\nmax-width: 1200px;\nmargin: auto;\n}\nh1, h2, h3 { color: #28a745; }\nsection {\nmargin-bottom: 4rem;\n}\nsection p {\nmargin-top: 1.5rem;\n}\nbutton {\nbackground-color: #28a745;\ncolor: white;\npadding: 0.75rem 1rem;\nborder: none;\ncursor: pointer;\n}\nbutton:hover {\nbackground-color: #218838;\n}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "section:S",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "qwen2.5-coder_3b__inline__C2_length_control__task3.8__r3"
+}

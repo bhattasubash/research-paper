@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f9fc",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9401273507139083,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 36,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#218838",
+  "heroHasGradient": false,
+  "ctaBg": "#218838",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 114,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Open Sans', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f4f9fc;\n            color: #333;\n        }\n        header {\n            background-color: #218838;\n            color: white;\n            text-align: center;\n            padding: 1em 0;\n        }\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 20px;\n        }\n        h1 {\n            font-size: 36px;\n            margin-bottom: 15px;\n        }\n        p {\n            font-size: 18px;\n            line-height: 1.5;\n        }\n        .features {\n            display: flex;\n            justify-content: space-around;\n            align-items: center;\n            margin-top: 30px;\n        }\n        .feature {\n            text-align: center;\n            padding: 20px;\n            background-color: #ffffff;\n            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);\n        }\n        .feature h2 {\n            font-size: 24px;\n            margin-bottom: 10px;\n        }\n        .feature p {\n            font-size: 16px;\n        }\n        .cta {\n            background-color: #218838;\n            color: white;\n            text-align: center;\n            padding: 15px 30px;\n            margin-top: 30px;\n            border-radius: 5px;\n            cursor: pointer;\n        }\n        .cta:hover {\n            background-color: #1c722b;\n        }\n        @media (max-width: 600px) {\n            .features {\n                flex-direction: column;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "p:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C0_no_skill__task2.6__r2"
+}

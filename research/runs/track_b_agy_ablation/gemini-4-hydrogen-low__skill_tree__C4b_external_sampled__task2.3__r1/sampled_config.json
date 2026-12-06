@@ -1,0 +1,41 @@
+{
+  "config_hash": "ea938b828f52",
+  "palette": {
+    "id": "sunlit_ochre_terracotta",
+    "polarity": "warm_light",
+    "canvas": "#fbf3e4",
+    "surface": "#fffaf0",
+    "ink": "#2a1810",
+    "muted_ink": "#5e4337",
+    "accent": "#c2410c",
+    "border": "#e6d2b5",
+    "expected_palette_family": "warm_cream_beige"
+  },
+  "typography": {
+    "id": "geometric_display",
+    "heading_stack": "'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif",
+    "body_stack": "'Segoe UI', system-ui, sans-serif",
+    "expected_font_group": "default_system_or_inter",
+    "notes": "Tight-tracked geometric sans headings with neutral readable body copy."
+  },
+  "hero_composition": {
+    "id": "full_bleed_typographic_poster",
+    "description": "Full-width typographic poster header with oversized display headline, inline metrics strip, and single primary action."
+  },
+  "section_rhythm": {
+    "id": "alternating_tonal_bands",
+    "description": "Alternating full-width canvas and surface tonal bands separating content chapters cleanly."
+  },
+  "corner_geometry": {
+    "id": "soft_tonal_20px",
+    "radius_px": 20,
+    "description": "Generous 20px rounded borderless tonal blocks using surface contrast instead of outlines."
+  },
+  "signature_element": {
+    "id": "split_comparison_matrix",
+    "description": "An interactive side-by-side comparison or audience-role switcher updating visible recommendations."
+  },
+  "seed": 3397,
+  "pool_size": 19825,
+  "task_tier": "tier2"
+}

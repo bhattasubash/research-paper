@@ -22,6 +22,34 @@ import numpy as np
 import pandas as pd
 from PIL import Image
 
+from sampler import check_sampled_adherence
+
+
+def compute_clip_embeddings(
+    id_to_path: dict[str, Path],
+    model_name: str = "ViT-B-32",
+    pretrained: str = "laion2b_s34b_b79k",
+) -> dict[str, np.ndarray]:
+    """Compute L2-normalized OpenCLIP visual embeddings for rendered page screenshots."""
+    import open_clip
+    import torch
+
+    model, _, preprocess = open_clip.create_model_and_transforms(model_name, pretrained=pretrained)
+    model.eval()
+    out: dict[str, np.ndarray] = {}
+    items = list(id_to_path.items())
+    batch_size = 16
+    with torch.no_grad():
+        for start in range(0, len(items), batch_size):
+            chunk = items[start:start + batch_size]
+            imgs = torch.stack([preprocess(Image.open(p).convert("RGB")) for _, p in chunk])
+            feats = model.encode_image(imgs)
+            feats = feats / feats.norm(dim=-1, keepdim=True).clamp(min=1e-12)
+            vecs = feats.cpu().numpy().astype(np.float32)
+            for (pid, _), vec in zip(chunk, vecs):
+                out[pid] = vec
+    return out
+
 
 # ---------------------------------------------------------------------------
 # Color space & DHI-Color (CIELCh 10x10x36 + circular 1D Wasserstein EMD)
@@ -326,7 +354,7 @@ def classify_defaults(probe: dict, html_text: str) -> dict[str, str]:
         and canvas_spread >= 2
     )
     is_pure_white = canvas_hex in pure_whites
-    is_pale_gray_offwhite = (not is_pure_white) and (not warm_beige_hits) and canvas_lum >= 0.80 and canvas_spread <= 15
+    is_pale_gray_offwhite = (not is_pure_white) and (not warm_beige_hits) and canvas_lum >= 0.80 and canvas_spread <= 7
 
     if (body_lum < 0.22 and canvas_hsl is not None and canvas_hsl[2] < 0.20) or (
         probe.get("heroHasGradient") and hero_hsl is not None and hero_hsl[2] < 0.20 and not indigo_purple_hits
@@ -342,12 +370,12 @@ def classify_defaults(probe: dict, html_text: str) -> dict[str, str]:
         palette_family = "pure_white_tokenized"
     elif is_pure_white:
         palette_family = "pure_white_plain"
-    elif (canvas_hsl and 190 <= canvas_hsl[0] <= 265 and canvas_hsl[1] >= 0.35) or (
-        cta_hsl and 190 <= cta_hsl[0] <= 255 and cta_hsl[1] >= 0.35
+    elif (canvas_hsl and 190 <= canvas_hsl[0] <= 265 and canvas_hsl[1] >= 0.30) or (
+        cta_hsl and 190 <= cta_hsl[0] <= 255 and cta_hsl[1] >= 0.35 and canvas_spread > 7
     ):
         palette_family = "tinted_blue_canvas"
     elif (canvas_hsl and 75 <= canvas_hsl[0] <= 170 and canvas_hsl[1] >= 0.25) or (
-        cta_hsl and 75 <= cta_hsl[0] <= 170 and cta_hsl[1] >= 0.25
+        cta_hsl and 75 <= cta_hsl[0] <= 170 and cta_hsl[1] >= 0.25 and canvas_spread > 7
     ):
         palette_family = "tinted_green_canvas"
     else:
@@ -427,6 +455,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--manifest", required=True, help="JSON list of run items with id, model, condition, task_id, tier, htmlPath, outDir")
     parser.add_argument("--out-dir", required=True, help="Output directory for CSV/JSON summary files")
+    parser.add_argument("--no-clip", action="store_true", help="Skip OpenCLIP embedding calculation")
     args = parser.parse_args()
 
     items = json.loads(Path(args.manifest).read_text(encoding="utf-8-sig"))
@@ -435,6 +464,7 @@ def main() -> None:
 
     page_rows = []
     cache: dict[str, dict] = {}
+    shot_paths: dict[str, Path] = {}
 
     for it in items:
         run_dir = Path(it["outDir"])
@@ -457,9 +487,16 @@ def main() -> None:
         no_js_err = int(probe.get("runtimeExceptions", 0) == 0)
         hygiene = (render_ok + no_overflow + h1_vis + contrast_ok + no_broken_img + no_js_err + landmark_cov) / 7.0
 
+        adherence = None
+        sampled_cfg_path = run_dir / "sampled_config.json"
+        if sampled_cfg_path.exists():
+            sampled_cfg = json.loads(sampled_cfg_path.read_text(encoding="utf-8"))
+            adherence = check_sampled_adherence(probe, html_text, sampled_cfg)["adherence_score"]
+
         row = {
             "id": it["id"],
             "model": it["model"],
+            "delivery": it.get("delivery", "default"),
             "condition": it["condition"],
             "task_id": it["task_id"],
             "tier": it["tier"],
@@ -473,6 +510,13 @@ def main() -> None:
             "hero_has_gradient": int(bool(probe.get("heroHasGradient", False))),
             "has_three_card_row": int(bool(probe.get("hasThreeCardRow", False))),
             "interactive_count": int(probe.get("interactiveCount", 0)),
+            "interactive_tested": int(probe.get("interactiveTested", 0)),
+            "interactive_changed_dom": int(probe.get("interactiveChangedDom", 0)),
+            "functional_interaction_rate": float(probe.get("functionalInteractionRate", 0.0)),
+            "functional_score": float(probe.get("functionalScore", hygiene)),
+            "console_error_count": int(probe.get("consoleErrorCount", 0)),
+            "js_errors_after_click": int(probe.get("jsErrorsAfterClick", 0)),
+            "broken_links_count": int(probe.get("brokenLinksCount", 0)),
             "bordered_boxes": int(probe.get("borderedBoxes", 0)),
             "low_contrast_count": int(probe.get("lowContrastCount", 0)),
             "overflow_desktop": int(bool(probe.get("overflowDesktop", False))),
@@ -480,6 +524,7 @@ def main() -> None:
             "h1_visible": h1_vis,
             "landmark_cov": landmark_cov,
             "hygiene_score": hygiene,
+            "sampled_adherence": adherence,
             "body_bg": probe.get("bodyBg"),
             "hero_bg": probe.get("heroBg"),
             "cta_bg": probe.get("ctaBg"),
@@ -487,24 +532,32 @@ def main() -> None:
             **cls,
         }
         page_rows.append(row)
+        shot_paths[it["id"]] = shot_path
         cache[it["id"]] = {
             "color": compute_cielch_marginals(shot_path),
             "visual": compute_visual_embedding(shot_path),
             "tree": probe.get("layoutTree") or {"label": "body:L", "children": []},
         }
 
+    if not args.no_clip and shot_paths:
+        clip_map = compute_clip_embeddings(shot_paths)
+        for pid, vec in clip_map.items():
+            cache[pid]["clip"] = vec
+
     df_pages = pd.DataFrame(page_rows)
     df_pages.to_csv(out_dir / "page_metrics.csv", index=False)
 
-    # Compute pairwise DHI (within same model + condition + task_id across replicates, AND across tasks within model + condition)
+    # Compute pairwise DHI (within same model + delivery + condition + task_id, AND across tasks)
+    has_clip = bool(cache and "clip" in next(iter(cache.values())))
     pair_rows = []
-    for (model, cond, task_id), grp in df_pages.groupby(["model", "condition", "task_id"]):
+    for (model, delivery, cond, task_id), grp in df_pages.groupby(["model", "delivery", "condition", "task_id"]):
         ids = list(grp["id"])
         for a, b in itertools.combinations(ids, 2):
             va, vb = cache[a], cache[b]
-            pair_rows.append({
+            rec = {
                 "scope": "within_prompt",
                 "model": model,
+                "delivery": delivery,
                 "condition": cond,
                 "task_id": task_id,
                 "id_a": a,
@@ -512,17 +565,20 @@ def main() -> None:
                 "dhi_visual": 1.0 - float(np.dot(va["visual"], vb["visual"])),
                 "dhi_color": color_emd_distance(va["color"], vb["color"]),
                 "dhi_layout": tree_edit_distance(va["tree"], vb["tree"], normalized=True),
-            })
+            }
+            if has_clip:
+                rec["dhi_clip"] = 1.0 - float(np.dot(va["clip"], vb["clip"]))
+            pair_rows.append(rec)
 
-    # Across-task same-replicate pairs within each (model, condition)
-    for (model, cond), grp in df_pages.groupby(["model", "condition"]):
+    for (model, delivery, cond), grp in df_pages.groupby(["model", "delivery", "condition"]):
         sub = grp[grp["replicate"] == grp["replicate"].min()]
         ids = list(sub["id"])
         for a, b in itertools.combinations(ids, 2):
             va, vb = cache[a], cache[b]
-            pair_rows.append({
+            rec = {
                 "scope": "across_tasks",
                 "model": model,
+                "delivery": delivery,
                 "condition": cond,
                 "task_id": "ALL",
                 "id_a": a,
@@ -530,25 +586,45 @@ def main() -> None:
                 "dhi_visual": 1.0 - float(np.dot(va["visual"], vb["visual"])),
                 "dhi_color": color_emd_distance(va["color"], vb["color"]),
                 "dhi_layout": tree_edit_distance(va["tree"], vb["tree"], normalized=True),
-            })
+            }
+            if has_clip:
+                rec["dhi_clip"] = 1.0 - float(np.dot(va["clip"], vb["clip"]))
+            pair_rows.append(rec)
 
-    pair_cols = ["scope", "model", "condition", "task_id", "id_a", "id_b", "dhi_visual", "dhi_color", "dhi_layout"]
+    pair_cols = ["scope", "model", "delivery", "condition", "task_id", "id_a", "id_b", "dhi_visual", "dhi_color", "dhi_layout"]
+    if has_clip:
+        pair_cols.append("dhi_clip")
     df_pairs = pd.DataFrame(pair_rows, columns=pair_cols)
     df_pairs.to_csv(out_dir / "pairwise_diversity.csv", index=False)
 
-    # Summary by (model, condition)
     summary = {}
-    for (model, cond), grp in df_pages.groupby(["model", "condition"]):
+    wp_vendi_rows = []
+    multi_deliv = df_pages["delivery"].nunique() > 1
+    for (model, delivery, cond), grp in df_pages.groupby(["model", "delivery", "condition"]):
         embs = np.stack([cache[i]["visual"] for i in grp["id"]])
         vendi_all = vendi_score_from_embeddings(embs)
-        wp_vendi = [
-            vendi_score_from_embeddings(np.stack([cache[i]["visual"] for i in tgrp["id"]]))
-            for _, tgrp in grp.groupby("task_id") if len(tgrp) > 1
-        ]
-        wp_pairs = df_pairs[(df_pairs["scope"] == "within_prompt") & (df_pairs["model"] == model) & (df_pairs["condition"] == cond)]
-        at_pairs = df_pairs[(df_pairs["scope"] == "across_tasks") & (df_pairs["model"] == model) & (df_pairs["condition"] == cond)]
-        summary[f"{model}__{cond}"] = {
+        wp_vendi = []
+        for tid, tgrp in grp.groupby("task_id"):
+            if len(tgrp) > 1:
+                v_vis = vendi_score_from_embeddings(np.stack([cache[i]["visual"] for i in tgrp["id"]]))
+                wp_vendi.append(v_vis)
+                wp_rec = {
+                    "model": model,
+                    "delivery": delivery,
+                    "condition": cond,
+                    "task_id": tid,
+                    "n_reps": int(len(tgrp)),
+                    "wp_vendi_visual": v_vis,
+                }
+                if has_clip:
+                    wp_rec["wp_vendi_clip"] = vendi_score_from_embeddings(np.stack([cache[i]["clip"] for i in tgrp["id"]]))
+                wp_vendi_rows.append(wp_rec)
+        wp_pairs = df_pairs[(df_pairs["scope"] == "within_prompt") & (df_pairs["model"] == model) & (df_pairs["delivery"] == delivery) & (df_pairs["condition"] == cond)]
+        at_pairs = df_pairs[(df_pairs["scope"] == "across_tasks") & (df_pairs["model"] == model) & (df_pairs["delivery"] == delivery) & (df_pairs["condition"] == cond)]
+        key = f"{model}__{delivery}__{cond}" if multi_deliv else f"{model}__{cond}"
+        rec = {
             "n_pages": len(grp),
+            "delivery": delivery,
             "vendi_visual_all": vendi_all,
             "vendi_visual_within_prompt_mean": float(np.mean(wp_vendi)) if wp_vendi else 1.0,
             "within_dhi_visual": float(wp_pairs["dhi_visual"].mean()) if len(wp_pairs) else None,
@@ -558,16 +634,30 @@ def main() -> None:
             "across_dhi_color": float(at_pairs["dhi_color"].mean()) if len(at_pairs) else None,
             "across_dhi_layout": float(at_pairs["dhi_layout"].mean()) if len(at_pairs) else None,
             "hygiene_mean": float(grp["hygiene_score"].mean()),
+            "functional_mean": float(grp["functional_score"].mean()),
             "interactive_mean": float(grp["interactive_count"].mean()),
             "three_card_rate": float(grp["has_three_card_row"].mean()),
             "indigo_purple_rate": float((grp["has_indigo_purple"] == "true").mean()),
             "warm_beige_rate": float((grp["has_warm_beige"] == "true").mean()),
+            "sampled_adherence_mean": float(grp["sampled_adherence"].dropna().mean()) if grp["sampled_adherence"].notna().any() else None,
             "style_dist": distribution_stats(list(grp["style_signature"])),
             "palette_dist": distribution_stats(list(grp["palette_family"])),
             "font_dist": distribution_stats(list(grp["font_group"])),
             "layout_dist": distribution_stats(list(grp["layout_motif"])),
         }
+        if has_clip:
+            clip_embs = np.stack([cache[i]["clip"] for i in grp["id"]])
+            rec["vendi_clip_all"] = vendi_score_from_embeddings(clip_embs)
+            wp_clip = [
+                vendi_score_from_embeddings(np.stack([cache[i]["clip"] for i in tgrp["id"]]))
+                for _, tgrp in grp.groupby("task_id") if len(tgrp) > 1
+            ]
+            rec["vendi_clip_within_prompt_mean"] = float(np.mean(wp_clip)) if wp_clip else 1.0
+            rec["within_dhi_clip"] = float(wp_pairs["dhi_clip"].mean()) if len(wp_pairs) else None
+            rec["across_dhi_clip"] = float(at_pairs["dhi_clip"].mean()) if len(at_pairs) else None
+        summary[key] = rec
 
+    pd.DataFrame(wp_vendi_rows).to_csv(out_dir / "within_prompt_vendi.csv", index=False)
     (out_dir / "summary_metrics.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(f"Scored {len(df_pages)} pages, {len(df_pairs)} pairs -> {out_dir}")
 

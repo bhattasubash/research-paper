@@ -1,0 +1,106 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 3430,
+  "overflowDesktop": false,
+  "bodyBg": "#faf9f6",
+  "bodyColor": "#0f172a",
+  "bodyLum": 0.9472917799956034,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Inter, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Inter, Helvetica, Arial, sans-serif",
+  "h1FontSize": 49.6,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#faf9f6",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 19,
+  "hasThreeCardRow": true,
+  "maxRowCards": 5,
+  "borderedBoxes": 14,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 11,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 564,
+  "styleTextSample": "\n\n    :root {\n      --bg: #faf9f6;\n      --surface: #ffffff;\n      --surface-alt: #f1f0eb;\n      --ink: #0f172a;\n      --ink-muted: #475569;\n      --border: #e2e0d8;\n      --primary: #4338ca;\n      --primary-hover: #3730a3;\n      --primary-soft: #eef2ff;\n      --emerald: #047857;\n      --emerald-soft: #ecfdf5;\n      --amber: #b45309;\n      --amber-soft: #fffbeb;\n      --radius: 14px;\n      --radius-sm: 8px;\n      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);\n      --focus-ring: 0 0 0 3px rgba(67, 56, 202, 0.35);\n      --font-scale: 1;\n      --transition: 0.2s ease;\n    }\n\n    /* Accessibility Modes */\n    body.high-contrast {\n      --bg: #ffffff;\n      --surface: #ffffff;\n      --surface-alt: #f3f4f6;\n      --ink: #000000;\n      --ink-muted: #1f2937;\n      --border: #000000;\n      --primary: #1d4ed8;\n      --primary-hover: #1e40af;\n      --primary-soft: #dbeafe;\n    }\n\n    body.large-text {\n      --font-scale: 1.125;\n    }\n\n    body.reduced-motion * {\n      transition: none !important;\n      animation: none !important;\n      scroll-behavior: auto !important;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n      font-size: calc(16px * var(--font-scale));\n    }\n\n    body {\n      margin: 0;\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Inter, Helvetica, Arial, sans-serif;\n      background-color: var(--bg);\n      color: var(--ink);\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    :focus-visible {\n      outline: none;\n      box-shadow: var(--focus-ring);\n    }\n\n    .skip-link {\n      position: absolute;\n      top: -100px;\n      left: 16px;\n      background: var(--primary);\n      color: #fff;\n      padding: 10px 16px;\n      border-radius: var(--radius-sm);\n      font-weight: 600;\n      z-index: 1000;\n      text-decoration: none;\n    }\n    .skip-link:focus {\n      top: 16px;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1120px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Header */\n    header {\n      position: sticky;\n      top: 0;\n      z-index: 50;\n      background: rgba(250, 249, 246, 0.92);\n      backdrop-filter: blur(10px);\n      border-bottom: 1px solid var(--border);\n    }\n\n    .nav-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 70px;\n      gap: 16px;\n    }\n\n    .logo {\n      display: inline-flex;\n      align-items: center;\n      gap: 10px;\n      font-weight: 700;\n      font-size: 1.2rem;\n      color: var(--ink);\n      text-decoration: none;\n      letter-spacing: -0.02em;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 24px;\n      list-style: none;\n      margin: 0;\n      padding: 0;\n    }\n\n    .nav-links a {\n      color: var(--ink-muted);\n      text-decoration: none;\n      font-weight: 500;\n      font-size: 0.95rem;\n      transition: color var(--transition);\n    }\n    .nav-links a:hover {\n      color: var(--ink);\n    }\n\n    .nav-actions {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n    }\n\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 8px;\n      padding: 10px 18px;\n      border-radius: var(--radius-sm);\n      font-weight: 600;\n      font-size: 0.95rem;\n      cursor: pointer;\n      border: 1px solid transparent;\n      text-decoration: none;\n      transition: background-color var(--transition), border-color var(--transition), transform var(--transition);\n    }\n\n    .btn-primary {\n      background: var(--primary);\n      color: #fff;\n    }\n    .btn-primary:hover {\n      background: var(--primary-hover);\n    }\n\n    .btn-secondary {\n      background: var(--surface);\n      color: var(--ink);\n      border-color: var(--border);\n    }\n    .btn-secondary:hover {\n      background: var(--surface-alt);\n    }\n\n    /* Comfort Bar */\n    .comfort-bar {\n      background: var(--surface-alt);\n      border-bottom: 1px solid var(--border);\n      padding: 8px 0;\n      font-size: 0.85rem;\n    }\n\n    .comfort-inner {\n      display: flex;\n      flex-wrap: wrap;\n      align-items: center;\n      justify-content: space-between;\n      gap: 12px;\n    }\n\n    .comfort-controls {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n\n    .chip-btn {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      color: var(--ink);\n      padding: 4px 10px;\n      border-radius: 999px;\n      font-size: 0.8rem;\n      font-weight: 500;\n      cursor: pointer;\n      transition: all var(--transition);\n    }\n    .chip-btn[aria-pressed=\"true\"] {\n      background: var(--primary);\n      color: #fff;\n      border-color: var(--primary);\n    }\n\n    /* Hero */\n    .hero {\n      padding: 72px 0 56px;\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: 48px;\n      align-items: center;\n    }\n\n    .eyebrow {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      padding: 6px 12px;\n      background: var(--primary-soft);\n      color: var(--primary);\n      border-radius: 999px;\n      font-size: 0.85rem;\n      font-weight: 600;\n      margin-bottom: 18px;\n    }\n\n    h1 {\n      font-size: clamp(2.1rem, 4vw, 3.1rem);\n      line-height: 1.15;\n      letter-spacing: -0.03em;\n      margin: 0 0 18px;\n    }\n\n    .hero-sub {\n      font-size: 1.125rem;\n      color: var(--ink-muted);\n      margin: 0 0 28px;\n      max-width: 56ch;\n    }\n\n    .hero-cta {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n      margin-bottom: 24px;\n    }\n\n    .trust-note {\n      font-size: 0.875rem;\n      color: var(--ink-muted);\n      display: flex;\n      flex-wrap: wrap;\n      gap: 16px;\n    }\n\n    .trust-note span {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n    }\n\n    /* Hero Visual Card */\n    .hero-card {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n  ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "a:S",
+        "children": []
+      },
+      {
+        "label": "div:S",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 2,
+  "functionalInteractionRate": 0.3333333333333333,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C2_length_control__task3.8__r3"
+}

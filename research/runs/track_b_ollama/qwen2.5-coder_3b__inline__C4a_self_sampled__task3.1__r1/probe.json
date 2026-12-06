@@ -1,0 +1,93 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f1e8",
+  "bodyColor": "#000000",
+  "bodyLum": 0.881492664629178,
+  "bodyFont": "\"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#37654c",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 6,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 8,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 45,
+  "styleTextSample": "\n\n        :root {\n            --bg-color: #f5f1e8;\n            --text-color: #000000;\n            --accent-color1: #37654c;\n            --accent-color2: #d9381e;\n            --font-family-heading: 'Georgia', 'Times New Roman', serif;\n            --font-family-body: 'Helvetica Neue', Arial, sans-serif;\n        }\n        \n        body {\n            background-color: var(--bg-color);\n            font-family: var(--font-family-body);\n            margin: 0;\n            padding: 0;\n        }\n\n        .hero {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 2rem;\n            background-color: var(--accent-color1);\n        }\n\n        .header {\n            font-size: 3rem;\n            color: var(--text-color);\n        }\n\n        .menu-sections {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 2rem;\n            padding: 0.5rem;\n        }\n\n        .menu-item {\n            background-color: #ffffff;\n            border-radius: 0.5rem;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n            padding: 2rem;\n            text-align: center;\n        }\n\n        .reservation-form {\n            max-width: 600px;\n            margin: 2rem auto;\n            padding: 2rem;\n            border-radius: 0.5rem;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n        }\n\n        .reservation-form h2 {\n            font-size: 2rem;\n            color: var(--accent-color1);\n        }\n\n        .reservation-form input, .reservation-form select, .reservation-form button {\n            margin-bottom: 1rem;\n            padding: 0.5rem;\n            border-radius: 0.3rem;\n            border: none;\n        }\n\n        .reservation-form input[type=\"submit\"] {\n            background-color: var(--accent-color2);\n            color: #ffffff;\n            cursor: pointer;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "img:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "card:S",
+            "children": []
+          },
+          {
+            "label": "card:S",
+            "children": []
+          },
+          {
+            "label": "card:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "form:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 3,
+  "interactiveChangedDom": 2,
+  "functionalInteractionRate": 0.6666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task3.1__r1"
+}

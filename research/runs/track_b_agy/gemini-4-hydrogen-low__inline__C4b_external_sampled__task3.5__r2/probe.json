@@ -1,0 +1,63 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2426,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f1e8",
+  "bodyColor": "#1b241d",
+  "bodyLum": 0.881492664629178,
+  "bodyFont": "Georgia, \"Times New Roman\", serif",
+  "bodyFontSize": 16,
+  "h1Font": "Baskerville, \"Book Antiqua\", Georgia, serif",
+  "h1FontSize": 44,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f5f1e8",
+  "heroHasGradient": false,
+  "ctaBg": "#1b4332",
+  "cssVarCount": 11,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 14,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 12,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 410,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #f5f1e8;\n      --bg-surface: #fcfaf5;\n      --text-ink: #1b241d;\n      --text-muted: #49544b;\n      --accent: #1b4332;\n      --accent-ink: #fcfaf5;\n      --border: #d6cfc0;\n      --font-heading: 'Baskerville', 'Book Antiqua', 'Georgia', serif;\n      --font-body: 'Georgia', 'Times New Roman', serif;\n      --radius: 4px;\n      --rail-width: 248px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      font-size: 16px;\n      line-height: 1.65;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n    }\n\n    h1, h2, h3, h4 {\n      font-family: var(--font-heading);\n      font-weight: 600;\n      line-height: 1.22;\n      margin: 0 0 0.75rem 0;\n      color: var(--text-ink);\n    }\n\n    p {\n      margin: 0 0 1rem 0;\n      color: var(--text-muted);\n    }\n\n    a {\n      color: var(--accent);\n      text-decoration: none;\n    }\n\n    a:hover, a:focus-visible {\n      text-decoration: underline;\n    }\n\n    button {\n      font-family: var(--font-body);\n      cursor: pointer;\n    }\n\n    /* Layout Shell: Left Rail + Main Workspace */\n    .workspace-shell {\n      display: flex;\n      min-height: 100vh;\n      width: 100%;\n    }\n\n    .left-rail {\n      width: var(--rail-width);\n      flex-shrink: 0;\n      background-color: var(--bg-surface);\n      border-right: 1px solid var(--border);\n      padding: 1.75rem 1.25rem;\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n      position: sticky;\n      top: 0;\n      height: 100vh;\n    }\n\n    .brand-block {\n      padding-bottom: 1.25rem;\n      border-bottom: 1px solid var(--border);\n      margin-bottom: 1.25rem;\n    }\n\n    .brand-mark {\n      display: flex;\n      align-items: center;\n      gap: 0.65rem;\n      margin-bottom: 0.35rem;\n    }\n\n    .brand-title {\n      font-family: var(--font-heading);\n      font-size: 1.15rem;\n      font-weight: 700;\n      color: var(--text-ink);\n      letter-spacing: -0.01em;\n    }\n\n    .brand-sub {\n      font-size: 0.8rem;\n      color: var(--text-muted);\n    }\n\n    .rail-nav {\n      display: flex;\n      flex-direction: column;\n      gap: 0.35rem;\n      margin-bottom: 1.5rem;\n    }\n\n    .rail-link {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      padding: 0.55rem 0.75rem;\n      border-radius: var(--radius);\n      border: 1px solid transparent;\n      color: var(--text-ink);\n      font-size: 0.92rem;\n      transition: background-color 0.15s ease, border-color 0.15s ease;\n    }\n\n    .rail-link:hover, .rail-link.active {\n      background-color: var(--bg-canvas);\n      border-color: var(--border);\n      text-decoration: none;\n    }\n\n    .rail-link.active {\n      border-left: 3px solid var(--accent);\n      font-weight: 600;\n    }\n\n    .rail-meta {\n      border-top: 1px solid var(--border);\n      padding-top: 1rem;\n      font-size: 0.82rem;\n      color: var(--text-muted);\n    }\n\n    .status-dot {\n      display: inline-block;\n      width: 8px;\n      height: 8px;\n      border-radius: 50%;\n      background-color: var(--accent);\n      margin-right: 0.4rem;\n    }\n\n    /* Main Content Canvas */\n    .main-canvas {\n      flex: 1;\n      min-width: 0;\n      padding: 2.25rem 3rem 4rem;\n      max-width: 1180px;\n    }\n\n    /* Top Utility Bar */\n    .top-bar {\n      display: flex;\n      flex-wrap: wrap;\n      align-items: center;\n      justify-content: space-between;\n      gap: 1rem;\n      padding-bottom: 1.5rem;\n      border-bottom: 1px solid var(--border);\n      margin-bottom: 2.25rem;\n    }\n\n    .role-switcher {\n      display: flex;\n      flex-wrap: wrap;\n      align-items: center;\n      gap: 0.4rem;\n    }\n\n    .role-label {\n      font-size: 0.85rem;\n      color: var(--text-muted);\n      margin-right: 0.35rem;\n    }\n\n    .btn-tab {\n      background-color: var(--bg-surface);\n      color: var(--text-ink);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 0.42rem 0.8rem;\n      font-size: 0.85rem;\n    }\n\n    .btn-tab[aria-pressed=\"true\"] {\n      background-color: var(--accent);\n      color: var(--accent-ink);\n      border-color: var(--accent);\n    }\n\n    .btn-primary {\n      background-color: var(--accent);\n      color: var(--accent-ink);\n      border: 1px solid var(--accent);\n      border-radius: var(--radius);\n      padding: 0.55rem 1.1rem;\n      font-size: 0.9rem;\n    }\n\n    .btn-secondary {\n      background-color: var(--bg-surface);\n      color: var(--text-ink);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 0.55rem 1.1rem;\n      font-size: 0.9rem;\n    }\n\n    /* Hero Workspace Header */\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.25fr 0.95fr;\n      gap: 2rem;\n      align-items: start;\n      margin-bottom: 3rem;\n    }\n\n    .eyebrow {\n      font-size: 0.8rem;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--accent);\n      font-weight: 700;\n      margin-bottom: 0.6rem;\n    }\n\n    .hero-title {\n      font-size: clamp(2rem, 3.2vw, 2.75rem);\n      margin-bottom: 1rem;\n    }\n\n    .hero-actions {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 0.75rem;\n      margin-top: 1.5rem;\n    }\n\n    .kpi-strip {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      gap: 0.75rem;\n      margin-top: 2rem;\n    }\n\n    .kpi-box {\n      background-color: var(--bg-surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 0.9rem;\n    }\n\n    .kpi-val {\n      font-family: var(--font-heading);\n      font-size: 1.45rem;\n      font-weight: 700;\n      color: var(--text-ink);\n    }\n\n    .kpi-label {\n      font-size: 0.78rem;\n      color: var(--text-muted);\n    }\n\n    /* Signature Element: Live Status & Schedule Card */\n    .signature-card {\n      back",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "aside:M",
+            "children": []
+          },
+          {
+            "label": "main:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 3,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C4b_external_sampled__task3.5__r2"
+}

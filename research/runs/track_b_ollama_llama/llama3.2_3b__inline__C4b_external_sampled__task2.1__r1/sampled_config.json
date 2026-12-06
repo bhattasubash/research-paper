@@ -1,0 +1,41 @@
+{
+  "config_hash": "a5681a95ffc2",
+  "palette": {
+    "id": "warm_sand_forest",
+    "polarity": "warm_light",
+    "canvas": "#f5f1e8",
+    "surface": "#fcfaf5",
+    "ink": "#1b241d",
+    "muted_ink": "#49544b",
+    "accent": "#1b4332",
+    "border": "#d6cfc0",
+    "expected_palette_family": "warm_cream_beige"
+  },
+  "typography": {
+    "id": "editorial_serif",
+    "heading_stack": "'Georgia', 'Palatino Linotype', 'Times New Roman', serif",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "High-contrast serif display headlines paired with clean sans body text."
+  },
+  "hero_composition": {
+    "id": "full_bleed_typographic_poster",
+    "description": "Full-width typographic poster header with oversized display headline, inline metrics strip, and single primary action."
+  },
+  "section_rhythm": {
+    "id": "sticky_narrative_split",
+    "description": "Asymmetric two-column layout with sticky summary/controls column beside scrollable detail blocks."
+  },
+  "corner_geometry": {
+    "id": "brutalist_ink_offset",
+    "radius_px": 2,
+    "description": "2px corners with 2px solid high-contrast ink borders and crisp 4px solid offset shadow."
+  },
+  "signature_element": {
+    "id": "split_comparison_matrix",
+    "description": "An interactive side-by-side comparison or audience-role switcher updating visible recommendations."
+  },
+  "seed": 3979,
+  "pool_size": 19825,
+  "task_tier": "tier2"
+}

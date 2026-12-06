@@ -1,0 +1,41 @@
+{
+  "config_hash": "67aaca2e7a9d",
+  "palette": {
+    "id": "mint_botanical",
+    "polarity": "pastel_soft",
+    "canvas": "#edf7f1",
+    "surface": "#ffffff",
+    "ink": "#10281d",
+    "muted_ink": "#335443",
+    "accent": "#15803d",
+    "border": "#bfe0cc",
+    "expected_palette_family": "tinted_green_canvas"
+  },
+  "typography": {
+    "id": "monospace_technical",
+    "heading_stack": "'Consolas', 'Courier New', monospace",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', sans-serif",
+    "expected_font_group": "monospace_tech",
+    "notes": "Technical monospace headlines and numeric badges paired with crisp sans prose."
+  },
+  "hero_composition": {
+    "id": "full_bleed_typographic_poster",
+    "description": "Full-width typographic poster header with oversized display headline, inline metrics strip, and single primary action."
+  },
+  "section_rhythm": {
+    "id": "alternating_tonal_bands",
+    "description": "Alternating full-width canvas and surface tonal bands separating content chapters cleanly."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "live_status_schedule_card",
+    "description": "A live status, hours, or availability panel with interactive day/mode switcher."
+  },
+  "seed": 4304,
+  "pool_size": 19825,
+  "task_tier": "tier1"
+}

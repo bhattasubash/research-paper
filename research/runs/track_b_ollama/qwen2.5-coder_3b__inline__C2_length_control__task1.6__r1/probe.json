@@ -1,0 +1,102 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#333333",
+  "heroHasGradient": false,
+  "ctaBg": "#f0f0f0",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 5,
+  "brokenImages": 3,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 3,
+  "wordCount": 46,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            background-color: #f4f4f9;\n            margin: 0;\n            padding: 0;\n        }\n        header {\n            background-color: #333;\n            color: white;\n            text-align: center;\n            padding: 1em 0;\n        }\n        nav {\n            display: flex;\n            justify-content: space-around;\n            padding: 10px 0;\n        }\n        nav a {\n            color: white;\n            text-decoration: none;\n            margin: 0 20px;\n        }\n        main {\n            padding: 20px;\n        }\n        section {\n            background-color: #fff;\n            border-radius: 5px;\n            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);\n            margin-bottom: 20px;\n        }\n        .hero-section {\n            display: flex;\n            justify-content: space-around;\n            align-items: center;\n            height: 400px;\n            background-image: url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><rect width=\"1000\" height=\"600\" fill=\"#f4f4f9\"/><circle cx=\"500\" cy=\"300\" r=\"250\" fill=\"#333\"/></svg>');\n            background-size: cover;\n        }\n        .hero-section h1 {\n            color: white;\n            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);\n        }\n        .product-listing {\n            display: flex;\n            justify-content: space-around;\n            align-items: center;\n            margin-bottom: 30px;\n        }\n        .product-item {\n            background-color: #fff;\n            border-radius: 5px;\n            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);\n            padding: 20px;\n            width: 300px;\n        }\n        .product-item img {\n            max-width: 100%;\n            height: auto;\n        }\n        footer {\n            background-color: #333;\n            color: white;\n            text-align: center;\n            padding: 10px 0;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nav:S",
+        "children": [
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 4,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C2_length_control__task1.6__r1"
+}

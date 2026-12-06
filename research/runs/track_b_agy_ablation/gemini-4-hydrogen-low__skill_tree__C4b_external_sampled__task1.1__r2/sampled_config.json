@@ -1,0 +1,41 @@
+{
+  "config_hash": "c1c75200a2b2",
+  "palette": {
+    "id": "mint_botanical",
+    "polarity": "pastel_soft",
+    "canvas": "#edf7f1",
+    "surface": "#ffffff",
+    "ink": "#10281d",
+    "muted_ink": "#335443",
+    "accent": "#15803d",
+    "border": "#bfe0cc",
+    "expected_palette_family": "tinted_green_canvas"
+  },
+  "typography": {
+    "id": "geometric_display",
+    "heading_stack": "'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif",
+    "body_stack": "'Segoe UI', system-ui, sans-serif",
+    "expected_font_group": "default_system_or_inter",
+    "notes": "Tight-tracked geometric sans headings with neutral readable body copy."
+  },
+  "hero_composition": {
+    "id": "asymmetric_7_5_split",
+    "description": "Asymmetric 7:5 two-column split with dominant headline/story left and interactive/status summary module right."
+  },
+  "section_rhythm": {
+    "id": "tabbed_filtered_directory",
+    "description": "Compact interactive tabbed/filtered directory allowing instant switching across offerings or audience views."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "multi_tier_directory_drawer",
+    "description": "An expandable accordion/drawer directory letting users inspect details and select items without clutter."
+  },
+  "seed": 9374,
+  "pool_size": 19825,
+  "task_tier": "tier1"
+}

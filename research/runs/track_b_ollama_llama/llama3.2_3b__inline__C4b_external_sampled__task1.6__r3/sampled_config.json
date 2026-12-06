@@ -1,0 +1,41 @@
+{
+  "config_hash": "f171b38414af",
+  "palette": {
+    "id": "midnight_teal_lime",
+    "polarity": "dark",
+    "canvas": "#0b191e",
+    "surface": "#132930",
+    "ink": "#ecf7f8",
+    "muted_ink": "#9dc4ca",
+    "accent": "#84cc16",
+    "border": "#224652",
+    "expected_palette_family": "dark_slate_or_obsidian"
+  },
+  "typography": {
+    "id": "swiss_grotesque",
+    "heading_stack": "'Arial Black', 'Impact', 'Helvetica Neue', sans-serif",
+    "body_stack": "'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "default_system_or_inter",
+    "notes": "Bold condensed Swiss-poster headings paired with utilitarian sans body text."
+  },
+  "hero_composition": {
+    "id": "left_rail_nav_workspace",
+    "description": "Persistent compact left navigation rail (desktop) paired with main scrolling content canvas on the right."
+  },
+  "section_rhythm": {
+    "id": "sticky_narrative_split",
+    "description": "Asymmetric two-column layout with sticky summary/controls column beside scrollable detail blocks."
+  },
+  "corner_geometry": {
+    "id": "soft_tonal_20px",
+    "radius_px": 20,
+    "description": "Generous 20px rounded borderless tonal blocks using surface contrast instead of outlines."
+  },
+  "signature_element": {
+    "id": "live_status_schedule_card",
+    "description": "A live status, hours, or availability panel with interactive day/mode switcher."
+  },
+  "seed": 3054,
+  "pool_size": 19825,
+  "task_tier": "tier1"
+}

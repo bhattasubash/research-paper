@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1109,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#0f172a",
+  "bodyLum": 1,
+  "bodyFont": "Georgia, \"Times New Roman\", serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 140,
+  "styleTextSample": "\n\n        :root {\n            --bg-canvas: #ffffff;\n            --bg-surface: #f8fafc;\n            --text-ink: #0f172a;\n            --text-muted: #475569;\n            --accent: #d9381e;\n            --border: #cbd5e1;\n            --radius: 2px;\n        }\n\n        body {\n            font-family: 'Georgia', 'Times New Roman', serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--bg-canvas);\n            color: var(--text-ink);\n        }\n\n        .hero {\n            display: flex;\n            align-items: center;\n            justify-content: space-between;\n            height: calc(100vh - 64px); /* Adjust for header */\n            padding: 20px;\n            background-color: var(--bg-surface);\n            box-shadow: 0 0 2px rgba(0, 0, 0, 0.1);\n        }\n\n        .hero h1 {\n            font-family: 'Baskerville', 'Book Antiqua', 'Georgia', serif;\n            margin: 0;\n            color: var(--text-ink);\n        }\n\n        .nav-rail {\n            width: 25%;\n            background-color: #f8fafc;\n            padding: 10px;\n            box-shadow: inset -2px 0 4px rgba(0, 0, 0, 0.1);\n        }\n\n        .nav-rail ul {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n        }\n\n        .nav-rail li {\n            margin-bottom: 10px;\n        }\n\n        .nav-rail a {\n            text-decoration: none;\n            color: var(--text-ink);\n            transition: color 0.3s;\n        }\n\n        .nav-rail a:hover {\n            color: var(--accent);\n        }\n\n        .content {\n            width: 75%;\n            padding: 20px;\n        }\n\n        .section {\n            margin-bottom: 40px;\n        }\n\n        .sticky-summary {\n            position: sticky;\n            top: 0;\n            background-color: #f8fafc;\n            z-index: 1;\n        }\n\n        .details {\n            overflow-y: auto;\n        }\n\n        .details .icon {\n            width: 20px;\n            height: 20px;\n            margin-right: 5px;\n        }\n\n        .directory-drawer {\n            background-color: #f8fafc;\n            box-shadow: inset -2px 0 4px rgba(0, 0, 0, 0.1);\n        }\n\n        .directory-drawer ul {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n        }\n\n        .directory-drawer li {\n            margin-bottom: 5px;\n        }\n\n        .directory-drawer a {\n            text-decoration: none;\n            color: var(--text-ink);\n            transition: color 0.3s;\n        }\n\n        .directory-drawer a:hover {\n            color: var(--accent);\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:S",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "card:S",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "h3:S",
+            "children": []
+          },
+          {
+            "label": "ul:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C4b_external_sampled__task2.6__r1"
+}

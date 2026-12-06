@@ -1,0 +1,105 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1626,
+  "overflowDesktop": false,
+  "bodyBg": "#f9fafb",
+  "bodyColor": "#222222",
+  "bodyLum": 0.9547598590513481,
+  "bodyFont": "system-ui, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, sans-serif",
+  "h1FontSize": 35.2,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 7,
+  "hasThreeCardRow": true,
+  "maxRowCards": 4,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 15,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 259,
+  "styleTextSample": "\n\n  :root {\n    --primary:#0066cc;\n    --accent:#009966;\n    --bg:#f9fafb;\n    --text:#222;\n    --muted:#555;\n    --success:#28a745;\n    --danger:#dc3545;\n  }\n  *{box-sizing:border-box;margin:0;padding:0;}\n  body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;}\n  a{color:var(--primary);text-decoration:none;}\n  a:focus{outline:2px solid var(--accent);}\n  header{background:#fff;padding:1rem 2rem;box-shadow:0 2px 4px rgba(0,0,0,.05);position:sticky;top:0;z-index:10;}\n  .logo{font-size:1.5rem;font-weight:bold;color:var(--primary);}\n  nav{margin-top:.5rem;}\n  nav a{margin-right:1.5rem;font-weight:500;}\n  main{max-width:1200px;margin:auto;padding:2rem;}\n  h1{font-size:2.2rem;margin-bottom:.5rem;}\n  .tagline{font-size:1.2rem;color:var(--muted);margin-bottom:2rem;}\n  .cta{display:inline-block;background:var(--primary);color:#fff;padding:.75rem 1.5rem;border-radius:.4rem;font-weight:600;transition:background .2s;}\n  .cta:hover,.cta:focus{background:var(--accent);}\n  .section{margin-bottom:3rem;}\n  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;}\n  .card{background:#fff;padding:1.5rem;border-radius:.5rem;box-shadow:0 2px 6px rgba(0,0,0,.08);display:flex;flex-direction:column;justify-content:space-between;}\n  .card h3{margin-bottom:.5rem;font-size:1.2rem;color:var(--primary);}\n  .status{font-size:.85rem;padding:.2rem .5rem;border-radius:.3rem;align-self:start;}\n  .status.live{background:var(--success);color:#fff;}\n  .status.upcoming{background:#ffc107;color:#212529;}\n  .status.recorded{background:#6c757d;color:#fff;}\n  .button{background:var(--primary);color:#fff;border:none;padding:.6rem 1rem;border-radius:.3rem;cursor:pointer;transition:background .2s;}\n  .button:hover,.button:focus{background:var(--accent);}\n  footer{background:#fff;padding:2rem;text-align:center;font-size:.9rem;color:var(--muted);border-top:1px solid #e0e0e0;}\n  /* Accessibility helpers */\n  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;}\n  .focus-visible{outline:2px solid var(--accent);outline-offset:2px;}\n  /* Toast */\n  #toast{position:fixed;bottom:1rem;right:1rem;background:#333;color:#fff;padding:.8rem 1.2rem;border-radius:.4rem;opacity:0;transition:opacity .3s;}\n  #toast.show{opacity:1;}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:S",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 6,
+  "functionalInteractionRate": 1,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task3.8__r3"
+}

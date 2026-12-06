@@ -1,0 +1,97 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1225,
+  "overflowDesktop": false,
+  "bodyBg": "#f7dc6f",
+  "bodyColor": "#333333",
+  "bodyLum": 0.7210825323442456,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f7dc6f",
+  "heroHasGradient": false,
+  "ctaBg": "#660033",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 4,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 4,
+  "wordCount": 45,
+  "styleTextSample": "\n\n    /* Global Styles */\n    body {\n      font-family: 'Open Sans', sans-serif;\n      margin: 0;\n      padding: 0;\n      background-color: #f7dc6f; /* Warm golden yellow */\n      color: #333;\n    }\n\n    /* Hero Section */\n    .hero-section {\n      width: 100%;\n      height: 600px;\n      display: flex;\n      justify-content: center;\n      align-items: center;\n      padding-top: 20vh;\n    }\n\n    .hero-image {\n      max-width: 80%;\n      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n    }\n\n    /* Product Showcase */\n    .product-showcase {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      gap: 10px;\n      padding: 20px;\n    }\n\n    .product-card {\n      background-color: #ffffff;\n      border-radius: 10px;\n      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n      display: flex;\n      flex-direction: column;\n      align-items: center;\n      padding: 20px;\n    }\n\n    .product-card img {\n      width: 100%;\n      height: 150px;\n      object-fit: cover;\n      border-radius: 10px;\n    }\n\n    /* Benefits Section */\n    .benefits-section {\n      display: flex;\n      flex-direction: column;\n      align-items: center;\n      padding: 20px;\n    }\n\n    .benefit-list {\n      list-style: none;\n      margin: 0;\n      padding: 0;\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      gap: 10px;\n      justify-content: space-around;\n    }\n\n    /* Call-to-Action */\n    .cta {\n      background-color: #660033; /* Deep berry red */\n      color: #ffffff;\n      padding: 10px 20px;\n      border-radius: 5px;\n      cursor: pointer;\n    }\n  ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "button:S",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "llama3.2_3b__inline__C3b_broad_neutral_ban__task2.3__r3"
+}

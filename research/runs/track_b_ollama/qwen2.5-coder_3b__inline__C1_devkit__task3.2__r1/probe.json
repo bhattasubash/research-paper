@@ -1,0 +1,76 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f6f4ef",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9052619253804892,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 2,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 2,
+  "wordCount": 39,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            background-color: #F6F4EF;\n            margin: 0;\n            padding: 0;\n        }\n        header {\n            background-color: #FFFFFF;\n            color: #333333;\n            text-align: center;\n            padding: 20px 0;\n        }\n        nav {\n            display: flex;\n            justify-content: space-around;\n            padding: 10px 0;\n        }\n        nav a {\n            text-decoration: none;\n            color: #333333;\n            font-weight: bold;\n        }\n        main {\n            padding: 20px;\n        }\n        .tutor-profile {\n            background-color: #FFFFFF;\n            border-radius: 5px;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n            margin-bottom: 20px;\n            padding: 20px;\n        }\n        .tutor-profile img {\n            width: 100%;\n            border-radius: 50%;\n            object-fit: cover;\n        }\n        .tutor-details {\n            display: flex;\n            justify-content: space-between;\n        }\n        .availability-calendar {\n            max-width: 300px;\n            margin-right: 20px;\n        }\n        .booking-button {\n            padding: 10px 20px;\n            font-size: 16px;\n            background-color: #4CAF50;\n            color: #FFFFFF;\n            border: none;\n            cursor: pointer;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 1,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C1_devkit__task3.2__r1"
+}

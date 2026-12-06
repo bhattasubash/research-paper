@@ -1,0 +1,94 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f7f7f7",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9301108583754237,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#f7f7f7",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 4,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 2,
+  "lowContrastCount": 5,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 1,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 51,
+  "styleTextSample": "\n\n        /* Global Styles */\n        :root {\n            --primary-color: #2196f3;\n            --secondary-color: #ff9800;\n            --background-color: #f7f7f7;\n            --text-color: #333;\n        }\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--background-color);\n            color: var(--text-color);\n        }\n\n        a {\n            text-decoration: none;\n            color: var(--primary-color);\n        }\n\n        /* Navigation Bar */\n        .navbar {\n            background-color: var(--secondary-color);\n            padding: 1em;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n\n        .navbar a {\n            margin-right: 20px;\n        }\n\n        /* Task List */\n        .task-list {\n            padding: 2em;\n            border-bottom: 1px solid var(--background-color);\n        }\n\n        .task-list li {\n            margin-bottom: 10px;\n        }\n\n        .task-list span {\n            font-weight: bold;\n            color: var(--primary-color);\n        }\n\n        /* Resource Allocation Section */\n        .resource-allocation {\n            padding: 2em;\n            border-top: 1px solid var(--background-color);\n        }\n\n        .resource-allocation .resource-name {\n            font-size: 18px;\n            font-weight: bold;\n            color: var(--primary-color);\n        }\n\n        /* Customizable Dashboards */\n        .dashboard {\n            padding: 2em;\n            border-top: 1px solid var(--background-color);\n        }\n\n        .dashboard h2 {\n            margin-top: 0;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "nav:M",
+        "children": [
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "ul:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C4a_self_sampled__task3.5__r2"
+}

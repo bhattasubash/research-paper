@@ -1,0 +1,102 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1610,
+  "overflowDesktop": false,
+  "bodyBg": "#0f2557",
+  "bodyColor": "#f8fafc",
+  "bodyLum": 0.021128136836568296,
+  "bodyFont": "\"Segoe UI\", \"Helvetica Neue\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#0f2557",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 64,
+  "styleTextSample": "\n\n        :root {\n            --bg-canvas: #0f2557;\n            --bg-surface: #163270;\n            --text-ink: #f8fafc;\n            --text-muted: #cbd5e1;\n            --accent: #38bdf8;\n            --border: #2a4c96;\n            --radius: 4px;\n        }\n        body {\n            font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--bg-canvas);\n            color: var(--text-ink);\n        }\n        .hero {\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            height: 100vh;\n            background-image: url('data:image/svg+xml;utf8,<svg width=\"100%\" viewBox=\"0 0 500 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"500\" height=\"200\" fill=\"#163270\"></rect><text x=\"50%\" y=\"90%\" text-anchor=\"middle\" font-family=\"Consolas, Courier New, monospace\" font-size=\"48px\" fill=\"#f8fafc\">EduConnect</text></svg>');\n            background-size: cover;\n        }\n        .features {\n            padding: 50px;\n        }\n        .feature {\n            margin-bottom: 20px;\n        }\n        .tutor-discovery {\n            display: grid;\n            gap: 20px;\n            padding: 20px;\n        }\n        .student-dashboard, .tutor-dashboard {\n            width: calc(50% - 10px);\n            margin-left: 5px;\n            background-color: var(--bg-surface);\n            border-radius: var(--radius);\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "div:L",
+        "children": []
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:S",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:S",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C4b_external_sampled__task3.2__r1"
+}

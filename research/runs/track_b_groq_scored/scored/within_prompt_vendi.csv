@@ -1,0 +1,14 @@
+model,delivery,condition,task_id,n_reps,wp_vendi_visual,wp_vendi_clip
+openai_gpt-oss-120b,inline,C0_no_skill,task1.1,3,1.4795403142061607,1.9368253215413198
+openai_gpt-oss-120b,inline,C0_no_skill,task1.2,3,1.5451632726888451,1.8046424602926732
+openai_gpt-oss-120b,inline,C0_no_skill,task1.4,3,1.783778383314372,2.1220389404784363
+openai_gpt-oss-120b,inline,C0_no_skill,task1.6,3,2.052669345891409,2.2196972027752526
+openai_gpt-oss-120b,inline,C0_no_skill,task2.1,3,2.0509607247350843,1.8104546127309311
+openai_gpt-oss-120b,inline,C0_no_skill,task2.3,3,2.6658898155143707,2.3737298509971585
+openai_gpt-oss-120b,inline,C0_no_skill,task2.6,3,2.5846713743878524,2.1548568093891296
+openai_gpt-oss-120b,inline,C0_no_skill,task2.7,3,2.099978584691907,2.207829332744689
+openai_gpt-oss-120b,inline,C0_no_skill,task3.1,3,1.8499671019759765,2.074079415929083
+openai_gpt-oss-120b,inline,C0_no_skill,task3.2,3,2.038715171034404,2.070283163540855
+openai_gpt-oss-120b,inline,C0_no_skill,task3.5,3,2.181878701842467,2.1669920338009954
+openai_gpt-oss-120b,inline,C0_no_skill,task3.8,3,2.1029579536096885,1.7382228491729412
+openai_gpt-oss-120b,inline,C1_devkit,task1.2,2,1.6302377140815876,1.7192319104130371

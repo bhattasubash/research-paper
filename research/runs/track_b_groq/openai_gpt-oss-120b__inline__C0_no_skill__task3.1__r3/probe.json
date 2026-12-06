@@ -1,0 +1,80 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#fafafa",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9559733532492862,
+  "bodyFont": "Arial, Helvetica, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, Helvetica, sans-serif",
+  "h1FontSize": 24,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#2c3e50",
+  "heroHasGradient": true,
+  "ctaBg": "#e74c3c",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 1,
+  "lowContrastCount": 4,
+  "brokenImages": 0,
+  "interactiveCount": 15,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 42,
+  "styleTextSample": "\n\n/* ==== Reset & Base ==== */\n*{box-sizing:border-box;margin:0;padding:0;}\nbody{font-family:Arial,Helvetica,sans-serif;background:#fafafa;color:#333;line-height:1.5;}\na{color:#c0392b;text-decoration:none;}\na:hover{color:#e74c3c;}\nbutton{cursor:pointer;}\n\n/* ==== Layout ==== */\nheader{background:#2c3e50;color:#fff;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;}\nheader h1{font-size:1.5rem;}\nheader .reserve-btn{background:#e74c3c;color:#fff;padding:.5rem 1rem;border:none;border-radius:4px;font-size:1rem;}\nmain{padding:2rem;}\nfooter{background:#2c3e50;color:#fff;text-align:center;padding:1rem;margin-top:2rem;}\n\n/* ==== Hero ==== */\n.hero{background:linear-gradient(135deg,#e67e22,#d35400);color:#fff;padding:4rem 2rem;text-align:center;position:relative;overflow:hidden;}\n.hero h2{font-size:2.5rem;margin-bottom:.5rem;}\n.hero p{font-size:1.2rem;margin-bottom:1.5rem;}\n.hero .reserve-btn{background:#fff;color:#d35400;padding:.75rem 1.5rem;font-size:1.1rem;border-radius:4px;}\n\n/* ==== Modal ==== */\n.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.6);align-items:center;justify-content:center;z-index:1000;}\n.modal.active{display:flex;}\n.modal .dialog{background:#fff;padding:2rem;border-radius:8px;width:90%;max-width:420px;position:relative;}\n.modal .close{position:absolute;top:.5rem;right:.5rem;background:none;border:none;font-size:1.5rem;color:#555;}\n.modal h3{margin-bottom:1rem;font-size:1.3rem;}\n.step{display:none;}\n.step.active{display:block;}\n.progress{display:flex;gap:.5rem;margin-bottom:1rem;}\n.progress div{flex:1;height:4px;background:#ddd;border-radius:2px;}\n.progress .current{background:#e67e22;}\n\n/* ==== Form Elements ==== */\nlabel{display:block;margin-top:.75rem;font-weight:bold;}\nselect, input[type=\"date\"], input[type=\"time\"], input[type=\"text\"], input[type=\"tel\"], input[type=\"email\"]{\n  width:100%;padding:.5rem;margin-top:.25rem;border:1px solid #ccc;border-radius:4px;font-size:1rem;\n}\nbutton.primary{background:#e67e22;color:#fff;border:none;padding:.75rem 1rem;border-radius:4px;margin-top:1rem;width:100%;}\nbutton.primary:disabled{background:#aaa;cursor:not-allowed;}\n.error{color:#c0392b;font-size:.9rem;margin-top:.25rem;}\n\n/* ==== Confirmation ==== */\n.confirmation{text-align:center;}\n.confirmation h3{margin-bottom:.5rem;color:#27ae60;}\n.qr{margin:1rem auto;width:120px;height:120px;background:#fff;border:1px solid #000;}\n\n/* ==== Admin ==== */\n#adminPanel{margin-top:2rem;}\n#adminPanel table{width:100%;border-collapse:collapse;margin-top:.5rem;}\n#adminPanel th, #adminPanel td{border:1px solid #ccc;padding:.5rem;text-align:left;}\n#adminPanel button{background:#2980b9;color:#fff;border:none;padding:.3rem .6rem;border-radius:3px;font-size:.9rem;}\n#adminPanel button.cancel{background:#c0392b;}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 1,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task3.1__r3"
+}

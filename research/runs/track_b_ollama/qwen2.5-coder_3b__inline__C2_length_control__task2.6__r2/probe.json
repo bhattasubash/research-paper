@@ -1,0 +1,80 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f8f9fa",
+  "bodyColor": "#343a40",
+  "bodyLum": 0.9460994970463299,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f8f9fa",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 2,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 37,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Open Sans', sans-serif;\n            background-color: #f8f9fa;\n            margin: 0;\n            padding: 0;\n            color: #343a40;\n        }\n        \n        .header {\n            background-color: #28a745;\n            color: white;\n            text-align: center;\n            padding: 1rem;\n            box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);\n        }\n\n        .content {\n            max-width: 960px;\n            margin: 0 auto;\n            padding: 2rem;\n        }\n\n        h1 {\n            font-size: 3rem;\n            margin-bottom: 1rem;\n        }\n\n        .section-title {\n            font-size: 2rem;\n            color: #28a745;\n            margin-bottom: 1rem;\n        }\n\n        .confidence-scale {\n            display: flex;\n            justify-content: center;\n        }\n\n        .confidence-scale span {\n            width: 10px;\n            height: 10px;\n            border-radius: 50%;\n            background-color: #30b9ed;\n            margin: 2px;\n        }\n\n        .confidence-score {\n            font-size: 2rem;\n            color: #28a745;\n            font-weight: bold;\n            margin-bottom: 1rem;\n        }\n\n        @media (max-width: 600px) {\n            h1, .section-title {\n                font-size: 2rem;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C2_length_control__task2.6__r2"
+}

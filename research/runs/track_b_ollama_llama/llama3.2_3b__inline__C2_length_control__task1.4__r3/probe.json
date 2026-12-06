@@ -1,0 +1,120 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1605,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#333333",
+  "bodyLum": 1,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": true,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 0,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 2,
+  "wordCount": 55,
+  "styleTextSample": "\n\n        /* Global Styles */\n        * {\n            box-sizing: border-box;\n            margin: 0;\n            padding: 0;\n        }\n        \n        body {\n            font-family: 'Open Sans', sans-serif;\n            color: #333333;\n            background-color: #FFFFFF;\n            line-height: 1.6;\n        }\n        \n        /* Hero Section */\n        .hero {\n            width: 100%;\n            height: 100vh;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            background-image: linear-gradient(to bottom, #FFC107 0%, #2ECC71 50%, #FFC107 100%);\n        }\n        \n        .hero img {\n            width: 80%;\n            height: auto;\n        }\n        \n        /* Navigation Menu */\n        .nav-menu {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 20px;\n            background-color: #333333;\n            color: #FFFFFF;\n        }\n        \n        .nav-menu ul {\n            list-style: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n        }\n        \n        .nav-menu li {\n            margin-right: 20px;\n        }\n        \n        .nav-menu a {\n            text-decoration: none;\n            color: #FFFFFF;\n        }\n        \n        /* Section 2: Audience-Specific Navigation */\n        .section-2 {\n            padding: 20px;\n        }\n        \n        .section-2 ul {\n            list-style: none;\n            margin: 0;\n            padding: 0;\n        }\n        \n        .section-2 li {\n            margin-bottom: 10px;\n        }\n        \n        .section-2 a {\n            text-decoration: none;\n            color: #333333;\n        }\n        \n        /* Search and Filter */\n        .search-filter {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 20px;\n            background-color: #F7F7F7;\n        }\n        \n        .search-filter input[type=\"search\"] {\n            width: 70%;\n            height: 40px;\n            padding: 10px;\n            font-size: 16px;\n            border: none;\n            border-radius: 5px;\n        }\n        \n        /* Campus News & Highlights */\n        .campus-news {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 20px;\n            background-color: #F7F7F7;\n        }\n        \n        .campus-news article {\n            width: 45%;\n            height: auto;\n            margin-right: 10px;\n            border-radius: 5px;\n            background-color: #FFFFFF;\n            padding: 10px;\n        }\n        \n        /* Footer */\n        .footer {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 20px;\n            background-color: #333333;\n            color: #FFFFFF;\n        }\n        \n        .footer a {\n            text-decoration: none;\n            color: #FFFFFF;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "img:L",
+            "children": []
+          },
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nav:M",
+        "children": [
+          {
+            "label": "ul:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "ul:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:M",
+        "children": [
+          {
+            "label": "input:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "article:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C2_length_control__task1.4__r3"
+}

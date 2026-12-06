@@ -1,0 +1,89 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "\"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Arial Black\", Impact, \"Helvetica Neue\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#fbf3e4",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 71,
+  "styleTextSample": "\n\n        :root {\n            --bg-canvas: #fbf3e4;\n            --bg-surface: #fffaf0;\n            --text-ink: #2a1810;\n            --text-muted: #5e4337;\n            --accent: #c2410c;\n            --border: #e6d2b5;\n            --radius: 4px;\n        }\n\n        body {\n            font-family: 'Helvetica Neue', Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            overflow-x: hidden;\n        }\n\n        .hero {\n            background-color: var(--bg-canvas);\n            padding: 100px 50px;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n\n        .hero-left {\n            width: 70%;\n        }\n\n        .hero-right {\n            width: 30%;\n        }\n\n        h1 {\n            color: var(--text-ink);\n            font-family: 'Arial Black', 'Impact', 'Helvetica Neue', sans-serif;\n            margin-bottom: 20px;\n        }\n\n        p {\n            color: var(--text-muted);\n            line-height: 1.6;\n        }\n\n        .actions {\n            display: flex;\n            gap: 20px;\n        }\n\n        button {\n            padding: 10px 20px;\n            background-color: var(--accent);\n            color: #fff;\n            border: none;\n            border-radius: var(--radius);\n            cursor: pointer;\n            font-size: 16px;\n        }\n\n        .actions button:hover {\n            background-color: #b53f0a;\n        }\n\n        .section {\n            margin-bottom: 40px;\n        }\n\n        .sticky-summary {\n            position: sticky;\n            top: 0;\n            background-color: var(--bg-canvas);\n            padding: 20px;\n            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);\n        }\n\n        @media (max-width: 768px) {\n            .hero {\n                flex-direction: column-reverse;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "card:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h3:S",
+            "children": []
+          },
+          {
+            "label": "ul:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "qwen2.5-coder_3b__inline__C4b_external_sampled__task3.8__r3"
+}

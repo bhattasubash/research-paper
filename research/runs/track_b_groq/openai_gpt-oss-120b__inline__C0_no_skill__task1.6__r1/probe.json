@@ -1,0 +1,93 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1304,
+  "overflowDesktop": false,
+  "bodyBg": "#f9fafb",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9547598590513481,
+  "bodyFont": "system-ui, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, Arial, sans-serif",
+  "h1FontSize": 24,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#004d00",
+  "heroHasGradient": true,
+  "ctaBg": "#004d00",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 7,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 3,
+  "imgCount": 3,
+  "wordCount": 102,
+  "styleTextSample": "\n\n/* ==== Base Reset & Accessibility ==== */\n*, *::before, *::after { box-sizing:border-box; }\nhtml {font-size:100%;}\nbody {\n  margin:0; font-family:system-ui,Arial,sans-serif;\n  line-height:1.5; color:#333; background:#f9fafb;\n}\na {color:#006400; text-decoration:none;}\na:focus, button:focus {outline:3px solid #ffbf00; outline-offset:2px;}\nbutton {font:inherit; cursor:pointer;}\nimg,svg {max-width:100%; height:auto;}\n\n/* ==== Layout ==== */\nheader, footer {background:#004d00; color:#fff; padding:1rem;}\nheader {display:flex; justify-content:space-between; align-items:center;}\nheader h1 {margin:0; font-size:1.5rem;}\nnav a {margin:0 .5rem; color:#fff;}\nmain {padding:1rem; max-width:1200px; margin:auto;}\nsection {margin-bottom:2rem;}\n\n/* ==== Hero & Role Cards ==== */\n.hero {\n  text-align:center; padding:2rem 1rem;\n  background:linear-gradient(135deg,#e8f5e9 0%,#c8e6c9 100%);\n}\n.hero h2 {font-size:2rem; margin-bottom:.5rem;}\n.role-cards {display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); margin-top:2rem;}\n.role-card {\n  background:#fff; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,.1);\n  padding:1.5rem; text-align:center; transition:transform .2s;\n}\n.role-card:hover {transform:translateY(-4px);}\n.role-card svg {width:48px; height:48px; margin-bottom:.5rem; fill:#006400;}\n.role-card h3 {margin:0.5rem 0; font-size:1.25rem;}\n.role-card p {font-size:.9rem; color:#555;}\n.role-card button {margin-top:1rem; background:#006400; color:#fff; border:none; padding:.5rem 1rem; border-radius:4px;}\n.role-card button:hover {background:#004d00;}\n\n/* ==== Product Showcase ==== */\n.products {display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(200px,1fr));}\n.product-card {\n  background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 1px 4px rgba(0,0,0,.08);\n  display:flex; flex-direction:column;\n}\n.product-card img {aspect-ratio:4/3; object-fit:cover;}\n.product-card .info {padding:.75rem; flex-grow:1; display:flex; flex-direction:column; justify-content:space-between;}\n.product-card .info h4 {margin:0 0 .25rem; font-size:1rem; color:#006400;}\n.product-card .info .badge {background:#ffbf00; color:#222; padding:0 .4rem; border-radius:3px; font-size:.75rem; align-self:flex-start;}\n.product-card .info .price {font-weight:bold; margin-top:.5rem;}\n\n/* ==== Quick‑Start Panel ==== */\n.quick-start {display:flex; flex-wrap:wrap; gap:1rem; justify-content:center;}\n.quick-start button {\n  flex:1 1 200px; background:#004d00; color:#fff; border:none;\n  padding:1rem; font-size:1rem; border-radius:6px;\n}\n.quick-start button:hover {background:#006400;}\n\n/* ==== Footer ==== */\nfooter {font-size:.85rem; text-align:center;}\nfooter a {color:#ffbf00;}\n.toggle {margin-left:1rem; background:#006400; border:none; padding:.3rem .6rem; border-radius:4px;}\n\n/* ==== Responsive Adjustments ==== */\n@media (prefers-reduced-motion: reduce) {\n  * {transition:none !important;}\n}\n\n\n  .high-contrast { background:#000; color:#fff; }\n  .high-contrast a { color:#ffbf00; }\n  .high-contrast .role-card, .high-contrast .product-card { background:#111; color:#fff; border-color:#555; }\n  .high-contrast button { background:#ffbf00; color:#000; }\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task1.6__r1"
+}

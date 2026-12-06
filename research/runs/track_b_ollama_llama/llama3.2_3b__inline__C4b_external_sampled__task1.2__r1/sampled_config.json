@@ -1,0 +1,41 @@
+{
+  "config_hash": "c59cd7d5ea4e",
+  "palette": {
+    "id": "soft_blush_plum",
+    "polarity": "pastel_soft",
+    "canvas": "#f8eef2",
+    "surface": "#ffffff",
+    "ink": "#271324",
+    "muted_ink": "#5b3756",
+    "accent": "#7e22ce",
+    "border": "#e3cad6",
+    "expected_palette_family": "tinted_other_canvas"
+  },
+  "typography": {
+    "id": "high_contrast_classic",
+    "heading_stack": "'Baskerville', 'Book Antiqua', 'Georgia', serif",
+    "body_stack": "'Georgia', 'Times New Roman', serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "All-serif classical literary typography with generous line height."
+  },
+  "hero_composition": {
+    "id": "left_rail_nav_workspace",
+    "description": "Persistent compact left navigation rail (desktop) paired with main scrolling content canvas on the right."
+  },
+  "section_rhythm": {
+    "id": "sticky_narrative_split",
+    "description": "Asymmetric two-column layout with sticky summary/controls column beside scrollable detail blocks."
+  },
+  "corner_geometry": {
+    "id": "soft_tonal_20px",
+    "radius_px": 20,
+    "description": "Generous 20px rounded borderless tonal blocks using surface contrast instead of outlines."
+  },
+  "signature_element": {
+    "id": "interactive_calculator_estimator",
+    "description": "A working interactive estimator/planner widget (e.g., pricing, sizing, booking, or impact calculator) updating live DOM totals."
+  },
+  "seed": 6916,
+  "pool_size": 19825,
+  "task_tier": "tier1"
+}

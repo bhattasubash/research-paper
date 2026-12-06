@@ -1,0 +1,92 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f8f9fa",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9460994970463299,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#4caf50",
+  "heroHasGradient": false,
+  "ctaBg": "#4caf50",
+  "cssVarCount": 6,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 6
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 174,
+  "styleTextSample": "\n\n        :root {\n            --primary-color: #4CAF50;\n            --secondary-color: #2196F3;\n            --text-color: #333;\n            --background-color: #f8f9fa;\n            --heading-font: 'Georgia', 'Times New Roman', serif;\n            --body-font: 'Arial', sans-serif;\n        }\n\n        body {\n            font-family: var(--body-font);\n            margin: 0;\n            padding: 0;\n            background-color: var(--background-color);\n        }\n\n        header {\n            background-color: var(--primary-color);\n            color: var(--text-color);\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 1rem;\n        }\n\n        nav ul {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n        }\n\n        nav li {\n            margin-left: 20px;\n        }\n\n        nav a {\n            color: var(--text-color);\n            text-decoration: none;\n        }\n\n        main {\n            max-width: 1440px;\n            margin: 0 auto;\n            padding: 2rem;\n        }\n\n        .section {\n            background-color: #fff;\n            border-radius: 8px;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n            padding: 2rem;\n            margin-bottom: 2rem;\n        }\n\n        .section h2 {\n            font-family: var(--heading-font);\n            color: var(--primary-color);\n        }\n\n        .section p {\n            color: var(--text-color);\n        }\n\n        @media (max-width: 768px) {\n            header nav ul {\n                flex-direction: column;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task1.4__r3"
+}

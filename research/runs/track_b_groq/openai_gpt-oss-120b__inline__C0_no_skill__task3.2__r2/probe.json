@@ -1,0 +1,93 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f7fafc",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9517364607012699,
+  "bodyFont": "system-ui, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, Arial, sans-serif",
+  "h1FontSize": 38.4,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": true,
+  "ctaBg": "#2c7a7b",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 5,
+  "borderedBoxes": 1,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 26,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 6,
+  "imgCount": 0,
+  "wordCount": 87,
+  "styleTextSample": "\n\n/* ---------- Reset & Base ---------- */\n*{box-sizing:border-box;margin:0;padding:0;}\nbody{font-family:system-ui,Arial,sans-serif;background:#f7fafc;color:#333;line-height:1.5;}\na{color:inherit;text-decoration:none;}\nbutton{cursor:pointer;border:none;background:none;font:inherit;}\n/* ---------- Layout ---------- */\nheader{position:sticky;top:0;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.05);z-index:10;padding:0.8rem 1.5rem;display:flex;justify-content:space-between;align-items:center;}\n.logo{font-weight:900;font-size:1.3rem;color:#2c7a7b;}\nnav a{margin:0 0.8rem;color:#555;font-size:0.95rem;}\nnav a:hover{color:#2c7a7b;}\n.cta{background:#2c7a7b;color:#fff;padding:0.5rem 1rem;border-radius:4px;transition:background .2s;}\n.cta:hover{background:#285e5e;}\n/* ---------- Hero ---------- */\n.hero{background:linear-gradient(135deg,#e0f2fe,#c6f6d5);padding:4rem 1rem;text-align:center;}\n.hero h1{font-size:2.4rem;margin-bottom:0.6rem;color:#1a202c;}\n.hero p{font-size:1.1rem;margin-bottom:1.5rem;color:#2d3748;}\n.search-bar{display:flex;gap:0.5rem;max-width:800px;margin:0 auto;flex-wrap:wrap;justify-content:center;}\n.search-bar input, .search-bar select{padding:0.6rem 0.9rem;border:1px solid #cbd5e0;border-radius:4px;font-size:0.95rem;width:200px;}\n.search-bar button{background:#2c7a7b;color:#fff;padding:0.6rem 1rem;border-radius:4px;transition:background .2s;}\n.search-bar button:hover{background:#285e5e;}\n/* ---------- Tutor Grid ---------- */\n.tutor-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem;padding:2rem 1rem;}\n.card{background:#fff;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.08);overflow:hidden;display:flex;flex-direction:column;}\n.card .avatar{background:#e2e8f0;height:120px;display:flex;align-items:center;justify-content:center;}\n.avatar svg{width:64px;height:64px;fill:#718096;}\n.card .info{padding:1rem;flex-grow:1;display:flex;flex-direction:column;}\n.info h3{font-size:1.1rem;margin-bottom:0.3rem;color:#2c7a7b;}\n.info .tags{font-size:0.85rem;color:#4a5568;margin-bottom:0.4rem;}\n.info .rating{color:#d69e2e;margin-bottom:0.4rem;}\n.info .rate{font-weight:600;margin-top:auto;color:#2c7a7b;}\n.info button{margin-top:0.8rem;background:#2c7a7b;color:#fff;padding:0.5rem 0.8rem;border-radius:4px;transition:background .2s;}\n.info button:hover{background:#285e5e;}\n/* ---------- Modal ---------- */\n.modal-backdrop{position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,.4);display:none;align-items:center;justify-content:center;z-index:20;}\n.modal{background:#fff;width:90%;max-width:500px;border-radius:8px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.2);}\n.modal-header{background:#2c7a7b;color:#fff;padding:0.8rem 1rem;display:flex;justify-content:space-between;align-items:center;}\n.modal-header h2{font-size:1.1rem;}\n.modal-header button{font-size:1.2rem;color:#fff;background:none;}\n.modal-body{padding:1rem;max-height:70vh;overflow-y:auto;}\n.close{background:none;border:none;color:#fff;font-size:1.2rem;cursor:pointer;}\n.step-bar{display:flex;gap:0.3rem;margin-bottom:1rem;}\n.step{flex:1;height:4px;background:#e2e8f0;border-radius:2px;}\n.step.active{background:#2c7a7b;}\n/* ---------- Form Elements ---------- */\n.options{display:flex;flex-direction:column;gap:0.5rem;margin-bottom:1rem;}\n.options label{display:flex;align-items:center;gap:0.5rem;cursor:pointer;}\n.options input{margin:0;}\n.session-type{background:#edf2f7;padding:0.6rem;border-radius:4px;display:flex;justify-content:space-between;align-items:center;}\n.session-type:hover{background:#e2e8f0;}\n.calendar{display:flex;flex-direction:column;gap:0.4rem;}\n.calendar button{background:#edf2f7;padding:0.5rem;border-radius:4px;transition:background .2s;}\n.calendar button:hover{background:#e2e8f0;}\n.calendar button.selected{background:#2c7a7b;color:#fff;}\n.summary{border-top:1px solid #e2e8f0;padding-top:0.8rem;margin-top:0.8rem;}\n.summary p{margin:0.3rem 0;}\n/* ---------- Video Overlay ---------- */\n.video-overlay{position:fixed;top:0;left:0;width:100vw;height:100vh;background:#000;display:none;align-items:center;justify-content:center;z-index:30;}\n.video-box{background:#111;width:90%;max-width:800px;height:60vh;border-radius:8px;position:relative;display:flex;align-items:center;justify-content:center;color:#fff;}\n.video-box svg{width:120px;height:120px;fill:#4a5568;}\n.video-box button{position:absolute;top:0.8rem;right:0.8rem;background:#e53e3e;color:#fff;border:none;padding:0.4rem 0.8rem;border-radius:4px;}\n/* ---------- Toast ---------- */\n.toast{position:fixed;bottom:1rem;right:1rem;background:#2c7a7b;color:#fff;padding:0.8rem 1.2rem;border-radius:4px;opacity:0;transition:opacity .3s;}\n.toast.show{opacity:1;}\n/* ---------- Responsive ---------- */\n@media(max-width:600px){\n  .search-bar input,.search-bar select{width:100%;}\n  .search-bar button{width:100%;}\n}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:S",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 6,
+  "functionalInteractionRate": 1,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task3.2__r2"
+}

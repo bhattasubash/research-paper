@@ -1,0 +1,131 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1744,
+  "overflowDesktop": false,
+  "bodyBg": "#f7f7f7",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9301108583754237,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#333333",
+  "heroHasGradient": false,
+  "ctaBg": "#333333",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 5,
+  "brokenImages": 0,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 0,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 40,
+  "styleTextSample": "\n\n    /* Global Styles */\n    body {\n      font-family: Arial, sans-serif;\n      margin: 20px;\n      padding: 20px;\n      background-color: #f7f7f7;\n    }\n    \n    /* Header Styles */\n    header {\n      background-color: #333;\n      color: #fff;\n      padding: 10px;\n      text-align: center;\n    }\n    \n    /* Hero Section Styles */\n    .hero-section {\n      height: 100vh;\n      background-image: url('https://picsum.photos/2000/1000');\n      background-size: cover;\n      display: flex;\n      justify-content: center;\n      align-items: center;\n      color: #fff;\n    }\n    \n    /* Table Selection Section Styles */\n    .table-section {\n      display: grid;\n      grid-template-columns: repeat(4, 1fr);\n      gap: 10px;\n      padding: 20px;\n    }\n    \n    /* Availability Calendar Styles */\n    .availability-calendar {\n      width: 100%;\n      height: 200px;\n      background-color: #ccc;\n      display: flex;\n      justify-content: center;\n      align-items: center;\n      color: #333;\n    }\n    \n    /* CTA Button Styles */\n    .cta-button {\n      background-color: #4CAF50;\n      color: #fff;\n      padding: 10px 20px;\n      border: none;\n      border-radius: 5px;\n      cursor: pointer;\n    }\n    \n    /* Confirmation Page Styles */\n    .confirmation-page {\n      background-color: #f7f7f7;\n      padding: 20px;\n      text-align: center;\n    }\n  ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "card:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "table:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "button:S",
+        "children": []
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "llama3.2_3b__inline__C3b_broad_neutral_ban__task3.1__r2"
+}

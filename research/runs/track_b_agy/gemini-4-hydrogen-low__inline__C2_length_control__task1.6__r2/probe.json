@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1292,
+  "overflowDesktop": false,
+  "bodyBg": "#faf7f2",
+  "bodyColor": "#1e1d1b",
+  "bodyLum": 0.9325632699219792,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+  "h1FontSize": 36.8,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 19,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 20,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 35,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 7,
+  "imgCount": 0,
+  "wordCount": 192,
+  "styleTextSample": "\n\n    :root {\n      --bg: #faf7f2;\n      --surface: #ffffff;\n      --surface-alt: #f3ede3;\n      --ink: #1e1d1b;\n      --ink-muted: #57534e;\n      --border: #ddd5c7;\n      --accent: #b84a27;\n      --accent-hover: #9a3b1d;\n      --accent-soft: #fbeee9;\n      --forest: #1f4e3d;\n      --forest-soft: #e7f2ed;\n      --amber: #9a5b00;\n      --amber-soft: #fef5e2;\n      --danger: #a61b1b;\n      --danger-soft: #fdeaea;\n      --radius: 12px;\n      --radius-sm: 8px;\n      --shadow: 0 2px 10px rgba(30, 29, 27, 0.06);\n      --focus: 0 0 0 3px rgba(184, 74, 39, 0.35);\n    }\n\n    * { box-sizing: border-box; }\n    html { scroll-behavior: smooth; }\n    body {\n      margin: 0;\n      font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n      background: var(--bg);\n      color: var(--ink);\n      line-height: 1.5;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    /* Accessibility */\n    .skip-link {\n      position: absolute;\n      left: -9999px;\n      top: 8px;\n      background: var(--ink);\n      color: #fff;\n      padding: 10px 16px;\n      border-radius: var(--radius-sm);\n      z-index: 1000;\n      font-weight: 600;\n      text-decoration: none;\n    }\n    .skip-link:focus { left: 12px; }\n\n    :focus-visible {\n      outline: 3px solid var(--accent);\n      outline-offset: 2px;\n    }\n\n    button, input, select, textarea {\n      font: inherit;\n      color: inherit;\n    }\n\n    /* Header & Role Switcher */\n    .topbar {\n      background: var(--forest);\n      color: #fff;\n      font-size: 0.875rem;\n      padding: 8px 16px;\n      text-align: center;\n    }\n    .topbar strong { font-weight: 600; }\n\n    header {\n      background: var(--surface);\n      border-bottom: 1px solid var(--border);\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n    .header-inner {\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 12px 16px;\n      display: flex;\n      flex-wrap: wrap;\n      align-items: center;\n      justify-content: space-between;\n      gap: 12px;\n    }\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      text-decoration: none;\n      color: var(--ink);\n    }\n    .brand-mark {\n      width: 40px;\n      height: 40px;\n      border-radius: 10px;\n      background: var(--accent);\n      color: #fff;\n      display: grid;\n      place-items: center;\n      flex-shrink: 0;\n    }\n    .brand-text {\n      display: flex;\n      flex-direction: column;\n      line-height: 1.15;\n    }\n    .brand-name {\n      font-size: 1.25rem;\n      font-weight: 800;\n      letter-spacing: -0.02em;\n    }\n    .brand-tag {\n      font-size: 0.75rem;\n      color: var(--ink-muted);\n    }\n\n    .role-switcher {\n      display: inline-flex;\n      background: var(--surface-alt);\n      padding: 4px;\n      border-radius: 999px;\n      border: 1px solid var(--border);\n      gap: 4px;\n    }\n    .role-btn {\n      min-height: 40px;\n      padding: 6px 14px;\n      border: none;\n      background: transparent;\n      border-radius: 999px;\n      font-weight: 600;\n      font-size: 0.9rem;\n      cursor: pointer;\n      color: var(--ink-muted);\n      transition: background 0.15s, color 0.15s;\n    }\n    .role-btn[aria-selected=\"true\"] {\n      background: var(--surface);\n      color: var(--ink);\n      box-shadow: 0 1px 4px rgba(0,0,0,0.1);\n    }\n\n    .header-actions {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n    }\n    .cart-btn {\n      min-height: 44px;\n      padding: 8px 14px;\n      border-radius: var(--radius-sm);\n      border: 1px solid var(--border);\n      background: var(--surface);\n      font-weight: 600;\n      cursor: pointer;\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n    }\n    .cart-btn:hover { background: var(--surface-alt); }\n    .badge {\n      background: var(--accent);\n      color: #fff;\n      border-radius: 999px;\n      padding: 2px 8px;\n      font-size: 0.75rem;\n      font-weight: 700;\n    }\n\n    /* Main Layout */\n    main {\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 24px 16px 64px;\n    }\n\n    .view-panel { display: none; }\n    .view-panel.active { display: block; }\n\n    /* Hero */\n    .hero {\n      background: var(--surface);\n      border: 1px solid var(--border);\n      border-radius: var(--radius);\n      padding: 28px 24px;\n      display: grid;\n      grid-template-columns: 1.4fr 1fr;\n      gap: 24px;\n      align-items: center;\n      box-shadow: var(--shadow);\n      margin-bottom: 24px;\n    }\n    @media (max-width: 820px) {\n      .hero { grid-template-columns: 1fr; padding: 20px; }\n    }\n    .hero h1 {\n      margin: 0 0 10px;\n      font-size: clamp(1.6rem, 3vw, 2.3rem);\n      line-height: 1.15;\n      letter-spacing: -0.02em;\n    }\n    .hero p {\n      margin: 0 0 18px;\n      color: var(--ink-muted);\n      font-size: 1.05rem;\n    }\n    .trust-row {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 10px;\n    }\n    .trust-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: var(--forest-soft);\n      color: var(--forest);\n      padding: 6px 12px;\n      border-radius: 999px;\n      font-size: 0.85rem;\n      font-weight: 600;\n    }\n    .hero-visual {\n      background: var(--surface-alt);\n      border-radius: var(--radius-sm);\n      padding: 18px;\n      border: 1px dashed var(--border);\n      display: grid;\n      grid-template-columns: repeat(2, 1fr);\n      gap: 12px;\n    }\n    .stat-box {\n      background: var(--surface);\n      padding: 12px;\n      border-radius: var(--radius-sm);\n      border: 1px solid var(--border);\n    }\n    .stat-num {\n      font-size: 1.35rem;\n      font-weight: 800;\n      color: var(--accent);\n      display: block;\n    }\n    .stat-label {\n      font-size: 0.8rem;\n      color: var(--ink-muted);\n    }\n\n    /* Search & Filters */\n    .controls-bar {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n      align-items: center;\n      justify-content: space-between;\n      margin-bottom: 20px;\n    }\n    .search-wrap {\n      flex: 1 1 ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "a:S",
+        "children": []
+      },
+      {
+        "label": "div:S",
+        "children": [
+          {
+            "label": "strong:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 3,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C2_length_control__task1.6__r2"
+}

@@ -1,0 +1,110 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1397,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f7fa",
+  "bodyColor": "#212529",
+  "bodyLum": 0.9283613353859825,
+  "bodyFont": "system-ui, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, Arial, sans-serif",
+  "h1FontSize": 35.2,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#0a3d62",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 8,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 1,
+  "lowContrastCount": 14,
+  "brokenImages": 0,
+  "interactiveCount": 9,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 2
+  },
+  "svgCount": 3,
+  "imgCount": 0,
+  "wordCount": 152,
+  "styleTextSample": "\n\n  :root {\n    --primary:#0a3d62;\n    --secondary:#1e90ff;\n    --bg:#f5f7fa;\n    --text:#212529;\n    --card-bg:#fff;\n    --radius:8px;\n    --shadow:0 2px 6px rgba(0,0,0,0.1);\n    --transition:0.2s ease;\n  }\n  *{box-sizing:border-box;margin:0;padding:0;}\n  body{\n    font-family:system-ui,Arial,sans-serif;\n    background:var(--bg);\n    color:var(--text);\n    line-height:1.5;\n  }\n  a{color:var(--secondary);text-decoration:none;}\n  a:focus{outline:2px solid var(--secondary);}\n  header{\n    background:var(--primary);\n    color:#fff;\n    padding:2rem 1rem;\n    text-align:center;\n    position:relative;\n  }\n  header h1{font-size:2.2rem;margin-bottom:.5rem;}\n  header p{font-size:1rem;opacity:.9;}\n  .role-cards{\n    display:flex;\n    gap:1rem;\n    flex-wrap:wrap;\n    justify-content:center;\n    margin-top:2rem;\n  }\n  .role-card{\n    background:var(--card-bg);\n    border-radius:var(--radius);\n    box-shadow:var(--shadow);\n    flex:1 1 260px;\n    max-width:300px;\n    padding:1.5rem;\n    text-align:center;\n    transition:transform var(--transition),box-shadow var(--transition);\n  }\n  .role-card:hover{transform:translateY(-4px);box-shadow:0 4px 12px rgba(0,0,0,.15);}\n  .role-card svg{width:48px;height:48px;margin-bottom:.8rem;}\n  .role-card h3{margin:0.5rem 0;font-size:1.2rem;}\n  .role-card button{\n    margin-top:1rem;\n    padding:.5rem 1rem;\n    background:var(--primary);\n    color:#fff;\n    border:none;\n    border-radius:4px;\n    cursor:pointer;\n    transition:background var(--transition);\n  }\n  .role-card button:hover{background:#08306b;}\n  .mini-dashboard{\n    display:grid;\n    grid-template-columns:repeat(auto-fit,minmax(120px,1fr));\n    gap:1rem;\n    margin-top:2rem;\n  }\n  .kpi{\n    background:var(--card-bg);\n    padding:.8rem;\n    border-radius:var(--radius);\n    box-shadow:var(--shadow);\n    text-align:center;\n  }\n  .kpi h4{font-size:.9rem;color:#555;margin-bottom:.3rem;}\n  .kpi .value{font-size:1.4rem;font-weight:bold;color:var(--primary);}\n  .section{\n    padding:2rem 1rem;\n    max-width:1200px;\n    margin:auto;\n  }\n  .section h2{\n    font-size:1.8rem;\n    margin-bottom:1rem;\n    text-align:center;\n  }\n  .feature-grid{\n    display:grid;\n    gap:1rem;\n    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));\n  }\n  .feature-card{\n    background:var(--card-bg);\n    border-radius:var(--radius);\n    box-shadow:var(--shadow);\n    padding:1rem;\n    position:relative;\n    overflow:hidden;\n    transition:transform var(--transition);\n  }\n  .feature-card:hover{transform:translateY(-2px);}\n  .feature-card h4{margin:0.5rem 0;}\n  .feature-card p{font-size:.9rem;color:#555;}\n  .feature-card button{\n    position:absolute;\n    right:1rem;\n    bottom:1rem;\n    background:var(--secondary);\n    border:none;\n    color:#fff;\n    padding:.4rem .8rem;\n    border-radius:4px;\n    cursor:pointer;\n    font-size:.85rem;\n  }\n  .activity-feed{\n    max-height:300px;\n    overflow-y:auto;\n    border:1px solid #e0e0e0;\n    border-radius:var(--radius);\n    background:#fff;\n  }\n  .activity-item{\n    padding:.8rem 1rem;\n    border-bottom:1px solid #f0f0f0;\n    display:flex;\n    justify-content:space-between;\n    align-items:center;\n  }\n  .activity-item:last-child{border-bottom:none;}\n  .badge{\n    background:#e0f7fa;\n    color:#006064;\n    padding:.2rem .5rem;\n    border-radius:4px;\n    font-size:.75rem;\n  }\n  footer{\n    background:#333;\n    color:#ccc;\n    text-align:center;\n    padding:1rem;\n    font-size:.85rem;\n  }\n  @media(max-width:600px){\n    header h1{font-size:1.8rem;}\n    .role-cards{flex-direction:column;align-items:center;}\n  }\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "h1:M",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "a:S",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 3,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task3.5__r3"
+}

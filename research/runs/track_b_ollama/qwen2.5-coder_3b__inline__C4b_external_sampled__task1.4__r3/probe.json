@@ -1,0 +1,71 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#fbf3e4",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9021185019981566,
+  "bodyFont": "Georgia, \"Times New Roman\", serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#fbf3e4",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 28,
+  "styleTextSample": "\n\n        :root {\n            --bg-canvas: #fbf3e4;\n            --bg-surface: #fffaf0;\n            --text-ink: #2a1810;\n            --text-muted: #5e4337;\n            --accent: #c2410c;\n            --border: #e6d2b5;\n            --radius: 2px;\n        }\n\n        body {\n            font-family: 'Georgia', 'Times New Roman', serif;\n            margin: 0;\n            padding: 0;\n            background-color: var(--bg-canvas);\n            line-height: 1.6;\n        }\n\n        .container {\n            max-width: 1440px;\n            margin: 0 auto;\n            overflow-x: hidden;\n        }\n\n        nav ul {\n            display: flex;\n            justify-content: space-around;\n            background-color: var(--bg-canvas);\n            padding: 10px 0;\n            border-bottom: 2px solid var(--border);\n        }\n\n        nav ul li a {\n            color: var(--text-muted);\n            text-decoration: none;\n            font-size: 18px;\n        }\n\n        .hero-module {\n            background-color: #fffaf0;\n            padding: 50px;\n            margin-bottom: 20px;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n\n        .hero-module img {\n            max-width: 60%;\n        }\n\n        .quick-links {\n            background-color: var(--bg-canvas);\n            padding: 10px 0;\n            border-bottom: 2px solid var(--border);\n        }\n\n        .quick-links a {\n            color: var(--text-muted);\n            text-decoration: none;\n            font-size: 16px;\n            margin-right: 20px;\n        }\n\n        footer {\n            background-color: #fbf3e4;\n            padding: 20px 0;\n            text-align: center;\n            color: var(--text-muted);\n        }\n\n        @media (max-width: 768px) {\n            nav ul, .quick-links {\n                flex-direction: column;\n                align-items: center;\n            }\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "nav:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          },
+          {
+            "label": "footer:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 10,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.3333333333333333,
+  "id": "qwen2.5-coder_3b__inline__C4b_external_sampled__task1.4__r3"
+}

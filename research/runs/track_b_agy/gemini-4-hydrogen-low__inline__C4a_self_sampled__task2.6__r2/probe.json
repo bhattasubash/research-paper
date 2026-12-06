@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1851,
+  "overflowDesktop": false,
+  "bodyBg": "#f6f4ef",
+  "bodyColor": "#181d22",
+  "bodyLum": 0.9052619253804892,
+  "bodyFont": "\"Segoe UI\", system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 49.6,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f6f4ef",
+  "heroHasGradient": false,
+  "ctaBg": "#f6f4ef",
+  "cssVarCount": 16,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 5,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 8,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 332,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #f6f4ef;\n      --bg-surface: #ece8df;\n      --bg-elevated: #fbfaf7;\n      --ink-primary: #181d22;\n      --ink-secondary: #434c56;\n      --ink-muted: #5c6670;\n      --border-hairline: #c9c3b8;\n      --accent-primary: #1d4ed8;\n      --accent-primary-ink: #ffffff;\n      --accent-caution: #b45309;\n      --accent-success: #15803d;\n      --scan-bg: #11161c;\n      --scan-ink: #e2e8f0;\n\n      --font-display: 'Georgia', 'Times New Roman', serif;\n      --font-body: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;\n      --font-mono: 'Consolas', 'Courier New', monospace;\n    }\n\n    html[data-theme=\"radiology-dim\"] {\n      --bg-canvas: #14191f;\n      --bg-surface: #1c232b;\n      --bg-elevated: #181f26;\n      --ink-primary: #e5e9ef;\n      --ink-secondary: #b8c2cc;\n      --ink-muted: #93a0ad;\n      --border-hairline: #323c47;\n      --accent-primary: #60a5fa;\n      --accent-primary-ink: #0b111a;\n      --accent-caution: #f59e0b;\n      --accent-success: #4ade80;\n      --scan-bg: #0b0f14;\n      --scan-ink: #e2e8f0;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      background-color: var(--bg-canvas);\n      color: var(--ink-primary);\n      font-family: var(--font-body);\n      font-size: 16px;\n      line-height: 1.6;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n      transition: background-color 0.2s ease, color 0.2s ease;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1280px;\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    /* Header */\n    .site-header {\n      border-bottom: 1px solid var(--border-hairline);\n      background-color: var(--bg-canvas);\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      min-height: 68px;\n      gap: 16px;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      text-decoration: none;\n      color: var(--ink-primary);\n    }\n\n    .brand-mark {\n      width: 28px;\n      height: 28px;\n      border: 1px solid var(--ink-primary);\n      display: grid;\n      place-items: center;\n      font-family: var(--font-mono);\n      font-size: 13px;\n      font-weight: 700;\n      flex-shrink: 0;\n    }\n\n    .brand-text {\n      display: flex;\n      flex-direction: column;\n      line-height: 1.15;\n    }\n\n    .brand-name {\n      font-family: var(--font-display);\n      font-size: 18px;\n      font-weight: 700;\n      letter-spacing: -0.01em;\n    }\n\n    .brand-sub {\n      font-family: var(--font-mono);\n      font-size: 11px;\n      color: var(--ink-muted);\n      text-transform: uppercase;\n      letter-spacing: 0.06em;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 24px;\n    }\n\n    .nav-links a {\n      color: var(--ink-secondary);\n      text-decoration: none;\n      font-size: 14px;\n      font-weight: 500;\n    }\n\n    .nav-links a:hover {\n      color: var(--ink-primary);\n      text-decoration: underline;\n      text-underline-offset: 4px;\n    }\n\n    .header-controls {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n    }\n\n    .theme-toggle {\n      display: inline-flex;\n      border: 1px solid var(--border-hairline);\n      background: var(--bg-surface);\n      padding: 2px;\n    }\n\n    .theme-btn {\n      background: transparent;\n      border: none;\n      color: var(--ink-secondary);\n      font-family: var(--font-mono);\n      font-size: 11px;\n      padding: 6px 10px;\n      cursor: pointer;\n      text-transform: uppercase;\n      letter-spacing: 0.04em;\n    }\n\n    .theme-btn[aria-pressed=\"true\"] {\n      background: var(--ink-primary);\n      color: var(--bg-canvas);\n      font-weight: 700;\n    }\n\n    /* Buttons */\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 8px;\n      padding: 12px 20px;\n      font-family: var(--font-body);\n      font-size: 14px;\n      font-weight: 600;\n      text-decoration: none;\n      cursor: pointer;\n      border: 1px solid var(--ink-primary);\n      border-radius: 0;\n      transition: background-color 0.15s ease, color 0.15s ease;\n    }\n\n    .btn-primary {\n      background-color: var(--accent-primary);\n      border-color: var(--accent-primary);\n      color: var(--accent-primary-ink);\n    }\n\n    .btn-primary:hover {\n      opacity: 0.92;\n    }\n\n    .btn-secondary {\n      background-color: transparent;\n      color: var(--ink-primary);\n    }\n\n    .btn-secondary:hover {\n      background-color: var(--bg-surface);\n    }\n\n    /* Hero 7:5 Split */\n    .hero {\n      border-bottom: 1px solid var(--border-hairline);\n      padding: 48px 0 56px;\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 7fr 5fr;\n      gap: 40px;\n      align-items: start;\n    }\n\n    .eyebrow {\n      font-family: var(--font-mono);\n      font-size: 12px;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--accent-primary);\n      margin: 0 0 14px;\n      font-weight: 700;\n    }\n\n    .hero h1 {\n      font-family: var(--font-display);\n      font-size: clamp(2rem, 3.6vw, 3.1rem);\n      line-height: 1.15;\n      letter-spacing: -0.02em;\n      margin: 0 0 20px;\n      font-weight: 700;\n    }\n\n    .hero-lead {\n      font-size: 18px;\n      color: var(--ink-secondary);\n      max-width: 60ch;\n      margin: 0 0 28px;\n    }\n\n    .hero-actions {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n      margin-bottom: 32px;\n    }\n\n    .trust-strip {\n      display: grid;\n      grid-template-columns: repeat(3, 1fr);\n      border-top: 1px solid var(--border-hairline);\n      border-left: 1px solid var(--border-hairline);\n    }\n\n    .trust-cell {\n      padding: 14px 16px;\n      border-right: 1px solid var(--border-hairline);\n      border-bottom: 1px solid var(--border-hairline);\n      background-color: var(--bg-elevated);\n    }\n\n   ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 3,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C4a_self_sampled__task2.6__r2"
+}

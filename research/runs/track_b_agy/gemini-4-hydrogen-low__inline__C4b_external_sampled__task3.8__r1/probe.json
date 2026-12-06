@@ -1,0 +1,93 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2715,
+  "overflowDesktop": false,
+  "bodyBg": "#0b191e",
+  "bodyColor": "#ecf7f8",
+  "bodyLum": 0.008601463065943962,
+  "bodyFont": "\"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Arial Black\", Impact, \"Helvetica Neue\", sans-serif",
+  "h1FontSize": 54.4,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#0b191e",
+  "heroHasGradient": false,
+  "ctaBg": "#0b191e",
+  "cssVarCount": 10,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 21,
+  "lowContrastCount": 1,
+  "brokenImages": 0,
+  "interactiveCount": 8,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 1,
+  "imgCount": 0,
+  "wordCount": 594,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #0b191e;\n      --bg-surface: #132930;\n      --text-ink: #ecf7f8;\n      --text-muted: #9dc4ca;\n      --accent: #84cc16;\n      --border: #224652;\n      --shadow-ink: #040b0e;\n      --font-heading: 'Arial Black', 'Impact', 'Helvetica Neue', sans-serif;\n      --font-body: 'Helvetica Neue', Arial, sans-serif;\n      --radius: 2px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      font-size: 16px;\n      line-height: 1.55;\n      overflow-x: hidden;\n    }\n\n    .skip-link {\n      position: absolute;\n      left: -9999px;\n      top: 0;\n      background: var(--accent);\n      color: var(--bg-canvas);\n      font-weight: 700;\n      padding: 0.75rem 1rem;\n      z-index: 100;\n      text-decoration: none;\n    }\n\n    .skip-link:focus {\n      left: 1rem;\n      top: 1rem;\n    }\n\n    .container {\n      width: 100%;\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0 1.25rem;\n    }\n\n    /* Header */\n    .site-header {\n      border-bottom: 2px solid var(--border);\n      background: var(--bg-canvas);\n      position: sticky;\n      top: 0;\n      z-index: 50;\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 1rem;\n      padding: 0.9rem 0;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      display: inline-flex;\n      align-items: center;\n      gap: 0.65rem;\n      text-decoration: none;\n      color: var(--text-ink);\n      font-family: var(--font-heading);\n      font-size: 1.2rem;\n      letter-spacing: 0.03em;\n      text-transform: uppercase;\n    }\n\n    .brand-mark {\n      width: 28px;\n      height: 28px;\n      display: grid;\n      place-items: center;\n      background: var(--accent);\n      color: var(--bg-canvas);\n      border: 2px solid var(--text-ink);\n      border-radius: var(--radius);\n      box-shadow: 3px 3px 0 var(--shadow-ink);\n      font-size: 0.95rem;\n      line-height: 1;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 1.25rem;\n      flex-wrap: wrap;\n    }\n\n    .nav-links a {\n      color: var(--text-muted);\n      text-decoration: none;\n      font-size: 0.95rem;\n      font-weight: 600;\n    }\n\n    .nav-links a:hover,\n    .nav-links a:focus-visible {\n      color: var(--accent);\n      outline: none;\n    }\n\n    /* Buttons */\n    .btn {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 0.5rem;\n      padding: 0.7rem 1.15rem;\n      font-family: var(--font-body);\n      font-size: 0.95rem;\n      font-weight: 700;\n      text-decoration: none;\n      border-radius: var(--radius);\n      border: 2px solid var(--text-ink);\n      box-shadow: 4px 4px 0 var(--shadow-ink);\n      cursor: pointer;\n      transition: transform 0.12s ease, box-shadow 0.12s ease;\n    }\n\n    .btn:hover {\n      transform: translate(-1px, -1px);\n      box-shadow: 5px 5px 0 var(--shadow-ink);\n    }\n\n    .btn:active {\n      transform: translate(2px, 2px);\n      box-shadow: 2px 2px 0 var(--shadow-ink);\n    }\n\n    .btn:focus-visible {\n      outline: 3px solid var(--accent);\n      outline-offset: 2px;\n    }\n\n    .btn-primary {\n      background: var(--accent);\n      color: var(--bg-canvas);\n      border-color: var(--text-ink);\n    }\n\n    .btn-secondary {\n      background: var(--bg-surface);\n      color: var(--text-ink);\n      border-color: var(--border);\n    }\n\n    /* Brutalist Card */\n    .card {\n      background: var(--bg-surface);\n      border: 2px solid var(--border);\n      border-radius: var(--radius);\n      box-shadow: 4px 4px 0 var(--shadow-ink);\n      padding: 1.35rem;\n    }\n\n    /* Hero: Staggered Two-Column Pullquote */\n    .hero {\n      padding: 3rem 0 2.5rem;\n      border-bottom: 2px solid var(--border);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: 2rem;\n      align-items: start;\n    }\n\n    .eyebrow {\n      display: inline-block;\n      font-size: 0.8rem;\n      font-weight: 700;\n      letter-spacing: 0.08em;\n      text-transform: uppercase;\n      color: var(--bg-canvas);\n      background: var(--accent);\n      padding: 0.25rem 0.6rem;\n      border-radius: var(--radius);\n      border: 2px solid var(--text-ink);\n      margin-bottom: 1rem;\n    }\n\n    h1, h2, h3 {\n      font-family: var(--font-heading);\n      line-height: 1.1;\n      margin-top: 0;\n      letter-spacing: -0.01em;\n    }\n\n    h1 {\n      font-size: clamp(2.1rem, 4.4vw, 3.4rem);\n      margin-bottom: 1rem;\n      text-transform: uppercase;\n    }\n\n    .hero-lead {\n      font-size: 1.1rem;\n      color: var(--text-muted);\n      max-width: 56ch;\n      margin: 0 0 1.5rem;\n    }\n\n    .hero-actions {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 0.9rem;\n      margin-bottom: 1.75rem;\n    }\n\n    .hero-metrics {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 0.85rem;\n    }\n\n    .metric-box {\n      background: var(--bg-surface);\n      border: 2px solid var(--border);\n      border-radius: var(--radius);\n      padding: 0.75rem;\n      box-shadow: 4px 4px 0 var(--shadow-ink);\n    }\n\n    .metric-val {\n      font-family: var(--font-heading);\n      font-size: 1.25rem;\n      color: var(--accent);\n      display: block;\n    }\n\n    .metric-label {\n      font-size: 0.82rem;\n      color: var(--text-muted);\n    }\n\n    .hero-staggered-col {\n      display: flex;\n      flex-direction: column;\n      gap: 1.25rem;\n      margin-top: 2.25rem;\n    }\n\n    .pullquote-card {\n      background: var(--bg-surface);\n      border: 2px solid var(--accent);\n      border-radius: var(--radius);\n      box-shadow: 4px 4px 0 var(--shadow-ink);\n      padding: 1.25rem 1.35rem;\n    }\n\n    .pullquote-card blockquote {\n      margin: 0 0 0.65rem;\n      font-family: var(--font-heading);\n      font-size: 1.15rem;\n      line-height: 1.25;\n  ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "a:S",
+        "children": []
+      },
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 4,
+  "functionalInteractionRate": 0.6666666666666666,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C4b_external_sampled__task3.8__r1"
+}

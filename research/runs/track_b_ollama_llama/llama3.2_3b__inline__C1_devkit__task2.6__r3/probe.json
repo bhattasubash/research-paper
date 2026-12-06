@@ -1,0 +1,71 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1024,
+  "overflowDesktop": false,
+  "bodyBg": "#f7f7f7",
+  "bodyColor": "#5a87af",
+  "bodyLum": 0.9301108583754237,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f7f7f7",
+  "heroHasGradient": true,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 2,
+  "brokenImages": 1,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 42,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: 'Open Sans', sans-serif;\n            color: #5a87af;\n            background-color: #f7f7f7;\n        }\n        \n        .container {\n            max-width: 1200px;\n            margin: 40px auto;\n        }\n        \n        /* Hero Section */\n        .hero {\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            height: 600px;\n            background-image: linear-gradient(to bottom, #4567b7, #5a87af);\n        }\n        \n        .hero img {\n            width: 100%;\n            height: 100%;\n            object-fit: cover;\n        }\n        \n        /* Featured Applications Section */\n        .applications {\n            display: flex;\n            flex-wrap: wrap;\n            justify-content: center;\n            margin-top: 40px;\n        }\n        \n        .application {\n            width: calc(25% - 20px);\n            margin: 10px;\n            padding: 20px;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        /* Innovation & Technology Section */\n        .innovation {\n            display: flex;\n            flex-wrap: wrap;\n            justify-content: center;\n            margin-top: 40px;\n        }\n        \n        .technology {\n            width: calc(25% - 20px);\n            margin: 10px;\n            padding: 20px;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n        \n        /* Trust & Credibility Section */\n        .trust {\n            display: flex;\n            justify-content: center;\n            margin-top: 40px;\n        }\n        \n        .testimonial {\n            font-size: 18px;\n            font-weight: bold;\n            color: #5a87af;\n            margin-bottom: 10px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "llama3.2_3b__inline__C1_devkit__task2.6__r3"
+}

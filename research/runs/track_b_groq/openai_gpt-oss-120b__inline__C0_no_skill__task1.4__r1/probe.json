@@ -1,0 +1,68 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f7fa",
+  "bodyColor": "#212529",
+  "bodyLum": 0.9283613353859825,
+  "bodyFont": "system-ui, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, sans-serif",
+  "h1FontSize": 24,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#0a2f5c",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 6,
+  "hasThreeCardRow": true,
+  "maxRowCards": 5,
+  "borderedBoxes": 5,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 5,
+  "imgCount": 0,
+  "wordCount": 30,
+  "styleTextSample": "\n\n  :root {\n    --primary:#0A2F5C;      /* Navy */\n    --accent:#CFAF00;       /* Gold */\n    --bg:#F5F7FA;\n    --text:#212529;\n    --card-radius:8px;\n    --transition:0.3s ease;\n  }\n  *{box-sizing:border-box;margin:0;padding:0;}\n  body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);}\n  a{color:var(--primary);text-decoration:none;}\n  a:hover{text-decoration:underline;}\n  header{background:var(--primary);color:#fff;padding:1rem;position:sticky;top:0;z-index:10;}\n  header h1{font-size:1.5rem;}\n  .breadcrumb{font-size:.9rem;opacity:.8;}\n  .container{max-width:1200px;margin:auto;padding:1rem;}\n  .selector{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:2rem;}\n  .card{\n    background:#fff;\n    border-radius:var(--card-radius);\n    box-shadow:0 2px 6px rgba(0,0,0,.1);\n    text-align:center;\n    padding:2rem 1rem;\n    cursor:pointer;\n    transition:var(--transition);\n  }\n  .card:hover{transform:translateY(-4px);box-shadow:0 4px 12px rgba(0,0,0,.15);}\n  .card[data-audience=\"prospective\"]{border-top:4px solid #4A90E2;}\n  .card[data-audience=\"current\"]{border-top:4px solid #7ED321;}\n  .card[data-audience=\"faculty\"]{border-top:4px solid #D0021B;}\n  .card[data-audience=\"alumni\"]{border-top:4px solid #F5A623;}\n  .card[data-audience=\"parents\"]{border-top:4px solid #9013FE;}\n  .card h2{margin:1rem 0 .5rem;font-size:1.2rem;}\n  .card p{font-size:.9rem;color:#555;}\n  .dashboard{display:none;animation:fadeIn .4s forwards;}\n  .dashboard.active{display:block;}\n  .dash-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:1rem;}\n  .dash-card{\n    background:#fff;\n    border-radius:var(--card-radius);\n    padding:1rem;\n    box-shadow:0 1px 4px rgba(0,0,0,.08);\n    transition:var(--transition);\n  }\n  .dash-card:hover{box-shadow:0 2px 8px rgba(0,0,0,.12);}\n  .dash-card h3{font-size:1rem;margin-bottom:.5rem;}\n  .change-audience{background:transparent;border:none;color:#fff;cursor:pointer;font-size:.9rem;}\n  .change-audience:hover{text-decoration:underline;}\n  @keyframes fadeIn{from{opacity:0}to{opacity:1}}\n  @media(max-width:600px){\n    header h1{font-size:1.2rem;}\n    .card h2{font-size:1.1rem;}\n  }\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task1.4__r1"
+}

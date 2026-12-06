@@ -1,0 +1,67 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 905,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f1e8",
+  "bodyColor": "#1b241d",
+  "bodyLum": 0.881492664629178,
+  "bodyFont": "\"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Palatino Linotype\", \"Times New Roman\", serif",
+  "h1FontSize": 40.32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f5f1e8",
+  "heroHasGradient": false,
+  "ctaBg": "#f5f1e8",
+  "cssVarCount": 9,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 12,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 1
+  },
+  "svgCount": 2,
+  "imgCount": 0,
+  "wordCount": 202,
+  "styleTextSample": "\n\n    :root {\n      --bg-canvas: #f5f1e8;\n      --bg-surface: #fcfaf5;\n      --text-ink: #1b241d;\n      --text-muted: #49544b;\n      --accent: #1b4332;\n      --border: #d6cfc0;\n      --font-heading: 'Georgia', 'Palatino Linotype', 'Times New Roman', serif;\n      --font-body: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;\n      --radius: 20px;\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n      margin: 0;\n      padding: 0;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-family: var(--font-body);\n      line-height: 1.55;\n      -webkit-font-smoothing: antialiased;\n      overflow-x: hidden;\n    }\n\n    /* Workspace Layout: Left Rail + Main Canvas */\n    .workspace {\n      display: grid;\n      grid-template-columns: 240px 1fr;\n      min-height: 100vh;\n      max-width: 1440px;\n      margin: 0 auto;\n    }\n\n    .left-rail {\n      position: sticky;\n      top: 0;\n      height: 100vh;\n      padding: 28px 20px;\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n      background-color: var(--bg-canvas);\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      text-decoration: none;\n      color: var(--text-ink);\n      margin-bottom: 32px;\n    }\n\n    .brand-mark {\n      width: 38px;\n      height: 38px;\n      border-radius: 12px;\n      background-color: var(--accent);\n      color: var(--bg-surface);\n      display: grid;\n      place-items: center;\n      flex-shrink: 0;\n    }\n\n    .brand-name {\n      font-family: var(--font-heading);\n      font-size: 1.25rem;\n      font-weight: 700;\n      letter-spacing: -0.01em;\n    }\n\n    .rail-nav {\n      display: flex;\n      flex-direction: column;\n      gap: 6px;\n    }\n\n    .rail-link {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      padding: 11px 14px;\n      border-radius: 14px;\n      text-decoration: none;\n      color: var(--text-muted);\n      font-size: 0.95rem;\n      font-weight: 500;\n      transition: background-color 0.2s ease, color 0.2s ease;\n    }\n\n    .rail-link:hover,\n    .rail-link.active {\n      background-color: var(--bg-surface);\n      color: var(--text-ink);\n    }\n\n    .rail-link.active {\n      font-weight: 600;\n    }\n\n    .rail-footer {\n      background-color: var(--bg-surface);\n      border-radius: var(--radius);\n      padding: 16px;\n      font-size: 0.85rem;\n      color: var(--text-muted);\n    }\n\n    .rail-footer strong {\n      display: block;\n      color: var(--text-ink);\n      margin-bottom: 4px;\n      font-size: 0.9rem;\n    }\n\n    .a11y-toggle-btn {\n      margin-top: 10px;\n      width: 100%;\n      padding: 8px 12px;\n      border: none;\n      border-radius: 12px;\n      background-color: var(--bg-canvas);\n      color: var(--accent);\n      font-family: var(--font-body);\n      font-size: 0.82rem;\n      font-weight: 600;\n      cursor: pointer;\n      transition: background-color 0.2s ease, color 0.2s ease;\n    }\n\n    .a11y-toggle-btn[aria-pressed=\"true\"] {\n      background-color: var(--accent);\n      color: var(--bg-surface);\n    }\n\n    /* Main Content Canvas */\n    .main-canvas {\n      padding: 28px 36px 56px 16px;\n      min-width: 0;\n    }\n\n    /* Top Utility Bar */\n    .top-bar {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 16px;\n      margin-bottom: 24px;\n      flex-wrap: wrap;\n    }\n\n    .greeting {\n      font-size: 0.92rem;\n      color: var(--text-muted);\n    }\n\n    .top-actions {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n    }\n\n    .pill-btn {\n      border: none;\n      border-radius: 999px;\n      padding: 9px 18px;\n      font-family: var(--font-body);\n      font-size: 0.88rem;\n      font-weight: 600;\n      cursor: pointer;\n      background-color: var(--bg-surface);\n      color: var(--text-ink);\n      transition: transform 0.15s ease, background-color 0.2s ease;\n    }\n\n    .pill-btn:hover {\n      transform: translateY(-1px);\n    }\n\n    .pill-btn.primary {\n      background-color: var(--accent);\n      color: var(--bg-surface);\n    }\n\n    /* Editorial Bento Grid */\n    .bento-grid {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 20px;\n      margin-bottom: 32px;\n    }\n\n    .bento-tile {\n      background-color: var(--bg-surface);\n      border-radius: var(--radius);\n      padding: 28px;\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n      min-width: 0;\n    }\n\n    .span-2 {\n      grid-column: span 2;\n    }\n\n    .span-1 {\n      grid-column: span 1;\n    }\n\n    /* Hero Feature Tile */\n    .hero-tile {\n      display: grid;\n      grid-template-columns: 1.25fr 0.95fr;\n      gap: 24px;\n      align-items: center;\n    }\n\n    .eyebrow {\n      display: inline-block;\n      font-size: 0.78rem;\n      font-weight: 700;\n      text-transform: uppercase;\n      letter-spacing: 0.08em;\n      color: var(--accent);\n      margin-bottom: 10px;\n    }\n\n    h1, h2, h3 {\n      font-family: var(--font-heading);\n      color: var(--text-ink);\n      line-height: 1.2;\n    }\n\n    .hero-title {\n      font-size: clamp(1.85rem, 2.8vw, 2.55rem);\n      margin-bottom: 14px;\n      letter-spacing: -0.02em;\n    }\n\n    .hero-desc {\n      color: var(--text-muted);\n      font-size: 1rem;\n      margin-bottom: 20px;\n      max-width: 48ch;\n    }\n\n    .meta-row {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 22px;\n    }\n\n    .meta-chip {\n      background-color: var(--bg-canvas);\n      color: var(--text-ink);\n      font-size: 0.78rem;\n      font-weight: 600;\n      padding: 5px 11px;\n      border-radius: 999px;\n    }\n\n    .hero-visual {\n      width: 100%;\n      aspect-ratio: 4 / 3;\n      border-radius: 16px;\n      background-color: var(--bg-canvas);\n      overflow: hidden;\n      display: grid;\n      place-items: center;\n    }\n\n    /* Live Status & Screening Schedule Card (Signature Element) */\n    .s",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "aside:M",
+            "children": []
+          },
+          {
+            "label": "main:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "div:S",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 1,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 5,
+  "functionalInteractionRate": 0.8333333333333334,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__inline__C4b_external_sampled__task2.7__r2"
+}

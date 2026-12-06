@@ -20,7 +20,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(r"c:\Users\SUBASH\Desktop\research paper")
+ROOT = Path(__file__).resolve().parents[2]
 PROMPTS_JSON = ROOT / "research" / "raw" / "design_theater_24_prompts.json"
 
 

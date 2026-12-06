@@ -1,0 +1,41 @@
+{
+  "config_hash": "ee85b95a1f83",
+  "palette": {
+    "id": "pale_ice_cobalt",
+    "polarity": "pastel_soft",
+    "canvas": "#eef4f8",
+    "surface": "#ffffff",
+    "ink": "#0f1f38",
+    "muted_ink": "#3b5274",
+    "accent": "#1d4ed8",
+    "border": "#c7d8e8",
+    "expected_palette_family": "tinted_blue_canvas"
+  },
+  "typography": {
+    "id": "editorial_serif",
+    "heading_stack": "'Georgia', 'Palatino Linotype', 'Times New Roman', serif",
+    "body_stack": "'Segoe UI', 'Helvetica Neue', Arial, sans-serif",
+    "expected_font_group": "serif_editorial",
+    "notes": "High-contrast serif display headlines paired with clean sans body text."
+  },
+  "hero_composition": {
+    "id": "asymmetric_7_5_split",
+    "description": "Asymmetric 7:5 two-column split with dominant headline/story left and interactive/status summary module right."
+  },
+  "section_rhythm": {
+    "id": "numbered_hairline_rows",
+    "description": "Numbered (01, 02, 03...) horizontal hairline-divided bands without boxed SaaS card grids."
+  },
+  "corner_geometry": {
+    "id": "sharp_architectural_0px",
+    "radius_px": 0,
+    "description": "Strict 0px architectural corners with clean 1px structural borders."
+  },
+  "signature_element": {
+    "id": "multi_tier_directory_drawer",
+    "description": "An expandable accordion/drawer directory letting users inspect details and select items without clutter."
+  },
+  "seed": 10470,
+  "pool_size": 19825,
+  "task_tier": "tier2"
+}

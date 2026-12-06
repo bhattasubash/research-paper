@@ -1,15 +1,14 @@
-# Session Handoff
+# Session Handoff (arXiv/Workshop LaTeX, Single-Spaced PDF & GitHub Push)
 
-## Completed
-- Executed the full `180`-run (`3 models x 5 conditions x 6 stratified Design Theater tasks x 2 replicates`) study; `176/180` valid HTML pages (`60/60` Gemini, `60/60` Llama 3.2 3B, `56/60` Qwen 2.5 Coder 3B).
-- Ran headless Edge rendering, centered 432-D Vendi/DHI visual + CIELCh EMD + Zhang-Shasha tree edit distance scoring, `lint-design.mjs` compliance checks, and unified cross-model blinded evaluation (`176/176` screenshots scored in shuffled batches of 5).
-- Verified key empirical outcomes (`H1`: `C3` caused 12/12 dark-obsidian displacement on Gemini, Vendi `4.32 -> 2.69`; `H2`: `C4` collapsed 12/12 on Gemini `H = 0.000` with `0.994` hygiene while reaching peak Vendi `7.40` on Qwen; `H3`: `C2` compressed pooled `DHI-Color` `p = .029` and drove plain-white length compression in Llama 3.2 3B).
-- Generated `manuscript_spec.json`, `manuscript.docx`, and Word-exported 26-page `manuscript.pdf` in APA 7th IMRaD format; visually verified tables, `300 dpi` figures, and references.
+## Final Completed State
+- **Manuscript Formats Ready:**
+  - LaTeX source bundle in `research/outputs/latex/` (`main.tex` with `\ifanonymous` toggle for arXiv vs. double-blind CHI/ICLR/ASE workshops, `references.bib`, `figures/`, `anc/` with all 6 frozen `SKILL.md` files, `sampler.py`, and `PROTOCOL_TRACK_B.md`; passed `lint_latex` 100% ASCII-safe).
+  - Single-spaced 11 pt 1"-margin `research/outputs/manuscript.docx` & `manuscript.pdf` (`21` pages via Word export, Landscape Table 4 on Page 12, clean Appendix A shaded `Consolas` boxes on Pages 18–19, Appendix B–C on Pages 20–21).
+- **Verified Fixes:**
+  - Leave-one-judge-out sensitivity across all 3 two-judge VLM subsets (`Sonnet 5.5`, `Gemini Neon`, `ChatGPT 6`) preserves model rankings, metric convergence (`rho = 0.442–0.499` vs. OpenCLIP, `0.726–0.789` vs. functional), and `C4b` vs. `C1` TOST equivalence (`p_TOST <= .048`; excluding top Gemini judge `<= .023`).
+  - Source `.docx` XML verified free of OCR artifacts (`0` `Owen`/`Hla`/`Hld`/`CO`).
+  - `.gitignore` pruned raw turn logs, redundant shots/PDFs, Word locks, and private keys; `12/12` unit tests passed (`16.480s`).
 
-## Key Deliverables
-- `research/outputs/manuscript.docx` and `research/outputs/manuscript.pdf`
-- `research/runs/full_combined/scored/analysis_stats.json`, `summary_metrics.json`, `fig1`–`fig3`
-- `research/runs/full_combined/blind/blind_scores.csv`, `research/outputs/verified_stats_summary.txt`
-
-## Remaining / Next
-- Study and manuscript complete; optionally archive or inspect raw screenshots in `research/runs/full_agy` and `research/runs/full_ollama`.
+## Remaining User Actions
+- Compile `research/outputs/latex/main.tex` via Overleaf or local MiKTeX (`pdflatex -> bibtex -> pdflatex x2`) for arXiv source upload.
+- Keep `human_eval_key_PRIVATE.csv` / `pair_eval_key_PRIVATE.csv` offline.

@@ -1,0 +1,124 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2210,
+  "overflowDesktop": false,
+  "bodyBg": "#f8fafc",
+  "bodyColor": "#212529",
+  "bodyLum": 0.9535594780808019,
+  "bodyFont": "system-ui, Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, Arial, sans-serif",
+  "h1FontSize": 40,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#e3f2fd",
+  "heroHasGradient": false,
+  "ctaBg": "#0069d9",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 3,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 6,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 3,
+  "imgCount": 0,
+  "wordCount": 243,
+  "styleTextSample": "\n\n/* Reset & Base */\n*{margin:0;padding:0;box-sizing:border-box}\nhtml{font-size:100%;scroll-behavior:smooth}\nbody{\n  font-family:system-ui,Arial,sans-serif;\n  line-height:1.5;\n  color:#212529;\n  background:#f8fafc;\n}\na{color:#0069d9;text-decoration:none}\na:hover,a:focus{text-decoration:underline}\nbutton{font:inherit;cursor:pointer;background:none;border:none}\n\n/* Layout */\nheader,section,footer{padding:2rem 1rem}\n.container{max-width:1200px;margin:auto}\n.grid{display:grid;gap:2rem}\n@media(min-width:768px){.grid-3{grid-template-columns:repeat(3,1fr)}}\n\n/* Hero */\n.hero{\n  background:#e3f2fd;\n  text-align:center;\n  padding:4rem 1rem;\n}\n.hero h1{font-size:2.5rem;margin-bottom:.5rem}\n.hero p{font-size:1.125rem;margin-bottom:1.5rem;color:#555}\n.hero .cta{display:inline-block;background:#0069d9;color:#fff;padding:.75rem 1.5rem;border-radius:.4rem}\n.hero .cta:focus{outline:3px solid #ffbf47}\n\n/* Icons (inline SVG) */\n.icon{\n  width:48px;height:48px;fill:#0069d9;margin-bottom:.5rem;\n}\n\n/* Why Us */\n.why{background:#fff}\n.why h2{text-align:center;margin-bottom:2rem}\n.card{\n  background:#f1f8ff;\n  padding:1.5rem;\n  border-radius:.5rem;\n  text-align:center;\n}\n.card h3{margin:.75rem 0 .5rem}\n.card ul{list-style:none;padding-left:0;font-size:.95rem}\n.card ul li{margin:.25rem 0}\n\n/* Accordions */\n.accordion{border-top:1px solid #ddd}\n.acc-header{\n  background:#e9ecef;\n  padding:.75rem 1rem;\n  cursor:pointer;\n  display:flex;justify-content:space-between;align-items:center;\n}\n.acc-header:focus{outline:3px solid #ffbf47}\n.acc-content{\n  max-height:0;overflow:hidden;\n  transition:max-height .3s ease;\n  background:#fff;\n  padding:0 1rem;\n}\n.acc-content p{padding:.75rem 0}\n\n/* Video Placeholder */\n.video-wrapper{\n  position:relative;\n  max-width:800px;\n  margin:auto;\n}\nvideo{\n  width:100%;border-radius:.5rem;\n}\n\n/* Carousel */\n.carousel{\n  position:relative;overflow:hidden;\n}\n.carousel-track{\n  display:flex;transition:transform .4s ease;\n}\n.carousel-item{\n  min-width:100%;padding:1rem;\n}\n.carousel-controls{\n  position:absolute;top:50%;left:0;right:0;\n  display:flex;justify-content:space-between;\n  transform:translateY(-50%);\n}\n.carousel-controls button{\n  background:#0069d9;color:#fff;padding:.5rem .75rem;border-radius:50%;\n}\n.carousel-controls button:focus{outline:3px solid #ffbf47}\n\n/* Footer */\nfooter{\n  background:#212529;color:#fff;\n  font-size:.9rem;\n}\nfooter a{color:#9ad0ff}\nfooter .top{text-align:center;margin-top:1rem}\nfooter .top button{\n  background:#0069d9;color:#fff;padding:.5rem 1rem;border-radius:.3rem;\n}\n\n/* Focus outline */\n:focus-visible{outline:3px solid #ffbf47}\n\n/* Reduced motion */\n@media (prefers-reduced-motion: reduce){\n  *{transition:none!important}\n}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:L",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 7,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 3,
+  "functionalInteractionRate": 0.5,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task3.8__r2"
+}

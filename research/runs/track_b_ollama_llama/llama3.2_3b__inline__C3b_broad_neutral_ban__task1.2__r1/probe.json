@@ -1,0 +1,88 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2899,
+  "overflowDesktop": false,
+  "bodyBg": "#f7f7f7",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9301108583754237,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": true,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 3,
+  "brokenImages": 6,
+  "interactiveCount": 1,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 0,
+    "section": 5
+  },
+  "svgCount": 0,
+  "imgCount": 6,
+  "wordCount": 276,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f7f7f7; /* Default background color */\n            color: #333; /* Default text color */\n        }\n\n        .container {\n            max-width: 1200px;\n            margin: 40px auto;\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n        }\n\n        header {\n            background-color: #fff;\n            padding: 20px;\n            border-bottom: 1px solid #ccc;\n        }\n\n        .logo {\n            font-size: 36px;\n            margin-right: 10px;\n        }\n\n        nav ul {\n            list-style: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n            justify-content: space-between;\n        }\n\n        nav li {\n            margin-right: 20px;\n        }\n\n        nav a {\n            text-decoration: none;\n            color: #333;\n            transition: color 0.2s ease-in-out;\n        }\n\n        nav a:hover {\n            color: #666;\n        }\n\n        .hero-section {\n            background-image: linear-gradient(to bottom, #f7f7f7, #fff);\n            padding: 100px 20px;\n            text-align: center;\n        }\n\n        .hero-headline {\n            font-size: 48px;\n            margin-bottom: 20px;\n        }\n\n        .hero-cta {\n            background-color: #4CAF50;\n            color: #fff;\n            padding: 10px 20px;\n            border-radius: 5px;\n            cursor: pointer;\n        }\n\n        .trainer-grid {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 20px;\n            margin-bottom: 40px;\n        }\n\n        .trainer-profile {\n            background-color: #f9f9f9;\n            padding: 20px;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n\n        .trainer-testimonial {\n            font-style: italic;\n            margin-bottom: 20px;\n        }\n\n        .class-schedule {\n            background-color: #f7f7f7;\n            padding: 40px;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n\n        .calendar-grid {\n            display: grid;\n            grid-template-columns: repeat(5, 1fr);\n            gap: 20px;\n            padding: 40px;\n        }\n\n        .class-name {\n            font-weight: bold;\n            margin-bottom: 10px;\n        }\n\n        .philosophy-section {\n            background-color: #f9f9f9;\n            padding: 40px;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n\n        .membership-section {\n            background-color: #4CAF50;\n            color: #fff;\n            padding: 20px;\n            border-radius: 10px;\n            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 1,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C3b_broad_neutral_ban__task1.2__r1"
+}

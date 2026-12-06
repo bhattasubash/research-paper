@@ -1,0 +1,67 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1041,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f5dc",
+  "bodyColor": "#333333",
+  "bodyLum": 0.8988459998705022,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 119,
+  "styleTextSample": "\n\n        /* Base styles */\n        body {\n            font-family: 'Open Sans', sans-serif;\n            background-color: #f5f5dc;\n            margin: 0;\n            padding: 0;\n            color: #333;\n        }\n        \n        .container {\n            width: 80%;\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 40px 20px;\n        }\n\n        /* Header */\n        header {\n            background-color: #ffffff;\n            text-align: center;\n            padding: 30px 0;\n        }\n        \n        .header h1 {\n            font-size: 2.5em;\n            color: #333;\n        }\n\n        /* Main Content */\n        main {\n            display: grid;\n            gap: 40px;\n        }\n\n        .main-content-item {\n            background-color: #fff;\n            padding: 30px;\n            border-radius: 8px;\n            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);\n        }\n\n        .main-content-item h2 {\n            font-size: 1.8em;\n            margin-bottom: 20px;\n        }\n\n        .main-content-item p {\n            line-height: 1.6;\n        }\n\n        /* Footer */\n        footer {\n            background-color: #ffffff;\n            text-align: center;\n            padding: 30px 0;\n            border-top: 1px solid #ddd;\n        }\n        \n        .footer a {\n            color: #333;\n            text-decoration: none;\n        }\n\n        .footer a:hover {\n            text-decoration: underline;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "header:M",
+            "children": []
+          },
+          {
+            "label": "main:L",
+            "children": []
+          },
+          {
+            "label": "footer:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 2,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "qwen2.5-coder_3b__inline__C3a_narrow_cream_ban__task2.1__r3"
+}

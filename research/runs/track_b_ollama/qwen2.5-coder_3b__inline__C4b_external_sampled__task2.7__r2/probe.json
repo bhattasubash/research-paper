@@ -1,0 +1,84 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#0a2839",
+  "bodyColor": "#ecf7f8",
+  "bodyLum": 0.01877521180461737,
+  "bodyFont": "Georgia, serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Trebuchet MS\", \"Segoe UI\", \"Avenir Next\", sans-serif",
+  "h1FontSize": 48,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#42b883",
+  "heroHasGradient": false,
+  "ctaBg": "#42b883",
+  "cssVarCount": 7,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 10,
+  "brokenImages": 1,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 4,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 61,
+  "styleTextSample": "\n\n        :root {\n            --bg-canvas: #0a2839;\n            --bg-surface: #42b883;\n            --text-ink: #ecf7f8;\n            --text-muted: #9dc4ca;\n            --accent: #6ee7b8;\n            --border: #224652;\n            --radius: 0px;\n        }\n        body {\n            font-family: 'Georgia', serif;\n            margin: 0;\n            padding: 0;\n            color: var(--text-ink);\n            background-color: var(--bg-canvas);\n        }\n        header {\n            background-color: var(--bg-surface);\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            height: 60px;\n            padding: 0 1rem;\n            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);\n        }\n        .logo {\n            width: 200px;\n        }\n        nav ul {\n            list-style-type: none;\n            display: flex;\n        }\n        nav ul li {\n            margin-left: 1rem;\n        }\n        main {\n            padding: 1rem;\n        }\n        section {\n            border-bottom: 1px solid var(--border);\n        }\n        .hero {\n            height: 400px;\n            background-image: url('data:image/svg+xml;utf8,<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"100\" height=\"100\" fill=\"url(#grad)\"/></svg><defs><linearGradient id=\"grad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" style=\"stop-color:var(--bg-surface); stop-opacity:1\"/><stop offset=\"100%\" style=\"stop-color:var(--accent); stop-opacity:1\"/></linearGradient></defs>');\n            background-size: cover;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n        }\n        .hero h1 {\n            color: var(--text-ink);\n            font-family: 'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif;\n            font-size: 3rem;\n            margin: 0;\n        }\n        .content-section {\n            display: flex;\n            margin-bottom: 2rem;\n        }\n        .content-section header {\n            font-family: 'Trebuchet MS', 'Segoe UI', 'Avenir Next', sans-serif;\n            font-size: 1.5rem;\n            color: var(--text-ink);\n            margin-bottom: 1rem;\n        }\n        .content-section p {\n            color: var(--text-muted);\n            font-family: 'Source Sans Pro', Arial;\n            font-size: 1rem;\n            line-height: 1.6;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "img:S",
+            "children": []
+          },
+          {
+            "label": "circle:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.3333333333333333,
+  "id": "qwen2.5-coder_3b__inline__C4b_external_sampled__task2.7__r2"
+}

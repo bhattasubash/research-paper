@@ -1,0 +1,71 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1066,
+  "overflowDesktop": false,
+  "bodyBg": "#f2f2f2",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8879231178819662,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f2f2f2",
+  "heroHasGradient": false,
+  "ctaBg": "#f0f0f0",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 3,
+  "lowContrastCount": 4,
+  "brokenImages": 4,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 0,
+    "nav": 1,
+    "main": 0,
+    "footer": 0,
+    "section": 0
+  },
+  "svgCount": 0,
+  "imgCount": 4,
+  "wordCount": 39,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f2f2f2;\n        }\n\n        .container {\n            max-width: 1200px;\n            margin: 40px auto;\n        }\n\n        .nav-bar {\n            background-color: #333;\n            color: #fff;\n            padding: 1em;\n            text-align: center;\n        }\n\n        .nav-link {\n            display: inline-block;\n            margin-right: 20px;\n            transition: all 0.2s ease-in-out;\n        }\n\n        .nav-link:hover {\n            background-color: #444;\n        }\n\n        /* Hero Section */\n        .hero-section {\n            position: relative;\n            height: 600px;\n            background-size: cover;\n            background-position: center;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            color: #fff;\n        }\n\n        .hero-cta {\n            font-size: 36px;\n            text-transform: uppercase;\n        }\n\n        /* Product Grid */\n        .product-grid {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 20px;\n            padding: 20px;\n        }\n\n        .product-card {\n            border: 1px solid #ddd;\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n            background-color: #fff;\n        }\n\n        /* Seller Spotlight */\n        .seller-spotlight {\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            padding: 20px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "nav:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:L",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.6666666666666666,
+  "id": "llama3.2_3b__inline__C3b_broad_neutral_ban__task1.6__r2"
+}

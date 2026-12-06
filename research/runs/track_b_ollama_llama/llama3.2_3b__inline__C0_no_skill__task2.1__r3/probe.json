@@ -1,0 +1,107 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1560,
+  "overflowDesktop": false,
+  "bodyBg": "#f7f7f7",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9301108583754237,
+  "bodyFont": "\"Open Sans\"",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\"",
+  "h1FontSize": 36,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f7f7f7",
+  "heroHasGradient": false,
+  "ctaBg": "#f7f7f7",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 4,
+  "brokenImages": 2,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 0,
+    "footer": 1,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 2,
+  "wordCount": 87,
+  "styleTextSample": "\n\n        /* Global Styles */\n        body {\n            font-family: Open Sans;\n            margin: 0;\n            padding: 0;\n            background-color: #F7F7F7;\n        }\n        \n        header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 1em;\n            border-bottom: 1px solid #964B00;\n        }\n        \n        nav ul {\n            list-style: none;\n            margin: 0;\n            padding: 0;\n            display: flex;\n        }\n        \n        nav li {\n            margin-right: 20px;\n        }\n        \n        nav a {\n            color: #964B00;\n            text-decoration: none;\n        }\n        \n        /* Hero Section */\n        .hero-section {\n            height: 100vh;\n            background-image: url('https://picsum.photos/2000/1000');\n            background-size: cover;\n            display: flex;\n            justify-content: center;\n            align-items: center;\n            color: #A5C3F7;\n        }\n        \n        .hero-section h1 {\n            font-size: 36px;\n            margin-bottom: 10px;\n        }\n        \n        /* Featured Products */\n        .featured-products {\n            display: grid;\n            grid-template-columns: repeat(2, 1fr);\n            gap: 20px;\n            padding: 2em;\n        }\n        \n        .featured-product {\n            background-color: #F7F7F7;\n            border-radius: 10px;\n            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n        }\n        \n        .featured-product img {\n            width: 100%;\n            height: 200px;\n            object-fit: cover;\n            border-radius: 10px 10px 0 0;\n        }\n        \n        /* About Us */\n        .about-us {\n            padding: 2em;\n            background-color: #A5C3F7;\n            color: #F7F7F7;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:S",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "llama3.2_3b__inline__C0_no_skill__task2.1__r3"
+}

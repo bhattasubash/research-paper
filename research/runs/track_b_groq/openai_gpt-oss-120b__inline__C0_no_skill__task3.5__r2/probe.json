@@ -1,0 +1,80 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#ecf0f1",
+  "bodyColor": "#333333",
+  "bodyLum": 0.8650391706023625,
+  "bodyFont": "system-ui, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, sans-serif",
+  "h1FontSize": 22.4,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#0a3d62",
+  "heroHasGradient": true,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 6,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 7,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 2,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 3,
+  "imgCount": 0,
+  "wordCount": 39,
+  "styleTextSample": "\n\n:root{\n  --blue:#0A3D62;\n  --teal:#1ABC9C;\n  --gray:#2C3E50;\n  --light:#ECF0F1;\n  --white:#FFF;\n  --radius:6px;\n}\n*{box-sizing:border-box;margin:0;padding:0;}\nbody{font-family:system-ui,sans-serif;background:var(--light);color:#333;line-height:1.5;}\na{color:var(--teal);text-decoration:none;}\na:focus{outline:2px solid var(--teal);}\nheader{background:var(--blue);color:var(--white);padding:1rem 2rem;position:sticky;top:0;z-index:10;}\nheader h1{font-size:1.4rem;}\nnav{display:flex;gap:1rem;align-items:center;}\nnav .nav-item{position:relative;}\nnav .nav-item button{background:none;border:none;color:inherit;font:inherit;padding:0.5rem 1rem;cursor:pointer;}\nnav .nav-item button:focus{outline:2px solid var(--teal);}\nnav .dropdown{display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid #ccc;border-radius:var(--radius);min-width:180px;box-shadow:0 2px 6px rgba(0,0,0,.1);}\nnav .dropdown a{display:block;padding:0.5rem 1rem;color:#333;}\nnav .nav-item:hover .dropdown,\nnav .nav-item:focus-within .dropdown{display:block;}\n.main{padding:2rem;}\n.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-bottom:3rem;}\n.card{background:#fff;border-radius:var(--radius);box-shadow:0 2px 6px rgba(0,0,0,.1);overflow:hidden;transition:transform .2s;}\n.card:hover{transform:translateY(-4px);}\n.card a{display:flex;flex-direction:column;height:100%;color:#333;text-align:center;padding:2rem 1rem;}\n.card svg{width:48px;height:48px;margin-bottom:1rem;fill:var(--teal);}\n.card h2{font-size:1.2rem;margin-bottom:0.5rem;}\n.role-section{display:none;}\n.role-section.active{display:block;}\n/* Dashboard cards */\n.dashboard{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;}\n.dashboard .kpi{background:#fff;padding:1rem;border-radius:var(--radius);box-shadow:0 1px 4px rgba(0,0,0,.08);}\n.kpi .value{font-size:1.6rem;font-weight:600;color:var(--blue);}\n.kpi .label{font-size:.9rem;color:#666;}\n/* Simple chart placeholders */\n.chart{height:80px;background:linear-gradient(90deg,var(--teal) 30%,transparent 0) repeat-x;background-size:10px 100%;margin-top:0.5rem;}\n/* Kanban board */\n.kanban{display:flex;gap:1rem;overflow-x:auto;padding-bottom:1rem;}\n.column{background:#fff;flex:0 0 260px;border-radius:var(--radius);box-shadow:0 1px 4px rgba(0,0,0,.08);display:flex;flex-direction:column;}\n.column h3{background:var(--gray);color:#fff;padding:0.5rem;border-top-left-radius:var(--radius);border-top-right-radius:var(--radius);}\n.task{background:#fff;padding:0.5rem;margin:0.5rem;border:1px solid #ddd;border-radius:var(--radius);font-size:.9rem;}\n.task .badge{display:inline-block;background:var(--teal);color:#fff;padding:0 0.4rem;border-radius:3px;font-size:.7rem;margin-left:0.4rem;}\n/* Contributor list */\n.task-list{background:#fff;padding:1rem;border-radius:var(--radius);box-shadow:0 1px 4px rgba(0,0,0,.08);}\n.task-item{display:flex;justify-content:space-between;padding:0.5rem 0;border-bottom:1px solid #eee;}\n.task-item:last-child{border:none;}\n.status{font-size:.8rem;padding:0.2rem 0.5rem;border-radius:3px;}\n.status.todo{background:#f39c12;color:#fff;}\n.status.doing{background:#3498db;color:#fff;}\n.status.done{background:#27ae60;color:#fff;}\n/* Footer */\nfooter{background:var(--gray);color:#ccc;padding:1rem 2rem;text-align:center;font-size:.9rem;margin-top:3rem;}\n/* Responsive tweaks */\n@media(max-width:600px){\n  nav{flex-wrap:wrap;}\n  .hero{grid-template-columns:1fr;}\n}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": []
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 7,
+  "interactiveTested": 2,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.8333333333333334,
+  "id": "openai_gpt-oss-120b__inline__C0_no_skill__task3.5__r2"
+}

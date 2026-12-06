@@ -1,0 +1,68 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#fafaf7",
+  "bodyColor": "#000000",
+  "bodyLum": 0.9541060811193933,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", serif",
+  "h1FontSize": 80,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#1d4ed8",
+  "heroHasGradient": false,
+  "ctaBg": null,
+  "cssVarCount": 6,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 1,
+    "footer": 0,
+    "section": 1
+  },
+  "svgCount": 0,
+  "imgCount": 0,
+  "wordCount": 13,
+  "styleTextSample": "\n\n        :root {\n            --surface-background: #fafaf7;\n            --surface-tint: #1b4332;\n            --primary-text-ink: #000000;\n            --accent-color: #1d4ed8;\n            --body-font: 'Arial', sans-serif;\n            --header-font: 'Georgia', 'Times New Roman', serif;\n        }\n        * {\n            box-sizing: border-box;\n            margin: 0;\n            padding: 0;\n        }\n        body {\n            font-family: var(--body-font);\n            color: var(--primary-text-ink);\n            background-color: var(--surface-background);\n            line-height: 1.6;\n        }\n        h1, h2, h3 {\n            font-family: var(--header-font);\n        }\n        main {\n            max-width: 1440px;\n            margin: auto;\n            padding: 50px;\n        }\n        .hero-header {\n            background-color: #1d4ed8;\n            color: white;\n            text-align: center;\n            font-size: 2.5em;\n            padding: 50px;\n            border-radius: 20px 20px 0 0;\n        }\n        .content-section {\n            display: grid;\n            gap: 20px;\n        }\n        .section {\n            background-color: #ffffff;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n            padding: 30px;\n            border-radius: 5px;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "h1:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 1,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.3333333333333333,
+  "id": "qwen2.5-coder_3b__inline__C4a_self_sampled__task1.4__r2"
+}

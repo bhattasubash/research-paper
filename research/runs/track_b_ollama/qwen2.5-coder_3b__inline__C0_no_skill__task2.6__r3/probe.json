@@ -1,0 +1,71 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "\"Open Sans\", sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "\"Open Sans\", sans-serif",
+  "h1FontSize": 32,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#f4f4f9",
+  "heroHasGradient": false,
+  "ctaBg": "#4caf50",
+  "cssVarCount": 0,
+  "hasThreeCardRow": true,
+  "maxRowCards": 3,
+  "borderedBoxes": 0,
+  "lowContrastCount": 1,
+  "brokenImages": 4,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 0,
+    "section": 2
+  },
+  "svgCount": 0,
+  "imgCount": 4,
+  "wordCount": 50,
+  "styleTextSample": "\n\n        body {\n            font-family: 'Open Sans', sans-serif;\n            background-color: #F4F4F9;\n            color: #333;\n            margin: 0;\n            padding: 0;\n        }\n        .container {\n            width: 80%;\n            max-width: 1200px;\n            margin: auto;\n            padding: 20px;\n        }\n        h1, h2, h3 {\n            color: #764AE1;\n        }\n        .hero-section img {\n            width: 100%;\n            height: auto;\n        }\n        .features {\n            display: flex;\n            justify-content: space-between;\n            margin-top: 50px;\n        }\n        .feature {\n            text-align: center;\n            padding: 20px;\n            background-color: #fff;\n            border-radius: 8px;\n            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);\n            width: calc(33.33% - 20px);\n        }\n        .feature img {\n            width: 50%;\n            height: auto;\n            margin-bottom: 10px;\n        }\n        .cta-button {\n            display: block;\n            background-color: #4CAF50;\n            color: white;\n            padding: 15px 30px;\n            text-align: center;\n            border-radius: 8px;\n            cursor: pointer;\n            margin-top: 20px;\n        }\n        .cta-button:hover {\n            background-color: #45a049;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "hero_or_block:L",
+        "children": [
+          {
+            "label": "header:M",
+            "children": []
+          },
+          {
+            "label": "section:S",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "a:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C0_no_skill__task2.6__r3"
+}

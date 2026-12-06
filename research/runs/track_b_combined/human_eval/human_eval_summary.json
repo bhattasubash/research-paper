@@ -1,0 +1,64 @@
+{
+  "num_raters": 3,
+  "icc": {
+    "visual_hierarchy": {
+      "n_items": 156,
+      "icc_2_1": 0.9118603566476905,
+      "icc_2_k": 0.9687859911437745
+    },
+    "typography_contrast": {
+      "n_items": 156,
+      "icc_2_1": 0.8827958459694479,
+      "icc_2_k": 0.9576205864473136
+    },
+    "domain_fit": {
+      "n_items": 156,
+      "icc_2_1": 0.8183297488592275,
+      "icc_2_k": 0.9310983267661316
+    },
+    "task_fulfillment": {
+      "n_items": 156,
+      "icc_2_1": 0.8758777303014913,
+      "icc_2_k": 0.9548934229528847
+    },
+    "perceived_creativity": {
+      "n_items": 156,
+      "icc_2_1": 0.7669030588486759,
+      "icc_2_k": 0.9080052181091283
+    }
+  },
+  "pairwise_validation": {
+    "dhi_visual": {
+      "n": 60,
+      "spearman_rho": 0.5817252539286338,
+      "p_value": 1.0905445666009276e-06
+    },
+    "dhi_clip": {
+      "n": 60,
+      "spearman_rho": 0.5071659829610097,
+      "p_value": 3.5423976999279035e-05
+    },
+    "dhi_color": {
+      "n": 60,
+      "spearman_rho": 0.521886803604203,
+      "p_value": 1.8995760907016496e-05
+    },
+    "dhi_layout": {
+      "n": 60,
+      "spearman_rho": 0.35051694420231266,
+      "p_value": 0.006038631130399349
+    }
+  },
+  "classifier_validation": {
+    "palette_family": {
+      "n": 60,
+      "accuracy": 0.8333333333333334,
+      "cohen_kappa": 0.7775305895439377
+    },
+    "layout_motif": {
+      "n": 60,
+      "accuracy": 0.31666666666666665,
+      "cohen_kappa": 0.1362359550561798
+    }
+  }
+}

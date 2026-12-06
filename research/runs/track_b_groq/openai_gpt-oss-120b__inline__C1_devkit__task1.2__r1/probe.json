@@ -1,0 +1,137 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 3118,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyLum": 1,
+  "bodyFont": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "h1FontSize": 40,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": true,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 13,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 0,
+  "lowContrastCount": 16,
+  "brokenImages": 0,
+  "interactiveCount": 16,
+  "landmarks": {
+    "header": 1,
+    "nav": 0,
+    "main": 0,
+    "footer": 1,
+    "section": 5
+  },
+  "svgCount": 12,
+  "imgCount": 0,
+  "wordCount": 181,
+  "styleTextSample": "\n\n/* ---- Design Tokens ---- */\n:root {\n  /* Colors – OKLCH for fluid theming */\n  --c-bg: oklch(95% 0.01 210);          /* near‑white */\n  --c-surface: oklch(98% 0 0);\n  --c-primary: oklch(78% 0.12 180);    /* soft teal */\n  --c-accent: oklch(78% 0.12 30);      /* muted coral */\n  --c-text: oklch(20% 0 0);\n  --c-muted: oklch(45% 0 0);\n  --c-card-bg: oklch(100% 0 0);\n  --c-card-shadow: oklch(0% 0 0 / 0.08);\n  --radius: clamp(0.4rem, 1vw, 0.8rem);\n  --gap: clamp(0.8rem, 2vw, 1.6rem);\n  --font-base: clamp(1rem, 1.2vw, 1.125rem);\n  --font-lg: clamp(1.5rem, 2vw, 2rem);\n  --font-xl: clamp(2rem, 3vw, 2.5rem);\n}\n\n/* ---- Global Styles ---- */\nhtml { box-sizing: border-box; font-size: 100%; scroll-behavior: smooth; }\n*, *::before, *::after { box-sizing: inherit; }\nbody {\n  margin:0; font-family: system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n  background: var(--c-bg);\n  color: var(--c-text);\n  line-height: 1.5;\n}\nimg, svg { display: block; max-width: 100%; height: auto; }\na { color: var(--c-primary); text-decoration: none; }\nbutton, .btn {\n  cursor: pointer;\n  font: inherit;\n  border: none;\n  border-radius: var(--radius);\n  padding: 0.6em 1.2em;\n  background: var(--c-primary);\n  color: #fff;\n  transition: background 0.2s;\n}\nbutton:hover, .btn:hover { background: var(--c-accent); }\nsection { padding: var(--gap) 0; }\n.container { width: min(90%, 1200px); margin: 0 auto; }\n\n/* ---- Hero ---- */\n.hero {\n  background: linear-gradient(150deg, var(--c-primary) 0%, var(--c-accent) 100%);\n  color:#fff;\n  min-height:80vh;\n  display:flex;\n  flex-direction:column;\n  justify-content:center;\n  align-items:center;\n  text-align:center;\n  padding: var(--gap);\n}\n.hero h1 { font-size: var(--font-xl); margin-bottom:0.5em; }\n.hero p { font-size: var(--font-lg); margin-bottom:1em; }\n.hero .cta { font-size: var(--font-base); }\n\n/* ---- Horizontal Card Scroll ---- */\n.scroll-row {\n  display:flex;\n  overflow-x:auto;\n  gap: var(--gap);\n  padding-bottom:0.5rem;\n}\n.scroll-row::-webkit-scrollbar { height:6px; }\n.scroll-row::-webkit-scrollbar-thumb { background: var(--c-muted); border-radius:3px; }\n.card {\n  flex:0 0 260px;\n  background: var(--c-card-bg);\n  border-radius: var(--radius);\n  box-shadow:0 2px 6px var(--c-card-shadow);\n  padding: var(--gap);\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  text-align:center;\n}\n.card svg { width:48px; height:48px; fill:var(--c-primary); margin-bottom:0.5rem; }\n.card h3 { margin:0.5rem 0; font-size: var(--font-lg); }\n.card .small-btn { background: var(--c-accent); margin-top:auto; }\n\n/* ---- Two‑column Philosophy ---- */\n.philosophy {\n  display:grid;\n  gap: var(--gap);\n}\n@media(min-width:768px){\n  .philosophy { grid-template-columns:1fr 1fr; align-items:center; }\n}\n.philosophy img { border-radius: var(--radius); }\n.philosophy ul { list-style:none; padding:0; }\n.philosophy li { margin-bottom:0.6rem; display:flex; align-items:center; }\n.philosophy li::before {\n  content:\"✓\";\n  color:var(--c-primary);\n  margin-right:0.5rem;\n}\n\n/* ---- Trainer Grid ---- */\n.trainer-grid {\n  display:grid;\n  gap: var(--gap);\n}\n@media(min-width:600px){ .trainer-grid{grid-template-columns:repeat(2,1fr);} }\n@media(min-width:960px){ .trainer-grid{grid-template-columns:repeat(3,1fr);} }\n\n.trainer-card {\n  background: var(--c-card-bg);\n  border-radius: var(--radius);\n  box-shadow:0 2px 6px var(--c-card-shadow);\n  padding: var(--gap);\n  text-align:center;\n}\n.trainer-card svg { width:80px; height:80px; border-radius:50%; overflow:hidden; margin-bottom:0.5rem; }\n.trainer-card h4 { margin:0.5rem 0 0.2rem; font-size: var(--font-lg); }\n.trainer-card p { margin:0 0 0.8rem; color:var(--c-muted); font-size:0.9em; }\n\n/* ---- Testimonial Carousel ---- */\n.carousel {\n  position:relative;\n  overflow:hidden;\n}\n.carousel-inner {\n  display:flex;\n  transition:transform .3s ease;\n}\n.carousel-item {\n  min-width:100%;\n  padding: var(--gap);\n  box-sizing:border-box;\n}\n.carousel-item blockquote {\n  margin:0;\n  font-style:italic;\n  color:var(--c-muted);\n}\n.carousel-item .author {\n  margin-top:0.5rem;\n  font-weight:600;\n  color:var(--c-text);\n}\n.carousel-controls {\n  position:absolute;\n  inset:0;\n  display:flex;\n  justify-content:space-between;\n  align-items:center;\n  pointer-events:none;\n}\n.carousel-controls button {\n  pointer-events:auto;\n  background:rgba(0,0,0,0.3);\n  color:#fff;\n  border-radius:50%;\n  width:2.5rem; height:2.5rem;\n  display:flex;\n  align-items:center;\n  justify-content:center;\n}\n\n/* ---- Membership CTA ---- */\n.membership {\n  background: var(--c-primary);\n  color:#fff;\n  border-radius: var(--radius);\n  padding: var(--gap);\n  text-align:center;\n  position:sticky;\n  top:1rem;\n}\n.membership h3 { margin:0 0 0.5rem; font-size: var(--font-lg); }\n.membership p { margin:0 0 1rem; }\n\n/* ---- Footer ---- */\nfooter {\n  background: var(--c-muted);\n  color:#fff;\n  text-align:center;\n  padding: var(--gap);\n  font-size:0.9em;\n}\nfooter a { color:#fff; margin:0 0.5rem; }\nfooter svg { width:24px; height:24px; fill:#fff; }\n\n/* ---- Modal (Booking) ---- */\n.modal-overlay {\n  position:fixed; inset:0;\n  background:rgba(0,0,0,0.5);\n  display:none; align-items:center; justify-content:center;\n}\n.modal {\n  background: var(--c-card-bg);\n  border-radius: var(--radius);\n  padding: var(--gap);\n  max-width:90%;\n  width:400px;\n  box-shadow:0 4px 12px var(--c-card-shadow);\n}\n.modal h4 { margin-top:0; }\n.modal button.close {\n  background:none; color:var(--c-muted);\n  font-size:1.2rem; position:absolute; top:0.5rem; right:0.5rem;\n}\n",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:L",
+        "children": [
+          {
+            "label": "h1:S",
+            "children": []
+          },
+          {
+            "label": "p:S",
+            "children": []
+          },
+          {
+            "label": "button:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "hero_or_block:M",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:L",
+        "children": [
+          {
+            "label": "h2:S",
+            "children": []
+          },
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "section:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:L",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 2,
+  "functionalInteractionRate": 0.3333333333333333,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "openai_gpt-oss-120b__inline__C1_devkit__task1.2__r1"
+}

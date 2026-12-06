@@ -1,0 +1,85 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 2148,
+  "overflowDesktop": false,
+  "bodyBg": "#ffffff",
+  "bodyColor": "#111827",
+  "bodyLum": 1,
+  "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Georgia, \"Times New Roman\", Times, serif",
+  "h1FontSize": 53.6,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#ffffff",
+  "heroHasGradient": false,
+  "ctaBg": "#ffffff",
+  "cssVarCount": 36,
+  "hasThreeCardRow": true,
+  "maxRowCards": 6,
+  "borderedBoxes": 24,
+  "lowContrastCount": 0,
+  "brokenImages": 0,
+  "interactiveCount": 38,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 2,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 4,
+  "imgCount": 0,
+  "wordCount": 466,
+  "styleTextSample": "\n\n    /* ==========================================================================\n       EduConnect Design Tokens (EdTech Editorial + Marketplace Clarity)\n       ========================================================================== */\n    :root {\n      --bg-header: rgba(255, 255, 255, 0.92);\n      --bg-backdrop: rgba(17, 24, 39, 0.55);\n      --bg-video-tutor: #111827;\n      --bg-video-student: #1e293b;\n      --ink-video-label: #d1d5db;\n      --ink-primary-hover: #1f2937;\n      --bg-canvas: #ffffff;\n      --bg-subtle: #f5f5f7;\n      --bg-elevated: #ffffff;\n      --bg-tint-mint: #e8f6ef;\n      --bg-tint-amber: #fef5e7;\n      --bg-tint-indigo: #eef2ff;\n      --bg-tint-coral: #fff0ec;\n\n      --ink-primary: #111827;\n      --ink-secondary: #4b5563;\n      --ink-muted: #6b7280;\n      --ink-inverse: #ffffff;\n\n      --accent-primary: #1d4ed8;\n      --accent-primary-hover: #1e40af;\n      --accent-coral: #f25c22;\n      --accent-emerald: #059669;\n      --accent-amber: #d97706;\n\n      --border-hairline: #e5e7eb;\n      --border-strong: #d1d5db;\n\n      --radius-sm: 8px;\n      --radius-md: 14px;\n      --radius-lg: 20px;\n      --radius-pill: 9999px;\n\n      --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.05);\n      --shadow-md: 0 8px 24px rgba(17, 24, 39, 0.07);\n      --shadow-lg: 0 20px 40px rgba(17, 24, 39, 0.12);\n\n      --font-sans: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n      --font-serif: Georgia, \"Times New Roman\", Times, serif;\n      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;\n\n      --container-max: 1160px;\n      --transition-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);\n    }\n\n    *, *::before, *::after {\n      box-sizing: border-box;\n    }\n\n    html {\n      scroll-behavior: smooth;\n    }\n\n    body {\n      margin: 0;\n      font-family: var(--font-sans);\n      color: var(--ink-primary);\n      background-color: var(--bg-canvas);\n      line-height: 1.55;\n      -webkit-font-smoothing: antialiased;\n    }\n\n    h1, h2, h3, h4 {\n      margin: 0;\n      line-height: 1.18;\n      letter-spacing: -0.02em;\n    }\n\n    p {\n      margin: 0;\n    }\n\n    button, input, select, textarea {\n      font: inherit;\n      color: inherit;\n    }\n\n    button {\n      cursor: pointer;\n    }\n\n    .container {\n      width: 100%;\n      max-width: var(--container-max);\n      margin: 0 auto;\n      padding: 0 24px;\n    }\n\n    .tabular-nums {\n      font-variant-numeric: tabular-nums;\n    }\n\n    /* ==========================================================================\n       Header & Role Switcher\n       ========================================================================== */\n    .site-header {\n      position: sticky;\n      top: 0;\n      z-index: 40;\n      background: var(--bg-header);\n      backdrop-filter: blur(10px);\n      border-bottom: 1px solid var(--border-hairline);\n    }\n\n    .header-inner {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      height: 68px;\n      gap: 16px;\n    }\n\n    .brand {\n      display: inline-flex;\n      align-items: center;\n      gap: 10px;\n      text-decoration: none;\n      color: var(--ink-primary);\n      font-weight: 700;\n      font-size: 1.125rem;\n      letter-spacing: -0.02em;\n    }\n\n    .brand-mark {\n      width: 32px;\n      height: 32px;\n      border-radius: 9px;\n      background: var(--ink-primary);\n      color: var(--ink-inverse);\n      display: grid;\n      place-items: center;\n    }\n\n    .nav-links {\n      display: flex;\n      align-items: center;\n      gap: 24px;\n    }\n\n    .nav-links a {\n      text-decoration: none;\n      color: var(--ink-secondary);\n      font-size: 0.9375rem;\n      font-weight: 500;\n      transition: color var(--transition-fast);\n    }\n\n    .nav-links a:hover {\n      color: var(--ink-primary);\n    }\n\n    .role-switcher {\n      display: inline-flex;\n      background: var(--bg-subtle);\n      padding: 4px;\n      border-radius: var(--radius-pill);\n      border: 1px solid var(--border-hairline);\n    }\n\n    .role-btn {\n      border: none;\n      background: transparent;\n      padding: 6px 14px;\n      border-radius: var(--radius-pill);\n      font-size: 0.875rem;\n      font-weight: 600;\n      color: var(--ink-secondary);\n      transition: background-color var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);\n    }\n\n    .role-btn.active {\n      background: var(--bg-canvas);\n      color: var(--ink-primary);\n      box-shadow: var(--shadow-sm);\n    }\n\n    /* ==========================================================================\n       Hero Section\n       ========================================================================== */\n    .hero {\n      padding: 64px 0 56px;\n      border-bottom: 1px solid var(--border-hairline);\n    }\n\n    .hero-grid {\n      display: grid;\n      grid-template-columns: 1.15fr 0.85fr;\n      gap: 48px;\n      align-items: center;\n    }\n\n    .hero-eyebrow {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      font-size: 0.8125rem;\n      font-weight: 600;\n      color: var(--accent-primary);\n      background: var(--bg-tint-indigo);\n      padding: 5px 12px;\n      border-radius: var(--radius-pill);\n      margin-bottom: 20px;\n    }\n\n    .hero h1 {\n      font-family: var(--font-serif);\n      font-size: clamp(2.25rem, 4.2vw, 3.35rem);\n      font-weight: 700;\n      color: var(--ink-primary);\n      margin-bottom: 18px;\n    }\n\n    .hero h1 .strike-slow {\n      text-decoration: line-through;\n      text-decoration-color: var(--accent-coral);\n      text-decoration-thickness: 3px;\n      color: var(--ink-muted);\n      font-weight: 400;\n    }\n\n    .hero-sub {\n      font-size: 1.0625rem;\n      color: var(--ink-secondary);\n      max-width: 54ch;\n      margin-bottom: 28px;\n    }\n\n    .hero-actions {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 12px;\n      align-items: center;\n      margin-bottom: 28px;\n    }\n\n    .btn-primary {\n      background: var(--ink-primary);\n      color: ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          },
+          {
+            "label": "section:L",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 1,
+  "interactiveTested": 6,
+  "interactiveChangedDom": 5,
+  "functionalInteractionRate": 0.8333333333333334,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 1,
+  "id": "gemini-4-hydrogen-low__skill_tree__C1_devkit__task3.2__r1"
+}

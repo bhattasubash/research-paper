@@ -1,0 +1,89 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1425,
+  "scrollHeight": 1220,
+  "overflowDesktop": false,
+  "bodyBg": "#f4f4f9",
+  "bodyColor": "#333333",
+  "bodyLum": 0.9077401695522456,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": "Arial, sans-serif",
+  "h1FontSize": 40,
+  "h1VisibleAboveFold": true,
+  "heroBg": "#6c757d",
+  "heroHasGradient": false,
+  "ctaBg": "#6c757d",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 6,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 1,
+    "section": 4
+  },
+  "svgCount": 0,
+  "imgCount": 6,
+  "wordCount": 104,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            background-color: #f4f4f9; /* Light gray canvas family */\n            color: #333;\n            margin: 0;\n            padding: 0;\n        }\n        header {\n            background-color: #6c757d;\n            color: white;\n            text-align: center;\n            padding: 1rem 0;\n        }\n        nav ul {\n            list-style-type: none;\n            padding: 0;\n            margin: 0 auto;\n            max-width: 800px;\n        }\n        nav ul li {\n            display: inline-block;\n            margin-right: 1rem;\n        }\n        nav ul li a {\n            color: white;\n            text-decoration: none;\n            transition: background-color 0.3s ease;\n        }\n        nav ul li a:hover {\n            background-color: #56595f;\n        }\n        main {\n            max-width: 800px;\n            margin: 2rem auto;\n        }\n        .hero-section {\n            background-image: url('data:image/svg+xml;utf8,<svg width=\"100%\" height=\"400\" viewBox=\"0 0 100 400\"><rect width=\"100%\" height=\"100%\" fill=\"#ffffff\"/></svg>');\n            color: #333;\n            text-align: center;\n            padding-top: 5rem;\n        }\n        .hero-section h1 {\n            font-size: 2.5em;\n        }\n        .hero-section p {\n            font-size: 1.2em;\n        }\n        section {\n            margin-bottom: 4rem;\n        }\n        .section-title {\n            background-color: #6c757d;\n            color: white;\n            text-align: center;\n            padding: 0.5rem 0;\n            margin-bottom: 1rem;\n        }\n        .section-content {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n            gap: 2rem;\n        }\n        .card {\n            background-color: #fff;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n            padding: 1rem;\n            border-radius: 5px;\n            text-align: center;\n        }\n        .card img {\n            max-width: 100%;\n            height: auto;\n            margin-bottom: 0.5rem;\n        }\n        .card h2 {\n            font-size: 1.5em;\n        }\n        .card p {\n            font-size: 1em;\n        }\n        footer {\n            background-color: #6c757d;\n            color: white;\n            text-align: center;\n            padding: 0.5rem 0;\n            margin-top: 2rem;\n            position: fixed;\n            width: 100%;\n            bottom: 0;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "footer:M",
+        "children": [
+          {
+            "label": "p:S",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C3b_broad_neutral_ban__task1.6__r1"
+}

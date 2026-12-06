@@ -1,0 +1,88 @@
+{
+  "vw": 1440,
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "overflowDesktop": false,
+  "bodyBg": "#f5f5dc",
+  "bodyColor": "#000000",
+  "bodyLum": 0.8988459998705022,
+  "bodyFont": "Arial, sans-serif",
+  "bodyFontSize": 16,
+  "h1Font": null,
+  "h1FontSize": null,
+  "h1VisibleAboveFold": false,
+  "heroBg": "#faf6f0",
+  "heroHasGradient": false,
+  "ctaBg": "#faf6f0",
+  "cssVarCount": 0,
+  "hasThreeCardRow": false,
+  "maxRowCards": 0,
+  "borderedBoxes": 0,
+  "lowContrastCount": 0,
+  "brokenImages": 1,
+  "interactiveCount": 0,
+  "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "main": 1,
+    "footer": 0,
+    "section": 3
+  },
+  "svgCount": 0,
+  "imgCount": 1,
+  "wordCount": 67,
+  "styleTextSample": "\n\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f5f5dc;\n        }\n        header {\n            background-color: #faf6f0;\n            color: #333;\n            padding: 10px;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n        .logo {\n            font-size: 24px;\n        }\n        nav ul {\n            list-style-type: none;\n            margin: 0;\n            padding: 0;\n        }\n        nav ul li {\n            display: inline;\n            margin-right: 15px;\n        }\n        nav ul li a {\n            text-decoration: none;\n            color: #333;\n        }\n        hero-section img {\n            width: 100%;\n            height: auto;\n        }\n        .cta-button {\n            background-color: #4CAF50;\n            color: white;\n            padding: 10px 20px;\n            border: none;\n            cursor: pointer;\n            margin-top: 10px;\n        }\n        about-us-section {\n            background-color: #f2f2f2;\n            padding: 20px;\n            text-align: center;\n        }\n        testimonials-section {\n            padding: 20px;\n        }\n        testimonial {\n            border-bottom: 1px solid #ccc;\n            margin-bottom: 20px;\n        }\n        .testimonial-info {\n            font-weight: bold;\n        }\n    ",
+  "layoutTree": {
+    "label": "body:L",
+    "children": [
+      {
+        "label": "header:M",
+        "children": [
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "nav:S",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "main:L",
+        "children": [
+          {
+            "label": "section:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "div:S",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          },
+          {
+            "label": "section:M",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "overflowMobile": false,
+  "runtimeExceptions": 0,
+  "consoleErrorCount": 0,
+  "brokenLinksCount": 0,
+  "interactiveTested": 0,
+  "interactiveChangedDom": 0,
+  "functionalInteractionRate": 0,
+  "jsErrorsAfterClick": 0,
+  "functionalScore": 0.5,
+  "id": "qwen2.5-coder_3b__inline__C3b_broad_neutral_ban__task3.2__r3"
+}
