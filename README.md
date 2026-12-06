@@ -33,8 +33,3 @@ Reproducible research codebase, experimental prompts, skill interventions, instr
    ```powershell
    python research/scripts/analyze_human_eval.py --eval-dir research/runs/track_b_combined/human_eval --ratings rater_1_ratings.json rater_2_ratings.json rater_3_ratings.json --out-dir research/runs/track_b_combined/human_eval
    ```
-
-## Data Hygiene & Secrets
-
-- Never commit API keys or `.env` files (`GROQ_API_KEY` is supplied purely via environment variable).
-- Keep `human_eval_key_PRIVATE.csv` and `pair_eval_key_PRIVATE.csv` offline until all blinded human raters export their JSONs.
