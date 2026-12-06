@@ -789,6 +789,14 @@ def build_spec() -> dict:
             "craft requires pairing tokenized engineering guardrails with an external, contrast-filtered configuration sampler, leaving bare-API frontier "
             "replication and human-subject UX evaluation as clear next steps."
         )},
+        {"type": "h1", "text": "Conflicts of Interest"},
+        {"type": "p", "keep_together": True, "text": (
+            "The author (Subash Bhatta) created the evaluated `C1` anti-slop design skill prior to this study and verified that it is unrelated to "
+            "OpenSkillEval's report-generation skill. To guard against self-preference bias, all skill payloads and hypotheses were frozen prior to "
+            "data collection, all primary comparisons used pre-specified statistical tests and equivalence margins, and all qualitative evaluations were "
+            "conducted by three blinded frontier vision-language judges from independent providers (Sonnet 5.5, Gemini Neon, and ChatGPT 6) with "
+            "leave-one-judge-out verification. The author declares no competing financial interests or external funding influencing this work."
+        )},
     ]
 
     references = [
@@ -876,7 +884,7 @@ def build_spec() -> dict:
         "title": title_text,
         "title_page_lines": [
             "Subash Bhatta — Independent Researcher",
-            "Target Venues: arXiv Preprint (cs.HC / cs.SE) & Peer-Reviewed Workshops (CHI / ICLR / ASE) | December 6, 2026",
+            "December 6, 2026",
             (
                 "Disclosures & Artifacts: The author created the evaluated C1 anti-slop skill prior to this study (unrelated to OpenSkillEval's report skill). "
                 "Blinded evaluations were performed by three independent frontier VLM judges (Sonnet 5.5, Gemini Neon, ChatGPT 6) with zero human subjects. "

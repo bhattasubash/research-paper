@@ -608,6 +608,14 @@ Four methodological boundaries govern interpretation. First, while our 120-run G
 \section{{Conclusion}}
 Negative design bans in \texttt{{SKILL.md}} instructions do not solve generative UI homogenization; on a commercial coding agent harness, narrow and broad bans merely displace outputs across adjacent house defaults, while in-context Verbalized Sampling suffers 100\% second-order palette collapse. Breaking visual convergence without sacrificing accessibility hygiene, interactive functionality, or multi-provider VLM-judged craft requires pairing tokenized engineering guardrails with an external, contrast-filtered configuration sampler, leaving bare-API frontier replication and human-subject UX evaluation as clear next steps.
 
+\section*{{Conflicts of Interest}}
+\ifanonymous
+One author created the evaluated C1 anti-slop design skill prior to this study.
+\else
+The author (Subash Bhatta) created the evaluated C1 anti-slop design skill prior to this study and verified that it is unrelated to OpenSkillEval's report-generation skill.
+\fi
+To guard against self-preference bias, all skill payloads and hypotheses were frozen prior to data collection, all experimental comparisons used pre-specified statistical and equivalence bounds, and all qualitative evaluations were conducted by three blinded vision-language judges from independent providers (Sonnet 5.5, Gemini Neon, and ChatGPT 6) with leave-one-judge-out verification. The author declares no competing financial interests or external funding influencing this work.
+
 \bibliographystyle{{plainnat}}
 \bibliography{{references}}
 

@@ -3,7 +3,7 @@
   "title": "Default Displacement and Sampling Control Under Agent Design Skills: A Case Study Comparing a Commercial Agent Harness With Small Open-Weight Models",
   "title_page_lines": [
     "Subash Bhatta \u2014 Independent Researcher",
-    "Target Venues: arXiv Preprint (cs.HC / cs.SE) & Peer-Reviewed Workshops (CHI / ICLR / ASE) | December 6, 2026",
+    "December 6, 2026",
     "Disclosures & Artifacts: The author created the evaluated C1 anti-slop skill prior to this study (unrelated to OpenSkillEval's report skill). Blinded evaluations were performed by three independent frontier VLM judges (Sonnet 5.5, Gemini Neon, ChatGPT 6) with zero human subjects. Code and data: https://github.com/bhattasubash/research-paper."
   ],
   "abstract": "Language models produce functioning single-file webpages yet converge onto narrow default aesthetics. Whether markdown agent skills broaden output distributions or shunt generations onto fallback defaults remains untested. We present an empirical case study comparing a commercial coding agent harness (Gemini-4-Hydrogen-Low via the Antigravity CLI) against two small open-weight models (Qwen2.5-Coder-3B and Llama-3.2-3B via bare Ollama API) across seven inline skill arms, 12 Design Theater tasks, and three replicates (876 scheduled runs including a 120-run Gemini skill-tree ablation, yielding 860 valid pages), supplemented by 38 bare-API GPT-OSS-120B reference runs and blinded multi-provider evaluation by three frontier vision-language judges (Sonnet 5.5, Gemini Neon, and ChatGPT 6 across 156 screens, 60 visual pairs, and 60 classifier audits; ICC(2,1) = 0.77\u20130.91). Banning warm cream on Gemini (C3a) cut cream from 66.7% to 0% but displaced 61.1% of renders into pale gray without increasing within-prompt OpenCLIP diversity (*p*<sub>Holm</sub> = 1.00). Broadening the ban to neutral off-whites (C3b) shifted 61.1% into dark obsidian and 33.3% into tokenized white (*H* = 0.83; validated at 83.3% palette agreement, \u03ba = 0.778). Self-estimated Verbalized Sampling (C4a) collapsed all 36 inline and 24 ablation Gemini runs onto warm cream (*H* = 0.00). Only externally seeded sampling from 19,825 WCAG-filtered configurations (C4b) lifted Gemini OpenCLIP diversity (+0.187 over C1, Vendi +0.464, *p*<sub>Holm</sub> = .005) and pooled Vendi diversity (+0.189, *p*<sub>Holm</sub> = .025) while preserving VLM-judged visual craft and task fulfillment equivalence (\u00b10.5, *p*<sub>TOST</sub> \u2264 .014; unchanged under leave-one-judge-out checks). Code and artifacts: https://github.com/bhattasubash/research-paper.",
@@ -1740,6 +1740,15 @@
       "type": "p",
       "keep_together": true,
       "text": "Negative design bans in `SKILL.md` instructions do not solve generative UI homogenization; on a commercial coding agent harness, narrow and broad bans merely displace outputs across adjacent house defaults, while in-context Verbalized Sampling suffers 100% second-order palette collapse. Breaking visual convergence without sacrificing accessibility hygiene, interactive functionality, or multi-provider VLM-judged craft requires pairing tokenized engineering guardrails with an external, contrast-filtered configuration sampler, leaving bare-API frontier replication and human-subject UX evaluation as clear next steps."
+    },
+    {
+      "type": "h1",
+      "text": "Conflicts of Interest"
+    },
+    {
+      "type": "p",
+      "keep_together": true,
+      "text": "The author (Subash Bhatta) created the evaluated `C1` anti-slop design skill prior to this study and verified that it is unrelated to OpenSkillEval's report-generation skill. To guard against self-preference bias, all skill payloads and hypotheses were frozen prior to data collection, all primary comparisons used pre-specified statistical tests and equivalence margins, and all qualitative evaluations were conducted by three blinded frontier vision-language judges from independent providers (Sonnet 5.5, Gemini Neon, and ChatGPT 6) with leave-one-judge-out verification. The author declares no competing financial interests or external funding influencing this work."
     }
   ],
   "references": [
