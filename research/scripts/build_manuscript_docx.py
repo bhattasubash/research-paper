@@ -445,30 +445,32 @@ def build_docx_from_json(spec_path: Path, out_docx: Path) -> None:
         p.paragraph_format.space_after = Pt(4)
         add_inline_formatted_text(p, line, size_pt=10.5)
 
-    p_abs_h = make_para(doc, align=WD_ALIGN_PARAGRAPH.CENTER, line_spacing=default_ls, keep_with_next=True)
-    p_abs_h.paragraph_format.space_before = Pt(8)
-    p_abs_h.paragraph_format.space_after = Pt(4)
-    add_inline_formatted_text(p_abs_h, "Abstract", base_bold=True, size_pt=default_pt + 1)
+    if not spec.get("is_supplementary", False):
+        p_abs_h = make_para(doc, align=WD_ALIGN_PARAGRAPH.CENTER, line_spacing=default_ls, keep_with_next=True)
+        p_abs_h.paragraph_format.space_before = Pt(8)
+        p_abs_h.paragraph_format.space_after = Pt(4)
+        add_inline_formatted_text(p_abs_h, "Abstract", base_bold=True, size_pt=default_pt + 1)
 
-    p_abs = make_para(doc, align=WD_ALIGN_PARAGRAPH.LEFT, first_indent=0.0, line_spacing=default_ls)
-    p_abs.paragraph_format.space_after = Pt(5)
-    add_inline_formatted_text(p_abs, spec["abstract"], size_pt=default_pt)
+        p_abs = make_para(doc, align=WD_ALIGN_PARAGRAPH.LEFT, first_indent=0.0, line_spacing=default_ls)
+        p_abs.paragraph_format.space_after = Pt(5)
+        add_inline_formatted_text(p_abs, spec["abstract"], size_pt=default_pt)
 
-    p_kw = make_para(doc, align=WD_ALIGN_PARAGRAPH.LEFT, first_indent=0.0, line_spacing=default_ls)
-    p_kw.paragraph_format.space_after = Pt(10)
-    add_inline_formatted_text(p_kw, "**Keywords:** " + ", ".join(spec["keywords"]), size_pt=10.5)
+        p_kw = make_para(doc, align=WD_ALIGN_PARAGRAPH.LEFT, first_indent=0.0, line_spacing=default_ls)
+        p_kw.paragraph_format.space_after = Pt(10)
+        add_inline_formatted_text(p_kw, "**Keywords:** " + ", ".join(spec["keywords"]), size_pt=10.5)
 
-    # 2. Body Sections (IMRaD + Conclusion)
+    # 2. Body Sections
     _render_blocks(doc, spec["body"], default_ls=default_ls, default_pt=default_pt, default_after=default_after)
 
     # 3. References
-    p_ref_h = make_para(doc, align=WD_ALIGN_PARAGRAPH.CENTER, line_spacing=default_ls, page_break_before=True, keep_with_next=True)
-    p_ref_h.paragraph_format.space_after = Pt(6)
-    add_inline_formatted_text(p_ref_h, "References", base_bold=True, size_pt=default_pt + 1)
-    for ref in spec["references"]:
-        p = make_para(doc, align=WD_ALIGN_PARAGRAPH.LEFT, first_indent=-0.35, left_indent=0.35, line_spacing=default_ls, keep_together=True)
-        p.paragraph_format.space_after = Pt(4)
-        add_inline_formatted_text(p, ref, size_pt=10.5)
+    if spec.get("references"):
+        p_ref_h = make_para(doc, align=WD_ALIGN_PARAGRAPH.CENTER, line_spacing=default_ls, page_break_before=True, keep_with_next=True)
+        p_ref_h.paragraph_format.space_after = Pt(6)
+        add_inline_formatted_text(p_ref_h, "References", base_bold=True, size_pt=default_pt + 1)
+        for ref in spec["references"]:
+            p = make_para(doc, align=WD_ALIGN_PARAGRAPH.LEFT, first_indent=-0.35, left_indent=0.35, line_spacing=default_ls, keep_together=True)
+            p.paragraph_format.space_after = Pt(4)
+            add_inline_formatted_text(p, ref, size_pt=10.5)
 
     # 4. Optional Appendix (fresh page after References)
     appendix = spec.get("appendix") or []

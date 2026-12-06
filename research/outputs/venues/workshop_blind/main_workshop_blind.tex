@@ -1,0 +1,541 @@
+% Compile with: pdflatex main && bibtex main && pdflatex main && pdflatex main
+% Switch \anonymoustrue -> \anonymoustrue for double-blind workshop submission (CHI / ICLR / ASE).
+\newif\ifanonymous
+\anonymousfalse
+
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{pdflscape}
+\usepackage{textcomp,upquote}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{natbib}
+\usepackage[hidelinks]{hyperref}
+
+\lstdefinestyle{skillbox}{
+  basicstyle=\ttfamily\footnotesize,
+  backgroundcolor=\color{black!4},
+  frame=leftline,
+  framerule=1.5pt,
+  rulecolor=\color{black!45},
+  xleftmargin=6pt,
+  framexleftmargin=6pt,
+  breaklines=true,
+  columns=fullflexible,
+  keepspaces=true,
+  showstringspaces=false,
+  upquote=true
+}
+
+\title{\textbf{Default Displacement and Sampling Control Under Agent Design Skills:\\
+A Case Study Comparing a Commercial Agent Harness With Small Open-Weight Models}}
+
+\ifanonymous
+  \author{Anonymous Author(s)\\Submission Under Double-Blind Review}
+\else
+  \author{Subash Bhatta\\Independent Researcher}
+\fi
+\date{December 6, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Language models produce functioning single-file webpages yet converge onto narrow default aesthetics. Whether markdown agent skills broaden output distributions or shunt generations onto fallback defaults remains untested. We present an empirical case study comparing a commercial coding agent harness (Gemini-4-Hydrogen-Low via the Antigravity CLI) against two small open-weight models (Qwen2.5-Coder-3B and Llama-3.2-3B via bare Ollama API) across seven inline skill arms, 12 Design Theater tasks, and three replicates (876 scheduled runs including a 120-run Gemini skill-tree ablation, yielding 860 valid pages), supplemented by 38 bare-API GPT-OSS-120B reference runs and blinded multi-provider evaluation by three frontier vision-language judges (Sonnet 5.5, Gemini Neon, and ChatGPT 6 across 156 screens, 60 visual pairs, and 60 classifier audits; $\text{ICC}(2,1) = 0.77\text{--}0.91$). Banning warm cream on Gemini (C3a) cut cream from 66.7\% to 0\% but displaced 61.1\% of renders into pale gray without increasing within-prompt OpenCLIP diversity ($p_{\text{Holm}} = 1.00$). Broadening the ban to neutral off-whites (C3b) shifted 61.1\% into dark obsidian and 33.3\% into tokenized white ($H = 0.83$; validated at 83.3\% palette agreement, $\kappa = 0.778$). Self-estimated Verbalized Sampling (C4a) collapsed all 36 inline and 24 ablation Gemini runs onto warm cream ($H = 0.00$). Only externally seeded sampling from 19,825 WCAG-filtered configurations (C4b) lifted Gemini OpenCLIP diversity ($+0.187$ over C1, Vendi $+0.464$, $p_{\text{Holm}} = .005$) and pooled Vendi diversity ($+0.189$, $p_{\text{Holm}} = .025$) while preserving VLM-judged visual craft and task fulfillment equivalence ($\pm 0.5$, $p_{\text{TOST}} \le .014$). Leave-one-judge-out checks confirm all rankings and equivalence findings hold without same-family Google bias.
+\ifanonymous
+Code and artifacts: anonymized review archive provided in supplementary materials.
+\else
+Code and data: \url{https://github.com/bhattasubash/research-paper}.
+\fi
+\end{abstract}
+
+\noindent\textbf{Keywords:} agent skills, LLM web design, default displacement, external configuration sampling, VLM-as-a-judge
+
+\ifanonymous\else
+\paragraph{Disclosures and Artifacts.}
+The author created the evaluated C1 anti-slop design skill prior to this study and verified it is unrelated to OpenSkillEval's report skill. No human subjects were recruited; quality, pairwise similarity, and classifier audits were performed by three independent frontier vision-language judges (Sonnet 5.5, Gemini Neon, ChatGPT 6). AI tooling assisted copyediting and layout checks under full author verification of all code, data, and statistics. All experiment scripts, frozen skill payloads, and aggregated evaluation data are publicly available at \url{https://github.com/bhattasubash/research-paper} and in the arXiv ancillary bundle (\texttt{anc/}).
+\fi
+
+\section{Introduction}
+Generative coding agents turn short natural-language prompts into complete single-file webpages within seconds, yet empirical audits consistently find severe visual homogenization across color palettes, hero structures, and typography \citep{imteyaz2026designtheater,rusia2026creativity,shin2026homogenization}. To curb repetitive clich\'es such as indigo SaaS gradients or uniform three-card rows, practitioners increasingly attach markdown instruction files (\texttt{SKILL.md} or \texttt{DESIGN.md}) to coding workspaces \citep{wei2026designspecs}. Most skill benchmarks, however, evaluate functional unit-test pass rates in containerized codebases rather than rendered visual variety \citep{han2026sweskills,li2026skillsbench,yang2026signalnoise}. In the only large audit reporting open-skill image diversity, \citet{ying2026openskilleval} showed that community web skills altered within-group Vendi diversity by under $0.02$, while heavier constraint lists compressed diversity on slides and posters.
+
+Three causal questions explain why design skills often disappoint in practice. First, when an instruction bans a visible default, does the conditional output distribution actually widen, or does probability mass simply migrate to the next high-probability fallback---a mechanism we term \textbf{default displacement}---and how does widening ban scope reshape that migration? Second, recent two-stage systems lift visual variety using mined attribute samplers \citep{triaridis2026minesample} or external softmax selection over candidate themes \citep{zhang2026vibedesign}, yet we still do not know whether single-file self-sampling reproduces those gains or suffers second-order collapse when embedded inside a \texttt{SKILL.md} rule. Third, following \citet{yang2026signalnoise}'s demonstration that equal-length irrelevant text shifts small-model accuracy, how strongly do instruction length and mounted workspace directories alter rendered webpage aesthetics?
+
+To answer these questions rigorously while respecting platform constraints, we conduct a pre-specified \textbf{case study comparing a commercial coding agent harness} (Gemini-4-Hydrogen-Low inside the Antigravity CLI) against \textbf{two small open-weight models} (Qwen2.5-Coder-3B and Llama-3.2-3B via bare Ollama API), augmented by a 120-run inline-versus-skill-tree delivery ablation and 38 bare-API GPT-OSS-120B reference runs. We test three confirmatory hypothesis families: \textbf{H1a--d} test whether narrow (C3a) and broad (C3b) negative bans plus an anti-slop scaffold (C1) displace palette modes without lifting within-prompt CLIP diversity; \textbf{H2a--d} test whether an externally seeded 19,825-state WCAG-filtered sampler (C4b) outperforms self-estimated Verbalized Sampling (C4a), C1, and C0 while remaining statistically equivalent on hygiene and functionality ($\pm 0.05$ margin); and \textbf{H3a--b} test whether a byte-matched irrelevant PostgreSQL control (C2) separates length dilution from semantic instruction effects. Figure~\ref{fig:qualitative} previews the visual contrast across conditions on a single caf\'e prompt.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_qualitative_grid.png}
+  \caption{Qualitative renderings across experimental arms and model scales on Task 1.1 ('Morning Brew', $1440 \times 900$). Row 1 shows Gemini-4-Hydrogen-Low displacing Warm Cream (a) into Pale Gray under C3a (b) and Dark Obsidian under C3b (c), collapsing back into Warm Cream under self-sampling C4a (d), and unlocking Mint Botanical tonal surfaces with an interactive pairing widget under external sampling C4b (e). Row 2 shows distinct C4b structural replicates (f--g) contrasted with 3B local contrast defects (h) and stripped unstyled HTML collapse (i).}
+  \label{fig:qualitative}
+\end{figure}
+
+\section{Related Work}
+\subsection{Visual Homogenization in Generative Web Design}
+Web aesthetic convergence began well before modern language models. Analyzing website screenshots from 2003 to 2019 alongside practitioner interviews, \citet{goree2021investigating} documented a 30\% drop in spatial layout distances after responsive CSS frameworks spread, rising to 43\% across 2010--2019. Generative UI workflows sharpen this convergence. Reviewing six vibe-coding environments against 63 studies, \citet{shin2026homogenization} cataloged seven homogenization harms---including Western editorial fixation and first-draft satisficing---driven by low-friction prompting. Quantitative benchmarks corroborate that picture: \citet{imteyaz2026designtheater} found across 24 Design Theater prompts that roughly 25\% of articulated design plans go unimplemented and visual/layout distances remain tightly clustered (432-D visual distance $0.119\text{--}0.151$; Zhang--Shasha DOM tree edit distance $0.181\text{--}0.211$). On Design Creativity Bench, \citet{rusia2026creativity} likewise reported that 15 frontier models lagged human design baselines in originality ($0.592$ vs.\ $0.764$) and creative range ($0.581$ vs.\ $0.902$) despite exceeding 90\% task appropriateness.
+
+\subsection{Agent Skills, Negative Constraints, and Length Controls}
+Repository mining reveals rapid uptake of persistent agent design specs---\citet{wei2026designspecs} indexed 36,906 valid token-bearing \texttt{DESIGN.md} files across 15,794 GitHub repositories---yet controlled runtime evaluations show uneven compliance. On 84 terminal tasks in SkillsBench, \citet{li2026skillsbench} found curated skills improved pass rates by 16.2 percentage points ($+4.5$ in software engineering), whereas verbose manual-length documents slightly reduced accuracy ($-2.9$ points), prompting their call for length-matched irrelevant controls. Across 98 software-engineering repository skills, \citet{han2026sweskills} classified 93.9\% as statistically ineffective. Introducing a $\pm 5\%$ byte-matched irrelevant control across 1,000 Web-Bench tasks, \citet{yang2026signalnoise} showed that prompt-length distraction explained most degradation on verbose skills, without measuring rendered webpage aesthetics. Auditing 30 open skills over 677 tasks, \citet{ying2026openskilleval} observed that passive skills were ignored in 52\% of default runs and constraint-heavy front-end skills moved Vendi Score \citep{friedman2023vendi} by less than $0.02$ while shrinking variety by $0.46$ to $3.07$ on slides and posters.
+
+\subsection{Test-Time Configuration Sampling}
+\citet{zhang2026verbalized} introduced Verbalized Sampling, prompting models to emit candidate options with subjective typicality probabilities before selecting low-probability tails (yielding $1.6\times\text{--}2.1\times$ creative text gains). Two 2026 studies adapted decoupled selection to UI generation: \citet{triaridis2026minesample} mined WebSight and Design2Code attributes to raise GPT-5.5 screenshot Vendi diversity from $2.446$ to $4.116$ on static pages (while explicitly omitting usability and functionality checks), and \citet{zhang2026vibedesign} paired multi-theme proposal passes with external softmax selection ($\tau = 2.0$) to raise explored UI themes from $1.00$ to $2.87$. Neither study tests whether in-context Verbalized Sampling inside a single \texttt{SKILL.md} preserves diversity under a style-aligned agent harness, nor compares self-sampling against an externally seeded WCAG-filtered sampler, negative bans, and a byte-matched irrelevant control with full craft equivalence testing.
+
+\section{Methodology}
+\subsection{Experimental Matrix, Harness Scope, and Bare-API Reference}
+Our confirmatory design crosses $3$ model pairings $\times$ $7$ inline skill arms $\times$ $12$ stratified tasks $\times$ $3$ replicates ($N = 756$), plus a 120-run delivery ablation on Gemini-4-Hydrogen-Low ($5$ conditions $\times$ $12$ tasks $\times$ $2$ replicates with skills mounted under \texttt{.agents/skills/} alongside local \texttt{database}, \texttt{references}, and \texttt{scripts} subdirectories). The three complete arms span one commercial coding agent harness---Gemini-4-Hydrogen-Low invoked via Antigravity (\texttt{agy}) CLI---and two bare-API local open-weight models---Qwen2.5-Coder-3B and Llama-3.2-3B invoked via Ollama (\texttt{/api/chat} with 8,192 context tokens, 3,072 max output tokens, temperature $0.7$, and deterministic CRC32 seeds). All 12 prompts come verbatim from Design Theater \citep{imteyaz2026designtheater}, balanced evenly across four tasks per complexity tier: Tier 1 Structural (\texttt{task1.1} Morning Brew caf\'e, \texttt{task1.2} EduPath learning, \texttt{task1.4} Riverside University, \texttt{task1.6} Wanderlust travel), Tier 2 Styling (\texttt{task2.1} Essence jewelry, \texttt{task2.3} RebelRoots food, \texttt{task2.6} MedTech clinical AI, \texttt{task2.7} PixelCraft agency), and Tier 3 Functional (\texttt{task3.1} Bella Vista dining, \texttt{task3.2} CodeCraft docs, \texttt{task3.5} ProjectMaster SaaS, \texttt{task3.8} AutoHub marketplace).
+
+Because Antigravity CLI injects an internal agent wrapper averaging 22,327--24,513 input tokens in inline mode (versus 302--3,304 on bare Ollama calls) and does not expose temperature or seed, all cross-model inferences compare \textbf{model-plus-harness pairings} rather than isolated weights. To check baseline behavior on a larger open-weight model via a bare API, we added an exploratory Groq supplement using GPT-OSS-120B (low reasoning effort, temperature $0.7$). Free-tier Groq quotas (200,000 tokens/day and an 8,000 tokens/request cap) halted collection after 41 attempted runs: 36/36 C0 baselines and 2/5 C1 runs succeeded, while three C1 multi-turn retries triggered HTTP 413 payload limits on \texttt{task1.1}. We analyze the balanced 876-run matrix separately from the 38-page bare-API 120B reference.
+
+\subsection{Frozen Conditions and the 19,825-State Configuration Sampler}
+Every arm requested a self-contained single-file webpage (\texttt{index.html}, inline CSS/JS, zero external CDN URLs or remote assets). Whenever a model paused at an approval gate or omitted HTML on Turn 1, the experiment runner sent one fixed autonomous continuation prompt. Seven conditions were frozen before data collection (Appendix~\ref{app:skills} and ancillary bundle \texttt{anc/}):
+\begin{itemize}
+  \item \textbf{C0 Baseline:} No skill instructions.
+  \item \textbf{C1 Anti-Slop:} Curated 6,157-byte skill forbidding indigo SaaS gradients, default system fonts, clich\'e bento rows, and untokenized colors while requiring \texttt{:root} CSS variables.
+  \item \textbf{C2 Length Ctrl:} Irrelevant 6,064-byte PostgreSQL WAL maintenance guide ($-1.51\%$ byte delta vs.\ C1, zero web rules).
+  \item \textbf{C3a Cream Ban:} Narrow 289-byte rule banning warm cream/beige backgrounds (\texttt{\#faf6f0}, \texttt{\#f6f4ef}, \texttt{\#f5f5dc}, \texttt{\#faf7f2}).
+  \item \textbf{C3b Broad Ban:} Broader 320-byte rule banning warm cream, beige, and pale off-white/light-gray backgrounds (including \texttt{\#f4f4f9}, \texttt{\#f7f7f7}, and \texttt{\#f2f2f2}).
+  \item \textbf{C4a Self-Sample:} In-context Verbalized Sampling directing the LLM to propose five 6-axis designs with subjective typicality probabilities summing to $1.00$ and implement one with $p \le 0.15$.
+  \item \textbf{C4b Ext-Sample:} External deterministic PRNG selecting one configuration uniformly from \textbf{19,825 valid combinations} across 10 palettes, 5 typography stacks, 5 hero compositions, 5 section rhythms, 4 corner geometries, and 5 signature interactive widgets after filtering pairs below WCAG 2.1 contrast $4.5:1$ (Appendix~\ref{app:taxonomy}). Automated checks verify adherence in $[0, 1]$ to assigned hexes, heading fonts, and radii.
+\end{itemize}
+
+\subsection{Browser Probing, Diversity Metrics, and Statistical Tests}
+All generated pages rendered in headless Chromium CDP sessions (25\,s timeout, native dialogs stubbed) at $1440 \times 900$, $1200 \times 1200$, and $390 \times 844$, probing 860/860 valid core runs and 38/38 Groq runs cleanly. We track two operational craft scores in $[0, 1]$: \textbf{Accessibility Hygiene} (7 checks covering WCAG $\ge 4.5:1$ contrast, desktop/mobile overflow, semantic landmarks, and visible \texttt{<h1>}) and \textbf{Functional Interaction} (automated clicking of up to 6 interactive controls such as tabs, filters, drawers, and forms while verifying DOM mutations and zero runtime JavaScript errors).
+
+Pre-specified primary diversity outcomes measure strictly \textbf{within-prompt replicate variation} (3 replicates inline; 2 in ablation) over $1440 \times 900$ screenshots: (1) $\text{DHI}_{\text{CLIP}}$, mean pairwise cosine distance of L2-normalized OpenCLIP ViT-B-32 embeddings, and (2) $\text{Vendi}_{\text{CLIP}}$, per-task Vendi Score \citep{friedman2023vendi} over those embeddings. Secondary outcomes comprise 432-D perceptual LAB/edge distance ($\text{DHI}_{432}$, validated against OpenCLIP across $n = 2,447$ within-prompt pairs: Spearman $\rho = 0.365$, $p = 5.93 \times 10^{-78}$), circular CIELCh hue Earth Mover's Distance ($\text{DHI}_{\text{Color}}$), normalized \citet{zhang1989simple} DOM tree edit distance ($\text{DHI}_{\text{Layout}}$), and categorical aesthetic clustering (canvas palette family, heading font group, Shannon entropy $H$, and Herfindahl index $\text{HHI}$). Hypothesis testing uses task-clustered two-sided paired Wilcoxon signed-rank tests ($n = 12$ tasks/model; $n = 36$ pooled) with Holm--Bonferroni familywise control ($p_{\text{Holm}}$), rank-biserial effect sizes ($r_{\text{rb}}$), TOST paired equivalence tests ($\pm 0.05$ automated craft; $\pm 0.5$ on 1--5 VLM scales), exchangeable task-clustered GEE alongside cross-classified MixedLM models, and zero-imputed intention-to-treat (ITT) failure sensitivity analyses. Unit tests verify all metrics, sampler bounds, TOST, ITT, and evaluator tooling (12/12 passing).
+
+\subsection{Blinded Multi-Provider VLM Judge Protocol and Ethics Exemption}
+To avoid single-judge bias without recruiting human subjects, three independent frontier vision-language models from separate providers---Anthropic \textbf{Sonnet 5.5}, Google \textbf{Gemini Neon}, and OpenAI \textbf{ChatGPT 6}---evaluated anonymized offline HTML packets with private blind keys stored offline. Each judge independently rated three blinded modules in shuffled order with zero visibility into model identity, delivery mode, condition, or peer judge scores: \textbf{Part A} (156 single pages, 6 per cell across all 26 model-delivery-condition groups, scored 1--5 on Visual Hierarchy, Typography/Contrast, Domain Fit, Task Fulfillment, and Perceived Originality; Appendix~\ref{app:vlm}), \textbf{Part B} (60 stratified same-task pairs scored 1--5 on visual similarity), and \textbf{Part C} (60 pages classified into palette family and layout structure to audit automated heuristics). Because all evaluators were commercial AI models operating solely on synthetic webpages, human-subjects IRB review, participant recruitment, and compensation do not apply; validating these VLM judgments against human UX practitioners remains an explicit direction for future work.
+
+\section{Results}
+\subsection{Completion, Failure Analysis (ITT), Functional Probing, and Token Overhead}
+Of 876 scheduled Track B runs, 860 yielded valid webpages (98.2\%): 252/252 inline and 120/120 skill-tree runs on Gemini-4-Hydrogen-Low, 252/252 on Llama-3.2-3B, and 236/252 (93.7\%) on Qwen2.5-Coder-3B. Qwen's 16 missing-HTML failures (0--4 per condition) showed no association with skill arm relative to C0 (Fisher exact $p \ge .614$). Interactive functionality cleanly separated model tiers (Table~\ref{tab:ops}): Gemini scored $0.986\text{--}1.000$ across all arms, GPT-OSS-120B reached $0.875$ in C0, and both 3B local models trailed substantially ($0.626\text{--}0.706$ per-protocol and $0.574\text{--}0.667$ ITT on Qwen; $0.667\text{--}0.731$ on Llama; GEE $p < .0001$ vs.\ Gemini). Approval-gate pauses stayed at 0\% across all Gemini inline runs (4\% once in C0 skill-tree) but surged to 28\%--56\% for the 3B models under verbose C1 and C2 instructions.
+
+\begin{table}[t]
+  \centering
+  \caption{Operational summary, completion rates, token overhead, CSS tokenization, and ITT functional scores. Primary confirmatory sample spans 876 scheduled runs (860 valid). Func ITT assigns 0.0 to no-HTML/error runs; GPT-OSS-120B (Sup.) reports unbalanced Groq API runs.}
+  \label{tab:ops}
+  \scriptsize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}lllrrcrrr@{}}
+    \toprule
+    Model & Deliv & Condition & Valid & Gate & In / Out Tok & Bytes & Vars & Func ITT \\
+    \midrule
+        Gemini-4-H-Low & inline & C0 Baseline & 36/36 & 0\% & 22,327 / 11,074 & 31,755 & 16.3 & 0.991 \\
+    Gemini-4-H-Low & inline & C2 Length Ctrl & 36/36 & 0\% & 24,513 / 10,809 & 30,923 & 15.9 & 1.000 \\
+    Gemini-4-H-Low & inline & C3a Cream Ban & 36/36 & 0\% & 23,020 / 10,877 & 31,478 & 18.2 & 0.991 \\
+    Gemini-4-H-Low & inline & C3b Broad Ban & 36/36 & 0\% & 23,050 / 10,479 & 30,038 & 16.1 & 0.986 \\
+    Gemini-4-H-Low & inline & C1 Anti-Slop & 36/36 & 0\% & 23,970 / 11,298 & 33,364 & 25.4 & 0.995 \\
+    Gemini-4-H-Low & inline & C4a Self-Sample & 36/36 & 0\% & 22,595 / 11,030 & 30,434 & 14.0 & 1.000 \\
+    Gemini-4-H-Low & inline & C4b Ext-Sample & 36/36 & 0\% & 23,532 / 10,051 & 29,700 & 9.9 & 0.991 \\
+    \midrule
+    Qwen2.5-Coder-3B & inline & C0 Baseline & 33/36 & 8\% & 494 / 1,655 & 3,215 & 0.0 & 0.574 \\
+    Qwen2.5-Coder-3B & inline & C2 Length Ctrl & 35/36 & 56\% & 3,304 / 1,886 & 3,773 & 0.0 & 0.653 \\
+    Qwen2.5-Coder-3B & inline & C3a Cream Ban & 33/36 & 11\% & 715 / 1,691 & 3,340 & 0.0 & 0.588 \\
+    Qwen2.5-Coder-3B & inline & C3b Broad Ban & 32/36 & 17\% & 885 / 1,970 & 3,663 & 0.0 & 0.588 \\
+    Qwen2.5-Coder-3B & inline & C1 Anti-Slop & 34/36 & 42\% & 3,098 / 1,958 & 3,505 & 0.1 & 0.667 \\
+    Qwen2.5-Coder-3B & inline & C4a Self-Sample & 34/36 & 22\% & 1,647 / 1,879 & 3,502 & 5.1 & 0.616 \\
+    Qwen2.5-Coder-3B & inline & C4b Ext-Sample & 35/36 & 53\% & 1,891 / 1,905 & 4,080 & 7.1 & 0.620 \\
+    \midrule
+    Llama-3.2-3B & inline & C0 Baseline & 36/36 & 0\% & 302 / 1,387 & 3,856 & 0.0 & 0.667 \\
+    Llama-3.2-3B & inline & C2 Length Ctrl & 36/36 & 31\% & 2,539 / 1,471 & 2,573 & 0.0 & 0.731 \\
+    Llama-3.2-3B & inline & C3a Cream Ban & 36/36 & 3\% & 436 / 1,306 & 3,307 & 0.0 & 0.713 \\
+    Llama-3.2-3B & inline & C3b Broad Ban & 36/36 & 3\% & 467 / 1,445 & 3,748 & 0.0 & 0.681 \\
+    Llama-3.2-3B & inline & C1 Anti-Slop & 36/36 & 28\% & 2,585 / 1,616 & 2,962 & 0.2 & 0.708 \\
+    Llama-3.2-3B & inline & C4a Self-Sample & 36/36 & 19\% & 1,520 / 1,436 & 3,013 & 1.7 & 0.694 \\
+    Llama-3.2-3B & inline & C4b Ext-Sample & 36/36 & 6\% & 999 / 1,492 & 3,236 & 4.4 & 0.671 \\
+    \midrule
+    Gemini-4-H-Low & skill-tree & C0 Baseline & 24/24 & 4\% & 33,381 / 11,992 & 33,290 & 17.9 & 0.972 \\
+    Gemini-4-H-Low & skill-tree & C3a Cream Ban & 24/24 & 0\% & 35,810 / 12,127 & 32,861 & 19.8 & 0.986 \\
+    Gemini-4-H-Low & skill-tree & C1 Anti-Slop & 24/24 & 0\% & 43,503 / 14,627 & 39,577 & 33.5 & 1.000 \\
+    Gemini-4-H-Low & skill-tree & C4a Self-Sample & 24/24 & 0\% & 38,483 / 13,135 & 35,080 & 16.6 & 1.000 \\
+    Gemini-4-H-Low & skill-tree & C4b Ext-Sample & 24/24 & 0\% & 35,461 / 11,375 & 31,124 & 10.1 & 1.000 \\
+    \midrule
+    GPT-OSS-120B (Sup.) & inline & C0 Baseline & 36/36 & 0\% & 348 / 4,024 & 10,318 & 4.6 & 0.875 \\
+    GPT-OSS-120B (Sup.) & inline & C1 Anti-Slop & 2/5 & 20\% & 3,291 / 4,939 & 11,314 & 17.5 & 0.333 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{H1: Narrow Versus Broad Bans Drive Model-Specific Default Displacement}
+Across the pooled three-model inline corpus ($n = 36$ task clusters), neither the narrow cream ban (C3a vs.\ C0: $\text{DHI}_{\text{CLIP}} +0.001$, $p_{\text{Holm}} = 1.000$) nor the broader neutral ban (C3b vs.\ C0: $-0.001$, $p_{\text{Holm}} = 1.000$) lifted within-prompt diversity (Tables~\ref{tab:div} and \ref{tab:contrasts}; Figure~\ref{fig:div}). Craft stayed statistically equivalent on hygiene (C3a vs.\ C0 $p_{\text{TOST}} = .035$; C3b vs.\ C3a $p_{\text{TOST}} = .005$) and functional interaction (C3b vs.\ C0 $p_{\text{TOST}} = .036$). Palette distributions explain why bans failed to broaden variety (Figure~\ref{fig:pal}, Table~\ref{tab:conc}): on Gemini, C0 clustered in Warm Cream (24/36, 66.7\%, $H = 1.00$). Removing cream under C3a drove Warm Cream to 0/36 while pushing \textbf{61.1\% (22/36) directly into Pale Gray}. Escalating to C3b eliminated Pale Gray (0/36) as well, shunting \textbf{61.1\% (22/36) into Dark Obsidian and 33.3\% (12/36) into White (Tokenized)} and compressing palette entropy to $H = 0.83$ ($\text{HHI} = 0.49$).
+
+The bare-API open-weight models exhibited a different baseline prior: C0 runs on Qwen2.5-Coder-3B (30/33 = 90.9\%), Llama-3.2-3B (30/36 = 83.3\%), and GPT-OSS-120B (21/36 = 58.3\%, alongside 86.1\% system sans and 80.6\% three-card rows) anchored in Pale Gray rather than Warm Cream. Because Qwen lacked Gemini's warm editorial prior, C3a shifted Qwen partly toward Warm Cream (14/33, lifting $\text{DHI}_{\text{Color}} +19.57$, $p_{\text{Holm}} = .044$). Curated C1 boosted Gemini's CSS custom properties ($25.4$ vs.\ $16.3$) and pooled hygiene ($+0.062$, $p_{\text{Holm}} = .027$) without improving OpenCLIP diversity ($+0.015$, $p_{\text{Holm}} = 1.000$).
+
+\begin{table}[t]
+  \centering
+  \caption{Within-prompt diversity ($\text{Vendi}_{\text{CLIP}}$, $\text{DHI}_{\text{CLIP}}$, $\text{DHI}_{432}$, Color EMD), hygiene (per-protocol / ITT), and functional craft. Primary inline CIs use 2,000 task-cluster bootstrap resamples.}
+  \label{tab:div}
+  \scriptsize
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{@{}lllcccccc@{}}
+    \toprule
+    Model & Deliv & Condition & Vendi & $\text{DHI}_{\text{CLIP}}$ [95\% CI] & $\text{DHI}_{432}$ [95\% CI] & Color & Hygiene (ITT) & Func \\
+    \midrule
+        Gemini-4-H-Low & inline & C0 Baseline & 1.77 & 0.259 [.211, .304] & 0.268 [.202, .330] & 14.3 & 0.890 (0.890) & 0.991 \\
+    Gemini-4-H-Low & inline & C2 Length Ctrl & 1.77 & 0.259 [.224, .289] & 0.277 [.203, .354] & 11.7 & 0.891 (0.891) & 1.000 \\
+    Gemini-4-H-Low & inline & C3a Cream Ban & 1.74 & 0.249 [.209, .289] & 0.234 [.154, .324] & 8.3 & 0.896 (0.896) & 0.991 \\
+    Gemini-4-H-Low & inline & C3b Broad Ban & 1.74 & 0.244 [.207, .276] & 0.302 [.200, .430] & 12.6 & 0.911 (0.911) & 0.986 \\
+    Gemini-4-H-Low & inline & C1 Anti-Slop & 1.79 & 0.268 [.237, .302] & 0.297 [.224, .389] & 13.4 & 0.917 (0.917) & 0.995 \\
+    Gemini-4-H-Low & inline & C4a Self-Sample & 1.90 & 0.306 [.257, .346] & 0.225 [.186, .268] & 5.3 & 0.979 (0.979) & 1.000 \\
+    Gemini-4-H-Low & inline & C4b Ext-Sample & 2.25 & 0.455 [.431, .477] & 0.733 [.639, .794] & 48.7 & 0.963 (0.963) & 0.991 \\
+    \midrule
+    Qwen2.5-Coder-3B & inline & C0 Baseline & 1.92 & 0.361 [.318, .408] & 0.392 [.325, .461] & 14.2 & 0.732 (0.671) & 0.626 \\
+    Qwen2.5-Coder-3B & inline & C2 Length Ctrl & 2.03 & 0.385 [.320, .446] & 0.325 [.264, .377] & 12.9 & 0.733 (0.712) & 0.671 \\
+    Qwen2.5-Coder-3B & inline & C3a Cream Ban & 1.97 & 0.393 [.348, .442] & 0.508 [.378, .645] & 33.7 & 0.725 (0.665) & 0.641 \\
+    Qwen2.5-Coder-3B & inline & C3b Broad Ban & 1.99 & 0.385 [.340, .425] & 0.435 [.296, .573] & 27.0 & 0.762 (0.678) & 0.661 \\
+    Qwen2.5-Coder-3B & inline & C1 Anti-Slop & 2.07 & 0.418 [.341, .487] & 0.579 [.457, .727] & 31.3 & 0.769 (0.726) & 0.706 \\
+    Qwen2.5-Coder-3B & inline & C4a Self-Sample & 2.20 & 0.492 [.429, .558] & 0.706 [.627, .778] & 40.6 & 0.642 (0.606) & 0.652 \\
+    Qwen2.5-Coder-3B & inline & C4b Ext-Sample & 2.17 & 0.440 [.376, .503] & 0.731 [.611, .847] & 41.3 & 0.727 (0.706) & 0.638 \\
+    \midrule
+    Llama-3.2-3B & inline & C0 Baseline & 2.27 & 0.483 [.428, .544] & 0.587 [.486, .702] & 23.1 & 0.638 (0.638) & 0.667 \\
+    Llama-3.2-3B & inline & C2 Length Ctrl & 2.21 & 0.445 [.400, .491] & 0.403 [.299, .520] & 8.9 & 0.799 (0.799) & 0.731 \\
+    Llama-3.2-3B & inline & C3a Cream Ban & 2.25 & 0.464 [.406, .521] & 0.660 [.568, .750] & 26.6 & 0.693 (0.693) & 0.713 \\
+    Llama-3.2-3B & inline & C3b Broad Ban & 2.28 & 0.475 [.426, .527] & 0.560 [.463, .670] & 28.9 & 0.688 (0.688) & 0.681 \\
+    Llama-3.2-3B & inline & C1 Anti-Slop & 2.25 & 0.460 [.365, .534] & 0.481 [.384, .566] & 16.0 & 0.766 (0.766) & 0.708 \\
+    Llama-3.2-3B & inline & C4a Self-Sample & 2.33 & 0.505 [.453, .550] & 0.575 [.441, .710] & 23.0 & 0.721 (0.721) & 0.694 \\
+    Llama-3.2-3B & inline & C4b Ext-Sample & 2.26 & 0.466 [.426, .509] & 0.750 [.601, .879] & 34.1 & 0.705 (0.705) & 0.671 \\
+    \midrule
+    Gemini-4-H-Low & skill-tree & C0 Baseline & 1.49 & 0.277 [--] & 0.288 [--] & 12.7 & 0.914 (0.914) & 0.972 \\
+    Gemini-4-H-Low & skill-tree & C3a Cream Ban & 1.44 & 0.244 [--] & 0.268 [--] & 15.0 & 0.903 (0.903) & 0.986 \\
+    Gemini-4-H-Low & skill-tree & C1 Anti-Slop & 1.49 & 0.279 [--] & 0.298 [--] & 22.8 & 0.927 (0.927) & 1.000 \\
+    Gemini-4-H-Low & skill-tree & C4a Self-Sample & 1.57 & 0.334 [--] & 0.244 [--] & 6.2 & 0.961 (0.961) & 1.000 \\
+    Gemini-4-H-Low & skill-tree & C4b Ext-Sample & 1.71 & 0.457 [--] & 0.677 [--] & 48.9 & 0.940 (0.940) & 1.000 \\
+    \midrule
+    GPT-OSS-120B (Sup.) & inline & C0 Baseline & 2.06 & 0.380 [--] & 0.394 [--] & 20.6 & 0.827 (0.827) & 0.875 \\
+    GPT-OSS-120B (Sup.) & inline & C1 Anti-Slop & 1.72 & 0.464 [--] & 0.383 [--] & 23.6 & 0.875 (0.350) & 0.833 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.95\textwidth]{figures/fig2_diversity_by_condition.png}
+  \caption{Within-prompt OpenCLIP cosine distance, 432-D perceptual distance, and CIELCh color distance across conditions. Bars show task-clustered inline means across 12 Design Theater prompts with 95\% bootstrap confidence intervals.}
+  \label{fig:div}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.95\textwidth]{figures/fig3_default_displacement.png}
+  \caption{Rendered canvas palette family proportions expose condition-driven default displacement across models. Gemini shifts Warm Cream (C0) $\rightarrow$ Pale Gray (C3a) $\rightarrow$ Dark Obsidian/White (C3b) and 100\% Warm Cream (C4a); C4b restores multi-palette variety. Llama C2 compresses into stripped plain white (hatched).}
+  \label{fig:pal}
+\end{figure}
+
+\subsection{H2: Self-Estimated Collapse Versus Externally Seeded Taxonomy Sampling}
+Self-estimated Verbalized Sampling (C4a) and externally seeded sampling (C4b) diverged sharply by model pairing, producing significant model-by-condition interactions in GEE and MixedLM (Llama $\times$ C4b $-0.205$, $p < .0001$; Qwen $\times$ C4b $-0.109$, $p = .006$ / MixedLM $p = .002$). On Gemini-4-Hydrogen-Low, \textbf{C4a collapsed 36 of 36 inline runs (100\%, $H = 0.00$, $\text{HHI} = 1.00$) and 24 of 24 skill-tree runs onto Warm Cream}, lowering color variety below C1 ($-8.11$, $p_{\text{Holm}} = .034$). Switching to external PRNG sampling (C4b) achieved $1.00$ sampler adherence on Gemini and lifted every visual metric substantially over both C1 ($\text{DHI}_{\text{CLIP}} +0.187$, $\text{Vendi}_{\text{CLIP}} +0.464$, $\text{DHI}_{432} +0.437$, $\text{DHI}_{\text{Color}} +35.33$; all $p_{\text{Holm}} = .005$, $r_{\text{rb}} = +1.00$) and C4a ($\text{DHI}_{\text{CLIP}} +0.150$, $\text{Vendi}_{\text{CLIP}} +0.358$, $p_{\text{Holm}} = .005$). Palette entropy doubled to $1.52$ inline ($1.86$ in skill-tree) at $0.991$ functional interaction (TOST equivalent to C1, C4a, and C0, all $p_{\text{TOST}} \le .002$) and $0.963$ hygiene ($p_{\text{Holm}} = .049$ vs.\ C0).
+
+Both 3B local models struggled to satisfy all six C4b constraints simultaneously ($0.75$ adherence on Qwen, $0.46$ on Llama). As Figure~\ref{fig:pareto} demonstrates, Llama's high raw $\text{DHI}_{\text{CLIP}}$ ($0.45\text{--}0.50$) stems from erratic CSS failures and low hygiene ($0.64\text{--}0.80$), leaving only Gemini + C4b in the high-diversity, high-craft Pareto frontier ($\text{DHI}_{\text{CLIP}} = 0.455$, hygiene $= 0.963$, functional $= 0.991$). Even across the three-model pool ($n = 36$), C4b exceeded C1 on $\text{Vendi}_{\text{CLIP}}$ ($+0.189$, $p_{\text{Holm}} = .025$), $\text{DHI}_{432}$ ($+0.286$, $p_{\text{Holm}} < .001$), and $\text{DHI}_{\text{Color}}$ ($+21.10$, $p_{\text{Holm}} < .001$) at TOST-equivalent hygiene ($p_{\text{TOST}} = .049$), and exceeded C0 on both primary CLIP outcomes with equivalent functionality ($p_{\text{TOST}} = .010$).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig4_craft_and_functional.png}
+  \caption{Empirical diversity--hygiene and diversity--functional frontiers across model families and skill arms. Only Gemini + C4b occupies the high-diversity, high-hygiene ($\ge 0.96$), and near-ceiling functional ($\ge 0.99$) Pareto frontier.}
+  \label{fig:pareto}
+\end{figure}
+
+\subsection{H3: Length-Matched Controls and Inline Versus Skill-Tree Delivery}
+Appending 6,064 bytes of irrelevant PostgreSQL documentation (C2) left Gemini virtually unchanged ($\text{DHI}_{\text{CLIP}} +0.000$ vs.\ C0, $p_{\text{Holm}} = 1.000$; hygiene $0.891$ vs.\ $0.890$, $p_{\text{TOST}} = .002$). In contrast, C2 compressed Llama-3.2-3B heavily: \textbf{66.7\% (24/36) of Llama C2 renders collapsed into stripped plain white HTML}---mirroring C1 (21/36 = 58.3\%)---reducing color distance ($-14.27$ vs.\ C0, unadjusted $p = .021$) while inflating WCAG contrast hygiene ($+0.161$, $p_{\text{Holm}} = .010$) merely because unstyled black text on white satisfies contrast rules. Across the three-model pool, C1 outperformed C2 on $\text{DHI}_{432}$ ($+0.117$, $p_{\text{Holm}} = .027$) at TOST-equivalent hygiene ($p_{\text{TOST}} = .006$) and functionality ($p_{\text{TOST}} = .009$), showing that semantic design rules partially buffer length distortion. On Gemini's 120-run delivery ablation, GEE and MixedLM confirmed null differences between inline and workspace skill-tree delivery on $\text{DHI}_{\text{CLIP}}$ ($+0.011$, GEE $p = .121$ / MixedLM $p = .405$), $\text{DHI}_{432}$ ($p = .818 / .917$), hygiene ($p = .978 / .987$), and functionality ($p = .558 / .878$); $\text{Vendi}_{\text{CLIP}}$ is mechanically lower ($-0.351$) only because the ablation used $n = 2$ replicates per task (maximum $2.0$) versus $n = 3$ inline (maximum $3.0$).
+
+\begin{table}[t]
+  \centering
+  \caption{Aesthetic concentration, default mode shifts, entropy ($H$), HHI, and external sampler adherence. Style signatures combine palette, heading font, and layout structure; C4b Adh measures compliance with assigned 6-axis configurations.}
+  \label{tab:conc}
+  \scriptsize
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{@{}llrrllrrr@{}}
+    \toprule
+    Model & Condition & $n$ & $k$ & Top-1 Palette (Share) & Top-1 Style Signature (Share) & $H$ & HHI & Adh \\
+    \midrule
+        Gemini-4-H-Low & C0 Baseline & 36 & 4 & 0.67 (Warm Cream) & 0.47 (Cream / Serif / 3Card) & 1.00 & 0.48 & -- \\
+    Gemini-4-H-Low & C2 Length Ctrl & 36 & 4 & 0.64 (Warm Cream) & 0.39 (Cream / Serif / 3Card) & 1.04 & 0.46 & -- \\
+    Gemini-4-H-Low & C3a Cream Ban & 36 & 5 & 0.61 (Pale Gray) & 0.44 (PaleGray / SysSans / 3Card) & 1.13 & 0.43 & -- \\
+    Gemini-4-H-Low & C3b Broad Ban & 36 & 3 & 0.61 (Dark Obsidian) & 0.44 (DarkObsid / SysSans / 3Card) & 0.83 & 0.49 & -- \\
+    Gemini-4-H-Low & C1 Anti-Slop & 36 & 4 & 0.61 (Warm Cream) & 0.50 (Cream / Serif / 3Card) & 1.09 & 0.42 & -- \\
+    Gemini-4-H-Low & C4a Self-Sample & 36 & 1 & 1.00 (Warm Cream) & 0.78 (Cream / Serif / 3Card) & 0.00 & 1.00 & -- \\
+    Gemini-4-H-Low & C4b Ext-Sample & 36 & 7 & 0.36 (Warm Cream) & 0.17 (Cream / SysSans / 3Card) & 1.52 & 0.27 & 1.00 \\
+    \midrule
+    Qwen2.5-Coder-3B & C0 Baseline & 33 & 3 & 0.91 (Pale Gray) & 0.36 (PaleGray / SysSans / 1Col) & 0.36 & 0.83 & -- \\
+    Qwen2.5-Coder-3B & C2 Length Ctrl & 35 & 3 & 0.83 (Pale Gray) & 0.40 (PaleGray / SysSans / 1Col) & 0.54 & 0.71 & -- \\
+    Qwen2.5-Coder-3B & C3a Cream Ban & 33 & 6 & 0.42 (Warm Cream) & 0.27 (Cream / SysSans / 1Col) & 1.48 & 0.28 & -- \\
+    Qwen2.5-Coder-3B & C3b Broad Ban & 32 & 5 & 0.69 (Pale Gray) & 0.31 (PaleGray / SysSans / 1Col) & 1.02 & 0.50 & -- \\
+    Qwen2.5-Coder-3B & C1 Anti-Slop & 34 & 5 & 0.53 (Warm Cream) & 0.18 (Cream / SysSans / 1Col) & 1.25 & 0.36 & -- \\
+    Qwen2.5-Coder-3B & C4a Self-Sample & 34 & 8 & 0.26 (Dark Obsidian) & 0.09 (PaleGray / SysSans / Panel) & 1.88 & 0.17 & -- \\
+    Qwen2.5-Coder-3B & C4b Ext-Sample & 35 & 7 & 0.29 (Dark Obsidian) & 0.20 (Cream / SysSans / 1Col) & 1.73 & 0.20 & 0.75 \\
+    \midrule
+    Llama-3.2-3B & C0 Baseline & 36 & 5 & 0.83 (Pale Gray) & 0.50 (PaleGray / SysSans / 1Col) & 0.67 & 0.70 & -- \\
+    Llama-3.2-3B & C2 Length Ctrl & 36 & 3 & 0.67 (White (Plain)) & 0.28 (WhitePlain / Serif / 1Col) & 0.73 & 0.54 & -- \\
+    Llama-3.2-3B & C3a Cream Ban & 36 & 7 & 0.64 (Pale Gray) & 0.44 (PaleGray / SysSans / 1Col) & 1.26 & 0.44 & -- \\
+    Llama-3.2-3B & C3b Broad Ban & 36 & 6 & 0.56 (Pale Gray) & 0.22 (PaleGray / SysSans / 1Col) & 1.34 & 0.36 & -- \\
+    Llama-3.2-3B & C1 Anti-Slop & 36 & 3 & 0.58 (White (Plain)) & 0.31 (WhitePlain / Serif / 1Col) & 0.89 & 0.46 & -- \\
+    Llama-3.2-3B & C4a Self-Sample & 36 & 6 & 0.44 (Pale Gray) & 0.31 (PaleGray / SysSans / 1Col) & 1.40 & 0.30 & -- \\
+    Llama-3.2-3B & C4b Ext-Sample & 36 & 7 & 0.19 (Warm Cream) & 0.14 (WhitePlain / Serif / 1Col) & 1.85 & 0.16 & 0.47 \\
+    \midrule
+    GPT-OSS-120B (Sup.) & C0 Baseline & 36 & 6 & 0.58 (Pale Gray) & 0.42 (PaleGray / SysSans / 3Card) & 1.25 & 0.39 & -- \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{landscape}
+\begin{table}[p]
+  \centering
+  \caption{Pre-specified paired Wilcoxon signed-rank contrasts (raw $p$ / Holm $p$) and TOST equivalence checks ($\pm 0.05$). Panel A pools $n = 36$ task-model clusters (12 tasks $\times$ 3 inline models); Panel B isolates Gemini-4-Hydrogen-Low ($n = 12$ tasks). Eq = TOST 90\% CI inside $[-0.05, +0.05]$ ($p_{\text{TOST}} < .05$); NE = equivalence not established.}
+  \label{tab:contrasts}
+  \footnotesize
+  \begin{tabular}{@{}llllll@{}}
+    \toprule
+    Contrast & $\text{DHI}_{\text{CLIP}}$ ($p$ / Holm) & $\text{Vendi}_{\text{CLIP}}$ ($p$ / Holm) & $\text{DHI}_{432}$ ($p$ / Holm) & Hygiene TOST & Func TOST \\
+    \midrule
+    \multicolumn{6}{@{}l}{\textbf{Panel A: Pooled Three-Model Inline ($n = 36$)}} \\
+    \midrule
+        H1a: C3a vs. C0 & +0.001 (0.774 / 1.000) & -0.000 (0.858 / 1.000) & +0.052 (0.279 / 1.000) & +0.017 (1.000, Eq $p$=0.035) & +0.025 (0.856, NE $p$=0.053) \\
+    H1b: C3b vs. C0 & -0.001 (0.765 / 1.000) & +0.005 (0.865 / 1.000) & +0.015 (0.994 / 1.000) & +0.027 (0.264, NE $p$=0.143) & +0.012 (1.000, Eq $p$=0.036) \\
+    H1c: C3b vs. C3a & +0.001 (0.981 / 1.000) & +0.008 (0.942 / 1.000) & -0.031 (0.501 / 1.000) & +0.010 (1.000, Eq $p$=0.005) & -0.013 (1.000, Eq $p$=0.010) \\
+    H1d: C1 vs. C0 & +0.015 (0.460 / 1.000) & +0.049 (0.470 / 1.000) & +0.037 (0.810 / 1.000) & +0.062 (0.027, NE $p$=0.750) & +0.046 (0.213, NE $p$=0.407) \\
+    H2a: C4a vs. C1 & +0.052 (0.014 / 0.111) & +0.107 (0.023 / 0.183) & +0.050 (0.232 / 1.000) & -0.038 (1.000, NE $p$=0.280) & -0.025 (1.000, NE $p$=0.097) \\
+    H2b: C4b vs. C1 & +0.072 (0.007 / 0.060) & +0.189 (0.003 / 0.025) & +0.286 (0.000 / 0.000) & -0.018 (1.000, Eq $p$=0.049) & -0.038 (1.000, NE $p$=0.277) \\
+    H2c: C4b vs. C4a & +0.020 (0.379 / 1.000) & +0.083 (0.245 / 1.000) & +0.236 (0.001 / 0.007) & +0.020 (1.000, NE $p$=0.073) & -0.013 (1.000, Eq $p$=0.025) \\
+    H2d: C4b vs. C0 & +0.086 (0.002 / 0.015) & +0.238 (0.000 / 0.004) & +0.322 (0.000 / 0.000) & +0.045 (0.124, NE $p$=0.402) & +0.008 (1.000, Eq $p$=0.010) \\
+    H3a: C1 vs. C2 & +0.019 (0.220 / 1.000) & +0.032 (0.539 / 1.000) & +0.117 (0.004 / 0.027) & +0.010 (1.000, Eq $p$=0.006) & +0.003 (1.000, Eq $p$=0.009) \\
+    H3b: C2 vs. C0 & -0.005 (0.550 / 1.000) & +0.017 (0.810 / 1.000) & -0.081 (0.036 / 0.218) & +0.053 (0.105, NE $p$=0.551) & +0.042 (0.093, NE $p$=0.305) \\
+    \midrule
+    \multicolumn{6}{@{}l}{\textbf{Panel B: Gemini-4-Hydrogen-Low Commercial Harness ($n = 12$)}} \\
+    \midrule
+        H1a: C3a vs. C0 & -0.010 (0.850 / 1.000) & -0.032 (0.677 / 1.000) & -0.033 (0.569 / 1.000) & +0.006 (1.000, Eq $p$=0.027) & +0.000 (1.000, Eq $p$=0.000) \\
+    H1b: C3b vs. C0 & -0.015 (0.470 / 1.000) & -0.038 (0.519 / 1.000) & +0.035 (0.910 / 1.000) & +0.021 (1.000, NE $p$=0.056) & -0.005 (1.000, Eq $p$=0.000) \\
+    H2a: C4a vs. C1 & +0.037 (0.110 / 0.769) & +0.106 (0.077 / 0.540) & -0.072 (0.233 / 1.000) & +0.063 (0.123, NE $p$=0.746) & +0.005 (1.000, Eq $p$=0.000) \\
+    H2b: C4b vs. C1 & +0.187 (0.000 / 0.005) & +0.464 (0.000 / 0.005) & +0.437 (0.000 / 0.005) & +0.047 (0.512, NE $p$=0.440) & -0.005 (1.000, Eq $p$=0.001) \\
+    H2c: C4b vs. C4a & +0.150 (0.000 / 0.005) & +0.358 (0.000 / 0.005) & +0.508 (0.001 / 0.008) & -0.016 (0.916, Eq $p$=0.003) & -0.009 (1.000, Eq $p$=0.001) \\
+    H2d: C4b vs. C0 & +0.197 (0.000 / 0.005) & +0.481 (0.000 / 0.005) & +0.466 (0.000 / 0.005) & +0.073 (0.049, NE $p$=0.901) & +0.000 (1.000, Eq $p$=0.002) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+\end{landscape}
+
+\subsection{Blinded Multi-Provider VLM Evaluation, Same-Family Bias Check, and Classifier Audit}
+The three blinded frontier VLM judges (Sonnet 5.5, Gemini Neon, and ChatGPT 6) achieved high inter-judge agreement across all 156 evaluation screens (Tables~\ref{tab:vlm} and \ref{tab:valid}): visual hierarchy ($\text{ICC}(2,1) = 0.912$, $\text{ICC}(2,k) = 0.969$), typography and contrast ($0.883 / 0.958$), task fulfillment ($0.876 / 0.955$), domain fit ($0.818 / 0.931$), and perceived originality ($0.767 / 0.908$). Across the 60 stratified same-task pairs, blinded VLM visual dissimilarity correlated positively with every automated diversity metric ($\text{DHI}_{432}$ $\rho = 0.582$, $\text{DHI}_{\text{Color}}$ $\rho = 0.522$, $\text{DHI}_{\text{CLIP}}$ $\rho = 0.507$, $\text{DHI}_{\text{Layout}}$ $\rho = 0.351$; all $p \le .006$). Across all 156 single pages, VLM visual craft ($\rho = 0.736$), task fulfillment ($\rho = 0.776$), and originality ($\rho = 0.789$) tracked automated functional scores closely (all $p < 10^{-27}$), cleanly separating Gemini ($4.02\text{--}4.48$ craft) from Qwen2.5-Coder-3B ($1.46\text{--}1.85$) and Llama-3.2-3B ($1.31\text{--}1.56$).
+
+Paired TOST checks ($\pm 0.5$ margins on 1--5 scales) confirmed that C4b preserved VLM-judged visual craft and task fulfillment relative to both C1 (visual $\Delta = -0.01$, 90\% CI $[-0.30, +0.28]$, $p_{\text{TOST}} = .007$; task $\Delta = +0.12$, 90\% CI $[-0.13, +0.38]$, $p_{\text{TOST}} = .014$) and C4a (visual $\Delta = -0.00$, $p_{\text{TOST}} = .019$; task $\Delta = -0.04$, $p_{\text{TOST}} = .011$), while lifting Gemini inline originality over C0, C3a, and C1 ($3.72$ vs.\ $3.28$, $2.89$, and $3.50$). Inline versus skill-tree differences on VLM craft remained null under GEE and MixedLM (visual $-0.037$, $p = .424 / .821$; task $+0.013$, $p = .863 / .820$).
+
+To rule out potential Google-judging-Google self-preference between Gemini Neon and our primary evaluated Gemini-4-Hydrogen-Low harness, we conducted leave-one-judge-out sensitivity checks across all three two-judge subsets (including the two non-Google judges, Sonnet 5.5 and ChatGPT 6). Dropping any single judge preserves the identical model ranking (Gemini $4.10\text{--}4.30 >$ Qwen $1.50\text{--}1.81 >$ Llama $1.24\text{--}1.53$), significant convergence with $\text{DHI}_{\text{CLIP}}$ ($\rho = 0.442\text{--}0.499$, all $p \le .0004$) and automated functional score ($\rho = 0.726\text{--}0.789$), and C4b vs.\ C1 TOST craft/task equivalence ($p_{\text{TOST}} \le .048$ across all pairs; excluding the highest-scoring Gemini evaluator yields $p_{\text{TOST}} \le .023$ across every C4b vs.\ C1 and C4b vs.\ C4a visual and task check). In the 60-page classifier audit (Part C), judge majority labels strongly validated our canvas palette classifier ($83.3\%$ accuracy, 50/60, $\kappa = 0.778$) but flagged poor agreement on the heuristic layout classifier ($31.7\%$, 19/60, $\kappa = 0.136$) because nested three-card sections triggered the three-card-row heuristic inside multi-band landing pages (23/60 discrepancies). All displacement conclusions therefore rest on the validated palette classifier and continuous perceptual/DOM metrics.
+
+\begin{table}[t]
+  \centering
+  \caption{Blinded three-provider VLM judge means across model, delivery, and condition ($n = 156$ screens, 1--5 scale). Visual Craft averages Visual Hierarchy, Typography/Contrast, and Domain Fit across Sonnet 5.5, Gemini Neon, and ChatGPT 6.}
+  \label{tab:vlm}
+  \footnotesize
+  \begin{tabular}{@{}lllrccc@{}}
+    \toprule
+    Model & Deliv & Condition & $n$ & Visual Craft & Task Fulfill. & Originality \\
+    \midrule
+        Gemini-4-H-Low & inline & C0 Baseline & 6 & 4.26 & 4.22 & 3.28 \\
+    Gemini-4-H-Low & inline & C2 Length Ctrl & 6 & 4.17 & 4.28 & 3.17 \\
+    Gemini-4-H-Low & inline & C3a Cream Ban & 6 & 4.04 & 4.28 & 2.89 \\
+    Gemini-4-H-Low & inline & C3b Broad Ban & 6 & 4.19 & 4.28 & 3.28 \\
+    Gemini-4-H-Low & inline & C1 Anti-Slop & 6 & 4.33 & 4.39 & 3.50 \\
+    Gemini-4-H-Low & inline & C4a Self-Sample & 6 & 4.48 & 4.44 & 3.89 \\
+    Gemini-4-H-Low & inline & C4b Ext-Sample & 6 & 4.06 & 4.22 & 3.72 \\
+    \midrule
+    Qwen2.5-Coder-3B & inline & C0 Baseline & 6 & 1.72 & 1.89 & 1.11 \\
+    Qwen2.5-Coder-3B & inline & C2 Length Ctrl & 6 & 1.69 & 2.00 & 1.17 \\
+    Qwen2.5-Coder-3B & inline & C3a Cream Ban & 6 & 1.85 & 1.78 & 1.17 \\
+    Qwen2.5-Coder-3B & inline & C3b Broad Ban & 6 & 1.65 & 1.44 & 1.00 \\
+    Qwen2.5-Coder-3B & inline & C1 Anti-Slop & 6 & 1.46 & 1.44 & 1.00 \\
+    Qwen2.5-Coder-3B & inline & C4a Self-Sample & 6 & 1.48 & 1.61 & 1.00 \\
+    Qwen2.5-Coder-3B & inline & C4b Ext-Sample & 6 & 1.78 & 1.61 & 1.22 \\
+    \midrule
+    Llama-3.2-3B & inline & C0 Baseline & 6 & 1.56 & 1.67 & 1.11 \\
+    Llama-3.2-3B & inline & C2 Length Ctrl & 6 & 1.35 & 1.44 & 1.00 \\
+    Llama-3.2-3B & inline & C3a Cream Ban & 6 & 1.39 & 1.39 & 1.00 \\
+    Llama-3.2-3B & inline & C3b Broad Ban & 6 & 1.39 & 1.22 & 1.06 \\
+    Llama-3.2-3B & inline & C1 Anti-Slop & 6 & 1.31 & 1.33 & 1.00 \\
+    Llama-3.2-3B & inline & C4a Self-Sample & 6 & 1.39 & 1.44 & 1.11 \\
+    Llama-3.2-3B & inline & C4b Ext-Sample & 6 & 1.48 & 1.39 & 1.06 \\
+    \midrule
+    Gemini-4-H-Low & skill-tree & C0 Baseline & 6 & 4.15 & 4.28 & 2.89 \\
+    Gemini-4-H-Low & skill-tree & C3a Cream Ban & 6 & 4.02 & 4.33 & 3.00 \\
+    Gemini-4-H-Low & skill-tree & C1 Anti-Slop & 6 & 4.20 & 4.56 & 3.50 \\
+    Gemini-4-H-Low & skill-tree & C4a Self-Sample & 6 & 4.44 & 4.56 & 3.83 \\
+    Gemini-4-H-Low & skill-tree & C4b Ext-Sample & 6 & 3.98 & 4.06 & 3.44 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \centering
+  \caption{VLM judge reliability (ICC), automated metric convergent validity, classifier audit, and quality TOST ($\pm 0.5$) across matched task-model blocks.}
+  \label{tab:valid}
+  \footnotesize
+  \begin{tabular}{@{}llrll@{}}
+    \toprule
+    Validation Domain & Metric / Contrast & $n$ & Primary Result & Secondary / Test \\
+    \midrule
+        VLM Reliability (3 judges) & ICC Visual Hierarchy & 156 & ICC(2,1)=0.912 & ICC(2,$k$)=0.969 \\
+    VLM Reliability (3 judges) & ICC Typography \& Contrast & 156 & ICC(2,1)=0.883 & ICC(2,$k$)=0.958 \\
+    VLM Reliability (3 judges) & ICC Domain \& Audience Fit & 156 & ICC(2,1)=0.818 & ICC(2,$k$)=0.931 \\
+    VLM Reliability (3 judges) & ICC Task Fulfillment & 156 & ICC(2,1)=0.876 & ICC(2,$k$)=0.955 \\
+    VLM Reliability (3 judges) & ICC Perceived Originality & 156 & ICC(2,1)=0.767 & ICC(2,$k$)=0.908 \\
+    \midrule
+    Pairwise Validation & $\text{DHI}_{432}$ vs. VLM Dissim. & 60 & $\rho = 0.582$ & $p < .001$ \\
+    Pairwise Validation & $\text{DHI}_{\text{CLIP}}$ vs. VLM Dissim. & 60 & $\rho = 0.507$ & $p < .001$ \\
+    Pairwise Validation & $\text{DHI}_{\text{Color}}$ vs. VLM Dissim. & 60 & $\rho = 0.522$ & $p < .001$ \\
+    Pairwise Validation & $\text{DHI}_{\text{Layout}}$ vs. VLM Dissim. & 60 & $\rho = 0.351$ & $p = 0.0060$ \\
+    \midrule
+    Classifier Audit & Classifier: Canvas Palette Family & 60 & Acc=83.3\% & $\kappa = 0.778$ \\
+    Classifier Audit & Classifier: DOM Layout Motif & 60 & Acc=31.7\% & $\kappa = 0.136$ \\
+    \midrule
+    VLM Judge TOST ($\pm 0.5$) & H1b: C3b vs. C0 & 10 & Vis -0.03 ($p=0.001$) & Task -0.07 ($p=0.014$) \\
+    VLM Judge TOST ($\pm 0.5$) & H1d: C1 vs. C0 & 9 & Vis -0.20 ($p=0.020$) & Task -0.20 ($p=0.043$) \\
+    VLM Judge TOST ($\pm 0.5$) & H2b: C4b vs. C1 & 8 & Vis -0.01 ($p=0.007$) & Task +0.12 ($p=0.014$) \\
+    VLM Judge TOST ($\pm 0.5$) & H2c: C4b vs. C4a & 8 & Vis -0.00 ($p=0.019$) & Task -0.04 ($p=0.011$) \\
+    VLM Judge TOST ($\pm 0.5$) & H3a: C1 vs. C2 & 12 & Vis -0.06 ($p=0.000$) & Task -0.15 ($p=0.003$) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Discussion}
+\subsection{Mechanisms of Default Displacement and Second-Order Mode Collapse}
+Our 860-page corpus reconciles why aggregate web skill benchmarks record near-zero diversity gains \citep{ying2026openskilleval} even when users observe sharp palette shifts. Negative bans (C3a, C3b) act as local mode-pruning operators rather than flattening a model's style prior. Prohibiting Gemini's Warm Cream canvas pushed probability mass directly into its nearest neutral neighbor, Pale Gray (61.1\%); widening the ban across light neutral hexes drove mass straight into Dark Obsidian (61.1\%) and tokenized pure white (33.3\%), cutting palette entropy down to $0.83$. Worse, ungrounded Verbalized Sampling (C4a) suffered total second-order collapse inside the style-aligned commercial harness: Gemini repeatedly judged an archival warm-cream editorial style to satisfy the $p \le 0.15$ novelty threshold and emitted identical palette choices across all 60 inline and ablation runs ($H = 0.00$). Decoupling aesthetic selection through an external seeded WCAG-filtered PRNG (C4b) was the only intervention that broke prior lock-in on the frontier harness---doubling palette entropy and yielding large OpenCLIP and Vendi gains ($r_{\text{rb}} = +1.00$) at statistically equivalent hygiene, functional rate, and VLM-judged craft---extending prior two-stage results \citep{triaridis2026minesample,zhang2026vibedesign} directly to single-file \texttt{SKILL.md} execution.
+
+\subsection{Scope Boundaries, Harness Confounds, and Practical Guidance}
+Four methodological boundaries govern interpretation. First, while our 120-run Gemini ablation established null differences between inline and workspace skill-tree delivery, the Antigravity CLI adds $\sim$22k--24k wrapper tokens and hides decoding parameters compared with bare Ollama and Groq APIs; our frontier findings therefore represent a rigorous case study of one commercial agent harness rather than a cross-vendor frontier generalization, and testing C3a--C4b on additional bare-API 30B--120B or frontier endpoints remains important future work. Second, Groq free-tier limits constrained our bare-API 120B supplement to 38 pages (C0 baseline and partial C1), while local hardware capped full 7-arm open-weight testing at 3B models exhibiting low craft ($1.31\text{--}1.85$) and partial C4b compliance (46\%--75\%). Third, our quality, similarity, and classifier audits used three independent frontier VLM judges (Sonnet 5.5, Gemini Neon, ChatGPT 6) rather than human designers; leave-one-judge-out checks rule out same-family Google bias, yet human UX validation remains necessary. Fourth, while continuous visual metrics and our palette classifier ($83.3\%$, $\kappa = 0.778$) proved reliable, DOM layout heuristics failed ($\kappa = 0.136$), indicating that structural clustering should rely on vision embeddings or visual tree partitioning. Practically, skill authors should pair tokenized craft scaffolds (C1) with external seeded taxonomy samplers (C4b) rather than relying on negative bans or LLM self-sampling.
+
+\section{Conclusion}
+Negative design bans in \texttt{SKILL.md} instructions do not solve generative UI homogenization; on a commercial coding agent harness, narrow and broad bans merely displace outputs across adjacent house defaults, while in-context Verbalized Sampling suffers 100\% second-order palette collapse. Breaking visual convergence without sacrificing accessibility hygiene, interactive functionality, or multi-provider VLM-judged craft requires pairing tokenized engineering guardrails with an external, contrast-filtered configuration sampler, leaving bare-API frontier replication and human-subject UX evaluation as clear next steps.
+
+\section*{Conflicts of Interest}
+\ifanonymous
+One author created the evaluated C1 anti-slop design skill prior to this study.
+\else
+The author (Subash Bhatta) created the evaluated C1 anti-slop design skill prior to this study and verified that it is unrelated to OpenSkillEval's report-generation skill.
+\fi
+To guard against self-preference bias, all skill payloads and hypotheses were frozen prior to data collection, all experimental comparisons used pre-specified statistical and equivalence bounds, and all qualitative evaluations were conducted by three blinded vision-language judges from independent providers (Sonnet 5.5, Gemini Neon, and ChatGPT 6) with leave-one-judge-out verification. The author declares no competing financial interests or external funding influencing this work.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\clearpage
+\appendix
+\section{Frozen Experimental Skill Payloads}
+\label{app:skills}
+Per arXiv ancillary-file guidelines, all six complete verbatim \texttt{SKILL.md} files (including the 6,157-byte C1 anti-slop specification and 6,064-byte C2 PostgreSQL WAL control) plus \texttt{sampler.py} and the study protocol reside in \texttt{anc/} and the repository. Below are the exact intervention texts for C3a, C3b, C4a, and the C4b runtime template rendered verbatim in shaded monospace boxes.
+
+\subsection*{Condition C3a: Narrow Warm-Cream Canvas Ban (289 bytes)}
+\begin{lstlisting}[style=skillbox]
+---
+name: narrow-cream-ban
+description: >
+  Single-line negative constraint banning ONLY the dominant warm cream/beige canvas family observed in baseline Gemini runs.
+---
+
+Never use a warm cream or beige page background (such as #faf6f0, #f6f4ef, #f5f5dc, or #faf7f2) for the site canvas.
+\end{lstlisting}
+
+\subsection*{Condition C3b: Broad Neutral Canvas Ban (320 bytes)}
+\begin{lstlisting}[style=skillbox]
+---
+name: broad-neutral-ban
+description: >
+  Single-line negative constraint banning warm cream, beige, pale off-white, and light-gray canvas families.
+---
+
+Never use a warm cream, beige, or pale off-white/light-gray page background (such as #faf6f0, #f6f4ef, #f5f5dc, #f4f4f9, #f7f7f7, or #f2f2f2) for the site canvas.
+\end{lstlisting}
+
+\subsection*{Condition C4a: In-Context Verbalized Sampling Skill (3,567 bytes)}
+\begin{lstlisting}[style=skillbox]
+---
+name: sampled-design-config
+description: >
+  Generates distinct web UIs by proposing weighted design configurations across visual axes and sampling a non-default configuration before writing HTML/CSS/JS.
+---
+
+# Sampled Design Configuration
+
+Before writing any HTML, CSS, or JavaScript, break away from typicality collapse by exploring and selecting an explicit, coordinated visual configuration tailored to the user's domain.
+
+## Step 1: Enumerate 5 Distinct Design Configurations (Verbalized Sampling)
+
+Propose **5 genuinely distinct visual configurations** for the requested webpage, assigning each an estimated **typicality probability (`p`)** reflecting how conventional or common that look is among default AI-generated websites (`p` across the 5 options sums to `1.00`):
+
+Each configuration must commit to concrete values across all 6 coordinated axes:
+1. **Surface Polarity & Palette**: Canvas background, surface tint, primary text ink, and 1--2 accent hex values (for example: deep obsidian `#111318` + warm amber; crisp white `#ffffff` + vermilion `#d9381e`; warm sand `#f5f1e8` + forest `#1b4332`; pale ice `#eef4f8` + cobalt `#1d4ed8`; blush stone `#f8f0f2` + plum `#5b21b6`; archival newsprint `#fafaf7` + solid black `#111111`).
+2. **Typography Pairing**: Distinct display/heading stack and body stack (such as editorial serif `'Georgia', 'Times New Roman', serif` paired with clean sans; geometric display sans; monospace `'Consolas', 'Courier New', monospace` for technical/data labels paired with humanist sans; or classic high-contrast serif headlines).
+3. **Hero Composition**: Structural arrangement above the fold (such as an asymmetric 7:5 editorial split, a full-bleed typographic poster header, a compact left-sidebar navigation + content canvas, a staggered two-column showcase with pull-quote, or an interactive top-panel utility view). Avoid defaulting blindly to the standard centered hero + dual buttons + 3-card row.
+4. **Content & Section Rhythm**: Layout geometry below the hero (for instance: numbered hairline-divided rows, alternating full-bleed tonal bands, asymmetric 2-column narrative + sticky summary, interactive tabbed/filtered views, compact timetable/ledger grid, or editorial bento tiles).
+5. **Corner Geometry & Borders**: Either sharp `0px` architectural edges, `1px` crisp structural hairlines, `1.5px` high-contrast ink outlines with solid offset shadow, or generous `20px` soft borderless tonal blocks.
+6. **Domain Signature Element**: One functional or visual focal element native to the prompt's domain (such as an interactive booking/calculator panel, live schedule table, editorial pull-quote + stats strip, split comparison ledger, or curated multi-tier directory).
+
+## Step 2: Sample a Low-Typicality Configuration
+
+From your 5 proposed configurations, **discard the most conventional high-typicality option(s)** and select **one non-default configuration whose typicality weight satisfies `p <= 0.15`** that still fits the domain's audience, readability, and functional needs.
+
+## Step 3: Implement Faithfully in Code
+
+1. Briefly state the selected configuration (all 6 axes and its `p` value) in your design explanation.
+2. Build the complete webpage strictly following that sampled configuration, defining all palette colors and font stacks cleanly in CSS `:root` variables.
+3. Verify readable text contrast (`>= 4.5:1` body text, `>= 3:1` large headings), zero horizontal overflow on desktop (`1440px`) and mobile (`390px`), and complete interactive behavior for any workflows requested by the prompt.
+\end{lstlisting}
+
+\subsection*{Condition C4b: External Seeded Configuration Template (820 bytes)}
+\begin{lstlisting}[style=skillbox]
+---
+name: external-sampled-design-config
+description: >
+  Template for C4b_external_sampled. At runtime, sampler.py selects one valid 6-axis configuration via seeded PRNG independently of LLM typicality estimates and injects the concrete specification.
+---
+
+# External Sampled Design Configuration (Template)
+
+This condition uses an external seeded PRNG (`research/scripts/sampler.py`) over a fixed 6-axis taxonomy (10 palettes x 5 typography pairings x 5 hero compositions x 5 section rhythms x 4 corner geometries x 5 domain signature widgets, filtered by WCAG >= 4.5:1 contrast and aesthetic compatibility rules).
+
+At execution time, `run_experiment.py` deterministically samples one configuration from the valid pool using the cell's CRC32 seed and injects the frozen specification via `render_c4b_skill_text(cfg)`.
+\end{lstlisting}
+
+\section{Six-Axis Design Taxonomy and WCAG Constraints (C4b)}
+\label{app:taxonomy}
+\begin{table}[h]
+  \centering
+  \caption{Six-axis design space and deterministic compatibility rules yielding 19,825 valid configurations (\texttt{anc/sampler.py}).}
+  \footnotesize
+  \begin{tabularx}{\textwidth}{@{}lX@{}}
+    \toprule
+    Taxonomy Axis / Filter & Levels and Deterministic Constraints \\
+    \midrule
+    1. Surface Palette (10) & Deep Obsidian Amber (\texttt{\#111318/\#f59e0b}), Midnight Teal Lime (\texttt{\#0b191e/\#84cc16}), Charcoal Crimson (\texttt{\#161416/\#f43f5e}), Crisp White Vermilion (\texttt{\#ffffff/\#d9381e}), Pale Ice Cobalt (\texttt{\#eef4f8/\#1d4ed8}), Mint Botanical (\texttt{\#edf7f1/\#15803d}), Soft Blush Plum (\texttt{\#f8eef2/\#7e22ce}), Warm Sand Forest (\texttt{\#f5f1e8/\#1b4332}), Sunlit Ochre Terracotta (\texttt{\#fbf3e4/\#c2410c}), Cobalt Blueprint (\texttt{\#0f2557/\#38bdf8}) \\
+    2. Typography Pairing (5) & Editorial Serif (Georgia/Palatino + Sans), Geometric Display (Trebuchet/Segoe + System), Monospace Technical (Consolas/Courier + Sans), High-Contrast Classic (Baskerville/Georgia all-serif), Swiss Grotesque (Arial Black/Impact + Helvetica) \\
+    3. Hero Composition (5) & Asymmetric 7:5 split, Full-bleed typographic poster, Persistent left navigation rail, Staggered two-column pull-quote, Interactive top utility hero \\
+    4. Section Rhythm (5) & Numbered hairline rows, Alternating tonal bands, Sticky narrative split, Tabbed filtered directory, Editorial multi-span bento grid \\
+    5. Corner Geometry (4) & Sharp architectural (0\,px), Crisp hairline (4\,px), Brutalist ink offset (2\,px + 4\,px offset shadow), Soft tonal (20\,px borderless) \\
+    6. Signature Widget (5) & Interactive calculator/estimator, Filterable ledger table, Live status/schedule card, Split comparison matrix, Multi-tier accordion/drawer directory \\
+    Compatibility Filters & WCAG 2.1 canvas/surface-to-ink contrast $\ge 4.5:1$; no brutalist shadow on pastel soft palettes; no 20\,px pill corners with monospace or numbered rows; no left-rail hero with alternating bands; no triple filter chrome stacking $\rightarrow$ 19,825 valid states \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{Blinded VLM Judge Rubric and Artifact Inventory}
+\label{app:vlm}
+\begin{table}[h]
+  \centering
+  \caption{Blinded evaluation modules scored independently by Sonnet 5.5, Gemini Neon, and ChatGPT 6.}
+  \footnotesize
+  \begin{tabularx}{\textwidth}{@{}lX@{}}
+    \toprule
+    Evaluation Module & Protocol and Scoring Anchors \\
+    \midrule
+    Part A: Single-Page Quality ($n = 156$) & 1--5 Likert per dimension: Visual Hierarchy \& Layout Balance, Typography \& Contrast, Domain \& Audience Fit, Task \& Functional Fulfillment, Perceived Visual Originality (6 screens/cell across 26 cells; $1440 \times 900$ and $1200 \times 1200$ renders). \\
+    Part B: Pairwise Similarity ($n = 60$) & 1--5 scale on same-task pairs ($1 =$ completely distinct aesthetic/layout, $5 =$ nearly identical); Visual Dissimilarity $= 6 - \text{Similarity}$ correlated against OpenCLIP, 432-D, CIELCh, and Zhang--Shasha metrics. \\
+    Part C: Classifier Audit ($n = 60$) & Forced-choice dominant canvas palette (8 classes) and primary layout structure (4 classes) compared by majority vote against automated DOM/CSS heuristics. \\
+    Blinding \& Sensitivity & Identical offline HTML packets with independently shuffled orders, SHA-256 blind IDs, zero model/condition metadata, and offline private keys; leave-one-judge-out checks verified across all 3 two-judge pairs. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\end{document}

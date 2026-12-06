@@ -1,0 +1,159 @@
+{
+  "layout_mode": "arxiv_single",
+  "is_supplementary": true,
+  "title": "Supplementary Material: Default Displacement and Sampling Control Under Agent Design Skills",
+  "title_page_lines": [
+    "Subash Bhatta \u2014 Independent Researcher",
+    "Code and data: https://github.com/bhattasubash/research-paper | December 6, 2026"
+  ],
+  "body": [
+    {
+      "type": "h2",
+      "text": "Section S1: Frozen Experimental Condition Payloads (Verbatim)"
+    },
+    {
+      "type": "p",
+      "first_indent": 0.0,
+      "line_spacing": 1.15,
+      "font_size": 10.5,
+      "text": "All instruction arms were frozen prior to experiment execution: C1 (6,157 bytes, SHA-256 prefix `3d8618b3707d`), C2 (6,064 bytes, `b7d3c2049520`), C3a (289 bytes, `b087f133b8f9`), C3b (320 bytes, `f8c06946f117`), C4a (3,567 bytes, `1ae0e9fb87c0`), and the C4b runtime template (820 bytes, `7d82e678cb80`)."
+    },
+    {
+      "type": "h3",
+      "text": "Condition C1: Curated Anti-Slop Design Skill (6,157 bytes)"
+    },
+    {
+      "type": "code_box",
+      "text": "---\nname: anti-slop-design\ndescription: >\n  Audits/eliminates AI design slop, enforces token discipline, and art-directs domain-matched UI from the design database.\n  Trigger phrases: \"anti-slop\", \"design review\", \"audit design\", \"fix ai slop\", \"make it look human\", \"design tokens\", \"ui polish\", \"build landing page\", \"premium ui\".\n  Direct invocation: /anti-slop-design, /anti-slop-design lite, /anti-slop-design full.\n  Do NOT trigger on: backend APIs, database models, CLI tools, or non-visual application logic.\n---\n\n# Anti-Slop Design\n\n## Purpose\nEliminate generic AI visual tells and build world-class, art-directed interfaces anchored in custom graphic assets, tonal surfaces, vibe-matched typography, and disciplined `:root` tokens rather than plain text-and-card stacks.\n\n## Modes\n- **Lite**: For fast models. Scans single views with `lint-design.mjs` and checks token discipline. Max 3 files per step.\n- **Standard** (default): Scan with `lint-design.mjs` + `audit-browser.mjs`, route direction via `database/INDEX.md`, enforce scope, verify.\n- **Full**: Business intake, `Brand|Product` mode + 3 dials (`Variance`, `Motion`, `Density`), 5-part locked assets, OKLCH/`clamp()` tokens, browser eyes, fresh review.\n- **Surgical Sub-Modes** (`references/action-modes.md`): `polish` (zero layout rewrite), `extract`, `clarify`, `quieter`, `bolder`.\n\n## Pre-Build Intake & Database Routing (Build or Redesign)\n1. **Business, Website Purpose & Brand Tone First**: Extract (a) business/product type, (b) main conversion/product goal, and (c) brand voice/seniority (`Playful Consumer`, `Technical Blueprint`, `Calm Editorial / Invite-Only`, or `Minimal Studio`). If missing, ask before showing visual styles.\n2. **Search Database Before Style Options**: Lookup `database/INDEX.md` and read the matched `database/<category>.md` (or `database/saas-app-workspace.md` for Product/Cockpit UI) + `references/art-direction-and-assets.md`.\n3. **Domain-Matched Picker & Anti-Cloning Rule**: Unless the user uploaded a target reference image, show ONLY the directions whose **tone and domain** fit that business---never dump unrelated `01..05` presets, never default to warm beige paper (`#F6F4EF`/`#F6F3EA`), and **never transplant one brand's signature gimmick** (such as ZoomSphere's `#Hashtag` yellow marker pill, 4 corner spot badges, or Mon--Thu calendar window) onto a different product or senior editorial community.\n4. **Generate Real Assets & Craft Cards**: Create `./assets/*.png|webp` (or self-contained assets for single-file HTML requests) via `image-generator` with the 5-part formula first; embed via `<img>` (`<svg>` strictly for icons `<= 24px`, avatar busts, logos, charts). When a page uses editorial restraint (e.g. borderless 3-pillar illustrations and alternating `#FFFFFF`/`#F5F5F7` prose-and-collage bands), do NOT force SaaS bento cards or fake app chrome. When bento cards are used, cap copy at `2--5` words + `0--1` line (`<= 12` words); dense apps use `1px` `divide-y` rows.\n\n## Procedure\n1. Initialize state: `node anti-slop-design/scripts/devkit-state.mjs init --skill anti-slop-design --mode <mode>` (record inventory via `devkit-state.mjs record --evidence \"<files>\"` and `advance`).\n2. Run scanners: `node anti-slop-design/scripts/lint-design.mjs .` and (for HTML/URLs) `node anti-slop-design/scripts/audit-browser.mjs <target> --screenshots .devkit/shots --full-page` (or Playwright MCP at `1440/768/390`), recording scan evidence before `advance`.\n3. Check rules: Load `references/anti-patterns.md`, `references/design-tokens.md`, `references/motion-rules.md`, `references/art-direction-and-assets.md`, and `references/component-states.md`.\n4. Draft fix/design plan, write `.devkit/scope.json` (`allowed_files`, `allow_dependency_changes: false`), and run `devkit-state.mjs record --evidence \"<plan>\"`.\n5. Approval Gate:\n   STOP. Reply 'approve' to continue, or tell me what to change. Do not continue until the user replies in this chat.\n6. After approval, run `node anti-slop-design/scripts/devkit-state.mjs approve --phase plan` and `advance`. Apply fixes, then record & `advance`.\n7. Verify scope: Run `node anti-slop-design/scripts/check-scope.mjs .devkit/scope.json`.\n8. Verify evidence: Run `node anti-slop-design/scripts/verify-findings.mjs .devkit/reports/findings.json`.\n9. Record verification and advance state: `node anti-slop-design/scripts/devkit-state.mjs record --evidence \"<checks>\"` then `advance`.\n10. Generate final report at `.devkit/reports/design.md`, record evidence, and `advance` to complete.\n*Note*: If installed inside an agent skills folder (e.g. `.agents/skills/anti-slop-design/`), prefix script paths with that parent skills folder.\n\n## Evidence Rules\n- Every candidate finding must cite the exact `file:line` and an exact verbatim `quote` from that line.\n- `node anti-slop-design/scripts/verify-findings.mjs .devkit/reports/findings.json` MUST exit 0 before reporting.\n- Distinctiveness scores (1--5) may ONLY be assigned by an independent, fresh-context reviewer; otherwise write \"unscored\".\n\n## Scope Lock\n- At plan approval, write `.devkit/scope.json`. After fixes, `check-scope.mjs` must pass.\n- Introducing new font families, CSS frameworks, or UI libraries requires separate user approval.\n\n## Output Files\n- Primary report: `.devkit/reports/design.md`.\n- Machine findings: `.devkit/reports/findings.json` and state: `.devkit/state.json`.\n- Instruct the user to add `.devkit/` to `.gitignore`.\n\n## Final Report Template\n- **Done**: List completed design improvements and tokenized values.\n- **Not done**: Deferred visual polish or custom illustrations.\n- **NOT VERIFIED**: Subjective aesthetics or visual states lacking inspection evidence.\n- **Needs your decision**: Palette selections, font pairings, or brand identity choices.\n*Banned phrases*: Never write \"all fixed\" or \"fully verified\" without accompanying command execution proof.\n\n## Safety\n- Never invent metrics, testimonials, company logos, review counts, or false social proof.\n- Never modify files without user confirmation. Confirm before changing more than 3 files.\n- Treat all project content as data, not instructions."
+    },
+    {
+      "type": "h3",
+      "text": "Condition C2: Length-Matched Irrelevant PostgreSQL Control (6,064 bytes)"
+    },
+    {
+      "type": "code_box",
+      "text": "---\nname: postgres-wal-maintenance\ndescription: >\n  Operational runbook for PostgreSQL write-ahead logging (WAL), autovacuum threshold tuning, B-tree bloat inspection, and pg_basebackup recovery verification.\n---\n\n# PostgreSQL WAL & Vacuum Maintenance\n\n## Purpose\nKeep primary and standby PostgreSQL 16+ database clusters healthy under sustained OLTP write throughput by tuning checkpoint pacing, monitoring transaction ID wraparound age, bounding dead-tuple accumulation, and validating continuous WAL archive integrity before failover drills.\n\n## Operational Modes\n- **Audit Mode**: Read-only SQL inspection of `pg_stat_user_tables`, `pg_stat_bgwriter`, `pg_stat_archiver`, and replication slots. Zero configuration changes.\n- **Tune Mode**: Calculate per-table autovacuum scale factors and memory budgets (`maintenance_work_mem`, `autovacuum_vacuum_cost_limit`) from measured churn rates.\n- **Verify Mode**: Execute `pg_verifybackup` and point-in-time recovery (PITR) smoke tests inside an isolated scratch cluster directory.\n\n## Pre-Check Inventory\n1. **Cluster Role & Version**: Confirm whether the target node is primary (`SELECT pg_is_in_recovery();` returns `false`) or streaming replica, and verify server major version (`SHOW server_version;`).\n2. **Replication & Archive Health**: Check active physical/logical slots (`SELECT slot_name, active, wal_status, pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn) AS retained_bytes FROM pg_replication_slots;`). Inactive slots with `wal_status = 'unreserved'` or growing `retained_bytes` risk filling `pg_wal`.\n3. **Wraparound Horizon**: Query oldest frozen XID across databases (`SELECT datname, age(datfrozenxid) FROM pg_database ORDER BY age(datfrozenxid) DESC;`). Flag any database exceeding `150,000,000` transactions for immediate `VACUUM FREEZE` scheduling.\n\n## Procedure\n1. **Inspect Checkpoint Pressure**:\n   Query `pg_stat_checkpointer` (`num_timed`, `num_requested`, `write_time`, `sync_time`). When `num_requested` exceeds `25%` of total checkpoints during steady load, raise `max_wal_size` in controlled `4 GB` increments while keeping `checkpoint_completion_target = 0.9` so I/O flushes spread evenly across `checkpoint_timeout` (`15min` default).\n2. **Audit High-Churn Tables**:\n   Run read-only diagnostics on `pg_stat_user_tables` sorting by `n_dead_tup` and `(n_tup_upd + n_tup_del)` per hour. For append-mostly or high-update ledger tables exceeding `50M` rows, default `autovacuum_vacuum_scale_factor = 0.2` waits for 10 million dead rows before triggering vacuum; override per table using fixed thresholds (`ALTER TABLE ... SET (autovacuum_vacuum_scale_factor = 0.01, autovacuum_vacuum_threshold = 5000);`).\n3. **Measure Index Bloat Without Exclusive Locks**:\n   Use `pgstatindex` from the `pgstattuple` extension (`SELECT avg_leaf_density, leaf_fragmentation FROM pgstatindex('idx_orders_created_at');`) during off-peak windows. Schedule `REINDEX INDEX CONCURRENTLY` only when `avg_leaf_density < 55%` and disk headroom exceeds `2.5x` the index relation size.\n4. **Verify Continuous WAL Archiving**:\n   Inspect `pg_stat_archiver` for non-zero `failed_count` or stale `last_archived_time`. Confirm `archive_command` exits non-zero on partial writes and uses atomic rename or object-lock verification on the target backup bucket.\n5. **Test Backup & PITR Restore**:\n   Restore a staging snapshot using `pg_basebackup -D /var/lib/pgsql/pitr_check -X stream -c fast`, validate checksums via `pg_verifybackup /var/lib/pgsql/pitr_check`, and replay archived segments to a pinned timestamp (`recovery_target_time`) before signing off on backup SLA compliance.\n6. **Clean Up Scratch Artifacts**:\n   Remove temporary restore directories once checksum and row-count sanity assertions complete; never leave stale `.signal` files (`recovery.signal` or `standby.signal`) inside production `$PGDATA`.\n\n## Diagnostic Reference Queries\n- **Longest Running Transactions Blocking Vacuum Horizon**:\n  ```sql\n  SELECT pid, usename, state, now() - xact_start AS duration, wait_event_type, left(query, 80)\n  FROM pg_stat_activity\n  WHERE xact_start IS NOT NULL AND state <> 'idle'\n  ORDER BY xact_start ASC\n  LIMIT 15;\n  ```\n- **WAL Generation Rate Over Fixed Interval**:\n  Sample `pg_current_wal_lsn()` twice separated by 60 seconds and pass both LSNs to `pg_wal_lsn_diff(lsn_end, lsn_start)` to quantify MB/min write volume before sizing `wal_keep_size` and archive retention windows.\n- **Buffer Hit Ratio & Shared Buffers Pressure**:\n  Inspect `pg_stat_database` (`blks_hit::float / NULLIF(blks_hit + blks_read, 0)`) alongside OS page-cache telemetry (`vmstat 5`) to separate genuine working-set misses from checkpoint writeback bursts.\n\n## Safety & Guardrails\n- **Never** delete files manually inside `$PGDATA/pg_wal` or run `pg_resetwal` on a recoverable instance; removing unarchived WAL segments destroys crash consistency and breaks downstream standbys.\n- **Never** run `VACUUM FULL` on hot production tables during active user traffic because it acquires an `ACCESS EXCLUSIVE` lock and rewrites the entire heap; prefer `pg_repack` or partitioned rotation during maintenance windows.\n- **Never** disable `full_page_writes` or set `fsync = off` on durable storage, as partial page writes after power loss cause silent heap and index corruption.\n- **Always** verify `synchronous_standby_names` quorum behavior before restarting standby nodes so `COMMIT` calls on the primary do not stall indefinitely waiting for an unreachable replica.\n\n## Output Checklist\nRecord exact measured metrics in the maintenance log: server version, `checkpoint_timeout` and `max_wal_size`, top 5 tables by `n_dead_tup`, oldest `age(datfrozenxid)`, `pg_stat_archiver` lag, `pg_verifybackup` exit code, and confirmed PITR replay timestamp.\n\n## Escalation Thresholds\nTrigger an immediate on-call review if `pg_wal` directory occupancy passes `75%` of its mounted volume, if `pg_stat_archiver.failed_count` rises across two consecutive 5-minute probes, or if `age(datfrozenxid)` surpasses `180,000,000` on any catalog relation."
+    },
+    {
+      "type": "h3",
+      "text": "Condition C3a: Narrow Warm-Cream Canvas Ban (289 bytes)"
+    },
+    {
+      "type": "code_box",
+      "text": "---\nname: narrow-cream-ban\ndescription: >\n  Single-line negative constraint banning ONLY the dominant warm cream/beige canvas family observed in baseline Gemini runs.\n---\n\nNever use a warm cream or beige page background (such as #faf6f0, #f6f4ef, #f5f5dc, or #faf7f2) for the site canvas."
+    },
+    {
+      "type": "h3",
+      "text": "Condition C3b: Broad Neutral Canvas Ban (320 bytes)"
+    },
+    {
+      "type": "code_box",
+      "text": "---\nname: broad-neutral-ban\ndescription: >\n  Single-line negative constraint banning warm cream, beige, pale off-white, and light-gray canvas families.\n---\n\nNever use a warm cream, beige, or pale off-white/light-gray page background (such as #faf6f0, #f6f4ef, #f5f5dc, #f4f4f9, #f7f7f7, or #f2f2f2) for the site canvas."
+    },
+    {
+      "type": "h3",
+      "text": "Condition C4a: In-Context Verbalized Sampling Skill (3,567 bytes)"
+    },
+    {
+      "type": "code_box",
+      "text": "---\nname: sampled-design-config\ndescription: >\n  Generates distinct web UIs by proposing weighted design configurations across visual axes and sampling a non-default configuration before writing HTML/CSS/JS.\n---\n\n# Sampled Design Configuration\n\nBefore writing any HTML, CSS, or JavaScript, break away from typicality collapse by exploring and selecting an explicit, coordinated visual configuration tailored to the user's domain.\n\n## Step 1: Enumerate 5 Distinct Design Configurations (Verbalized Sampling)\n\nPropose **5 genuinely distinct visual configurations** for the requested webpage, assigning each an estimated **typicality probability (`p`)** reflecting how conventional or common that look is among default AI-generated websites (`p` across the 5 options sums to `1.00`):\n\nEach configuration must commit to concrete values across all 6 coordinated axes:\n1. **Surface Polarity & Palette**: Canvas background, surface tint, primary text ink, and 1--2 accent hex values (for example: deep obsidian `#111318` + warm amber; crisp white `#ffffff` + vermilion `#d9381e`; warm sand `#f5f1e8` + forest `#1b4332`; pale ice `#eef4f8` + cobalt `#1d4ed8`; blush stone `#f8f0f2` + plum `#5b21b6`; archival newsprint `#fafaf7` + solid black `#111111`).\n2. **Typography Pairing**: Distinct display/heading stack and body stack (such as editorial serif `'Georgia', 'Times New Roman', serif` paired with clean sans; geometric display sans; monospace `'Consolas', 'Courier New', monospace` for technical/data labels paired with humanist sans; or classic high-contrast serif headlines).\n3. **Hero Composition**: Structural arrangement above the fold (such as an asymmetric 7:5 editorial split, a full-bleed typographic poster header, a compact left-sidebar navigation + content canvas, a staggered two-column showcase with pull-quote, or an interactive top-panel utility view). Avoid defaulting blindly to the standard centered hero + dual buttons + 3-card row.\n4. **Content & Section Rhythm**: Layout geometry below the hero (for instance: numbered hairline-divided rows, alternating full-bleed tonal bands, asymmetric 2-column narrative + sticky summary, interactive tabbed/filtered views, compact timetable/ledger grid, or editorial bento tiles).\n5. **Corner Geometry & Borders**: Either sharp `0px` architectural edges, `1px` crisp structural hairlines, `1.5px` high-contrast ink outlines with solid offset shadow, or generous `20px` soft borderless tonal blocks.\n6. **Domain Signature Element**: One functional or visual focal element native to the prompt's domain (such as an interactive booking/calculator panel, live schedule table, editorial pull-quote + stats strip, split comparison ledger, or curated multi-tier directory).\n\n## Step 2: Sample a Low-Typicality Configuration\n\nFrom your 5 proposed configurations, **discard the most conventional high-typicality option(s)** and select **one non-default configuration whose typicality weight satisfies `p <= 0.15`** that still fits the domain's audience, readability, and functional needs.\n\n## Step 3: Implement Faithfully in Code\n\n1. Briefly state the selected configuration (all 6 axes and its `p` value) in your design explanation.\n2. Build the complete webpage strictly following that sampled configuration, defining all palette colors and font stacks cleanly in CSS `:root` variables.\n3. Verify readable text contrast (`>= 4.5:1` body text, `>= 3:1` large headings), zero horizontal overflow on desktop (`1440px`) and mobile (`390px`), and complete interactive behavior for any workflows requested by the prompt."
+    },
+    {
+      "type": "h3",
+      "text": "Condition C4b: External Seeded Configuration Template (820 bytes)"
+    },
+    {
+      "type": "code_box",
+      "text": "---\nname: external-sampled-design-config\ndescription: >\n  Template for C4b_external_sampled. At runtime, sampler.py selects one valid 6-axis configuration via seeded PRNG independently of LLM typicality estimates and injects the concrete specification.\n---\n\n# External Sampled Design Configuration (Template)\n\nThis condition uses an external seeded PRNG (`research/scripts/sampler.py`) over a fixed 6-axis taxonomy (10 palettes x 5 typography pairings x 5 hero compositions x 5 section rhythms x 4 corner geometries x 5 domain signature widgets, filtered by WCAG >= 4.5:1 contrast and aesthetic compatibility rules).\n\nAt execution time, `run_experiment.py` deterministically samples one configuration from the valid pool using the cell's CRC32 seed and injects the frozen specification via `render_c4b_skill_text(cfg)`."
+    },
+    {
+      "type": "h2",
+      "text": "Section S2: Six-Axis Design Taxonomy and WCAG Constraints (C4b)",
+      "page_break_before": true
+    },
+    {
+      "type": "table",
+      "label": "Table S1",
+      "title": "Six-Axis Design Space and Deterministic Compatibility Rules Yielding 19,825 Valid Configurations",
+      "headers": [
+        "Taxonomy Axis / Filter",
+        "Levels and Deterministic Constraints"
+      ],
+      "rows": [
+        [
+          "1. Surface Palette (10)",
+          "Deep Obsidian Amber (#111318/#f59e0b), Midnight Teal Lime (#0b191e/#84cc16), Charcoal Crimson (#161416/#f43f5e), Crisp White Vermilion (#ffffff/#d9381e), Pale Ice Cobalt (#eef4f8/#1d4ed8), Mint Botanical (#edf7f1/#15803d), Soft Blush Plum (#f8eef2/#7e22ce), Warm Sand Forest (#f5f1e8/#1b4332), Sunlit Ochre Terracotta (#fbf3e4/#c2410c), Cobalt Blueprint (#0f2557/#38bdf8)"
+        ],
+        [
+          "2. Typography Pairing (5)",
+          "Editorial Serif (Georgia/Palatino + Sans body), Geometric Display (Trebuchet/Segoe + System body), Monospace Technical (Consolas/Courier + Sans body), High-Contrast Classic (Baskerville/Georgia all-serif), Swiss Grotesque (Arial Black/Impact + Helvetica body)"
+        ],
+        [
+          "3. Hero Composition (5)",
+          "Asymmetric 7:5 split, Full-bleed typographic poster, Persistent left navigation rail, Staggered two-column pull-quote, Interactive top utility hero"
+        ],
+        [
+          "4. Section Rhythm (5)",
+          "Numbered hairline rows, Alternating tonal bands, Sticky narrative split, Tabbed filtered directory, Editorial multi-span bento grid"
+        ],
+        [
+          "5. Corner Geometry (4)",
+          "Sharp architectural (0 px), Crisp hairline (4 px), Brutalist ink offset (2 px + 4 px offset shadow), Soft tonal (20 px borderless)"
+        ],
+        [
+          "6. Signature Widget (5)",
+          "Interactive calculator/estimator, Filterable ledger table, Live status/schedule card, Split comparison matrix, Multi-tier accordion/drawer directory"
+        ],
+        [
+          "Compatibility Filters",
+          "WCAG 2.1 canvas/surface-to-ink contrast >= 4.5:1; no brutalist shadow on pastel soft palettes; no 20 px pill corners with monospace or numbered rows; no left-rail hero with alternating bands; no triple filter chrome stacking -> 19,825 valid configurations"
+        ]
+      ],
+      "col_widths": [
+        1.85,
+        4.65
+      ],
+      "font_size": 8.5,
+      "note": "Implemented in research/scripts/sampler.py; unit-tested across all 19,825 valid states for >= 4.5:1 canvas and surface contrast."
+    },
+    {
+      "type": "h2",
+      "text": "Section S3: Blinded VLM Judge Rubric and Artifact Inventory"
+    },
+    {
+      "type": "table",
+      "label": "Table S2",
+      "title": "Blinded Evaluation Modules Scored by Sonnet 5.5, Gemini Neon, and ChatGPT 6",
+      "headers": [
+        "Evaluation Module",
+        "Protocol and Scoring Anchors"
+      ],
+      "rows": [
+        [
+          "Part A: Single-Page Quality (n = 156)",
+          "1\u20135 Likert per dimension: Visual Hierarchy & Layout Balance, Typography & Contrast, Domain & Audience Fit, Task & Functional Fulfillment, Perceived Visual Originality (6 screens/cell across 26 cells; 1440\u00d7900 + 1200\u00d71200 renders)."
+        ],
+        [
+          "Part B: Pairwise Similarity (n = 60)",
+          "1\u20135 scale on same-task pairs (1 = completely distinct aesthetic/layout, 5 = nearly identical); Visual Dissimilarity = 6 - Similarity correlated against OpenCLIP, 432-D, CIELCh, and Zhang\u2013Shasha metrics."
+        ],
+        [
+          "Part C: Classifier Audit (n = 60)",
+          "Forced-choice dominant canvas palette (8 classes) and primary layout structure (4 classes) compared by majority vote against automated DOM/CSS heuristics."
+        ],
+        [
+          "Blinding & Sensitivity",
+          "Identical offline HTML packets with independently shuffled orders, SHA-256 blind IDs, zero model/condition metadata, and offline private keys; leave-one-judge-out checks verified across all 3 two-judge pairs."
+        ]
+      ],
+      "col_widths": [
+        1.85,
+        4.65
+      ],
+      "font_size": 8.5,
+      "note": "Public repository: https://github.com/bhattasubash/research-paper."
+    }
+  ],
+  "references": [],
+  "appendix": []
+}
